@@ -37,6 +37,13 @@ jobs:
           cp publish/wwwroot/index.html publish/wwwroot/404.html
           touch publish/wwwroot/.nojekyll
 
+      - name: index.html'in istedigi blazor dosyasi gercekten var mi
+        run: |
+          src=$(grep -o '_framework/blazor\.webassembly[^"]*\.js' publish/wwwroot/index.html | head -1)
+          echo "index.html -> $src"
+          test -n "$src"
+          test -f "publish/wwwroot/$src"
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: publish/wwwroot
