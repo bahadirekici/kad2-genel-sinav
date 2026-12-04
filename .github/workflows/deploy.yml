@@ -37,12 +37,23 @@ jobs:
           cp publish/wwwroot/index.html publish/wwwroot/404.html
           touch publish/wwwroot/.nojekyll
 
-      - name: index.html'in istedigi blazor dosyasi gercekten var mi
+      - name: Yayin ciktisi tutarli mi
+        working-directory: publish/wwwroot
         run: |
-          src=$(grep -o '_framework/blazor\.webassembly[^"]*\.js' publish/wwwroot/index.html | head -1)
-          echo "index.html -> $src"
+          # index.html'in yukledigi blazor dosyasi gercekten var mi
+          src=$(grep -oE '<script src="_framework/blazor[^"]+\.js"' index.html | head -1 | cut -d'"' -f2)
+          echo "script -> $src"
           test -n "$src"
-          test -f "publish/wwwroot/$src"
+          test -f "$src"
+
+          # import map dolduruldu mu ve hedefleri yerinde mi
+          grep -q '"imports"' index.html || { echo "HATA: import map bos"; exit 1; }
+          targets=$(grep -oE '": "\./_framework/[^"]+"' index.html | cut -d'"' -f3 | sed 's|^\./||')
+          test -n "$targets"
+          for t in $targets; do
+            test -f "$t" || { echo "HATA: import map hedefi eksik: $t"; exit 1; }
+            echo "importmap -> $t"
+          done
 
       - uses: actions/upload-pages-artifact@v3
         with:
