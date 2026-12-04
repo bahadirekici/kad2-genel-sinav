@@ -52,6 +52,8 @@ $manifest = [ordered]@{
 }
 
 $manifestPath = Join-Path $target 'manifest.json'
-$manifest | ConvertTo-Json -Depth 3 | Out-File -FilePath $manifestPath -Encoding utf8
+# BOM'suz UTF-8: Out-File / Set-Content BOM ekler, System.Text.Json bunu sevmez.
+$json = $manifest | ConvertTo-Json -Depth 3
+[System.IO.File]::WriteAllText($manifestPath, $json, (New-Object System.Text.UTF8Encoding($false)))
 
 Write-Host "manifest.json yazildi: $($files.Count) dosya"
