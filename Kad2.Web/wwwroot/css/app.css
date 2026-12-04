@@ -10,6 +10,7 @@
 
     --indigo: #4338ca;
     --green: #15803d;
+    --green-dark: #116433;
     --green-soft: #e7f6ec;
     --red: #dc2626;
     --red-soft: #fdeaea;
@@ -334,12 +335,15 @@ button:disabled, .btn.disabled {
 
 .option .text { flex: 1; }
 
+/* Sınav sırasında seçilen şık: koyu yeşil çerçeve, açık yeşil zemin, koyu yazı. */
 .option.picked {
-    border-color: var(--green);
+    border: 2.5px solid var(--green-dark);
     background: var(--green-soft);
+    color: var(--ink);
+    font-weight: 600;
 }
 
-.option.picked .key { background: var(--green); color: #fff; }
+.option.picked .key { background: var(--green-dark); color: #fff; }
 
 .option.correct {
     border-color: var(--green);

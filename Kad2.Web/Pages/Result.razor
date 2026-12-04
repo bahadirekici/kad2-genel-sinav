@@ -94,7 +94,7 @@
 
         @foreach (var item in Filtered())
         {
-            <ReviewCardView Question="item.Question" SelectedOriginalKey="item.SelectedOriginalKey" />
+            <ReviewCardView Question="@item.Question" SelectedOriginalKey="@item.SelectedOriginalKey" />
         }
 
         <div class="card">

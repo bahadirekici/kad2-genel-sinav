@@ -11,9 +11,9 @@
 
     <div class="faint" style="margin-bottom:.4rem">@Question.ChapterNumber. Bölüm · @Question.ChapterTitle</div>
 
-    <QuestionTextView Question="Question" />
+    <QuestionTextView Question="@Question" />
 
-    <OptionList Presented="OptionShuffler.PresentOriginal(Question)" Selected="SelectedOriginalKey" Reveal="true" />
+    <OptionList Presented="@OptionShuffler.PresentOriginal(Question)" Selected="@SelectedOriginalKey" Reveal="true" />
 
     <div class="row small" style="margin-top:.6rem">
         @if (SelectedOriginalKey is null)
@@ -27,7 +27,7 @@
         <span class="badge pass">Doğru: @Question.CorrectKey</span>
     </div>
 
-    <AnswerDetails Question="Question" />
+    <AnswerDetails Question="@Question" />
 </div>
 
 @code {

@@ -31,14 +31,14 @@
                 <span class="question-counter">@(index + 1) / @paper.Count</span>
             </div>
 
-            <QuestionTextView Question="question.Question" />
+            <QuestionTextView Question="@question.Question" />
 
-            <OptionList Presented="question" Selected="selected" Reveal="reveal"
+            <OptionList Presented="@question" Selected="@selected" Reveal="@reveal"
                         OnSelect="key => SelectAsync(key)" />
 
             @if (reveal)
             {
-                <AnswerDetails Question="question.Question" />
+                <AnswerDetails Question="@question.Question" />
             }
             else if (selected is not null)
             {
