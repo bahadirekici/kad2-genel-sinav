@@ -1,0 +1,4383 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SSB2",
+    "title": "Spor ve Sağlık Bilimleri II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SSB2-B2",
+    "number": 2,
+    "title": "Spor Fizyolojisi II",
+    "pages": [
+      38,
+      57
+    ],
+    "pdf_pages": [
+      46,
+      65
+    ],
+    "keywords": [
+      "Kas Lif Tipleri",
+      "Kas Kasılması",
+      "Hipertrofi",
+      "Isınma",
+      "Toparlanma",
+      "Oksijen Borcu",
+      "Enerji Depoları"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "İskelet Kasının Yapısı ve Özellikleri",
+        "text": "Kas tipleri ve iskelet kasının mikroskobik yapısı hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 2,
+        "title": "İskelet Kasının Yapısı ve Özellikleri",
+        "text": "İskelet kasının özellikleri hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 3,
+        "title": "İskelet Kasının Yapısı ve Özellikleri",
+        "text": "Kasılma mekanizmasını açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Kas Lif Tipleri",
+        "text": "Kas lif tipleri hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 5,
+        "title": "Kas Lif Tipleri",
+        "text": "Kas lif tiplerinin performansla ilişkisini açıklayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "text": "Kasların egzersize adaptasyonunu açıklayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Isınma ve Çeşitleri",
+        "text": "Isınma türlerini ve amaçlarını açıklayabilme"
+      },
+      {
+        "id": 8,
+        "title": "Isınma ve Çeşitleri",
+        "text": "Isınmanın fizyolojik etkileri hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 9,
+        "title": "Isınma ve Çeşitleri",
+        "text": "Isınmanın performansa etkilerini açıklayabilme"
+      },
+      {
+        "id": 10,
+        "title": "Egzersiz Sonrası Toparlanma",
+        "text": "Toparlanmaya etki eden faktörleri açıklayabilme"
+      },
+      {
+        "id": 11,
+        "title": "Egzersiz Sonrası Toparlanma",
+        "text": "Oksijen borçlanması hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 12,
+        "title": "Egzersiz Sonrası Toparlanma",
+        "text": "Enerji kaynaklarının yenilenme süreçlerini açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Kas Kasılması ve Kas Dokusu Tipleri",
+      "content": "İnsan hareketlerinin temelini kas kasılması oluşturur; kasların kasılması ATP'nin içindeki **kimyasal enerjinin mekanik enerjiye** çevrilmesiyle gerçekleşir. Vücutta **üç tip** kas dokusu vardır. **Düz kaslar** iç organlarda ve damar duvarlarında bulunur, otonom sinir sistemince kontrol edilir ve istemsiz çalışır; çizgili kaslara göre daha yavaş ama daha ritmik kasılır, enine çizgi göstermez ve her lifin tek çekirdeği vardır. **Kalp kası** yalnızca kalpte bulunur, dışarıdan uyarı almadan otomatik ve ritmik kasılır; sarkomer içeren çizgili yapıdadır ve mitokondrileri daha büyük ve çok sayıdadır. İskelet kası miyofilamentlerin düzenli sıralanmasından dolayı çizgili kas, bilinçli kontrol edildiği için **istemli kas** olarak da adlandırılır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Giriş",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Kasların kasılması ATP’nin içerisinde bulunan kimyasal enerjinin mekanik enerjiye çevrilmesi ile gerçekleşir."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Kas Sisteminin Görevleri ve Ortak Özellikleri",
+      "content": "**Hareketi sağlamak** kas dokusunun temel görevidir; kas sistemi ayrıca postürün sağlanması, iç organların korunması, ısı üretimi ve kanın kalbe **venöz dönüşüne** yardım görevlerini de yapar. Kas dokusu elektrik uyarısını kasılarak **mekanik bir işe** dönüştürür.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Yapısı ve Özellikleri",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Hareketi sağlamak kas dokusunun temel görevi olmakla beraber kas sistemi, postürün sağlanması, iç organların korunması, ısı üretimi, kanın kalbe venöz dönüşüne yardımcı olmak gibi görevleri de vardır."
+      },
+      "table": {
+        "columns": [
+          "Özellik",
+          "Tanım"
+        ],
+        "rows": [
+          [
+            "Uyarılabilme",
+            "Sinir tarafından uyarılabilme ve bu uyarılara cevap verebilme özelliği"
+          ],
+          [
+            "Kasılabilme",
+            "Uyarılar karşısında tonusu artarak ya da boyu kısalarak kasılma özelliği"
+          ],
+          [
+            "Uzayabilme",
+            "Boyunun uzayabilmesi ya da gerdirilme özelliği"
+          ],
+          [
+            "Elastikiyet",
+            "Uzatıldıktan sonra eski boyuna dönebilme özelliği"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C003",
+      "title": "İskelet Kasının Organizasyonu",
+      "content": "İnsan vücudunda **400'ün üzerinde** iskelet kası bulunur; bu yetişkin bir erkeğin vücut ağırlığının **%40-45**'ini, yetişkin bir kadının yaklaşık **%23-25**'ini oluşturur. Fibriller (lifler) silindirik yapıda kas hücreleridir; çok hücreli uzun ince lifler paralel uzanır ve kasılma liflerin uzun ekseni boyunca gerçekleşir. Her lif **endomisyum** adı verilen bağ dokusuyla çevrilir. Lifler bir araya gelerek fasikül adı verilen kas lif demetlerini oluşturur; fasikülleri çevreleyen bağ dokusuna **perimisyum** denir. Kasın tüm yüzeyini saran fibröz bağ dokusuna **epimisyum** denir; bu doku dışa doğru incelerek tendonu oluşturur.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "İnsan vücudunda 400 ün üzerinde iskelet kası bulunur bu da yetişkin bir erkeğin vücut ağırlığının % 40-45 ine, yetişkin bir kadının ise yaklaşık %23-25 ini oluşturur"
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Miyofibril, Sarkolemma ve Sarkomer",
+      "content": "Her kas lifi miyofibril adı verilen kasılabilir daha küçük üniteler ve bunların içindeki miyofilamentlerden oluşur. Kas lifini saran zara **sarkolemma** denir; bu ince elastik yapı hücrenin içeriğini, sarkoplazmayı sarar. Sarkomer hücrenin **kasılabilir en küçük ünitesidir**. Kalın filamentler temel olarak miyozinden, ince filamentler aktinden oluşur; ince filamentlerde ayrıca düzenleyici proteinler **troponin ve tropomiyozin** bulunur. Sarkomerin sınırlarını **Z çizgisi** belirler. A bandının ortasındaki daha açık renkli bölüme **H bandı** denir; burada yalnızca miyozin bulunur. Yalnızca aktinlerin bulunduğu bölgeye **I bandı** denir. Kas lifi kasıldığında H bölgesi kapanır, iki Z çizgisi birbirine yaklaşır ve sarkomerin boyu kısalır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Sarkomer, hücrenin kasılabilir en küçük ünitesidir."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Kasılma Mekanizması ve Kayan Filamentler Teorisi",
+      "content": "İskelet kasının uyarılması her kas lifine gelen motor sinir uzantılarıyla gerçekleşir; motor sinirlerin kasta son bulduğu noktaya **nöromusküler kavşak** ya da **motor son plak** denir. Kasın kasılabilmesi için **3 temel olayın** gerçekleşmesi gerekir. Miyofilamentlerin (aktin ve miyozin) kendi boylarında bir değişiklik olmaksızın birbirlerinin üzerinden kayarak kas liflerinin boyunda kısalma veya uzamaya neden olmasına **kayan filamentler teorisi** denir. İstirahatte miyozinlerin çapraz köprüleri aktinlere doğru uzanır ama temas hâlinde değildir; çapraz köprülerin ucuna **ATP** bağlıdır. Sarkoplazmik retikulumda depolu Ca++ aktin ve miyozinin birleşmesini engeller.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Miyofilamentlerin (aktin ve miyozin) kendi boylarında bir değişiklik olmaksızın birbirlerinin üzerinden kayarak kas liflerinin boyunda kısalma veya uzamaya neden olmasına kayan filamentler teorisi denir."
+      },
+      "list": [
+        "Kas fibrilini uyaran motor nöronda bir aksiyon potansiyeli (uyarı) oluşturulmalıdır",
+        "Motor nöron, motor son plak boyunca ilerleyen ve sarkolemmadaki reseptörlere bağlanan nörotransmiterleri serbest bırakmalıdır",
+        "Kas lifinde oluşan aksiyon potansiyeli ile filamentler birbiri üzerinde kaymalı ve kas kasılmalıdır"
+      ]
+    },
+    {
+      "id": "C006",
+      "title": "Asetilkolin, Kalsiyum ve Akto-Miyozin Kompleksi",
+      "content": "Sinir uyarısı motor son plağa ulaştığında **asetilkolin (Ach)** adlı nörotransmiter serbest bırakılır ve sarkolemmada aksiyon potansiyeli (**depolarizasyon**) oluşur. Uyarı lif boyunca hızla yayılır ve sarkoplazmik retikulumda depolu Ca++ iyonlarının serbest kalmasını sağlar. Serbest kalan Ca++ iyonları aktin üzerindeki **troponin** moleküllerine bağlanır ve aktin filamentleri aktive olur; aktin ve miyozin birleşerek **akto-miyozin** kompleksini oluşturur. Akto-miyozin kompleksi miyozin üzerindeki **ATPaz** enzimini aktive ederek ATP'nin parçalanmasına ve enerjinin açığa çıkmasına neden olur. Bu enerjiyle aktin filamentleri miyozin üzerinden sarkomerin **merkezine doğru** kayar; kasta gerilim oluşur ve kasın boyu kısalır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Serbest kalan Ca++ iyonları aktin filamentleri üzerindeki troponin moleküllerine bağlanır ve aktin filamentleri aktive edilmiş olur."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Motor Ünite",
+      "content": "İskelet kaslarının en önemli fonksiyonu hareketle sonuçlanan kas kasılmasıdır. İnsan vücudunda yaklaşık **çeyrek milyar** iskelet kası lifi vardır, ancak bunları uyaran motor nöron sayısı **420.000** kadardır; dolayısıyla her kas lifini tek bir nöron uyarmaz. Bir nöron bazen bir fibrili, bazen 5, 10 hatta 150 fibrili aynı anda uyarabilir. Bir motor sinir ve bu sinirin uyardığı liflerin tamamına **motor ünite** denir. Motor ünitedeki lif sayısı kasın büyüklüğüyle değil **hareketin inceliği, beceri ve koordinasyonla** ilişkilidir. İpliği iğneye geçirmek ya da göz kırpmak gibi ince motor beceri gerektiren hareketlerde bir motor nöron **çok az** lifi uyarırken, topa vurmak veya yürümek gibi kaba becerilerde kuadriseps kasında bir motor ünite başına yüzlerce hatta binlerce lif düşebilir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Motor Ünite",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Bir motor sinir ve bu sinirin uyardığı liflerin tamamına motor ünite denir."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Hep ya da Hiç Kanunu",
+      "content": "Bir kas lifi ya da motor ünite, uyaranın şiddetinden bağımsız olarak **eşik düzeyde** ya da üzerinde bir uyarı geldiğinde kasılır. Hep ya da hiç kanununa göre bir motor ünite uyarıldığında o ünitedeki kas liflerinin **ya tamamı kasılır ya da hiçbiri** kasılmaz. Bu prensip motor ünite ile ilgilidir, **tüm kas için geçerli değildir**; çünkü bir kasın içinde farklı sinirlerce uyarılan birçok motor ünite yer alır ve böylece kas **dereceli kuvvet** üretebilir. Örneğin bir kalemi kaldırırken kullandığımız motor ünite sayısı ve kuvvet ile 10 kg'lık bir ağırlığı kaldırırken kullandığımız aynı değildir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Hep ya da Hiç Kanunu",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Hep ya da hiç kanuna göre bir motor ünite uyarıldığında, o ünitede bulunan kas liflerin ya tamamı kasılır ya da hiçbiri kasılmaz."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Kas Lif Tipleri: Genel",
+      "content": "Kas lif tipleri benzer yapısal özellikler göstermekle beraber bazı **fonksiyonel ve metabolik** farklılıklar gösterir; kasılma hızları, aerobik ve anaerobik kapasiteleri, mitokondri ve kılcal damar sayıları farklıdır. Kas lifleri hızlı kasılan (**fast-twitch, FT**) ve yavaş kasılan (**slow-twitch, ST**) olarak sınıflandırılır; yavaş kasılanlar bazen **Tip 1**, hızlı kasılanlar Tip 2 olarak isimlendirilir. İskelet kaslarındaki FT ve ST oranları farklılık gösterir: gastronemeus kasında FT lifler çoğunluktayken **soleusta ST** lif oranı daha yüksektir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Örneğin gastronemeus kasında FT lifler çoğunluktşa iken soleus da ST lif oranı daha yüksektir."
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Yavaş Kasılan Kas Lifleri (ST)",
+      "content": "ST lifler ATP sentezi için gereken enerjiyi genel olarak **aerobik enerji sistemi** yoluyla sağlar. Yavaş kasılma hızına sahiptir, **geç yorulur** ve ürettikleri kuvvet düşüktür. **Düşük miyozin ATPaz** aktivitesine sahip bu lifler daha büyük ve daha çok mitokondriye sahiptir ve mitokondrial enzim aktiviteleri yüksektir. Uzun süreli aerobik tipte **dayanıklılık** gerektiren aktiviteler için uygundur. Yavaş kasılma hızı ve çoğunlukla oksidatif metabolizma ile çalıştıklarından **SO (slow-oxidative)**, yani yavaş oksidatif olarak da adlandırılır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Yavaş kasılan kas lifleri uzun süreli aerobik tipte dayanıklılık gerektiren aktiviteler için uygundur."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Hızlı Kasılan Kas Lifleri (FT)",
+      "content": "FT lifler **yüksek düzeyde ATPaz** enzim aktivitesine sahiptir; hızlı ve yüksek kasılma gücü gerektiren kasılmalar için çabuk enerji üretir. Hızlı kasılır, çok kuvvet üretir ancak **çabuk yorulur**. **FG (fast-glycolitic)**, yani hızlı glikolitik olarak da adlandırılır; genellikle anaerobik enerji metabolizmasına dayanan, kısa süreli sürat tipi aktivitelerde kullanılır. Hızlı kasılan lifler **Tip II a**, Tip II b ve Tip II c alt gruplarına ayrılır. Tip II a lifleri hızlı kasılmanın yanında orta derecede gelişmiş aerobik ve anaerobik kapasiteye sahiptir; Tip I ve Tip II arasında biyokimyasal özellik gösterir. Tip II b'ler Tip II a'ya göre **daha fazla anaerobik** kapasiteye sahiptir. Tip II c **nadir** görülür.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Tip II b’ler ise Tip II a’ya göre daha fazla anaerobik kapasiteye sahiptir."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Kas Lif Tiplerinin Özellikleri",
+      "content": "Kas lif tipleri yapısal, fonksiyonel ve metabolik özellikleri bakımından farklılık gösterir. ST (Tip I) lifler yavaş oksidatif (**SO**), FT Tip II a lifler hızlı oksidatif glikolitik (**FOG**), FTx Tip II b lifler hızlı glikolitik (**FG**) olarak sınıflandırılır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Kas Lif Tiplerinin Sınıflandırılması ve Özellikleri."
+      },
+      "table": {
+        "columns": [
+          "Özellik",
+          "ST-Tip I",
+          "FT-Tip II a",
+          "FTx-Tip II b"
+        ],
+        "rows": [
+          [
+            "Metabolik",
+            "SO-Yavaş oksidatif",
+            "FOG-Hızlı oksidatif glikolitik",
+            "FG-Hızlı glikolitik"
+          ],
+          [
+            "Kas lifi çapı",
+            "Küçük",
+            "Orta",
+            "Büyük"
+          ],
+          [
+            "Kılcal damar yoğunluğu",
+            "Yüksek",
+            "Orta",
+            "Düşük"
+          ],
+          [
+            "Miyoglobin içeriği",
+            "Yüksek",
+            "Orta",
+            "Düşük"
+          ],
+          [
+            "Mitokondri yoğunluğu",
+            "Yüksek",
+            "Orta",
+            "Düşük"
+          ],
+          [
+            "Kasılma hızı",
+            "Yavaş",
+            "Hızlı",
+            "Hızlı"
+          ],
+          [
+            "Gevşeme zamanı",
+            "Yavaş",
+            "Hızlı",
+            "Hızlı"
+          ],
+          [
+            "Kuvvet üretimi",
+            "Düşük",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Yorulma hızı",
+            "Düşük",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Fosfokreatin (PC) depoları",
+            "Düşük",
+            "Yüksek",
+            "Yüksek"
+          ],
+          [
+            "Glikojen depoları",
+            "Düşük",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Trigliserid depoları",
+            "Yüksek",
+            "Orta",
+            "Düşük"
+          ],
+          [
+            "Miyozin-ATPaz aktiviteleri",
+            "Düşük",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Glikolitik enzim aktiviteleri",
+            "Düşük",
+            "Orta",
+            "Yüksek"
+          ],
+          [
+            "Oksidatif enzim aktiviteleri",
+            "Yüksek",
+            "Orta",
+            "Düşük"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Kas Lif Tipleri ve Performans",
+      "content": "Tip I kasların dayanıklılık, Tip II kasların güç gerektiren aktivitelere uygunluğundan yola çıkılarak lif tipi dağılımının performansı etkileyip etkilemediği araştırılmıştır. Sedanter bireylerde ve hatta çocuklarda yaş ve cinsiyet açısından **belirgin bir farklılık yoktur**; sadece **erkeklerde** bireysel farklılıklara daha çok rastlanır. Elit sporcularda belirgin farklılıklar görülür: dayanıklılık sporcuları daha yüksek **Tip I kasa** sahipken sürat ve güç gerektiren sporlarda **Tip II fibrillerine** daha fazla rastlanır. Ancak sportif performans **sadece kas lif tipi oranlarıyla açıklanamaz**; aynı branşta benzer başarılara sahip sporcuların dağılımları farklı olabilir. Sportif başarı psikolojik, biyokimyasal, nörolojik, biyomekanik ve **kardiyopulmoner** faktörlerin birleşiminin sonucudur.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri ve Performans İlişkisi",
+        "page": 43,
+        "pdf_page": 51,
+        "quote": "Unutulmamalıdır ki sportif performans sadece kas lif tipi oranları ile açıklanamaz."
+      },
+      "table": {
+        "columns": [
+          "Spor branşı",
+          "Tip I (yavaş) %",
+          "Tip II (hızlı) %"
+        ],
+        "rows": [
+          [
+            "Mesafe koşucusu",
+            "60-90",
+            "10-40"
+          ],
+          [
+            "Sürat koşucusu",
+            "25-45",
+            "55-75"
+          ],
+          [
+            "Halterci",
+            "45-55",
+            "45-55"
+          ],
+          [
+            "Gülleci",
+            "25-40",
+            "60-75"
+          ],
+          [
+            "Sedanter",
+            "47-53",
+            "47-53"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Egzersiz ve Kas Adaptasyonu",
+      "content": "Egzersiz ya da antrenman programlarının kas lif tiplerinin oranını değiştirip değiştirmediği en çok sorulan sorulardandır. Tek ve çift yumurta ikizlerinde yapılan çalışmalarda kas liflerinin **kalıtsal** olarak belirlendiği bulunmuştur. Egzersiz kasın **ana değiştiricilerinden** biridir ve bir dizi hücre içi sinyali tetiklediği için kas büyümesine, şekil değişikliğine ve adaptasyonuna aracılık eder; bu değişiklikler kasılabilen proteinler, **uydu hücreler** ve nükleusun yapı ve fonksiyonunun değişmesini ve kas kılcal damar yoğunluğunun artmasını içerir. Kısaca her iki tip egzersiz hem Tip I hem Tip II kasları çalıştırır ve egzersiz tipine göre kas lif tiplerinin **oranlarında değil, kapasitelerinde** artış görülür.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Tek ve çift yumurta ikizlerinde yapılan çalışmalarda kas liflerinin kalıtsal olarak belirlendiği bulunmuştur."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Dayanıklılık Egzersizlerine Adaptasyon",
+      "content": "Yüksek hacimli, uzun süreli dayanıklılık egzersizleri iskelet kasının enerji potansiyelini artırır ve kasılabilir elementlerin daha uzun süre ve etkili çalışmasını sağlar. Aerobik antrenmanlar **oksijen kullanma kapasitesinde** artışla karakterizedir; bu antrenmanlarda kuvvet ve güçte **çok az değişiklik** olur ya da hiç olmaz. Aerobik egzersizlerin **Tip I liflerin ölçülerini** artırdığı ancak Tip II liflerde değişikliğe yol açmadığını gösteren çalışmalar vardır. Dayanıklılık antrenmanları liflerin oksidatif kapasitelerini artırarak Tip II b (FG) liflerini **Tip II a'ya (FOG)** dönüştürür. Yaşlı kadın ve erkeklerde dayanıklılık antrenmanları FOG liflerin alan kesitinde ortalama **%12**'lik artış sağlar. Dayanıklılık antrenmanları kas içi **trigliserid** depolarını da artırır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "dayanıklılık antrenmanlarının, kas liflerinin oksidatif kapasitelerini arttırdığından, onların metabolik ve kimyasal özelliklerini değiştirerek Tip II b (FG- hızlı glikolitik) lifl erini TİP II a’ya (FOG- hızlı oksidatif glikolitik) dönüştürdüğü bilinmektedir."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Direnç Egzersizlerine Adaptasyon ve Hipertrofi",
+      "content": "Direnç egzersizlerinin tercih edilmesinin en önemli nedeni kas kuvveti ve gücünün yanında **dayanıklılığı da** artırmasıdır. Hipertrofi kas liflerinin **enine kesit alanında** meydana gelen artıştır; antrenmanla kaslarda **%30-%60** arasında hipertrofi gerçekleşebilir. Direnç antrenmanlarıyla **Tip II (FT)** liflerin çaplarında artış görülür. Kuvvet-güç artışı ve hipertrofiye ek olarak direnç antrenmanları ATP üretme yeteneğinde, PC depolarında ve PC parçalayan **kreatinkinaz** enziminde artışa neden olur. Sonuç olarak hızlı kasılan ve ara liflerin **anaerobik kapasitelerinde** artış görülür.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Hipertrofi kas liflerinin enine kesit alanında meydana gelen artıştır."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Isınma: Tanım, Aktif ve Pasif Isınma",
+      "content": "Isınma sportif aktiviteye **fiziksel ve psikolojik hazırlık** amacıyla yapılan, performansın yükselmesine yardım eden ve sakatlıkları engelleyen egzersizlerdir. Isınma teknikleri **aktif ve pasif** ısınma olarak ikiye ayrılır. Pasif ısınmada kas veya kor ısısı yükseltilir; sıcak duş ya da banyo, **sauna, diatermi**, ısı giysileri ve ısıtma pedleri gibi uygulamalar vardır. Pasif ısınmanın en önemli özelliği sporcunun herhangi bir **enerji deposunu tüketmemesidir**; buna rağmen birçok sporcu için **pratik bir yöntem değildir**. Aktif ısınma çeşitli egzersiz hareketleriyle organizmanın hazırlanma sürecidir; pasif ısınmaya göre performansı çok daha fazla etkiler. Hafif tempo koşu (**jogging**), cimnastik hareketleri, bisiklet ve yüzme aktif ısınmaya örnektir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Pasif ısınmanın en önemli özelliği, uygulama sırasında kas ya da merkez (kor) sıcaklık yükseltilirken sporcunun herhangi bir enerji deposunu tüketmemesidir."
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Isınmanın Fizyolojik Etkileri",
+      "content": "Isınma **sıcaklık kaynaklı olan ya da olmayan** birçok fizyolojik mekanizmayı etkiler. Sıcaklık kaynaklı olmayan etkiler arasında psikolojik hazır bulunuşluğun, oksijen dağıtımı ve alım kinetiğinin ve **post aktivasyon potansiyeli**nin artması yer alır; anaerobik kapasiteye etkileriyle tükenme süresi uzar. Artan post aktivasyon potansiyeli özellikle **kuvvet ve güç** gerektiren hareketlerin performansını artırır. Sıcaklık kaynaklı etki açısından kas gerginliğinin azalması ve kas **uyarım hızının** artması güç ve sürat gerektiren özelliklerde performansı artırır; fakat artan ısı düzenleme mekanizmalarındaki gerginlik **uzun süreli performansı olumsuz** etkileyebilir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Artan post aktivasyon potansiyeli ile özellikle kuvvet ve güç gerektiren hareketlerin performansında artışa neden olmaktadır."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Isınmanın Sıcaklık Kaynaklı ve Kaynaklı Olmayan Etkileri",
+      "content": "Isınmanın **sıcaklık kaynaklı** etkileri ile sıcaklık kaynaklı olmayan etkileri ayrı ayrı sınıflandırılır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Sıcaklık kaynaklı etkileri"
+      },
+      "table": {
+        "columns": [
+          "Sıcaklık kaynaklı etkiler",
+          "Sıcaklık kaynaklı olmayan etkiler"
+        ],
+        "rows": [
+          [
+            "Kas ve bağ dokulardaki vizkozite azalır",
+            "Kaslara kan akışının artması"
+          ],
+          [
+            "Kaslara giden oksijen miktarı artar",
+            "Oksijen tüketiminin artması"
+          ],
+          [
+            "Oksijenin hemoglobin ve myoglobinde ayrılma potansiyeli artar",
+            "Post aktivasyon potansiyelindeki değişimler"
+          ],
+          [
+            "Metabolik reaksiyonların hızı artar",
+            "Aktin miyozin bağlarının ayrılması"
+          ],
+          [
+            "Anaerobik metabolizma hızlanır",
+            "Psikolojik etkiler ve hazır bulunuşluğun artması"
+          ],
+          [
+            "Oksidatif reaksiyonların hızı artar",
+            "-"
+          ],
+          [
+            "Sinirsel uyaranların hızı artar",
+            "-"
+          ],
+          [
+            "Termoregulasyon artar",
+            "-"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Aktif Isınmanın Performansa Etkileri",
+      "content": "Aktif ısınmanın kısa (**<10 sn**), orta (10 sn-5 dk) ve uzun (>5 dk) süren performansları olumlu etkileme potansiyeli vardır. Kısa performanslarda kas ve eklem gerginliğinin azalması, sinir iletiminin hızlanması ve enerji üretiminin artması etkilidir; **aktin-miyozin** arasındaki sabit bağların kopması da kas gerginliğini azaltır. Vücut ısısının yaklaşık **2 derece** artması sinir sisteminin daha hızlı işlemesini ve reaksiyon ve kas kasılma hızının yükselmesini sağlar; kas ısısının artmasıyla kasılma hızı yaklaşık **%20** artabilir. Aktif ısınmanın süresi, şiddeti ve toparlanma süresi doğru ayarlanmazsa yüksek enerjili fosfatlar **tam yenilenemez** ve performans düşebilir. Aktif ısınmanın süresi uzun tutulursa kas **glikojen depoları** azalabilir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Kas ısısının artması sonucunda kasılma hızı yaklaşık % 20 oranında artabilir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Pasif Isınmanın Performansa Etkileri",
+      "content": "Pasif ısınma kısa ve orta süreli eforları olumlu etkilerken **uzun süreli eforlara olumlu bir etki yaratmaz**. Kısa süreli eforlarda **izometrik kuvvette** etkisi yokken **dinamik kuvvette** etkisi vardır. Pasif ısınma kısa süreli dinamik kuvvet (dikey sıçrama, sprint gibi) gerektiren eforlara kas kasılmasına etki ederek **ergojenik destek** sağlar. Pasif ısınmanın orta süreli eforlara da olumlu etki yaptığına dair çalışmalar vardır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Pasif ısınma, kısa ve orta süreli eforları olumlu yönde etkilerken uzun süreli eforlara olumlu bir etki yaratmamaktadır."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Genel ve Özel Isınma",
+      "content": "Aktif ısınma **genel ısınma ve özel ısınma** olarak iki boyutta incelenir. Genel ısınmayla kalp atımı ve kan akım hızı, derin kas ısısı, solunum oranı, eklem sıvısı viskozitesi ve terleme artar; ısınan kas daha fazla **esnemeye müsait** hâle gelir. Genel ısınma bir spor branşından ya da yapılacak antrenmandan **bağımsız olarak tüm vücut** hareketlerini içeren egzersizler bütünüdür. Özel ısınma genel ısınmaya ek olarak **spor dalına özgü** dinamik toplu ve topsuz egzersizleri içerir; dinamik hareketlilik, düşük şiddetli sıçramalar, kısa sprintler ve artırma koşuları gibi kas ve sinir sistemini uyarıcı hareketler yapılır. Özel ısınma **genel ısınmadan sonra** organizmanın yüksek eforlara adaptasyonu için yapılır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Genel ısınma bir spor branşından ya da yapılacak antrenmandan bağımsız olarak tüm vücut hareketlerini içeren egzersizler bütünüdür."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Isınmanın Süresi, Şiddeti ve Toparlanma",
+      "content": "Aktif ısınmaya başladıktan sonra vücut ısısı ilk **3-5 dk** içinde hızla artar ve 10-20 dk arasında plato yapar; enerji depolarının azalmaması için ısınma **10 ile 20 dakika** arasında yapılmalı ve daha uzun sürmemelidir. Özellikle kısa süreli yüksek şiddetli egzersizlerde kas ısısı ve fosfojen depolarının doluluğu performansı doğrudan etkiler; kısa süreli performanslarda ısınmanın şiddeti **kilit rol** oynar. Düşük şiddetli aktif ısınmaların performansa olumlu etki etmediği rapor edilmektedir; ısınma şiddetinin VO2maks **%60'ın üstünde** olduğu çalışmalarda kısa süreli yüksek şiddetli performansların arttığı görülmüştür. Orta şiddetli bir efor için VO2maks'ın **%70'inde** yapılan ısınmalar yeterlidir. Isınmadan sonra fosfojen depolarının yenilenebilmesi için yaklaşık **5 dakika** toparlanma süresi verilmelidir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Enerji depolarının azalmaması için ısınmanın 10 ile 20 dakika arasında yapılması ve daha uzun sürmemesi gerekmektedir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Toparlanmanın Tanımı ve Önemi",
+      "content": "Bir sporcunun performans kapasitesini en üst düzeye çıkarmak sadece antrenman meselesi değildir; birikmiş psikolojik ve fizyolojik streslere karşı uyumsuzluğu önlemek için antrenman ve toparlanma arasında **optimal bir denge** gerekir. Rekabet ve antrenman kas hasarına ve gecikmiş kas ağrısına (**DOMS**) neden olabilir. Herhangi bir egzersiz sonrası organizmanın ve egzersiz öncesi tüm şartların **normal duruma dönme sürecine toparlanma** denir. Elit sporcularda iki antrenman arasındaki kısa süre tam toparlanma için yeterli olmayabilir. İyi bir toparlanma sporcunun yorgunluktan kurtulmasını ve enerji depolarının yenilenmesini sağlar; uygun toparlanma olmadan sporcuda **kronik yorgunluk**, kas-iskelet ağrıları veya sakatlıklar görülebilir. Egzersiz sonrası toparlanma **dört parametreyle** ilişkilidir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 47,
+        "pdf_page": 55,
+        "quote": "Herhangi bir egzersiz sonrası organizmanın ve egzersiz öncesi tüm şartların normal duruma dönme süreci toparlanma olarak adlandırılmaktadır."
+      },
+      "list": [
+        "O2 borçlanması",
+        "Enerji kaynaklarının yenilenmesi",
+        "Kan ve kastan laktik asitin uzaklaştırılması",
+        "O2 miyoglobin depolarının yenilenmesi"
+      ]
+    },
+    {
+      "id": "C025",
+      "title": "Oksijen Borçlanması (ESFOT)",
+      "content": "İstirahatte aynı süre için harcanması gereken oksijen miktarının üzerinde olan, toparlanma sırasında harcanan oksijen miktarına **oksijen borçlanması**, toparlanma sırasındaki O2 tüketimi veya egzersiz sonrası fazla oksijen tüketimi (**ESFOT**) denir. Oksijen borcu bazal O2 tüketim miktarından yaklaşık **6 kat** daha fazla olabilir. Antrenmanlı sporcularda kasların oksijen tüketimi daha yüksek düzeylere çıkabilir ve **serbest yağ asitleri** daha etkili kullanılır; böylece glikojen depoları daha az kullanılır ve daha az laktik asit oluşur. Düşük şiddetteki antrenmanlarda O2 borçlanması **görülmez veya çok az** oluşur.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "“egzersiz sonrası fazla oksijen tüketimi (ESFOT)” denir."
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Oksijen Borcunun Kaynakları",
+      "content": "Oksijen borcu iki şekilde oluşur. Egzersizde kaslarda miyoglobine bağlı yaklaşık **0,31 lt**, kanda hemoglobine bağlı yaklaşık **1 lt** ve vücut sıvılarında erimiş yaklaşık 0,25 lt oksijen tüketilir. Fosfojen yenilenmesi için **2 lt**, glikojen laktik asit sistemi için yaklaşık **8 lt** oksijene ihtiyaç duyulur. Maksimal egzersizden sonra oluşan **10-12 litrelik** bir O2 borcunun bir saatlik ya da daha uzun süre içinde ödenmesi gerekir. Maksimal egzersiz sonrası oksijen borçlanmasının nedenleri listede verilmiştir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Maksimal egzersizden sonra oluşan 10-12 litrelik bir O2 borcunun bir saatlik ya da daha uzun süre içinde ödenmesi gerekir."
+      },
+      "list": [
+        "Aktif kaslara yönelen kanın normal akış düzeyine dönmesi için %10 kadar fazladan oksijen kullanımı gerekir",
+        "Şiddetli egzersizlerde akciğer solunumu 8-15 kat artar; solunum kasları daha fazla oksijene ihtiyaç duyar",
+        "Solunumsal, dolaşımsal, hormonal ve termal mekanizmaların normale dönmesi için daha fazla oksijen gerekir",
+        "ATP-PC depolarının toparlanma döneminde yenilenmesi",
+        "Laktik asidin vücuttan uzaklaştırılması",
+        "Enerji metabolizmasında laktik asit oksidasyonu",
+        "Oksijen depolarının tamamlanması",
+        "Çekirdek (iç) ısının artışı",
+        "KAH, solunum ve diğer fonksiyonların normale döndürülmesi"
+      ]
+    },
+    {
+      "id": "C027",
+      "title": "Laktasid ve Alaktasid Oksijen Borcu",
+      "content": "Oksijen borçlanması **laktasid ve alaktasid** olmak üzere iki bölümden oluşur. Laktasid O2 borcu daha yavaş meydana gelir ve kaslarda ve kanda biriken laktik asidin uzaklaştırılması için gerekli enerjiyle ilgilidir; laktik asidin uzaklaştırılması bir saat veya daha uzun sürebilir ve yarılanma süresi **25 dk** dolaylarındadır. Toplam oksijen açığının daha büyük bölümüne tekabül eder; oksijen düzeyi yavaş normale döndüğünden bu döneme **yavaş toparlanma** dönemi de denir. Alaktasid O2 borcu oksijen tüketiminin fazla olduğu ilk birkaç dakikalık dönemdir; alaktasid sözcüğü **laktik asitle alakalı olmayan** anlamındadır. Bu dönemde O2 tüketimi hızla azalır; bu yüzden **hızlı toparlanma** dönemi de denir. Alaktasid bölüm kas fosfojenlerinin tekrar kullanılmasında gerekli oksijeni sağlar ve genelde **2-3 dakikadır**.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Laktik asidin uzaklaştırılması bir saat veya daha uzun sürebilmektedir ve yarılanma süresi 25 dk dolaylarındadır."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Enerji Kaynaklarının Yenilenmesi",
+      "content": "Egzersizde kullanılan enerji kaynakları (ATP-PC, yağlar veya glikojen) egzersizin **türü, şiddeti ve süresine** bağlı olarak değişir; egzersiz sonunda enerji depolarında azalma veya tükenme görülür ve toparlanmada kastaki ATP-PC ve glikojen ile karaciğerdeki glikojen yenilenir. Egzersizde iskelet kaslarının kasılması için gerekli ATP **üç ayrı enerji transfer** sistemiyle sağlanır; egzersizin **süresi ve yoğunluğu** hangi sistemin kullanılacağını belirler.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Egzersizin süresi ve yoğunluğu, hangi tip enerji sisteminin kullanılacağını belirler."
+      },
+      "list": [
+        "Acil enerji sistemi: ATP-PCr sistemi",
+        "Kısa süreli enerji sistemi: Glikolitik enerji sistemi",
+        "Uzun süreli enerji sistemi: Aerobik enerji sistemi"
+      ]
+    },
+    {
+      "id": "C029",
+      "title": "Kas Fosfojen Depolarının (ATP-PC) Yenilenmesi",
+      "content": "Kaslarda depolanan ATP ve CP hızlı enerji kaynaklarıdır; kısa süreli ve yüksek şiddetli egzersizlerde birincil enerji kaynağı **ATP-CP sistemidir**. Fosfojen sistemi tamamen boşaldıktan sonra 15-30 saniye içinde ATP-CP depolarının yenilenebileceği öne sürülür, ancak uygulamada böyle değildir: yenilenme yarı zamanı **20-30 sn**, tam yenilenme süresi 3-5 dakikadır. Basketbol, futbol gibi branşlarda kısa dinlenme aralıklarında depolanan fosfojenler **laktik asit birikimini** engelleme veya geciktirmede önemli rol oynar. Yenilenme için gereken enerjinin büyük bölümü **aerobik sistemden** sağlanır. Besin maddelerinin parçalanması sonucu ATP direkt, CP ise dolaylı olarak sentezlenir. ATP ve CP depolarının **%70'i ilk 30 saniyede** resentezlenirken %100 için ortalama **3 dk** gerekir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "ATP ve CP depolarının egzersiz sonrası toparlanma döneminde %70’i ilk 30 saniyede resentezlenirken bu oranın %100 olması için ortalama 3 dk gereklidir."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Kas Glikojeninin Yenilenmesi",
+      "content": "Karbonhidratlar kanda glikoz, karaciğer ve kasta glikojen hâlinde depolanır. Glikojen her türde ve şiddette egzersiz için enerji kaynağıdır. Tüketilen kas glikojen depolarının tamamen yenilenmesi için **birkaç gün** gerekir; bu süre glikojeni boşaltan **egzersizin tipine** ve toparlanmada tüketilen diyet karbonhidrat miktarına göre değişir. Kas glikojenini iki tür egzersiz boşaltır: **sürekli, düşük şiddetli** ve uzun süreli egzersizler ile **aralıklı, yüksek şiddetli** ve kısa süreli egzersizler. Egzersiz sonrası diyet karbonhidrat oranının yüksek olması depoların daha hızlı dolmasını sağlar. Kas glikojeninin en hızlı yenilenme dönemi egzersizi takip eden **10 saat** içindedir; tam yenilenmemesi **kronik yorgunluk** ve performans düşüşlerine yol açabilir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Kas glikojeninin en hızlı yenilenme dönemi egzersizi takip eden 10 saat içinde gerçekleşmektedir."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Enerji Sistemlerinin Kullanım Değerleri",
+      "content": "Egzersiz süresine göre enerji sistemlerinin kullanım kapasitesi değişir: **hazır enerji sistemi (ATP-CPr)** egzersizin ilk saniyelerinde en yüksek kapasitededir ve yaklaşık 30 saniyeye doğru hızla düşer; **kısa süreli sistem (glikolizis)** yaklaşık 10 saniyeden sonra yükselip 2 dakika civarında en yüksek düzeyde kalır, sonra azalır; **uzun süreli sistem (aerobik)** egzersiz süresi uzadıkça giderek artar ve 5 dakika civarında baskın hâle gelir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Enerji Sistemlerinin Kullanım Değerleri.",
+        "figure_or_table": "Şekil 2.5"
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Kısa ve Uzun Süreli Egzersiz Sonrası Glikojen Yenilenmesi",
+      "content": "Kısa süreli ve yüksek şiddetli egzersizlerden sonra karbonhidrat tüketimi olmasa bile **30 dk-2 saat** arasında kas glikojeni önemli oranda yenilenir; standart bir karbonhidrat diyeti yeterlidir ve kas glikojeni **24 saat içinde tamamen** yenilenir (ilk 4 saatte **%39**, ilk 5 saatte %53, 24 saatte %100). Uzun süreli yüksek şiddetli egzersizlerden sonra saatler veya günler gerekir. Glikojen yenilenmesi ile diyet arasında yüksek bir ilişki vardır: karbonhidratın yüksek miktarda tüketilmesiyle yenilenme **48 saat** içinde gerçekleşebilirken, yüksek protein-yağ diyeti yapan veya besin almayan gruplarda **5 günlük** süreden sonra dahi çok az yenilenme olabilir. Toparlanmanın ilk 1-2 saatinde çok düşük miktarda yenilenir; yüksek karbonhidrat diyetiyle kas glikojeninin **%60'ı ilk 20 saatte** yenilenir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Yüksek şiddette karbonhidrat diyetine ihtiyaç duyulmadan kas glikojeni 24 saat içinde tamamen yenilenir."
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Karaciğer Glikojeni ve Laktik Asit Oluşumu",
+      "content": "1 kg'lık karaciğer dokusunda **40 gr** oranına kadar karaciğer glikojeni bulunur; egzersiz sonrası kas glikojeniyle benzer sürede dolar ve **24 saatlik** sürede yüksek karbonhidratlı diyetle doldurulur. Yüksek şiddetli egzersizlerde kas metabolizmasında baskın enerji sistemi **anaerobik glikoliz** olduğundan kas ve kanda laktik asit (LA) konsantrasyonu artar. Laktik asit anaerobik metabolizma sonucu ortaya çıkar; sebebi glikozun **oksijensiz ortamda** parçalanmasıdır. Kanda ve kasta birikerek yorgunluğa neden olur ve pH'ı düşürerek **metabolik asidoz** meydana getirir. Laktik asidin kan ve kasta istirahat düzeyine gerilemesi için en az 1 saat veya daha uzun toparlanma gerekir. Standart koşullarda 100 cc kanda **1.1 mmol/lt** LA bulunur; artışın düzeyini egzersizin şiddeti ve süresi belirler.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "1 kg’lık karaciğer dokusunda 40gr oranına kadar karaciğer glikojeni bulunmaktadır."
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Laktik Asidin Uzaklaştırılması",
+      "content": "Şiddetli bir egzersiz sonrası yapılan **hafif egzersizler** kas ve kandaki laktik asidi **pasif dinlenmeye oranla** daha hızlı uzaklaştırır; sadece pasif dinlenmeyle laktik asidin uzaklaşması için gereken süre minimum 1 saat veya daha uzundur. Hafif tempolu egzersizlerin **sürekli** yapılması aralıklı yapılan hafif egzersizlere göre laktik asidi daha hızlı metabolize eder. Gerekli enerji daha çok aerobik yolla, oksijen borçlanmasının yavaş kısmında tüketilen oksijenle sağlanır. Maksimal egzersiz sonrası LA'nın yarılanma ömrü yaklaşık **25 dakikadır**; LA'nın **%95'i 1 saat 15 dakikada** uzaklaştırılır. Laktik asit iskelet kası, karaciğer, kalp kası ve böbreklerce enerji kaynağı olarak kullanılabilir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Bununla birlikte LA’nın %95’i 1 saat 15 dakikalık bir sürede uzaklaştırılır."
+      },
+      "list": [
+        "Oksidasyona uğrar: oksijen varlığında pirüvik aside dönüşür, krebs devrine girerek CO2 ve H2O'ya indirgenir; kalp kası, iskelet kasları, karaciğer, böbrek ve beyin tarafından enerji kaynağı olarak kullanılır",
+        "Glikoz veya glikojene dönüşür: ancak bu yolla uzaklaştırılma oldukça düşük düzeydedir",
+        "Ter ve idrar ile dışarı atılır: bu yolla uzaklaştırılma oranı çok düşüktür",
+        "Proteine dönüşür: mümkündür ancak uzaklaşma açısından önemsiz bir orandadır"
+      ]
+    },
+    {
+      "id": "C035",
+      "title": "Miyoglobin Depolarının Yenilenmesi",
+      "content": "Miyoglobin iskelet kasının yapısında bulunan, oksijenin kas hücresinde depolanmasını sağlayan ve kandaki hemoglobine benzer yapı ve fonksiyonlara sahip bir proteindir; 1 mol miyoglobin **1 mol oksijene** bağlanır. Yavaş kasılan liflerde daha fazla bulunur ve bu lif tipine **kırmızı rengini** verir. Miyoglobinin **iki temel görevi** vardır: oksijen deposu görevi ve oksijenin kandan mitokondrilere difüzyonunu sağlamak. Miyoglobine bağlı oksijen **laktik asidin erken birikmesini** önlediği için önemlidir; özellikle **aralıklı** egzersizlerde kullanılır ve dinlenmede resentezlenir. Egzersizde kas içi oksijen basıncı düşer ve miyoglobine tutunmuş oksijen serbest kalıp mitokondride kullanılır; dinlenmede tersi olur ve miyoglobin tekrar oksijenle dolar. Bunun için **ATP kullanımı gerekmez**, oksijenin var olması yeterlidir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Tüm bu olayların gerçekleşmesi için ATP kullanımı gerekmez, oksijenin var olması yeterlidir."
+      }
+    },
+    {
+      "id": "C036",
+      "title": "Kas Lif Tiplerinin Motor Nöron ve Enzim Özellikleri",
+      "content": "Yavaş kasılan (Tip I) fibrillerin motor nöronları incedir ve **10-180** arası fibrili uyarır; hücre çapları hızlı kasılanların **yarısı kadardır**. Kanlanma fazladır; yüksek miktarda miyoglobin ve mitokondri içerir, oksidatif enzim kapasiteleri ve trigliserid içerikleri fazladır; fazla güç üretemez ama **yorgunluğa dayanıklıdır**. Hızlı kasılan (Tip II) fibrillerin motor nöronları kalındır ve **300-800** fibril uyarabilir; kapillarizasyon azdır ancak sarkoplazmik retikulum ağı daha gelişkindir. ATP ve CP yıkımını sağlayan enzimlerinin aktivitesi Tip I liflerin **3 katı** büyüklüktedir; çabuk yorulurlar. Tip I oranının artması aerobik güç ve dayanıklılığı, Tip II oranının artması **anaerobik güç** ve dayanıklılığı artırır.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "ATP ve CP yıkımını sağlayan enzimlerinin aktivitesi TIP I kas liflerinin 3 katı büyüklüktedir."
+      }
+    },
+    {
+      "id": "C037",
+      "title": "Antrenman Adaptasyonları ve Isınmada Esnetme",
+      "content": "Dayanıklılık antrenmanlarıyla miyoglobin, mitokondri ve kanlanma artar; özellikle **Tip I fibrillerde** oksidatif kapasite ve yağların kullanım kapasitesi artar. Kuvvet antrenmanında maksimum istemli kasılmanın (MİK) **%60'ı** kullanılacağından daha çok Tip II liflerin özelliklerinde gelişme olur. Isınmada **statik ve dinamik** olmak üzere iki çeşit esneklik çalışması yapılır. Statik esnetmede kademeli uzatılan kas gerilmiş olarak **10-30 sn** bekletilir; dinamik esnetmede gerilme sağlandıktan sonra beklemeden eski pozisyona dönülür. Statik esnetme kolay ve güvenli olduğu için sık kullanılsa da kas dayanıklılığı ve kuvvetinde anlamlı değişikliğe neden olmadığı, **dinamik esnetmenin daha etkili** olabileceği belirtilmektedir.",
+      "category": "Spor Fizyolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "yakın zamandaki çalışmaların sonuçları bunların kas dayanıklılığı ve kuvvetinde anlamlı bir değişikliğe neden olmadıklarını ve dinamik esnetmenin daha etkili olabileceğini işaret etmektedir."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SSB2-B2-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kasların kasılması nasıl gerçekleşir?",
+      "options": {
+        "A": "Oksijenin miyozine bağlanmasıyla",
+        "B": "ATP'nin içindeki kimyasal enerjinin mekanik enerjiye çevrilmesiyle",
+        "C": "Glikozun doğrudan kas lifine bağlanmasıyla",
+        "D": "Isı enerjisinin elektrik enerjisine çevrilmesiyle",
+        "E": "Mekanik enerjinin kimyasal enerjiye çevrilmesiyle"
+      },
+      "correct_answer": "B",
+      "explanation": "Kasılma **kimyasal enerjinin mekanik enerjiye** çevrilmesiyle gerçekleşir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Giriş",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Kasların kasılması ATP’nin içerisinde bulunan kimyasal enerjinin mekanik enerjiye çevrilmesi ile gerçekleşir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İç organlarda ve damar duvarlarında bulunan, otonom sinir sistemince kontrol edilen ve istemsiz çalışan kas tipi hangisidir?",
+      "options": {
+        "A": "İstemli kas",
+        "B": "Kalp kası",
+        "C": "Çizgili kas",
+        "D": "İskelet kası",
+        "E": "Düz kas"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu özellikler **düz kaslara** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Giriş",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Düz kaslar; iç organlarda ve damarların duvarlarında bulunur. Otonom sinir sistemi tarafından kontrol edilir ve istemsiz çalışır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q003",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas dokusu tipleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "İskelet kası bilinçli kontrol edildiği için istemli kas olarak da adlandırılır",
+        "B": "Düz kaslar çizgili kaslara göre daha yavaş ama daha ritmik kasılır",
+        "C": "Düz kas liflerinin yalnızca bir çekirdeği vardır",
+        "D": "Kalp kası sarkomer içeren çizgili bir yapıya sahiptir",
+        "E": "Kalp kası kasılmak için dışarıdan sinir uyarısına ihtiyaç duyar"
+      },
+      "correct_answer": "E",
+      "explanation": "Kalp kası **dışarıdan uyarı almadan** otomatik ve ritmik kasılır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Giriş",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Kalp kası; yalnızca kalpte bulunur ve dışarıdan herhangi bir uyarı almadan otomatik ve ritmik olarak kasılır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas dokusunun temel görevi nedir?",
+      "options": {
+        "A": "Besin sindirmek",
+        "B": "Hareketi sağlamak",
+        "C": "Oksijen taşımak",
+        "D": "Hormon salgılamak",
+        "E": "Kan hücresi üretmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Kas dokusunun temel görevi **hareketi sağlamak**tır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Yapısı ve Özellikleri",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Hareketi sağlamak kas dokusunun temel görevi olmakla beraber"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kasın uzatıldıktan sonra eski boyuna dönebilme özelliğine ne ad verilir?",
+      "options": {
+        "A": "Uyarılabilme",
+        "B": "Elastikiyet",
+        "C": "Uzayabilme",
+        "D": "Tonus",
+        "E": "Kasılabilme"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu özellik **elastikiyet**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Yapısı ve Özellikleri",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Uzatıldıktan sonra eski boyuna dönebilme özelliği"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q006",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi kasların ortak özelliklerinden biri değildir?",
+      "options": {
+        "A": "Kan üretebilme",
+        "B": "Uyarılabilme",
+        "C": "Elastikiyet",
+        "D": "Kasılabilme",
+        "E": "Uzayabilme"
+      },
+      "correct_answer": "A",
+      "explanation": "Kasların ortak özellikleri **uyarılabilme, kasılabilme, uzayabilme ve elastikiyet**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Yapısı ve Özellikleri",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Uyarılar karşısında tonusu artarak ya da boyu kısalarak kasılma özelliği"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q007",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İskelet kasları yetişkin bir erkeğin vücut ağırlığının yaklaşık yüzde kaçını oluşturur?",
+      "options": {
+        "A": "%40-45",
+        "B": "%23-25",
+        "C": "%60-70",
+        "D": "%10-15",
+        "E": "%80-85"
+      },
+      "correct_answer": "A",
+      "explanation": "İskelet kasları erkekte **%40-45**, kadında yaklaşık **%23-25**'ini oluşturur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "İnsan vücudunda 400 ün üzerinde iskelet kası bulunur bu da yetişkin bir erkeğin vücut ağırlığının % 40-45 ine"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q008",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fasikülleri çevreleyen bağ dokusuna ne ad verilir?",
+      "options": {
+        "A": "Perimisyum",
+        "B": "Tendon",
+        "C": "Sarkolemma",
+        "D": "Endomisyum",
+        "E": "Epimisyum"
+      },
+      "correct_answer": "A",
+      "explanation": "Lifi saran **endomisyum**, fasikülü saran **perimisyum**, tüm kası saran **epimisyum**dur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Lifler bir araya gelerek fasikül adı verilen kas lif demetlerini oluşturur ve fasikülleri çevreleyen bağ dokusuna ise perimisyum denir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q009",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kasın tüm yüzeyini saran ve dışa doğru incelerek tendonu oluşturan fibröz bağ dokusu hangisidir?",
+      "options": {
+        "A": "Fasikül",
+        "B": "Sarkoplazma",
+        "C": "Endomisyum",
+        "D": "Epimisyum",
+        "E": "Perimisyum"
+      },
+      "correct_answer": "D",
+      "explanation": "Kasın tüm yüzeyini saran doku **epimisyum**dur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 39,
+        "pdf_page": 47,
+        "quote": "Kasın tüm yüzeyini saran fibröz bağ dokusuna ise epimisyum denir"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q010",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas hücresinin kasılabilir en küçük ünitesi hangisidir?",
+      "options": {
+        "A": "Motor ünite",
+        "B": "Fasikül",
+        "C": "Miyofibril",
+        "D": "Sarkomer",
+        "E": "Sarkolemma"
+      },
+      "correct_answer": "D",
+      "explanation": "**Sarkomer** kasılabilir en küçük ünitedir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Sarkomer, hücrenin kasılabilir en küçük ünitesidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q011",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas lifini saran zara ne ad verilir?",
+      "options": {
+        "A": "Endomisyum",
+        "B": "Sarkomer",
+        "C": "Sarkoplazma",
+        "D": "Miyofibril",
+        "E": "Sarkolemma"
+      },
+      "correct_answer": "E",
+      "explanation": "Kas lifini saran zar **sarkolemma**dır; içeriği **sarkoplazma**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Kas lifini saran zara sarkolemma denir"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q012",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sarkomerde yalnızca aktinlerin bulunduğu bölgeye ne ad verilir?",
+      "options": {
+        "A": "H bandı",
+        "B": "Z çizgisi",
+        "C": "A bandı",
+        "D": "M çizgisi",
+        "E": "I bandı"
+      },
+      "correct_answer": "E",
+      "explanation": "Yalnızca aktin bulunan bölge **I bandı**, yalnızca miyozin bulunan bölge **H bandı**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Yanlınca aktinlerin bulunduğu bölgeye ise I bandı adı verilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q013",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas lifi kasıldığında sarkomerde ne olur?",
+      "options": {
+        "A": "Z çizgileri birbirinden uzaklaşır",
+        "B": "Aktin ve miyozinin boyu kısalır",
+        "C": "H bandı genişler",
+        "D": "H bölgesi kapanır, iki Z çizgisi birbirine yaklaşır ve sarkomer kısalır",
+        "E": "I bandı genişler"
+      },
+      "correct_answer": "D",
+      "explanation": "Kasılmada **H bölgesi kapanır** ve **Z çizgileri** yaklaşır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "Kas lifi kasıldığında H bölgesi kapanır iki Z çizgisi birbirine doğru yaklaşır böylelikle de sarkomerin boyu kısalır"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q014",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İnce filamentlerde bulunan düzenleyici proteinler hangileridir?",
+      "options": {
+        "A": "Miyoglobin ve hemoglobin",
+        "B": "Aktin ve miyozin",
+        "C": "Troponin ve tropomiyozin",
+        "D": "Kreatinkinaz ve ATPaz",
+        "E": "Asetilkolin ve kalsiyum"
+      },
+      "correct_answer": "C",
+      "explanation": "İnce filamentlerde düzenleyici proteinler **troponin ve tropomiyozin**dir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Mikroskobik Yapısı",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "İnce filamentler yapısında ayrıca düzenleyici protein olarak da bilinen troponin ve tropomiyozin de bulundurur"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q015",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Motor sinirlerin kasta son bulduğu noktaya ne ad verilir?",
+      "options": {
+        "A": "Nöromusküler kavşak (motor son plak)",
+        "B": "Z çizgisi",
+        "C": "Motor ünite",
+        "D": "Sarkomer",
+        "E": "Sinaptik vezikül"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu noktaya **nöromusküler kavşak** veya **motor son plak** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "motor sinirler merkezî sinir sisteminden başlar ve kasta son buldukları noktaya ise nöromusküler kavşak ya da motor son plak adı verilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q016",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İstirahat hâlinde miyozin çapraz köprüleri ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Aktinlerle sürekli bağlıdır",
+        "B": "Z çizgisine yapışıktır",
+        "C": "Aktinlere doğru uzanır ama temas hâlinde değildir; uçlarına ATP bağlıdır",
+        "D": "Uçlarında kalsiyum bulunur",
+        "E": "Troponine bağlıdır"
+      },
+      "correct_answer": "C",
+      "explanation": "İstirahatte çapraz köprüler aktine **temas etmez**; uçlarına **ATP** bağlıdır.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 40,
+        "pdf_page": 48,
+        "quote": "İstirahat hâlinde miyozinlerin çapraz köprüleri aktinlere doğru uzanır ancak aktinlerle temas hâlinde değildir. Bu çapraz köprülerin ucuna ATP molekülü bağlıdır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q017",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sinir uyarısı motor son plağa ulaştığında serbest bırakılan nörotransmiter hangisidir?",
+      "options": {
+        "A": "Serotonin",
+        "B": "Dopamin",
+        "C": "Asetilkolin",
+        "D": "Kalsiyum",
+        "E": "Adrenalin"
+      },
+      "correct_answer": "C",
+      "explanation": "Motor son plakta **asetilkolin (Ach)** serbest bırakılır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Sinir hücresinden gelen uyarıyla, motor son plağa ulaştığında asetilkolin (Ach) adı verilen nörotransmiter serbest bırakılır"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q018",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sarkoplazmik retikulumdan serbest kalan Ca++ iyonları hangi moleküle bağlanarak aktin filamentlerini aktive eder?",
+      "options": {
+        "A": "Tropomiyozin",
+        "B": "Miyoglobin",
+        "C": "ATPaz",
+        "D": "Miyozin",
+        "E": "Troponin"
+      },
+      "correct_answer": "E",
+      "explanation": "Ca++ iyonları **troponin** moleküllerine bağlanır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Serbest kalan Ca++ iyonları aktin filamentleri üzerindeki troponin moleküllerine bağlanır ve aktin filamentleri aktive edilmiş olur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q019",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kasılma mekanizmasında ATP'nin parçalanmasını sağlayan enzim nerede bulunur ve neyle aktive olur?",
+      "options": {
+        "A": "Miyozin üzerindedir; akto-miyozin kompleksinin oluşmasıyla aktive olur",
+        "B": "Aktin üzerindedir; asetilkolinle aktive olur",
+        "C": "Troponin üzerindedir; ATP ile aktive olur",
+        "D": "Z çizgisindedir; kalsiyumla aktive olur",
+        "E": "Sarkolemmadadır; oksijenle aktive olur"
+      },
+      "correct_answer": "A",
+      "explanation": "Akto-miyozin kompleksi **miyozin** üzerindeki **ATPaz** enzimini aktive eder.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "İskelet Kasının Kasılma Mekanizması",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Aktomiyozin kompleksinin oluşması miyozin filamenti üzerinde yer alan ATPaz enzimini aktive ederek ATP’nin parçalanmasına ve potansiyel enerjinin açığa çıkmasına neden olur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q020",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir motor sinir ve bu sinirin uyardığı liflerin tamamına ne ad verilir?",
+      "options": {
+        "A": "Sarkomer",
+        "B": "Miyofibril",
+        "C": "Motor son plak",
+        "D": "Fasikül",
+        "E": "Motor ünite"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu yapıya **motor ünite** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Motor Ünite",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Bir motor sinir ve bu sinirin uyardığı liflerin tamamına motor ünite adı verilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q021",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Motor ünitelerdeki lif sayısı neyle ilişkilidir?",
+      "options": {
+        "A": "Kas tendonunun uzunluğuyla",
+        "B": "Kasın büyüklüğüyle",
+        "C": "Kasın rengiyle",
+        "D": "Hareketin inceliği, beceri ve koordinasyonla",
+        "E": "Kişinin yaşıyla"
+      },
+      "correct_answer": "D",
+      "explanation": "Lif sayısı kasın büyüklüğüyle değil **hareketin inceliği, beceri ve koordinasyonla** ilişkilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Motor Ünite",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Motor ünitelerdeki lif sayısı kasın büyüklüğü ile değil hareketin inceliği, beceri ve koordinasyonla ilişkilidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q022",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Göz kırpma gibi ince motor beceri gerektiren hareketlerde bir motor nöronun uyardığı lif sayısı nasıldır?",
+      "options": {
+        "A": "Kasın tamamıdır",
+        "B": "Çok azdır",
+        "C": "Kuadriseps kasındakiyle aynıdır",
+        "D": "Yüzlercedir",
+        "E": "Binlercedir"
+      },
+      "correct_answer": "B",
+      "explanation": "İnce beceri gerektiren hareketlerde bir motor nöron **çok az** lif uyarır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Motor Ünite",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Kısaca daha çok kuvvet ve kaba motor beceri gerektiren hareketlerde sinir kas hücresi oranı çok yüksek iken az kuvvet ve ince beceri gerektiren hareketlerde bu oran çok düşüktür."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q023",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İnsan vücudundaki iskelet kası liflerini uyaran motor nöron sayısı yaklaşık kaçtır?",
+      "options": {
+        "A": "420.000",
+        "B": "4.200",
+        "C": "400",
+        "D": "Çeyrek milyar",
+        "E": "42 milyon"
+      },
+      "correct_answer": "A",
+      "explanation": "Motor nöron sayısı **420.000** kadardır; kas lifi sayısı yaklaşık **çeyrek milyar**dır.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Motor Ünite",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "İnsan vücudunda yaklaşık çeyrek milyar iskelet kası lifi vardır ancak bu kasları uyaran motor nöron sayısı 420.000 kadardır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q024",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Hep ya da hiç kanununa göre bir motor ünite uyarıldığında ne olur?",
+      "options": {
+        "A": "O ünitedeki liflerin ya tamamı kasılır ya da hiçbiri kasılmaz",
+        "B": "Liflerin yarısı kasılır",
+        "C": "Uyarının şiddetine göre lif sayısı artar",
+        "D": "Lifler sırayla kasılır",
+        "E": "Kasın tamamı kasılır"
+      },
+      "correct_answer": "A",
+      "explanation": "Motor ünitedeki lifler **ya tamamı kasılır ya da hiçbiri** kasılmaz.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Hep ya da Hiç Kanunu",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Hep ya da hiç kanuna göre bir motor ünite uyarıldığında, o ünitede bulunan kas liflerin ya tamamı kasılır ya da hiçbiri kasılmaz."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q025",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hep ya da hiç kanununun tüm kas için geçerli olmamasının sonucu nedir?",
+      "options": {
+        "A": "Kas, farklı sayıda motor üniteyi kullanarak dereceli kuvvet üretebilir",
+        "B": "Kas hiçbir zaman tam kasılamaz",
+        "C": "Motor üniteler kısmen kasılır",
+        "D": "Kas her zaman maksimum kuvvet üretir",
+        "E": "Kalemi kaldırmak ve 10 kg kaldırmak aynı kuvveti gerektirir"
+      },
+      "correct_answer": "A",
+      "explanation": "Kanun **tüm kas için geçerli değildir**; bu sayede kas **dereceli kuvvet** üretebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Hep ya da Hiç Kanunu",
+        "page": 41,
+        "pdf_page": 49,
+        "quote": "Bu prensip motor ünite ile ilgilidir, tüm kas için geçerli değildir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q026",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gastrocnemius ve soleus kaslarındaki lif tipi oranlarıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Her iki kasta da FT lifler çoğunluktadır",
+        "B": "Gastrocnemiusta FT lifler çoğunluktayken soleusta ST lif oranı daha yüksektir",
+        "C": "Her iki kasta da ST lifler çoğunluktadır",
+        "D": "Gastrocnemiusta ST, soleusta FT lifler çoğunluktadır",
+        "E": "Bu kaslarda lif tipi ayrımı yoktur"
+      },
+      "correct_answer": "B",
+      "explanation": "Gastrocnemiusta **FT**, **soleusta ST** lif oranı daha yüksektir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Örneğin gastronemeus kasında FT lifler çoğunluktşa iken soleus da ST lif oranı daha yüksektir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q027",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yavaş kasılan kas lifleri başka hangi adla isimlendirilir?",
+      "options": {
+        "A": "Tip 1",
+        "B": "Tip II b",
+        "C": "FG",
+        "D": "FOG",
+        "E": "Tip 2"
+      },
+      "correct_answer": "A",
+      "explanation": "Yavaş kasılan lifler **Tip 1**, hızlı kasılanlar Tip 2 olarak da isimlendirilir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Yavaş kasılan lifler bazen Tip 1, hızlı kasılanlar ise Tip 2 olarak da isimlendirilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q028",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uzun süreli aerobik tipte dayanıklılık gerektiren aktiviteler için uygun olan kas lifleri hangileridir?",
+      "options": {
+        "A": "Yavaş kasılan (ST) lifler",
+        "B": "Tip II c lifler",
+        "C": "FG lifler",
+        "D": "Hızlı kasılan (FT) lifler",
+        "E": "Tip II b lifler"
+      },
+      "correct_answer": "A",
+      "explanation": "**Yavaş kasılan (ST)** lifler **dayanıklılık** aktiviteleri için uygundur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Yavaş kasılan kas lifleri uzun süreli aerobik tipte dayanıklılık gerektiren aktiviteler için uygundur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q029",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yavaş kasılan (ST) liflerle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Ürettikleri kuvvet düşüktür",
+        "B": "Yüksek miyozin ATPaz aktivitesine sahiptir",
+        "C": "Yavaş oksidatif (SO) olarak da adlandırılır",
+        "D": "Geç yorulur",
+        "E": "Enerjiyi genel olarak aerobik sistemden sağlar"
+      },
+      "correct_answer": "B",
+      "explanation": "ST lifler **düşük miyozin ATPaz** aktivitesine sahiptir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "bu lifler SO- slow–oxidative, yani yavaş oksidatif olarak da adlandırılır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q030",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Hızlı kasılan (FT) liflerin özellikleri hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Hızlı kasılır, çok kuvvet üretir ama çabuk yorulur",
+        "B": "Yavaş kasılır, çok kuvvet üretir ve çabuk yorulur",
+        "C": "Yavaş kasılır, az kuvvet üretir ve geç yorulur",
+        "D": "Hızlı kasılır ve hiç yorulmaz",
+        "E": "Hızlı kasılır, az kuvvet üretir ve geç yorulur"
+      },
+      "correct_answer": "A",
+      "explanation": "FT lifler hızlı kasılır, **çok kuvvet** üretir ama **çabuk yorulur**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Hızlı kasılır, çok kuvvet üretir ancak çabuk yorulur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q031",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hızlı kasılma özelliğinin yanında orta derecede gelişmiş aerobik ve anaerobik kapasiteye sahip, Tip I ve Tip II arasında biyokimyasal özellik gösteren lif tipi hangisidir?",
+      "options": {
+        "A": "Tip II b",
+        "B": "Tip II c",
+        "C": "Tip I",
+        "D": "ST",
+        "E": "Tip II a"
+      },
+      "correct_answer": "E",
+      "explanation": "**Tip II a** lifler orta derecede aerobik ve anaerobik kapasiteye sahiptir; Tip II b **daha fazla anaerobik** kapasitededir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Tip II b’ler ise Tip II a’ya göre daha fazla anaerobik kapasiteye sahiptir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q032",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas lif tiplerinden hangisi nadir olarak görülür?",
+      "options": {
+        "A": "Tip II c",
+        "B": "Tip II b",
+        "C": "Tip I",
+        "D": "Tip II a",
+        "E": "ST"
+      },
+      "correct_answer": "A",
+      "explanation": "**Tip II c** **nadir** görülür.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Tip II c ise nadir olarak görülür"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q033",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hangi lif tipi en yüksek trigliserid depolarına ve oksidatif enzim aktivitesine sahiptir?",
+      "options": {
+        "A": "FT-Tip II a",
+        "B": "ST-Tip I",
+        "C": "FTx-Tip II b",
+        "D": "Hepsi eşittir",
+        "E": "Tip II c"
+      },
+      "correct_answer": "B",
+      "explanation": "Trigliserid depoları ve oksidatif enzim aktivitesi **ST-Tip I**'de yüksektir.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Kas Lif Tiplerinin Sınıflandırılması ve Özellikleri.",
+        "figure_or_table": "Tablo 2.2"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q034",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "FT-Tip II a liflerinin metabolik sınıflaması hangisidir?",
+      "options": {
+        "A": "FOG-Hızlı oksidatif glikolitik",
+        "B": "FG-Hızlı glikolitik",
+        "C": "FO-Hızlı oksidatif",
+        "D": "SG-Yavaş glikolitik",
+        "E": "SO-Yavaş oksidatif"
+      },
+      "correct_answer": "A",
+      "explanation": "Tip II a **FOG**, Tip I **SO**, Tip II b **FG**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Kas Lif Tiplerinin Sınıflandırılması ve Özellikleri.",
+        "figure_or_table": "Tablo 2.2"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q035",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas lif tiplerinin özellikleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "FTx-Tip II b liflerinin glikojen depoları yüksektir",
+        "B": "ST-Tip I liflerinin kılcal damar yoğunluğu yüksektir",
+        "C": "FT-Tip II a liflerinin kuvvet üretimi ortadır",
+        "D": "ST-Tip I liflerinin fosfokreatin (PC) depoları yüksektir",
+        "E": "FTx-Tip II b liflerinin kas lifi çapı büyüktür"
+      },
+      "correct_answer": "D",
+      "explanation": "ST-Tip I liflerinin **PC depoları düşüktür**; Tip II a ve II b'de yüksektir.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 42,
+        "pdf_page": 50,
+        "quote": "Kas Lif Tiplerinin Sınıflandırılması ve Özellikleri.",
+        "figure_or_table": "Tablo 2.2"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q036",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas lif tipi ve performans ilişkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Aynı branşta başarılı sporcuların lif dağılımları her zaman aynıdır",
+        "B": "Sedanter bireylerde cinsiyete göre belirgin farklılık vardır",
+        "C": "Sportif başarı yalnızca biyokimyasal faktörlere bağlıdır",
+        "D": "Sportif performans sadece kas lif tipi oranlarıyla açıklanamaz",
+        "E": "Dayanıklılık sporcularında Tip II lifler fazladır"
+      },
+      "correct_answer": "D",
+      "explanation": "Sportif performans **sadece kas lif tipi oranlarıyla açıklanamaz**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri ve Performans İlişkisi",
+        "page": 43,
+        "pdf_page": 51,
+        "quote": "Unutulmamalıdır ki sportif performans sadece kas lif tipi oranları ile açıklanamaz."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q037",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tip I (yavaş kasılan) kas oranı %60-90 olan sporcular hangi branştadır?",
+      "options": {
+        "A": "Gülleci",
+        "B": "Mesafe koşucusu",
+        "C": "Halterci",
+        "D": "Sürat koşucusu",
+        "E": "Sedanter"
+      },
+      "correct_answer": "B",
+      "explanation": "**Mesafe koşucularında** Tip I oranı %60-90'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri ve Performans İlişkisi",
+        "page": 43,
+        "pdf_page": 51,
+        "quote": "Değişik spor branşlarındaki sporculara ait genel kas lifi dağılımı.",
+        "figure_or_table": "Tablo 2.3"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q038",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gülleci sporcularda Tip II (hızlı kasılan) kas oranı yaklaşık yüzde kaçtır?",
+      "options": {
+        "A": "25-40",
+        "B": "47-53",
+        "C": "60-75",
+        "D": "10-40",
+        "E": "45-55"
+      },
+      "correct_answer": "C",
+      "explanation": "Güllecilerde Tip II oranı **60-75**, Tip I oranı 25-40'tır.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri ve Performans İlişkisi",
+        "page": 43,
+        "pdf_page": 51,
+        "quote": "Değişik spor branşlarındaki sporculara ait genel kas lifi dağılımı.",
+        "figure_or_table": "Tablo 2.3"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q039",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas lif dağılımında bireysel farklılıklara daha çok kimlerde rastlanır?",
+      "options": {
+        "A": "Yaşlılarda",
+        "B": "Sedanter kadınlarda",
+        "C": "Kadınlarda",
+        "D": "Erkeklerde",
+        "E": "Çocuklarda"
+      },
+      "correct_answer": "D",
+      "explanation": "Sedanterlerde belirgin fark yoktur; **erkeklerde** bireysel farklılıklara daha çok rastlanır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri ve Performans İlişkisi",
+        "page": 43,
+        "pdf_page": 51,
+        "quote": "sadece erkeklerde bireysel farklılıklara daha çok rastlanmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q040",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İkizlerde yapılan çalışmalar kas lif tipleriyle ilgili neyi göstermiştir?",
+      "options": {
+        "A": "Kas liflerinin yaşla tamamen değiştiğini",
+        "B": "Kas liflerinin cinsiyete göre belirlendiğini",
+        "C": "Kas liflerinin kalıtsal olarak belirlendiğini",
+        "D": "Kas liflerinin beslenmeyle belirlendiğini",
+        "E": "Kas liflerinin yalnızca antrenmanla belirlendiğini"
+      },
+      "correct_answer": "C",
+      "explanation": "Kas lifleri **kalıtsal** olarak belirlenir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Tek ve çift yumurta ikizlerinde yapılan çalışmalarda kas liflerinin kalıtsal olarak belirlendiği bulunmuştur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q041",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Egzersiz tipine göre kas lif tiplerinde ne değişir?",
+      "options": {
+        "A": "Lif tiplerinin oranlarında değil, kapasitelerinde artış görülür",
+        "B": "Hiçbir değişiklik olmaz",
+        "C": "Yalnızca Tip I lifler Tip II'ye dönüşür",
+        "D": "Kas lif sayısı iki katına çıkar",
+        "E": "Lif tiplerinin oranları tamamen değişir"
+      },
+      "correct_answer": "A",
+      "explanation": "Egzersizle lif tiplerinin **oranlarında değil, kapasitelerinde** artış görülür.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "yapılan egzersiz tipine göre kas lif tiplerinin oranlarında değil ama kapasitelerinde artış görülür."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q042",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aerobik antrenmanlar neyle karakterizedir?",
+      "options": {
+        "A": "Kuvvet ve güçte büyük artışla",
+        "B": "Oksijen kullanma kapasitesinde artışla",
+        "C": "Kreatinkinaz enziminde artışla",
+        "D": "PC depolarında artışla",
+        "E": "Tip II liflerin çaplarında artışla"
+      },
+      "correct_answer": "B",
+      "explanation": "Aerobik antrenmanlar **oksijen kullanma kapasitesinde** artışla karakterizedir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Aerobik antrenmanlar oksijen kullanma kapasitesinde artışla karakterizedir ve bu antrenmanlarda kuvvet ve güçte çok az değişiklik olur ya da hiçbir değişiklik olmaz."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q043",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dayanıklılık antrenmanlarının kas lifleri üzerindeki etkisi hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Kas içi trigliserid depolarını azaltır",
+        "B": "Tip I liflerini Tip II b'ye dönüştürür",
+        "C": "Mitokondri enzim aktivitelerini azaltır",
+        "D": "Tip II a liflerini Tip II b'ye dönüştürür",
+        "E": "Tip II b (FG) liflerini Tip II a'ya (FOG) dönüştürür"
+      },
+      "correct_answer": "E",
+      "explanation": "Dayanıklılık antrenmanları **Tip II b (FG)** liflerini **Tip II a (FOG)**'ya dönüştürür.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Tip II b (FG- hızlı glikolitik) lifl erini TİP II a’ya (FOG- hızlı oksidatif glikolitik) dönüştürdüğü bilinmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q044",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yaşlı kadın ve erkeklerde dayanıklılık antrenmanlarının FOG liflerinin alan kesitinde sağladığı ortalama artış ne kadardır?",
+      "options": {
+        "A": "%60",
+        "B": "%25",
+        "C": "%30",
+        "D": "%12",
+        "E": "%5"
+      },
+      "correct_answer": "D",
+      "explanation": "FOG liflerin alan kesitinde ortalama **%12** artış sağlanır.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "yaşlı kadın ve erkeklerde de dayanıklılık antrenmanlarının FOG liflerin alan kesitinde ortalama %12’lik bir artış sağladığı tespit edilmiştir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q045",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kas liflerinin enine kesit alanında meydana gelen artışa ne ad verilir?",
+      "options": {
+        "A": "Atrofi",
+        "B": "Hipertrofi",
+        "C": "Elastikiyet",
+        "D": "Kontraktilite",
+        "E": "Hiperplazi"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu artışa **hipertrofi** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Hipertrofi kas liflerinin enine kesit alanında meydana gelen artıştır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q046",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenmanla kaslarda gerçekleşebilecek hipertrofi oranı ne kadardır?",
+      "options": {
+        "A": "%30-%60",
+        "B": "%5-%10",
+        "C": "%70-%90",
+        "D": "%10-%20",
+        "E": "%100"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenmanla **%30-%60** arasında hipertrofi gerçekleşebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Antrenman ile kaslarda %30-%60 arasında bir hipertrofi gerçekleşebilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q047",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Direnç antrenmanlarının kas lifleri üzerindeki etkisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Hızlı kasılan ve ara liflerin anaerobik kapasitelerinde artış görülür",
+        "B": "Kas kuvveti ve gücünün yanında dayanıklılığı da artırır",
+        "C": "Tip II (FT) liflerin çaplarında artış görülür",
+        "D": "ATP üretme yeteneğinde artışa neden olur",
+        "E": "PC depolarında ve kreatinkinaz enziminde azalmaya neden olur"
+      },
+      "correct_answer": "E",
+      "explanation": "Direnç antrenmanları PC depolarında ve **kreatinkinaz** enziminde **artış** sağlar.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+        "page": 44,
+        "pdf_page": 52,
+        "quote": "Direnç antrenmanları ile Tip II (FT) liflerin çaplarında bir artış görülür."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q048",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sportif aktiviteye fiziksel ve psikolojik hazırlık amacıyla yapılan, performansın yükselmesine yardım eden ve sakatlıkları engelleyen egzersizlere ne ad verilir?",
+      "options": {
+        "A": "Esneklik antrenmanı",
+        "B": "Toparlanma",
+        "C": "Soğuma",
+        "D": "Isınma",
+        "E": "Direnç egzersizi"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım **ısınma**ya aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Isınma sportif aktiviteye fiziksel ve psikolojik hazırlık amacıyla yapılan, performansın yükselmesine yardım eden ve sakatlıkları engelleyen egzersizlerdir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q049",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Pasif ısınmanın en önemli özelliği nedir?",
+      "options": {
+        "A": "Birçok sporcu için en pratik yöntem olması",
+        "B": "Uzun süreli eforları olumlu etkilemesi",
+        "C": "Spor dalına özgü hareketler içermesi",
+        "D": "Kas veya kor ısısı yükseltilirken sporcunun herhangi bir enerji deposunu tüketmemesi",
+        "E": "Aktif ısınmadan daha yüksek metabolik değişim yaratması"
+      },
+      "correct_answer": "D",
+      "explanation": "Pasif ısınmada sporcu **enerji deposunu tüketmez**; ancak pratik bir yöntem değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Pasif ısınmanın en önemli özelliği, uygulama sırasında kas ya da merkez (kor) sıcaklık yükseltilirken sporcunun herhangi bir enerji deposunu tüketmemesidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q050",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi aktif ısınmaya örnektir?",
+      "options": {
+        "A": "Isıtma pedleri",
+        "B": "Sıcak duş",
+        "C": "Hafif tempo koşu (jogging)",
+        "D": "Sauna",
+        "E": "Diatermi"
+      },
+      "correct_answer": "C",
+      "explanation": "**Jogging**, cimnastik hareketleri, bisiklet ve yüzme aktif ısınmadır; sauna, sıcak duş ve diatermi pasif ısınmadır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Bu yöntemler arasında sıcak duş ya da banyo, sauna, diatermi ısı giysileri ve ısıtma pedleri gibi çeşitli uygulamalar bulunmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q051",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isınmayla artan post aktivasyon potansiyeli özellikle hangi tür hareketlerin performansını artırır?",
+      "options": {
+        "A": "Esneklik hareketleri",
+        "B": "İnce motor beceri hareketleri",
+        "C": "Kuvvet ve güç gerektiren hareketler",
+        "D": "Uzun süreli dayanıklılık hareketleri",
+        "E": "Denge hareketleri"
+      },
+      "correct_answer": "C",
+      "explanation": "Post aktivasyon potansiyeli **kuvvet ve güç** gerektiren hareketlerin performansını artırır.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Artan post aktivasyon potansiyeli ile özellikle kuvvet ve güç gerektiren hareketlerin performansında artışa neden olmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q052",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isınmanın sıcaklık kaynaklı etkileriyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Kas uyarım hızını azaltır",
+        "B": "Güç ve sürat performansını artırır, ancak ısı düzenleme mekanizmalarındaki gerginlik uzun süreli performansı olumsuz etkileyebilir",
+        "C": "Kas gerginliğini artırır",
+        "D": "Uzun süreli performansı her zaman artırır",
+        "E": "Hiçbir performans etkisi yoktur"
+      },
+      "correct_answer": "B",
+      "explanation": "Sıcaklık kaynaklı etki güç ve süratte artış sağlar, ancak **uzun süreli performansı olumsuz** etkileyebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Fakat artan ısı düzenleme mekanizmalarındaki gerginlik,uzun süreli performansı olumsuz yönde etkileyebilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q053",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi ısınmanın sıcaklık kaynaklı olmayan etkilerinden biridir?",
+      "options": {
+        "A": "Anaerobik metabolizmanın hızlanması",
+        "B": "Metabolik reaksiyonların hızının artması",
+        "C": "Termoregulasyonun artması",
+        "D": "Aktin miyozin bağlarının ayrılması",
+        "E": "Kas ve bağ dokulardaki vizkozitenin azalması"
+      },
+      "correct_answer": "D",
+      "explanation": "**Aktin miyozin bağlarının ayrılması** sıcaklık kaynaklı olmayan etkilerdendir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Kas ve bağ dokulardaki vizkozite azalır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q054",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isınmanın sıcaklık kaynaklı etkisiyle kas ve bağ dokulardaki vizkozite nasıl değişir?",
+      "options": {
+        "A": "Azalır",
+        "B": "Değişmez",
+        "C": "Artar",
+        "D": "Tamamen kaybolur",
+        "E": "Önce artar sonra azalır"
+      },
+      "correct_answer": "A",
+      "explanation": "Sıcaklık kaynaklı etkiyle kas ve bağ dokulardaki **vizkozite azalır**.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 45,
+        "pdf_page": 53,
+        "quote": "Kas ve bağ dokulardaki vizkozite azalır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q055",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas ısısının artması sonucunda kasılma hızı yaklaşık yüzde kaç artabilir?",
+      "options": {
+        "A": "%20",
+        "B": "%2",
+        "C": "%5",
+        "D": "%50",
+        "E": "%70"
+      },
+      "correct_answer": "A",
+      "explanation": "Kas ısısının artmasıyla kasılma hızı yaklaşık **%20** artabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Kas ısısının artması sonucunda kasılma hızı yaklaşık % 20 oranında artabilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q056",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Vücut ısısının yaklaşık kaç derece artması sinir sisteminin daha hızlı işlemesini ve reaksiyon ile kas kasılma hızının yükselmesini sağlar?",
+      "options": {
+        "A": "2 derece",
+        "B": "0,5 derece",
+        "C": "5 derece",
+        "D": "10 derece",
+        "E": "1 derece"
+      },
+      "correct_answer": "A",
+      "explanation": "Vücut ısısının yaklaşık **2 derece** artması bu etkiyi sağlar.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Vücut ısısının yaklaşık olarak 2 derece artması, sinir sisteminin işlevlerinin daha hızlı olmasını ve reaksiyon ve kas kasılma hızının yükselmesini sağlar."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q057",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aktif ısınmanın süresinin uzun tutulmasının olası sonucu nedir?",
+      "options": {
+        "A": "Kas glikojen depolarının artması",
+        "B": "Kasılma hızının iki katına çıkması",
+        "C": "Oksijen borcunun ortadan kalkması",
+        "D": "Laktik asidin tamamen yok olması",
+        "E": "Kas glikojen depolarında azalma ve performans düşüşü"
+      },
+      "correct_answer": "E",
+      "explanation": "Isınma uzun tutulursa **kas glikojen depoları** azalabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Aktif ısınmanın süresi uzun tutulursa aktif ısınma, kas glikojen depolarında azalmaya neden olabilir ve bunun sonucunda da performansı olumsuz yönde etkileyebilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q058",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Pasif ısınmanın performansa etkisiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Uzun süreli eforları en çok olumlu etkileyen yöntemdir",
+        "B": "Yalnızca uzun süreli eforları etkiler",
+        "C": "Kısa ve orta süreli eforları olumlu etkiler, uzun süreli eforlara olumlu etki yaratmaz",
+        "D": "Hiçbir efor türünü etkilemez",
+        "E": "Kısa süreli eforlarda izometrik kuvveti artırır"
+      },
+      "correct_answer": "C",
+      "explanation": "Pasif ısınma kısa ve orta süreli eforları olumlu etkiler, **uzun süreli eforlara olumlu bir etki yaratmaz**.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Pasif ısınma, kısa ve orta süreli eforları olumlu yönde etkilerken uzun süreli eforlara olumlu bir etki yaratmamaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q059",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Pasif ısınmanın kısa süreli eforlarda kuvvet üzerindeki etkisi nasıldır?",
+      "options": {
+        "A": "Her ikisinde de etkisi vardır",
+        "B": "Yalnızca maksimal kuvveti azaltır",
+        "C": "İzometrik kuvvette etkisi var, dinamik kuvvette yoktur",
+        "D": "Her ikisinde de etkisi yoktur",
+        "E": "İzometrik kuvvette etkisi yok, dinamik kuvvette etkisi vardır"
+      },
+      "correct_answer": "E",
+      "explanation": "Pasif ısınmanın **izometrik kuvvette** etkisi yokken **dinamik kuvvette** etkisi vardır.",
+      "difficulty": "hard",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Ayrıca pasif ısınma ile kısa süreli eforlarda, izometrik kuvvette bir etkisi yokken dinamik kuvvette ise etkisi vardır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q060",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir spor branşından ya da yapılacak antrenmandan bağımsız olarak tüm vücut hareketlerini içeren egzersizler bütününe ne ad verilir?",
+      "options": {
+        "A": "Toparlanma",
+        "B": "Genel ısınma",
+        "C": "Statik esnetme",
+        "D": "Özel ısınma",
+        "E": "Pasif ısınma"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **genel ısınma**ya aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Genel ısınma bir spor branşından ya da yapılacak antrenmandan bağımsız olarak tüm vücut hareketlerini içeren egzersizler bütünüdür."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q061",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Özel ısınmayla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Genel ısınmadan önce yapılır",
+        "B": "Spor branşından bağımsızdır",
+        "C": "Genel ısınmadan sonra spor dalına özgü dinamik toplu ve topsuz egzersizleri içerir",
+        "D": "Yalnızca pasif yöntemlerle yapılır",
+        "E": "Sauna ve sıcak duş içerir"
+      },
+      "correct_answer": "C",
+      "explanation": "Özel ısınma genel ısınmadan sonra **spor dalına özgü** egzersizleri içerir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Özel Isınma: Genel ısınmaya ek olarak spor dalına özgü dinamik toplu ve topsuz egzersizleri içerir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q062",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Enerji depolarının azalmaması için ısınma ne kadar sürmelidir?",
+      "options": {
+        "A": "10-20 dakika",
+        "B": "30-45 dakika",
+        "C": "1-2 dakika",
+        "D": "60 dakika",
+        "E": "3-5 dakika"
+      },
+      "correct_answer": "A",
+      "explanation": "Isınma **10 ile 20 dakika** arasında yapılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Enerji depolarının azalmaması için ısınmanın 10 ile 20 dakika arasında yapılması ve daha uzun sürmemesi gerekmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q063",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Orta şiddetli bir efor için VO2maks'ın yüzde kaçında yapılan ısınmalar yeterlidir?",
+      "options": {
+        "A": "%40",
+        "B": "%70",
+        "C": "%90",
+        "D": "%100",
+        "E": "%50"
+      },
+      "correct_answer": "B",
+      "explanation": "Orta şiddetli efor için VO2maks'ın **%70'inde** yapılan ısınma yeterlidir.",
+      "difficulty": "hard",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Orta şiddetli bir efor için ise VO2maks ın %70’inde yapılan ısınmalar yeterlidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q064",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isınma çalışmalarından sonra fosfojen depolarının yenilenebilmesi için ne kadar toparlanma süresi verilmelidir?",
+      "options": {
+        "A": "Yaklaşık 20 dakika",
+        "B": "Yaklaşık 5 dakika",
+        "C": "Yaklaşık 30 saniye",
+        "D": "Yaklaşık 1 saat",
+        "E": "Hiç verilmemelidir"
+      },
+      "correct_answer": "B",
+      "explanation": "Isınmadan sonra yaklaşık **5 dakika** toparlanma verilmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Yapılan ısınma çalışmalarından sonra fosfojen depolarının tekrardan yenilenebilmesi için yaklaşık olarak 5 dakika toparlanma süresi verilmelidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q065",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aktif ısınmaya başladıktan sonra vücut ısısının seyri nasıldır?",
+      "options": {
+        "A": "20. dakikadan sonra artmaya başlar",
+        "B": "İlk 3-5 dakikada hızla artar, 10-20 dakika arasında plato yapar",
+        "C": "Sürekli doğrusal olarak artar",
+        "D": "İlk dakikada plato yapar",
+        "E": "İlk 10 dakikada değişmez"
+      },
+      "correct_answer": "B",
+      "explanation": "Vücut ısısı ilk **3-5 dk**'da hızla artar ve **10-20 dk** arasında plato yapar.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 46,
+        "pdf_page": 54,
+        "quote": "Aktif ısınmaya başladıktan sonra vücut ısısı ilk 3-5 dk içinde hızlı bir şekilde artmakta ve 10-20 dk arasında plato yapmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q066",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Herhangi bir egzersiz sonrası organizmanın ve egzersiz öncesi tüm şartların normal duruma dönme sürecine ne ad verilir?",
+      "options": {
+        "A": "Oksijen borçlanması",
+        "B": "Isınma",
+        "C": "Toparlanma",
+        "D": "Hipertrofi",
+        "E": "Adaptasyon"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu süreç **toparlanma**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 47,
+        "pdf_page": 55,
+        "quote": "Herhangi bir egzersiz sonrası organizmanın ve egzersiz öncesi tüm şartların normal duruma dönme süreci toparlanma olarak adlandırılmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q067",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi egzersiz sonrası toparlanmanın ilişkili olduğu dört parametreden biri değildir?",
+      "options": {
+        "A": "Enerji kaynaklarının yenilenmesi",
+        "B": "O2 miyoglobin depolarının yenilenmesi",
+        "C": "Kan ve kastan laktik asitin uzaklaştırılması",
+        "D": "O2 borçlanması",
+        "E": "Kas lif tipi oranlarının değişmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Toparlanma O2 borçlanması, enerji kaynaklarının yenilenmesi, laktik asidin uzaklaştırılması ve miyoglobin depolarının yenilenmesiyle ilişkilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 47,
+        "pdf_page": 55,
+        "quote": "Egzersiz sonrası toparlanma dört parametre ile ilişkilidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q068",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uygun bir toparlanma süreci geçirilmeden antrenman ve müsabakalara devam edilmesinin olası sonucu nedir?",
+      "options": {
+        "A": "Kronik yorgunluk, kas-iskelet ağrıları veya sakatlıklar",
+        "B": "Hipertrofinin hızlanması",
+        "C": "Kas lif tiplerinin değişmesi",
+        "D": "Performansın kalıcı olarak artması",
+        "E": "Vital kapasitenin artması"
+      },
+      "correct_answer": "A",
+      "explanation": "Uygun toparlanma olmazsa **kronik yorgunluk** ve sakatlıklar görülebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 47,
+        "pdf_page": 55,
+        "quote": "Uygun bir toparlanma süreci geçirilmeden devam edilen antrenman ve müsabakalar sonrası sporcuda kronik hâle gelmiş yorgunluk ve kas-iskelet ağrıları veya sakatlıkları görülebilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q069",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İstirahatte aynı süre için harcanması gereken oksijen miktarının üzerinde olan, toparlanma sırasında harcanan oksijen miktarına ne ad verilir?",
+      "options": {
+        "A": "Vital kapasite",
+        "B": "Oksijen deposu",
+        "C": "Oksijen borçlanması (ESFOT)",
+        "D": "Tidal volüm",
+        "E": "Aerobik kapasite"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu miktara **oksijen borçlanması** veya **ESFOT** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "“egzersiz sonrası fazla oksijen tüketimi (ESFOT)” denir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q070",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Oksijen borcunun miktarı bazal O2 tüketim miktarından yaklaşık kaç kat fazla olabilir?",
+      "options": {
+        "A": "6 kat",
+        "B": "2 kat",
+        "C": "10 kat",
+        "D": "20 kat",
+        "E": "100 kat"
+      },
+      "correct_answer": "A",
+      "explanation": "Oksijen borcu bazal tüketimin yaklaşık **6 kat** fazlası olabilir.",
+      "difficulty": "hard",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Oksijen borcunun miktarı, bazal O2 tüketim miktarından yaklaşık olarak 6 kat daha fazla olabilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q071",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenmanlı sporcularda ve düşük şiddetli antrenmanlarda oksijen borçlanmasıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Düşük şiddetli antrenmanlarda O2 borcu en yüksektir",
+        "B": "O2 borcu antrenman düzeyinden bağımsızdır",
+        "C": "Antrenmanlı sporcularda daha fazla laktik asit oluşur",
+        "D": "Antrenmanlı sporcular glikojen depolarını daha fazla kullanır",
+        "E": "Antrenmanlı sporcular serbest yağ asitlerini daha etkili kullanır; düşük şiddette O2 borçlanması görülmez veya çok az oluşur"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenmanlı sporcular **serbest yağ asitlerini** daha etkili kullanır; düşük şiddette O2 borcu **görülmez veya çok az** oluşur.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Düşük şiddetteki antrenmanlarda O2 borçlanması görülmez veya çok az miktarlarda oluşur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q072",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Maksimal egzersizden sonra oluşan oksijen borcu yaklaşık ne kadardır?",
+      "options": {
+        "A": "100 litre",
+        "B": "0,25 litre",
+        "C": "10-12 litre",
+        "D": "1-2 litre",
+        "E": "50 litre"
+      },
+      "correct_answer": "C",
+      "explanation": "Maksimal egzersiz sonrası **10-12 litrelik** O2 borcu oluşur.",
+      "difficulty": "hard",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Maksimal egzersizden sonra oluşan 10-12 litrelik bir O2 borcunun bir saatlik ya da daha uzun süre içinde ödenmesi gerekir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q073",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fosfojen yenilenmesi ve glikojen laktik asit sistemi için ihtiyaç duyulan oksijen miktarları hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Fosfojen 0,31 lt, glikojen laktik asit sistemi 1 lt",
+        "B": "Her ikisi için 5 lt",
+        "C": "Fosfojen 2 lt, glikojen laktik asit sistemi 8 lt",
+        "D": "Fosfojen 1 lt, glikojen laktik asit sistemi 12 lt",
+        "E": "Fosfojen 8 lt, glikojen laktik asit sistemi 2 lt"
+      },
+      "correct_answer": "C",
+      "explanation": "Fosfojen yenilenmesi için **2 lt**, glikojen laktik asit sistemi için **8 lt** oksijen gerekir.",
+      "difficulty": "hard",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Fosfojen yenilenmesi için 2 lt, glikojen laktik asit sistemi için yaklaşık 8 lt kadar oksijene ihtiyaç duyulur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q074",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Şiddetli egzersizlerde akciğer solunumu kaç kat artar?",
+      "options": {
+        "A": "2-3 kat",
+        "B": "8-15 kat",
+        "C": "50 kat",
+        "D": "Değişmez",
+        "E": "20-30 kat"
+      },
+      "correct_answer": "B",
+      "explanation": "Şiddetli egzersizde akciğer solunumu **8-15 kat** artar.",
+      "difficulty": "hard",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Şiddetli egzersizlerde akciğer solunumu 8-15 kat artar ve bu nedenle solunum kasları daha fazla oksijene ihtiyaç duyar."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q075",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Laktasid O2 borcunda laktik asidin yarılanma süresi yaklaşık ne kadardır?",
+      "options": {
+        "A": "25 dakika",
+        "B": "2-3 dakika",
+        "C": "10 saat",
+        "D": "5 dakika",
+        "E": "24 saat"
+      },
+      "correct_answer": "A",
+      "explanation": "Laktik asidin yarılanma süresi yaklaşık **25 dk**'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Laktik asidin uzaklaştırılması bir saat veya daha uzun sürebilmektedir ve yarılanma süresi 25 dk dolaylarındadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q076",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Oksijen tüketiminin fazla miktarlarda gerçekleştiği, laktik asitle ilişkisi olmayan ve genellikle 2-3 dakika süren hızlı toparlanma dönemine ne ad verilir?",
+      "options": {
+        "A": "Steady state",
+        "B": "Oksijen açığı",
+        "C": "Laktasid O2 borcu",
+        "D": "Yavaş toparlanma dönemi",
+        "E": "Alaktasid O2 borcu"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu dönem **alaktasid O2 borcu**dur; laktasid borç **yavaş toparlanma** dönemidir.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Alaktasid sözcüğü laktik asit ile alakalı olmayan anlamını taşımaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q077",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Laktasid O2 borcuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Toplam oksijen açığının küçük bir bölümüne tekabül eder",
+        "B": "Daha yavaş şekilde meydana gelir",
+        "C": "Yavaş toparlanma dönemi olarak da adlandırılır",
+        "D": "Laktik asidin uzaklaştırılması bir saat veya daha uzun sürebilir",
+        "E": "Laktik asidin uzaklaştırılması için gerekli enerjiyle ilgilidir"
+      },
+      "correct_answer": "A",
+      "explanation": "Laktasid borç toplam oksijen açığının **daha büyük bölümüne** tekabül eder.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Toplam oksijen açığının daha büyük bölümüne tekabül eder."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q078",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Egzersizde hangi tip enerji sisteminin kullanılacağını ne belirler?",
+      "options": {
+        "A": "Günün saati",
+        "B": "Sporcunun boyu",
+        "C": "Kasın rengi",
+        "D": "Kas lif sayısı",
+        "E": "Egzersizin süresi ve yoğunluğu"
+      },
+      "correct_answer": "E",
+      "explanation": "Enerji sistemini egzersizin **süresi ve yoğunluğu** belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 48,
+        "pdf_page": 56,
+        "quote": "Egzersizin süresi ve yoğunluğu, hangi tip enerji sisteminin kullanılacağını belirler."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q079",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uzun süreli enerji sistemi hangisidir?",
+      "options": {
+        "A": "Glikolitik enerji sistemi",
+        "B": "Aerobik enerji sistemi",
+        "C": "Laktik asit sistemi",
+        "D": "ATP-PCr sistemi",
+        "E": "Fosfojen sistemi"
+      },
+      "correct_answer": "B",
+      "explanation": "Acil sistem **ATP-PCr**, kısa süreli sistem **glikolitik**, uzun süreli sistem **aerobik**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Uzun Süreli Enerji Sistemi: Aerobik enerji sistemi"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q080",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "ATP ve CP depolarının egzersiz sonrası toparlanma döneminde yüzde kaçı ilk 30 saniyede resentezlenir?",
+      "options": {
+        "A": "%95",
+        "B": "%100",
+        "C": "%30",
+        "D": "%70",
+        "E": "%50"
+      },
+      "correct_answer": "D",
+      "explanation": "ATP ve CP depolarının **%70'i ilk 30 saniyede** resentezlenir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "ATP ve CP depolarının egzersiz sonrası toparlanma döneminde %70’i ilk 30 saniyede resentezlenirken bu oranın %100 olması için ortalama 3 dk gereklidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q081",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kısa süreli ve yüksek şiddetli egzersizlerde birincil enerji kaynağı hangisidir?",
+      "options": {
+        "A": "Karaciğer glikojeni",
+        "B": "ATP-CP sistemi",
+        "C": "Protein yıkımı",
+        "D": "Aerobik sistem",
+        "E": "Yağ oksidasyonu"
+      },
+      "correct_answer": "B",
+      "explanation": "Kısa süreli yüksek şiddetli egzersizlerde birincil kaynak **ATP-CP sistemi**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Kısa süreli ve yüksek şiddetli egzersizlerde birincil enerji kaynağı ATP-CP sistemidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q082",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fosfojen depolarının yenilenmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Kısa dinlenme aralıkları fosfojen yenilenmesine katkı sağlamaz",
+        "B": "Besin maddelerinin parçalanmasıyla ATP direkt, CP dolaylı olarak sentezlenir",
+        "C": "Fosfojen yenilenmesi için enerji gerekmez",
+        "D": "CP direkt, ATP dolaylı olarak sentezlenir",
+        "E": "Yenilenme için gereken enerji anaerobik sistemden sağlanır"
+      },
+      "correct_answer": "B",
+      "explanation": "**ATP direkt**, **CP dolaylı** olarak sentezlenir; enerji büyük ölçüde **aerobik sistemden** sağlanır.",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Buna göre besin maddelerinin parçalanması sonucunda ATP direkt , CP ise dolaylı olarak sentezlenmektedir"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q083",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas glikojeninin en hızlı yenilenme dönemi ne zamandır?",
+      "options": {
+        "A": "Egzersizin ilk dakikasında",
+        "B": "Egzersizden 48 saat sonra",
+        "C": "Egzersizi takip eden 10 saat içinde",
+        "D": "Egzersizden 1 hafta sonra",
+        "E": "Egzersizden 5 gün sonra"
+      },
+      "correct_answer": "C",
+      "explanation": "En hızlı yenilenme egzersizi takip eden **10 saat** içindedir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Kas glikojeninin en hızlı yenilenme dönemi egzersizi takip eden 10 saat içinde gerçekleşmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q084",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas glikojeninin boşalmasına neden olan iki tür egzersiz hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Statik ve dinamik esnetme",
+        "B": "Pasif ısınma ve soğuma",
+        "C": "Yalnızca esneklik egzersizleri",
+        "D": "Sürekli, düşük şiddetli, uzun süreli ve aralıklı, yüksek şiddetli, kısa süreli egzersizler",
+        "E": "Yalnızca izometrik egzersizler"
+      },
+      "correct_answer": "D",
+      "explanation": "Glikojeni **sürekli, düşük şiddetli** ve **aralıklı, yüksek şiddetli** egzersizler boşaltır.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "İki tür egzersiz, kas glikojeninin boşalmasına neden olmaktadır"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q085",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Egzersiz süresine göre enerji sistemlerinin kullanımıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Aerobik sistem ilk 10 saniyede en yüksek kapasitededir",
+        "B": "Glikoliz 5 dakikadan sonra en yüksek düzeye çıkar",
+        "C": "Üç sistem de her zaman eşit oranda kullanılır",
+        "D": "ATP-CPr sistemi 5 dakikada en yüksek kapasitededir",
+        "E": "ATP-CPr sistemi ilk saniyelerde en yüksek kapasitededir, aerobik sistem süre uzadıkça artar"
+      },
+      "correct_answer": "E",
+      "explanation": "**Hazır enerji sistemi (ATP-CPr)** ilk saniyelerde, **uzun süreli sistem (aerobik)** süre uzadıkça baskındır.",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "İEnerji Sistemlerinin Kullanım Değerleri.",
+        "figure_or_table": "Şekil 2.5"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q086",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kısa süreli yüksek şiddetli egzersiz sonrası kas glikojeni ne kadar sürede tamamen yenilenir?",
+      "options": {
+        "A": "10 saat",
+        "B": "5 gün",
+        "C": "24 saat",
+        "D": "48 saat",
+        "E": "4 saat"
+      },
+      "correct_answer": "C",
+      "explanation": "Kısa süreli yüksek şiddetli egzersiz sonrası kas glikojeni **24 saat içinde tamamen** yenilenir (ilk 4 saatte %39, ilk 5 saatte %53).",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Yüksek şiddette karbonhidrat diyetine ihtiyaç duyulmadan kas glikojeni 24 saat içinde tamamen yenilenir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q087",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Egzersizden sonra yüksek karbonhidrat diyeti ile kas glikojeninin yüzde kaçı ilk 20 saat içinde yenilenir?",
+      "options": {
+        "A": "%39",
+        "B": "%100",
+        "C": "%60",
+        "D": "%20",
+        "E": "%53"
+      },
+      "correct_answer": "C",
+      "explanation": "Yüksek karbonhidrat diyetiyle kas glikojeninin **%60'ı ilk 20 saatte** yenilenir.",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Egzersizden sonraki yüksek karbonhidrat diyeti ile kas glikojeninin %60’ı ilk 20 saat içinde yenilenir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q088",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli egzersiz sonrası glikojen yenilenmesiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Yüksek protein diyeti en hızlı yenilenmeyi sağlar",
+        "B": "Toparlanmanın ilk 1-2 saatinde en yüksek miktarda yenilenir",
+        "C": "Yüksek karbonhidrat tüketimiyle 48 saatte yenilenebilir; yüksek protein-yağ diyetinde 5 gün sonra dahi çok az yenilenme olabilir",
+        "D": "Diyetten bağımsız olarak 10 saatte tamamen yenilenir",
+        "E": "Besin almamak yenilenmeyi hızlandırır"
+      },
+      "correct_answer": "C",
+      "explanation": "Yüksek karbonhidratla **48 saat**, protein-yağ diyetinde **5 gün** sonra dahi çok az yenilenme olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "yüksek protein, yağ diyeti yapan sporcularda ve besin almayan gruplarda 5 günlük uzun bir süreden sonra dahi çok az da olsa bir yenilenme söz konusu olabilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q089",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "1 kg'lık karaciğer dokusunda ne kadar glikojen bulunabilir?",
+      "options": {
+        "A": "4 gr'a kadar",
+        "B": "400 gr'a kadar",
+        "C": "100 gr'a kadar",
+        "D": "40 gr'a kadar",
+        "E": "1 gr'a kadar"
+      },
+      "correct_answer": "D",
+      "explanation": "1 kg karaciğer dokusunda **40 gr**'a kadar glikojen bulunur.",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "1 kg’lık karaciğer dokusunda 40gr oranına kadar karaciğer glikojeni bulunmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q090",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Laktik asidin oluşma sebebi nedir?",
+      "options": {
+        "A": "Yağların oksijenli ortamda yakılması",
+        "B": "Miyoglobinin oksijenle dolması",
+        "C": "Kreatin fosfatın sentezi",
+        "D": "Glikozun oksijensiz ortamda parçalanması",
+        "E": "Proteinlerin sindirimi"
+      },
+      "correct_answer": "D",
+      "explanation": "Laktik asit glikozun **oksijensiz ortamda** parçalanmasıyla oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Laktik asit, anaerobik metabolizma sonucunda ortaya çıkar ve sebebi de glikozun oksijensiz ortamda parçalanmasıdır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q091",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kanda ve kasta biriken laktik asidin pH üzerindeki etkisi ve sonucu nedir?",
+      "options": {
+        "A": "Kas glikojenini artırır",
+        "B": "pH'ı değiştirmez",
+        "C": "Oksijen borcunu ortadan kaldırır",
+        "D": "pH'ı düşürerek metabolik asidoz meydana getirir",
+        "E": "pH'ı yükselterek alkaloz meydana getirir"
+      },
+      "correct_answer": "D",
+      "explanation": "Laktik asit pH'ı düşürerek **metabolik asidoz** meydana getirir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "PH’ı düşürerek metabolik asidozu meydana getirmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q092",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Şiddetli bir egzersiz sonrasında laktik asidi daha hızlı uzaklaştırmak için hangisi önerilir?",
+      "options": {
+        "A": "Sürekli hafif tempolu egzersizler",
+        "B": "Aralıklı yüksek şiddetli egzersizler",
+        "C": "Tam istirahat ve uyku",
+        "D": "Pasif dinlenme",
+        "E": "Maksimal sprintler"
+      },
+      "correct_answer": "A",
+      "explanation": "**Hafif egzersizler** pasif dinlenmeye göre; **sürekli** hafif egzersizler aralıklılara göre laktik asidi daha hızlı uzaklaştırır.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Şiddetli bir egzersiz sonrası yapılan hafif egzersizler, kasta ve kandaki laktik asidi, pasif dinlenmeye oranla kandan daha hızlı uzaklaştırmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q093",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Maksimal egzersiz sonrası laktik asidin %95'i ne kadar sürede uzaklaştırılır?",
+      "options": {
+        "A": "2-3 dakika",
+        "B": "24 saat",
+        "C": "1 saat 15 dakika",
+        "D": "10 saat",
+        "E": "25 dakika"
+      },
+      "correct_answer": "C",
+      "explanation": "LA'nın **%95'i 1 saat 15 dakikada** uzaklaştırılır.",
+      "difficulty": "hard",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Bununla birlikte LA’nın %95’i 1 saat 15 dakikalık bir sürede uzaklaştırılır."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q094",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Laktik asidin oksijen varlığında pirüvik aside dönüşüp krebs devrine girerek CO2 ve H2O'ya indirgenmesi hangi uzaklaştırılma yoludur?",
+      "options": {
+        "A": "Glikoz veya glikojene dönüşme",
+        "B": "Oksidasyona uğrama",
+        "C": "Ter ve idrarla atılma",
+        "D": "Yağa dönüşme",
+        "E": "Proteine dönüşme"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu yol **oksidasyona uğrama**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Laktik asit oksijenin varlığında pirüvik aside dönüşmekte, krebs devrine girerek CO2 ve H2O formlarına kadar indirgenmekte"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q095",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yavaş kasılan kas liflerinde daha fazla bulunan ve bu liflere kırmızı rengini veren protein hangisidir?",
+      "options": {
+        "A": "Troponin",
+        "B": "Aktin",
+        "C": "Hemoglobin",
+        "D": "Miyoglobin",
+        "E": "Kreatinkinaz"
+      },
+      "correct_answer": "D",
+      "explanation": "**Miyoglobin** yavaş kasılan liflere **kırmızı rengini** verir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Miyoglobin, yavaş kasılan kas liflerinde daha fazla bulunur ve bu lif tipine kırmızı rengi de yine miyoglobin verir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q096",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Miyoglobinin oksijenle dolması ve oksijeni serbest bırakması için ne gerekir?",
+      "options": {
+        "A": "Laktik asit gerekir",
+        "B": "ATP kullanımı gerekir",
+        "C": "Kalsiyum iyonları gerekir",
+        "D": "Yalnızca oksijenin var olması yeterlidir; ATP gerekmez",
+        "E": "Asetilkolin gerekir"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu olaylar için **ATP kullanımı gerekmez**, oksijenin varlığı yeterlidir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Tüm bu olayların gerçekleşmesi için ATP kullanımı gerekmez, oksijenin var olması yeterlidir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q097",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Miyoglobinin iki temel görevi hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Karbonhidrat ve proteinleri hücreye taşımak",
+        "B": "Kasılmayı başlatmak ve ATP üretmek",
+        "C": "Laktik asit üretmek ve depolamak",
+        "D": "Oksijen deposu olmak ve oksijenin kandan mitokondrilere difüzyonunu sağlamak",
+        "E": "Kalsiyumu depolamak ve serbest bırakmak"
+      },
+      "correct_answer": "D",
+      "explanation": "Miyoglobin **oksijen deposu**dur ve oksijenin **mitokondrilere difüzyonunu** sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Egzersiz Sonrası Toparlanma",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Miyoglobinin iki temel görevi vardır"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q098",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hızlı kasılan (Tip II) fibrillerin ATP ve CP yıkımını sağlayan enzim aktivitesi Tip I liflerin kaç katıdır?",
+      "options": {
+        "A": "3 katı",
+        "B": "10 katı",
+        "C": "2 katı",
+        "D": "Yarısı kadar",
+        "E": "5 katı"
+      },
+      "correct_answer": "A",
+      "explanation": "Tip II liflerin bu enzim aktivitesi Tip I'in **3 katı**dır.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "ATP ve CP yıkımını sağlayan enzimlerinin aktivitesi TIP I kas liflerinin 3 katı büyüklüktedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q099",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hızlı kasılan (Tip II) fibrillerin motor nöronlarıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "İncedir ve 300-800 fibril uyarır",
+        "B": "İncedir ve 10-180 fibril uyarır",
+        "C": "Tip I ile aynı özelliktedir",
+        "D": "Kalındır ve yalnızca 1 fibril uyarır",
+        "E": "Kalındır ve 300-800 fibril uyarabilir"
+      },
+      "correct_answer": "E",
+      "explanation": "Tip II motor nöronları **kalındır** ve **300-800** fibril uyarabilir; Tip I'ler incedir ve **10-180** fibril uyarır.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Kas Lif Tipleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Hızlı kasılan kas fibrillerinin (Fast Twitch, TIP II) motor nöronları kalındır ve 300-800 fibril uyarabilir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q100",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isınmada statik ve dinamik esnetmeyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Dinamik esnetmede kas 10-30 sn gerilmiş tutulur",
+        "B": "Isınmada esneklik çalışması yapılmaz",
+        "C": "Statik esnetme kas dayanıklılığı ve kuvvetinde anlamlı değişiklik yapmaz; dinamik esnetme daha etkili olabilir",
+        "D": "Statik esnetme dinamik esnetmeden her zaman daha etkilidir",
+        "E": "Statik esnetme güvenli olmadığı için kullanılmaz"
+      },
+      "correct_answer": "C",
+      "explanation": "Statik esnetme anlamlı değişiklik yapmaz; **dinamik esnetmenin daha etkili** olabileceği belirtilmektedir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "yakın zamandaki çalışmaların sonuçları bunların kas dayanıklılığı ve kuvvetinde anlamlı bir değişikliğe neden olmadıklarını ve dinamik esnetmenin daha etkili olabileceğini işaret etmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q101",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Statik esnetmede gerilmiş kas ne kadar süre bekletilir?",
+      "options": {
+        "A": "5 dakika",
+        "B": "2-3 dakika",
+        "C": "Hiç bekletilmez",
+        "D": "1-2 saniye",
+        "E": "10-30 saniye"
+      },
+      "correct_answer": "E",
+      "explanation": "Statik esnetmede kas **10-30 sn** bekletilir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Statik esnetme; kademeli olarak uzatılan kas veya kas gruplarının gerilmiş olarak 10-30 sn bekletildikten sonra tekrar eski pozisyona getirilmesini içerir."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q102",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kuvvet antrenmanında daha çok hangi liflerin özelliklerinde gelişme olur ve neden?",
+      "options": {
+        "A": "Hiçbir lifte gelişme olmaz",
+        "B": "Tip I liflerin; MİK'in %10'u kullanıldığı için",
+        "C": "Tip II c liflerin; nadir oldukları için",
+        "D": "Tip I liflerin; aerobik enerji kullanıldığı için",
+        "E": "Tip II liflerin; maksimum istemli kasılmanın %60'ı kullanıldığı için"
+      },
+      "correct_answer": "E",
+      "explanation": "Kuvvet antrenmanında MİK'in **%60'ı** kullanıldığından daha çok **Tip II** liflerde gelişme olur.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Isınma ve Çeşitleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Kuvvet antrenmanı ile birlikte Maksimum İstemli Kasılmanın (MİK) %60’ı kullanılacağından daha çok hızlı kasılan liflerin (TIP II) özelliklerinde gelişme olur."
+      }
+    },
+    {
+      "id": "SSB2-B2-Q103",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi iskelet kasının görevlerinden biri değildir?",
+      "options": {
+        "A": "Postürün korunması",
+        "B": "Isı üretimi",
+        "C": "Venöz dönüşe yardımcı olmak",
+        "D": "Kırmızı kan hücresi üretimi",
+        "E": "İç organların korunması"
+      },
+      "correct_answer": "D",
+      "explanation": "Kas sisteminin görevleri hareket, **postür**, iç organların korunması, ısı üretimi ve **venöz dönüşe** yardımdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Aşağıdakilerden hangisi iskelet kasının görevlerinden biri değildir?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q104",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Kalın filamentler temel olarak kasılabilir protein ........ den, ince filamentler ise ........ den oluşmuştur. Yukarıdaki cümlede boş bırakılan yerleri sırasıyla aşağıdaki terimlerden hangisi tamamlar?",
+      "options": {
+        "A": "Aktin- miyozin",
+        "B": "Miyozin-troponin",
+        "C": "Aktin-troponin",
+        "D": "Troponin-tropomiyozin",
+        "E": "Miyozin- aktin"
+      },
+      "correct_answer": "E",
+      "explanation": "Kalın filamentler **miyozinden**, ince filamentler **aktinden** oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Yukarıdaki cümlede boş bırakılan yerleri sırasıyla aşağıdaki terimlerden hangisi tamamlar?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q105",
+      "card_ids": [
+        "C005",
+        "C004"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Kayan filamentler teorisi ile ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Miyofilamentler kendi boylarında bir değişiklik olmaksızın birbirleri üzerinde hareket ederek kas liflerinin boyunda kısalma veya uzamaya neden olur.",
+        "B": "Ca++ iyonlarının sarkoplazma içerisine bırakılması için bir sinir hücresi tarafından bir uyarının gelmesi gerekir.",
+        "C": "Kas lifi kasıldığında H bölgesi kapanır ve iki Z çizgisi birbirine doğru yaklaşır, böylelikle de sarkomerin boyu kısalır.",
+        "D": "Miyofilamentlerin kendi boyları kısalır ve böylelikle kas liflerinin boyunda kısalma veya uzamaya neden olur.",
+        "E": "Kas fibrilini uyaran motor nöronda bir aksiyon potansiyeli yani bir uyarı oluşturulmalıdır."
+      },
+      "correct_answer": "D",
+      "explanation": "Miyofilamentler **kendi boylarında bir değişiklik olmaksızın** kayar.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Kayan filamentler teorisi ile ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q106",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi Tip I (Slow –Twitch ST) kas liflerin özelliklerinden biri değildir?",
+      "options": {
+        "A": "Yavaş kasılır.",
+        "B": "Çabuk yorulur.",
+        "C": "Düşük PC deposuna sahiptir.",
+        "D": "Yüksek mitokondri yoğunluğuna sahiptir.",
+        "E": "Düşük kuvvet üretir."
+      },
+      "correct_answer": "B",
+      "explanation": "ST lifler **geç yorulur**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Aşağıdakilerden hangisi Tip I (Slow –Twitch ST) kas liflerin özelliklerinden biri değildir?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q107",
+      "card_ids": [
+        "C011",
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdaki seçeneklerin hangisinde Tip II (fast –Twitch FT) kas liflerin özellikleri doğru verilmiştir?",
+      "options": {
+        "A": "Aerobik metabolizmaya dayanan aktiviteler için uygundur.",
+        "B": "Yüksek düzeyde ATPaz enzim aktivitesine sahiptir.",
+        "C": "Hızlı kasılır, geç yorulur.",
+        "D": "Fibril çapları küçüktür.",
+        "E": "Yüksek miyoglobin içeriğine sahiptir."
+      },
+      "correct_answer": "B",
+      "explanation": "FT lifler **yüksek düzeyde ATPaz** enzim aktivitesine sahiptir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Aşağıdaki seçeneklerin hangisinde Tip II (fast –Twitch FT) kas liflerin özellikleri doğru verilmiştir?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q108",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi ısınmanın sıcaklık kaynaklı etkilerinden biri değildir?",
+      "options": {
+        "A": "Metabolik reaksiyonların hızı artar.",
+        "B": "Anaerobik metabolizma hızlanır.",
+        "C": "Oksidatif reaksiyonların hızı artar.",
+        "D": "Aktin-miyozin bağlarının ayrılması",
+        "E": "Sinirsel uyaranların hızı artar."
+      },
+      "correct_answer": "D",
+      "explanation": "**Aktin-miyozin bağlarının ayrılması** sıcaklık kaynaklı olmayan etkilerdendir; diğerleri sıcaklık kaynaklıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Aşağıdakilerden hangisi ısınmanın sıcaklık kaynaklı etkilerindendir?"
+      },
+      "flags": [
+        "Orijinal soru 'hangisi ısınmanın sıcaklık kaynaklı etkilerindendir?' şeklindedir ve yanıt anahtarı B'dir; ancak metne göre A, B, C ve E'nin hepsi sıcaklık kaynaklı etkilerdir (tek doğru yok). Tek doğru cevaplı olması için soru 'değildir' olarak çevrildi; metne göre cevap D (aktin-miyozin bağlarının ayrılması sıcaklık kaynaklı olmayan etkidir)."
+      ]
+    },
+    {
+      "id": "SSB2-B2-Q109",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi toparlanma süreçlerinden biri değildir?",
+      "options": {
+        "A": "O2 borçlanması",
+        "B": "LA'nın vücuttan uzaklaştırılması",
+        "C": "Glikojen depolarının yenilenmesi",
+        "D": "Kasların esnekliğinin artması",
+        "E": "Fosfojen depolarının yenilenmesi"
+      },
+      "correct_answer": "D",
+      "explanation": "Kasların esnekliğinin artması bir **toparlanma süreci değildir**.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Aşağıdakilerden hangisi toparlanma süreçlerinden biri değildir?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q110",
+      "card_ids": [
+        "C025",
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Egzersiz sonrası fazladan tüketilen O2 aşağıdaki amaçlardan hangisi için kullanılmaz?",
+      "options": {
+        "A": "LA'nın vücuttan uzaklaştırılması",
+        "B": "O2 depolarının yenilenmesi",
+        "C": "Glikojen depolarının yenilenmesi",
+        "D": "Fosfojen depolarının yenilenmesi",
+        "E": "Miyoglobin depolarının yenilenmesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Fazladan tüketilen O2 laktik asidin uzaklaştırılması, **fosfojen** ve **miyoglobin/oksijen** depolarının yenilenmesi için kullanılır.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Egzersiz sonrası fazladan tüketilen O2 aşağıdaki amaçlardan hangisi için kullanılmaz?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q111",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Laktik asit, aşağıdaki yollardan hangisi ile vücuttan uzaklaştırılmaz?",
+      "options": {
+        "A": "Oksidasyona uğrar.",
+        "B": "Glikoz veya glikojene dönüşür.",
+        "C": "Ter ve idrar ile dışarı atılır.",
+        "D": "Proteine dönüşür.",
+        "E": "Yağ formuna dönüşüp, enerji kaynağı olarak kullanılır."
+      },
+      "correct_answer": "E",
+      "explanation": "Laktik asit oksidasyon, glikoz/glikojen, **ter-idrar** ve protein yollarıyla uzaklaştırılır; yağa dönüşmez.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Laktik asit, aşağıdaki yollardan hangisi ile vücuttan uzaklaştırılmaz?"
+      }
+    },
+    {
+      "id": "SSB2-B2-Q112",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Miyoglobin ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "İskelet kasının yapısında bulunan bir proteindir.",
+        "B": "Oksijenin kas hücresinde depolanmasını sağlar.",
+        "C": "Yavaş kasılan kas liflerinde daha fazla bulunur.",
+        "D": "Oksijenin kandan mitokondrilere difüzyonunu sağlar.",
+        "E": "Karbonhidrat ve proteinleri hücreye taşır."
+      },
+      "correct_answer": "E",
+      "explanation": "Miyoglobinin görevleri **oksijen deposu** olmak ve oksijenin **mitokondrilere difüzyonunu** sağlamaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 2",
+        "section": "Neler Öğrendik?",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Miyoglobin ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        39
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q001",
+        "SSB2-B2-Q002",
+        "SSB2-B2-Q003"
+      ]
+    },
+    {
+      "section": "İskelet Kasının Yapısı ve Özellikleri",
+      "pages": [
+        39
+      ],
+      "card_ids": [
+        "C002"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q004",
+        "SSB2-B2-Q005",
+        "SSB2-B2-Q006"
+      ]
+    },
+    {
+      "section": "İskelet Kasının Mikroskobik Yapısı",
+      "pages": [
+        39,
+        40
+      ],
+      "card_ids": [
+        "C003",
+        "C004"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q007",
+        "SSB2-B2-Q008",
+        "SSB2-B2-Q009",
+        "SSB2-B2-Q010",
+        "SSB2-B2-Q011",
+        "SSB2-B2-Q012",
+        "SSB2-B2-Q013",
+        "SSB2-B2-Q014"
+      ]
+    },
+    {
+      "section": "İskelet Kasının Kasılma Mekanizması",
+      "pages": [
+        40,
+        41
+      ],
+      "card_ids": [
+        "C005",
+        "C006"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q015",
+        "SSB2-B2-Q016",
+        "SSB2-B2-Q017",
+        "SSB2-B2-Q018",
+        "SSB2-B2-Q019"
+      ]
+    },
+    {
+      "section": "Motor Ünite",
+      "pages": [
+        41
+      ],
+      "card_ids": [
+        "C007"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q020",
+        "SSB2-B2-Q021",
+        "SSB2-B2-Q022",
+        "SSB2-B2-Q023"
+      ]
+    },
+    {
+      "section": "Hep ya da Hiç Kanunu",
+      "pages": [
+        41
+      ],
+      "card_ids": [
+        "C008"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q024",
+        "SSB2-B2-Q025"
+      ]
+    },
+    {
+      "section": "Kas Lif Tipleri",
+      "pages": [
+        42,
+        56
+      ],
+      "card_ids": [
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C036"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q026",
+        "SSB2-B2-Q027",
+        "SSB2-B2-Q028",
+        "SSB2-B2-Q029",
+        "SSB2-B2-Q030",
+        "SSB2-B2-Q031",
+        "SSB2-B2-Q032",
+        "SSB2-B2-Q033",
+        "SSB2-B2-Q034",
+        "SSB2-B2-Q035",
+        "SSB2-B2-Q098",
+        "SSB2-B2-Q099"
+      ]
+    },
+    {
+      "section": "Kas Lif Tipleri ve Performans İlişkisi",
+      "pages": [
+        43
+      ],
+      "card_ids": [
+        "C013"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q036",
+        "SSB2-B2-Q037",
+        "SSB2-B2-Q038",
+        "SSB2-B2-Q039"
+      ]
+    },
+    {
+      "section": "Kasların Farklı Egzersiz Türlerine Adaptasyonu",
+      "pages": [
+        44
+      ],
+      "card_ids": [
+        "C014",
+        "C015",
+        "C016"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q040",
+        "SSB2-B2-Q041",
+        "SSB2-B2-Q042",
+        "SSB2-B2-Q043",
+        "SSB2-B2-Q044",
+        "SSB2-B2-Q045",
+        "SSB2-B2-Q046",
+        "SSB2-B2-Q047"
+      ]
+    },
+    {
+      "section": "Isınma ve Çeşitleri",
+      "pages": [
+        45,
+        46,
+        57
+      ],
+      "card_ids": [
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C037"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q048",
+        "SSB2-B2-Q049",
+        "SSB2-B2-Q050",
+        "SSB2-B2-Q051",
+        "SSB2-B2-Q052",
+        "SSB2-B2-Q053",
+        "SSB2-B2-Q054",
+        "SSB2-B2-Q055",
+        "SSB2-B2-Q056",
+        "SSB2-B2-Q057",
+        "SSB2-B2-Q058",
+        "SSB2-B2-Q059",
+        "SSB2-B2-Q060",
+        "SSB2-B2-Q061",
+        "SSB2-B2-Q062",
+        "SSB2-B2-Q063",
+        "SSB2-B2-Q064",
+        "SSB2-B2-Q065",
+        "SSB2-B2-Q100",
+        "SSB2-B2-Q101",
+        "SSB2-B2-Q102"
+      ]
+    },
+    {
+      "section": "Egzersiz Sonrası Toparlanma",
+      "pages": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "card_ids": [
+        "C024",
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C029",
+        "C030",
+        "C031",
+        "C032",
+        "C033",
+        "C034",
+        "C035"
+      ],
+      "question_ids": [
+        "SSB2-B2-Q066",
+        "SSB2-B2-Q067",
+        "SSB2-B2-Q068",
+        "SSB2-B2-Q069",
+        "SSB2-B2-Q070",
+        "SSB2-B2-Q071",
+        "SSB2-B2-Q072",
+        "SSB2-B2-Q073",
+        "SSB2-B2-Q074",
+        "SSB2-B2-Q075",
+        "SSB2-B2-Q076",
+        "SSB2-B2-Q077",
+        "SSB2-B2-Q078",
+        "SSB2-B2-Q079",
+        "SSB2-B2-Q080",
+        "SSB2-B2-Q081",
+        "SSB2-B2-Q082",
+        "SSB2-B2-Q083",
+        "SSB2-B2-Q084",
+        "SSB2-B2-Q085",
+        "SSB2-B2-Q086",
+        "SSB2-B2-Q087",
+        "SSB2-B2-Q088",
+        "SSB2-B2-Q089",
+        "SSB2-B2-Q090",
+        "SSB2-B2-Q091",
+        "SSB2-B2-Q092",
+        "SSB2-B2-Q093",
+        "SSB2-B2-Q094",
+        "SSB2-B2-Q095",
+        "SSB2-B2-Q096",
+        "SSB2-B2-Q097"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        55
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SSB2-B2-Q103",
+        "SSB2-B2-Q104",
+        "SSB2-B2-Q105",
+        "SSB2-B2-Q106",
+        "SSB2-B2-Q107",
+        "SSB2-B2-Q108",
+        "SSB2-B2-Q109",
+        "SSB2-B2-Q110",
+        "SSB2-B2-Q111",
+        "SSB2-B2-Q112"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 55,
+      "pdf_page": 63,
+      "note": "Neler Öğrendik 6: soru 'hangisi ısınmanın sıcaklık kaynaklı etkilerindendir?' ve anahtar B. Metne göre (s.45-46) A, B, C, E hepsi sıcaklık kaynaklı, D (aktin-miyozin bağlarının ayrılması) sıcaklık kaynaklı değil. Tek doğru olmadığından soru 'değildir' olarak çevrildi, cevap D; flag eklendi."
+    },
+    {
+      "page": 53,
+      "pdf_page": 61,
+      "note": "Bölüm özeti 'vücut ağırlığının %40-50'sini' diyor; metin (s.39) erkekte %40-45, kadında %23-25 veriyor. Kart ve sorularda metindeki değerler kullanıldı."
+    },
+    {
+      "page": 49,
+      "pdf_page": 57,
+      "note": "Fosfojen yenilenmesi: metin bir yerde tam yenilenme 3-5 dk (s.49 sol), aynı sayfada %100 için ortalama 3 dk diyor. Soru yalnızca '%70 ilk 30 sn' ve 'yarı zaman 20-30 sn' üzerinden soruldu."
+    },
+    {
+      "page": 42,
+      "pdf_page": 50,
+      "note": "Tablo 2.2'de Tip II b sütun başlığı 'FTx-Tip II b' olarak basılmış; aynen aktarıldı."
+    },
+    {
+      "page": 50,
+      "pdf_page": 58,
+      "note": "Şekil 2.5 (enerji sistemlerinin kullanım değerleri) grafik olduğu için kartta yalnızca genel eğilim aktarıldı; kesin yüzde değerlerinden soru üretilmedi."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

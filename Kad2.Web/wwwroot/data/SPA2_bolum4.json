@@ -1,0 +1,4340 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SPA2",
+    "title": "Sporda Psikososyal Alanlar II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SPA2-B4",
+    "number": 4,
+    "title": "Sporda Fair Play II",
+    "pages": [
+      92,
+      121
+    ],
+    "pdf_pages": [
+      100,
+      129
+    ],
+    "keywords": [
+      "Spor",
+      "Fair Play",
+      "Amatör",
+      "Profesyonel",
+      "Eğitim",
+      "Antrenör",
+      "Doping",
+      "Şike"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Amatör ve Profesyonel Sporda Fair Play",
+        "text": "Amatör ve profesyonel sporda fair play anlayışını açıklayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Amatör ve Profesyonel Sporda Fair Play",
+        "text": "Sporcuların fair play ilkelerine uyma ve uymama nedenlerini listeleyebilme"
+      },
+      {
+        "id": 3,
+        "title": "Amatör ve Profesyonel Sporda Fair Play",
+        "text": "Sporda şike ve dopingi fair play açısından tasvir edebilme"
+      },
+      {
+        "id": 4,
+        "title": "Sporda Fair Play Eğitimi",
+        "text": "Antrenör eğitiminde fair play eğitiminin önemini açıklayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Sporda Fair Play Eğitimi",
+        "text": "Okul beden eğitiminde fair play eğitiminin önemini ifade edebilme"
+      },
+      {
+        "id": 6,
+        "title": "Sporda Fair Play Eğitimi",
+        "text": "Fair play anlayışının geliştirilmesinde empati eğitiminin önemini açıklayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Fair Play: Sorumlular ve Sorumluluklar",
+        "text": "Sporda fair play ilkelerine ilişkin sorumluları ve sorumluluklarını açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Spora Yönelme Amaçları ve Fair Play Tanımı",
+      "content": "Spora yönelen bireylerin amacı eğlenmek, dinlenmek ve hoşça vakit geçirmekten sağlığını korumaya, güçlü olmaya, sosyal bir çevre edinmeye ya da para kazanmaya kadar geniş bir yelpazede değişir. Bu durum sporun yapılış amacı ekseninde sınıflandırılmasını gerektirir ve karşımıza '**amatörlük**' ve '**profesyonellik**' olmak üzere iki ana kategori çıkar. Fair play; sporcuların yarışmalar esnasında güçleşen şartlar altında dahi kurallara sabırla, tutarlı ve bilinçli olarak riayet etmeleri, fırsat eşitliğini bozmamak amacıyla **haksız avantajları kabullenmemeleri**, rakibin haksız dezavantajlarından yararlanmaya kalkışmamaları, rakibi düşman değil oyunun gerçekleşmesini sağlayan eşdeğer haklara sahip birey ve **partner** olarak görmeleri ve değer vermeleri çabalarında kendini gösterir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Bu sınıflandırmayla birlikte karşımıza “amatörlük” ve “profesyonellik” olmak üzere iki ana kategori çıkmaktadır."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Amatörlüğün Gizli Profesyonellik Olarak Görülmesi",
+      "content": "Antik olimpiyat oyunlarına **yalnızca amatör sporcular** katılabilmekteydi; ancak modern olimpiyatlarda katılacak ölçüde bir performansa gerçekten amatör olanların ulaşamayacakları anlaşılarak amatörlüğün **gizli profesyonellikten** başka bir şey olmadığı söylenmeye başlanmıştır. Futbol başta olmak üzere sportif aktivitelerin 20. yüzyıl boyunca artan oranda **ticarileşmesi ve siyasileşmesi** sporcularda '**her ne pahasına olursa olsun kazanma**' düşüncesini hâkim kılmıştır; profesyonellerde normal karşılanan bu durum amatör sporun da kabul alanına girmiştir. Yetişkinlere yönelik yoğun bilinçlendirme kampanyalarının fair play anlayışını yerleştirmekte **yetersiz kaldığı** bilinmektedir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "gerçekten amatör olanların ulaşamayacakları anlaşılarak amatörlüğün gizli profesyonellikten başka bir şey olmadığı da söylenmeye başlanmıştır."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Amatör Kavramı ve Tarihsel Gelişimi",
+      "content": "Amatör kelimesi sevmek, hoşlanmak anlamına gelen Latince '**amere**' sözcüğünden gelir. Amatör sporcu sevdiği ve hoşlandığı sporu yapan sporcudur; amatörlükte uygulamaya yönlendirici itici güç kişinin o spor dalını **sevmesi, heves duyması**dır. Amatör, bir işi para kazanmak için değil **zevk için** yapan kişidir. Antik Çağ olimpiyat oyunlarında sporcular sadece **manevi ödülü** düşünerek işin maddi yönü ile ilgilenmemiş ve bu amatörlüğü ortaya çıkarmıştır. 18 ve 19. yüzyılda **İngiltere'de soylu sınıf**, çalışan kesimi belirli spor dallarından uzak tutmak amacıyla amatör kurallar oluşturmuştur; soylular dar gelirlilerin sporu maddi kazanç amacıyla yapacaklarını ve sosyal seviyesini düşürerek sporun temiz kalmayacağını düşünmüşlerdir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Amatör kelimesi, sevmek hoşlanmak anlamına gelen Latince “amere” sözcüğünden gelmektedir."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Profesyonelliğin Doğuşu",
+      "content": "Antik olimpiyat oyunlarının parlak dönemleri zamanla şampiyonluğun **politik güç gösterisi** ve imtiyaz kazanma yolu olarak görülmesiyle gerilemeye başlamıştır. Siteler sporculara büyük **maddi imkânlar** sağlamışlardır; bu durum sporculara amatörlükten daha cazip gelmiş, büyük kısmı esas mesleklerini bırakarak spora yönelmiş ve profesyonelliği doğurmuştur. Profesyonelliğin doğuşu antik sporun gelişimine katkılar sunmuş ancak **olimpiyat ruhunun dejenerasyonuna** neden olmuştur. Roma'nın Yunanistan'a hâkimiyetinden sonra Romalılar **gladyatörlere** sonu ölümle biten düellolar yaptırarak halkı eğlendirme yoluna gitmiş; bu durum olimpiyatların yasaklanmasına kadar sürmüştür. Profesyonel sporcu para kazanmak amacı ve **mukavele** ile bir organizasyona bağlı olan kişidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Profesyonelliğin doğuşu zamanla antik sporun gelişimine büyük katkılar sunmuş, ancak olimpiyat ruhunun dejenerasyonuna neden olmuştur."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Modern Dönemde Profesyonellik",
+      "content": "Olimpiyat oyunlarını yeniden canlandıran Baron Pierre de **Coubertin** oyunların her türlü politikadan, maddi çıkarlardan uzak, tamamen amatörlük ruhu içinde yapılmasını amaçlamıştır; ancak zamanla maddi çıkar beklentileri Modern Olimpiyat Oyunları'na da girmiştir. İlk önemli gelişme, spor yapma tekelini elinde bulunduran soylu sınıfın **tribünlere çekilmesi** ve yerini sporu meslek edinmiş kişilerin almasıdır; soylular işçi sınıfını dövüştürerek onların başarıları ile övünmeye başlamıştır. Yirminci yüzyıla yaklaşırken **centilmen amatörlerin** yerini profesyoneller almıştır. Günümüzde amatör kavramı neredeyse anlamını kaybetmiş ve profesyoneldeki ustalık ve gelişkinliğin eksikliğini ima eden **olumsuz bir anlam** kazanmıştır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Yirminci yüzyıla yaklaşırken, centilmen amatörlerin yerini profesyoneller almıştır."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Profesyonel ve Amatör Sporcularda Fair Play",
+      "content": "Araştırmalara göre özellikle takım sporlarında profesyonel sporcuların amatörlere göre daha yüksek oranda **informal fair play'e uymadığı** söylenebilir; amaç sadece kazanmaktır. Amatör sporcular da galibiyet söz konusu olduğunda informal fair play'i başarı yolunda gözden çıkarmaktadır; sporcuların birçoğu **hakeme yakalanmayacaklarına** inandıklarında formal fair play kurallarına da uymaz. Amatör futbolcular kurallara profesyonellere göre **daha fazla riayet** eder; profesyonel sporcular amatörlere oranla hakemi **aldatıcı ve yanıltıcı** davranışlara daha çok yönelir. Fair play'e uygun olmayan davranışlar başarıya odaklanmış takımların **taktiklerinin bir parçasıdır**.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Araştırmaların ortaya koyduğu bulgular doğrultusunda özellikle takım sporlarında, profesyonel sporcuların amatörlere göre daha yüksek oranda informal fair play'e uymadığını söylemek mümkündür."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Okul Sporlarında Fair Play ve Antrenörün Rolü",
+      "content": "20. yüzyıl başlarından itibaren başlayan süreç, başta yüksek performans sporlarında fair play kapsamındaki temel ahlaki tutum ve davranışların önemini yitirmesine ve '**ne pahasına olursa olsun kazanma**' fikrinin öne çıkmasına neden olmuştur. Profesyonel alanda neredeyse tolere edilen bu durum amatör sporda ve okul sporlarında da benzer eğilim göstermekte, kural ihlalleri bu düzeyde dahi **ahlak değil taktik** açısından değerlendirilmektedir; bunun en önemli kanıtlarından biri okul sporlarında alınan **disiplin cezalarının** yıldan yıla büyük artış göstermesidir. Antrenörlere büyük sorumluluklar düşer; şayet antrenör sporda erdemli davranışın gerekliliğine **bizzat inanmıyorsa** antrenmanlar bu eğitsel talep için zayıf kalacaktır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Bunun en önemli kanıtlarından biri okul sporlarında alınan disiplin cezalarının yıldan yıla büyük bir artış göstermesidir."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Formal ve İnformal Fair Play",
+      "content": "**Formal fair play** oyunun **yazılı kurallarına** uygun davranmayı, **informal fair play** ise norm, adet, gelenek, görenek gibi **yazılı olmayan** kurallara uygun davranmayı esas alır. Sportmen davranışlar amatör ve profesyonel tüm sporcular için ağır sorumluluklar getirir. Profesyonel sporculukta zafer kazanmak maddi başarı için büyük önem taşır ve sık yenilgi **işsizliğe** yol açacaktır. Profesyonel sporda kazanan taraf devam eder, kaybeden taraf evine döner; taraftarlar sadece zaferlerle mutlu olur ve sporcular binlerce taraftar önünde kazanma baskısına cevap vermek zorundadır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Formal fair play oyunun yazılı kurallarına uygun davranmayı, informal fair play ise norm, adet, gelenek, görenek gibi yazılı olmayan kurallara uygun davranmayı esas alır."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Fair Play'e Uyma Nedenleri",
+      "content": "Fair play'e uygun davranılmasında iki aşamada nedenler rol oynar: ilk aşamadaki nedenler **formal fair play** ile, ikinci aşamadaki nedenler **informal fair play** ile ilgilidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Fair playe uygun davranılmasında aşağıdaki nedenler rol oynamaktadır."
+      },
+      "table": {
+        "columns": [
+          "Aşama",
+          "Neden"
+        ],
+        "rows": [
+          [
+            "İlk aşama (formal)",
+            "Sporcu oynadığı oyunun kurallarına uymanın sportif davranışın esasını oluşturduğunu bilir"
+          ],
+          [
+            "İlk aşama (formal)",
+            "Kendi sportmenlik dışı davranışının rövanş faule yol açacağından çekinir; kendi güvenliğine ilişkin endişe ile rakibe zarar verici uygulamalardan vazgeçer"
+          ],
+          [
+            "İlk aşama (formal)",
+            "Takımı için de dezavantaj oluşturacak cezalandırma korkusuyla kurallara uyar (ör. sarı/kırmızı kart nedeniyle sonraki maçta oynamama)"
+          ],
+          [
+            "İlk aşama (formal)",
+            "Medyada ve kamu vicdanında mahkûm olmaktan ve prestij kaybından korkar (ör. dopingci damgası yeme)"
+          ],
+          [
+            "İkinci aşama (informal)",
+            "İnsanlık erdeminin fiziksel ya da sözel olarak başkasına zarar vermeyi yasakladığını; rakibin dokunulmazlığına ve onuruna saygı duyulmasını talep ettiğini düşünür"
+          ],
+          [
+            "İkinci aşama (informal)",
+            "Sporcunun özsaygısı ve temel ahlaki düşünceleri erdemsiz oynamayı engeller"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Fair Play'e Uymamanın Nedenleri: Beklentiler Ağı",
+      "content": "Değişik nedenler performans sporlarında fair play'e uygun davranmayı zorlaştırır. Sporcu **toplumsal beklentiler alanının** tam ortasında durur ve referans grupları ondan üstün başarı bekler: spor örgütü yatırımlarının karşılığı olarak uluslararası iyi sıralama ve madalya; spor kulübü başarı düzeyini yükseltmek; ekonomi reklamını yaptırmak; medya **tirajını arttırmak**; siyaset ülkeyi temsil ettirmek; antrenör tanınmak ve ödül kazanmak; hekim tanınmak; seyirci **özdeşleşmek** için başarılı sporcuya gereksinim duyar. Sporcu ise ülkesini temsil edememek, ödül, transfer ücreti, sponsor ve tıbbi yardım alamamak, seyircinin ilgisini kaybetmek gibi endişeler içindedir. Karşılıklı menfaatlere dayalı **beklentiler ağı** sporcunun '**ne pahasına olursa olsun kazanmak**' anlayışına kapılmasına neden olur.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Karşılıklı menfaatlere dayalı beklentiler ağı, birbirinden beslenen bir ilişki tarzının oluşmasına ve sporcunun kendi yararına da olacak çevresel beklentilerin karşılanması için “ne pahasına olursa olsun kazanmak” anlayışına kapılmasına neden olmaktadır."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Doping ve Eşitlik",
+      "content": "Modern sporda 'eşitlik', sporculara sağlanan ve sporculardan beklenen fırsat eşitliği, yani meşru yollarla edinilen performansların kıyaslanabilmesinde **eşit rekabet ortamının** yaratılması anlamındadır. Günümüzde yüksek başarıya ulaşmada en yaygın kullanılan yanlış yollardan biri **dopingdir**. Doping, sporcuların fiziksel ve/veya mental performanslarını yapay olarak arttırmaya yönelik **doğal ya da sentetik** yasaklı madde veya yöntemlere başvurmaları anlamına gelir. Kazanma baskısı ve hırsı, başarının aşırı kıymetlendirilmesi, yanlış ödüllendirme sistemleri doping eğilimini arttırır; '**no dope, no hope**' (doping yoksa umut da yoktur) kanısı sporcular arasında yaygınlaşmıştır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "Doping, sporcuların fiziksel ve/veya mental performanslarını yapay olarak arttırmaya yönelik doğal ya da sentetik yasaklı madde veya yöntemlere başvurmaları anlamına gelmektedir."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Doğu Alman Yüzücüler ve Doping Şüphesi",
+      "content": "Doping kontrollerindeki gelişmeler sürekli yeni doping teknik ve yöntemlerinin geliştirilmesiyle problemin **asla** aşılamayacağı kanaatini güçlendirmekte ve 'müdahalesiz' performanslarıyla yarışan atletlerin şüphelerini uyanık tutmaktadır. 1988 Seul Olimpiyatlarında 200 m kelebekte altın madalya kazanan Batı Alman yüzücü **Michael Gross** bunu ironik biçimde yansıtır: 'Doğu Alman kadın yüzücüleri gözlemlediğimde gördüğüm, artık daha kadınsı olduklarıdır… Ya artık doping yapmıyorlar ya da eskisinden daha iyi yapıyorlar!' Doğu Alman kadın sporculardan gelen 'kalın ve derin sesler' kamuoyunun dikkati **1976** olimpiyatlarında yüzmede verilen **13 madalyadan 12'sini** kazandıklarında yoğunlaşmış; antrenörlerin cevabı 'Buraya **şarkı söylemeye** gelmediler.' olmuştur.",
+      "category": "Sporda Fair Play",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "1988 Seul Olimpiyatlarında 200 m kelebekte altın madalya kazanan dünya rekortmeni Batı Alman yüzücü Michael Gross'un sözleri bu şüpheyi pek ironik bir biçimde yansıtmaktadır"
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Doping Bir Sistem Sorunudur",
+      "content": "Hemen hemen hiçbir sporcunun kendi kendine bitki kökü kaynatıp havanda ilaç karıştıramayacağı göz önüne alındığında, doping yapan sporcuya **ciddi bir servis** sağlanması gerektiği gerçeği ortaya çıkar. Birçok insan dopingin etik dışı olduğunu gösteren **eğitim programlarına** ihtiyaç olduğunu savunur; böylece suçluların cezalandırılmasından ziyade doping kullanımı önlenebilecektir. Doping testini zorunlu kılmak sorumlu bir eğitim sisteminin **ilk adımı değil son adımı** olmalıdır. Spor sektöründe yetkili yöneticiler ve bazı hekimler dahil pek çok kişi dopingi etik dışı bulmamaktadır; **hekimler olmadan** doping yapılması neredeyse imkansızdır. Bu felsefenin özünde kazanmak uğruna **her şeyin mübah** olduğu düşüncesi yatar.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Doping testini zorunlu kılmak, sorumlu bir eğitim sisteminin ilk adımı değil, son adım olmalıdır."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Şike",
+      "content": "Sporda fair play ilkelerine aykırı bir diğer kavram şikedir. Şike 'maddi veya manevi çıkar karşılığı anlaşma ile **maçın sonucunu değiştirme**, danışıklı spor karşılaşması yapma' anlamına gelir. Fransızca kökenli 'şike' sözcüğü Türkçede '**danışıklı dövüş**' olarak bilinir. Şikenin antik çağlardan beri varlığı bilinmektedir: Tanrıları onurlandırmak için yarışılan ve öncesinde zorunlu dürüstlük yemini edilen Antik olimpiyat oyunlarında şike tanrılara karşı işlenen **en büyük günahlardan** biridir. 'Zaferi satın almak ya da satmak' olarak tanımlanan şike tespit edildiğinde muhatapları onursuz etiketiyle yaşamaya mahkûm bırakılır, kendi **heykellerini** yaptırma cezası alırdı. Antik Çağ'da şike daha çok **sıklet sporlarında, güreş ve boksta** görülürdü.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Şike, “maddi veya manevi çıkar karşılığı anlaşma ile maçın sonucunu değiştirme, danışıklı spor karşılaşması yapma” anlamına gelmektedir."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Şikenin Zararları ve Hatır Şikesi",
+      "content": "Sporun tüm paydaşları için ilginç olan tarafı sonucun **önceden mutlak olarak bilinemez** olması, her türlü ihtimale açık oluşudur. Şikeli müsabaka sonucundan zarar görenler sadece seyirciler değil, performans sıralamaları şike nedeniyle değişen **üçüncü taraflar**, sporcular ve takımlardır. Üçüncü tarafın haksız avantaj kazanmasına yönelik şike olayları yaygındır ve ülkemizde genellikle '**hatır şikesi**' olarak ortaya çıkar; karşılığının yine **mukabil bir haksız jestle** ödenmesi ihtimali şikenin sürdürülmesinde önemli faktörlerdendir. Şike adil bir oyunun öncelikli şartı olan **fırsat eşitliği** ilkesini çiğner.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Üçüncü tarafın haksız avantaj kazanmasına yönelik şike olayları yaygındır ve ülkemizde genellikle “hatır şikesi” olarak ortaya çıkmaktadır."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Sporda Ahlak Eğitimi ve Antrenörün Sorumluluğu",
+      "content": "Spor kişilerin **ahlak gelişimi** için eski çağlardan beri araç olarak kullanılmaktadır.  Etik davranışlar doğuştan kazanılan davranışlar değildir, **sonradan öğrenilmektedir**. Hiç kimse bir anda iyi karakterli olamaz, ancak doğuştan bu kapasiteye sahiptir ve bu **eğitim yoluyla** geliştirilmelidir. Antrenörler sporcularına her türden durum için **iyi ve kötü arasındaki farkı** öğretmelidir; bu antrenörün **birinci sorumluluğu** olmalıdır. Sporda fair play dışı davranışları azaltmak için **ego yönelimi ve sosyal statü yönelimi** kontrol altında tutulmalı; antrenör takımda herkese eşit davranmalı, en iyi oyuncusuna ceza vermemek gibi taraflı davranışlarda bulunmamalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Çünkü etik davranışlar doğuştan kazanılan davranışlar değildir ve sonradan öğrenilmektedir."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "İnançlar",
+      "content": "İnançlar doğruluğu kabul edilen fikirler olarak daima **bilişsel** bir oluşum içerir ve üç farklı tipten oluşur: **betimsel ya da varoluşçu** inançlar deneyimlerden hareketle doğru ve yanlış belirlemesi yapmayı; **değerlendirmeci** inançlar inanılan obje üzerinde olumlu ya da olumsuz yargıda bulunmayı; **yasaklayıcı** inançlar istenen veya istenmeyen düşünce ve davranışları yargılamayı içerir. Kişiler ahlaksal yargılarını bu üç türü de kullanarak oluşturur. Örneğin doping kullanmaya karar veren sporcu davranışının sağlığa zararlı ve kurallara aykırı olduğunu bilir (**varoluşçu inanç**), ancak performansını daha kolay ve hızlı artırmayı ister (**değer verici inanç**).",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "İnançlar, doğruluğu kabul edilen fikirler olarak daima bilişsel bir oluşum içermekte ve üç farklı tipten oluşmaktadır."
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Tutumlar",
+      "content": "Tutumlar **doğrudan gözlemlenebilen bir özellik değil**, bireyin gözlenebilen değerlerinden çıkarsama yapılabilen ve o bireye atfedilen davranışa **hazırlayıcı bir eğilimdir**. Yani **ortam** davranışı belirlemede tutumdan daha etkili olabilir; ancak **çok güçlü tutumlar** ortamsal engelleri aşıp her durumda aynı davranışa yol açabilir. Tutumlar **düşünce, duygu ve davranışlarla** ilgili üç öğeden oluşur; olaylar veya objeler hakkında değerlendirici yargılarda bulunma eğilimleri ya da duygularıdır. Ahlaki tutumlar tüm tutumların **küçük bir alt bölümüdür**; hukuka, insan haklarına, politik çekişmelere, diğer insanların etnik değerlerine, dinlere karşı tutumlar önemli ahlaki tutumlardır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Tutumlar, doğrudan gözlemlenebilen bir özellik değil, ancak bireyin gözlenebilen değerlerinden çıkarsama yapılabilen ve o bireye atfedilen davranışa hazırlayıcı bir eğilimdir."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Değerler",
+      "content": "Değerler kişilerin **ideal davranış tarzları** ve yaşam hedefleri hakkındaki inançları olup kişinin yaşamına rehberlik eden **çok yönlü standartlardır**. Değerler temel insan ihtiyaçları olduğu için **duyuşsal ve motivasyonel** yaşamımızda önemli rol oynar; yalnızca kişisel ihtiyaçları değil sosyal ve geleneksel ihtiyaçları da yansıtır. Nesne ve olayların bir toplum, sınıf ya da insan bakımından taşıdığı önemi belirler. Değerlerin davranış ve tutumlar üzerinde **kalıcı etkileri** olduğuna inanılır ve uygun olan ya da olmayan, tercih edilen ya da edilmeyen şeyler hakkındaki kararlarımızla ilgilidir. Değerler insanda heyecan uyandırabilir, duygusal yakınlık veya karşıtlık hissedilebilir ve bireyi harekete geçirebilir; yani davranışlar üzerinde **yönlendirici etkiye** sahiptir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Değerler, kişilerin ideal davranış tarzları ve yaşam hedefleri hakkındaki inançları olup kişinin yaşamına rehberlik eden çok yönlü standartlardır."
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Değer Teorileri: Allport-Vernon-Lindzey ve Graves",
+      "content": "**Allport, Vernon ve Lindzey**'in değer teorisinde **altı boyut** vardır: estetik (şekil ve ahenk bütünlüğü), teorik (gerçekliğe ulaşma; muhakeme, gözlem, eleştiri, rasyonel düşünce; amaç bilgi edinimi), ekonomik (fayda), siyasi (güç; gücün kazanımı ve kullanılması), sosyal (sevgiye dayanır) ve dinî (evreni bir bütün olarak algılama). **Graves**'in teorisi insanın değerlerini ve yaşam biçimlerini varoluşçu bir yaklaşımla ele alır ve **hiyerarşik** bir düzenlemeye indirger; insanın doğası açık bir sistemdir ve sabit bir düzeyden diğerine sıçrayarak gelişir. Graves her başarı durumunu bir **denge durumu** olarak açıklar ve dengeye ulaşan bireyin hiyerarşinin bir üst basamağına geçeceğini savunur; **yedi var olma düzeyi** belirlemiştir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Allport, Vernon ve Lindzey'in değer teorisi incelendiğinde; estetik, teorik, ekonomik, siyasi, sosyal ve dinî olmak üzere altı boyutun olduğu görülür."
+      },
+      "table": {
+        "columns": [
+          "Graves düzeyi",
+          "Özellik"
+        ],
+        "rows": [
+          [
+            "1. Tepkisel var olma",
+            "Temel fizyolojik ihtiyaçları gidermeye çalışma; değerler tepkilerle belirlenir"
+          ],
+          [
+            "2. Geleneksel var olma",
+            "Sadece var olma ihtiyacı; tek ihtiyaç nesli devam ettirmek"
+          ],
+          [
+            "3. Ben merkezli olma",
+            "Birey olma dürtüsü çok güçlü; başkaları üzerinde baskı kurma"
+          ],
+          [
+            "4. Özverili olma",
+            "Acı ve ölümden sonraki yaşam için var olma; Tanrı'nın koyduğu değerlere yönelme"
+          ],
+          [
+            "5. Materyalist var olma",
+            "Dünyanın sırlarını keşfetme ve dünyayı yönetme duygusu"
+          ],
+          [
+            "6. Toplumsal var olma",
+            "Diğer insanlar önemli; insani değerler öne çıkar"
+          ],
+          [
+            "7. Varoluş",
+            "Bilgiye ve evrenle ilgili gerçekliğe dayalı; farklı değerlere hoşgörü, otoritenin kontrolsüz kullanımına karşı"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Değer Teorileri: Rokeach ve Hofstede",
+      "content": "**Rokeach** değer teorisini iki ana başlıkta toplamış, her başlık altında **on sekiz** değer gruplamıştır: **temel (terminal)** değerler ve **araçsal değerler**. Temel değerler hayatın amacını belirleyen ve buna hizmet eden değerlerdir. Araçsal değerler amaca ulaşmada kullanılan araç değerlerdir. Rokeach (1973) araçsal değerleri **ahlaki değerler ve yeterlilik değerleri** olarak ikiye ayırmıştır: ahlaki değerler davranış biçimleriyle ilintilidir ve davranışın kötü ve yanlış nitelendirilen sosyal boyutunu içerir; yeterlilik değerleri ise çok bireyseldir. **Hofstede**'nin değer teorisinde davranışta hem bireyin kendisi hem de içinde bulunduğu durum etkilidir; zihinsel sistematik evrensellik (gülmek, ağlamak gibi genetik), bireysellik ve kolektiflik (insanların bir kısmı için aynı) özellikleriyle açıklanır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Rokeach değer teorisini iki ana başlıkta toplamış, her bir başlık altında da on sekiz değer gruplamıştır."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Ahlak ve Ahlak Gelişimi",
+      "content": "Ahlak kavramı değer kavramıyla yakından ilişkilidir; ahlakı bir makine olarak hayal edersek onu çalıştıran **yakıt değerlerimizin gücüdür**. Değerleri ahlaki ve sosyal olarak ayırdığımızda birincil ahlaksal değerleri **doğruluk, adalet, sorumluluk**; sosyal değerleri ise **sadakat, bağlılık, işbirliği**, çok çalışma ve arkadaşlık oluşturur. Başarısını hakemleri aldatarak sağlayan sporcuda ahlaksal değerlerden bahsedilemez; ikisinin **uyumlu bir bütünlüğü** aranmalıdır. Bireyde var olan değerler sisteminin gelişimsel süreç içinde ortaya çıkmasına **ahlak gelişimi denir**; ahlak gelişimi topluma kayıtsız şartsız edilgin bir uyma değil, etkin bir uyum için değerler sistemi oluşturma sürecidir. Bilimsel yaklaşımlar psikanalitik kuram, sosyal öğrenme kuramları ve zihin gelişim kuramı olarak **üç grupta** toplanabilir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Bireyde var olan değerler sistemi, gelişimsel bir süreç içinde ortaya çıkmaktadır. Bu sürece ahlak gelişimi denir."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Ahlak Gelişimi Kuramları: Freud, Eysenck, Bandura",
+      "content": "Psikanalitik kuramın kurucusu Freud'a göre ahlak gelişimi çocuğun kişiliğinde **süperego'nun** (üst benlik) gelişmesiyle elde edilir. Süperego toplum değerlerinin içsel temsilcisidir; görevi bireyin toplumun onaylayacağı yönde davranmasını sağlamaktır. Süperego'nun iki elemanından '**vicdan**' toplumun suç saydığı davranışlara girmesini ve hatta düşünmesini bile suçluluk duygularıyla engeller; '**ideal ego**' ise kişiyi gurur ve kıvanç duygularıyla ödüllendirir. **Eysenck**'e göre ahlaki değerlerdeki yoksunluk koşullanma yetersizliği ve yanlış koşullanma sonucu ortaya çıkar; **dışa dönük kişilik yapısı** içe dönüğe göre daha güç koşullanır. **Bandura ve Walters** taklit ve model aracılığıyla öğrenme üzerinde yoğunlaşmış.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Psikanalitik kuramın kurucusu Freud'a göre, ahlak gelişimi çocuğun kişiliğinde süperego'nun (üst benlik) gelişmesi ile elde edilmektedir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Piaget ve Kohlberg'in Ahlak Gelişimi Aşamaları",
+      "content": "Zihinsel gelişim kuramında **Piaget**'ye göre ahlak gelişimi evreler halinde zihinsel gelişime paralel ilerler. **Kohlberg**'e göre ahlak gelişimi aşamaları hiyerarşik bir sıra izler ve herhangi biri **atlanarak** üst düzeylere ulaşılamaz; Kohlberg insanların **3 düzey içinde 6 yargı aşaması** geçirdiğini belirtmiştir. Kanun ve düzen eğilimi aşamasında pek çok yetişkin genelde kalır. Gelenek sonrası düzeyin sosyal sözleşme aşamasına yetişkinlerin ancak **%25'i** gelebilir. Son aşamada adalet yasaların üzerindedir; evrensel ilkeleri ihlal eden kanunlara uyulmamalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Kohlberg bu durum ve benzerleri için aldığı cevapları sınıflandırmış ve insanların 6 yargı aşaması geçirdiklerini belirtmiştir. Bu 6 aşama, 3 düzey içinde yer almaktadır."
+      },
+      "table": {
+        "columns": [
+          "Düzey",
+          "Aşama",
+          "Özellik"
+        ],
+        "rows": [
+          [
+            "Gelenek öncesi (3-9 yaş)",
+            "1. İtaat ve ceza eğilimi",
+            "Kendi gereksinimleri ve çıkarları ön planda; 'Kuvvetli olan kazanır'; otoriteye uyar ve cezadan kaçınır; ceza görmeyeceğine inanırsa kuralları çiğneyebilir"
+          ],
+          [
+            "Gelenek öncesi (3-9 yaş)",
+            "2. Saf çıkarcı eğilim",
+            "Zaman zaman başkalarının gereksinimlerini dikkate alır ama çıkarcı olarak; ne kadar alırsa o kadar verir"
+          ],
+          [
+            "Geleneksel (9-14 yaş)",
+            "3. İyi çocuk eğilimi",
+            "Empatik düşünce öne çıkmaya başlar; grubun beklentilerine uyma, grubun hoşuna gitme"
+          ],
+          [
+            "Geleneksel (9-14 yaş)",
+            "4. Kanun ve düzen eğilimi",
+            "Toplumun kurallarına ve yasalarına uyma; kanunlar soru sorulmaksızın izlenir; pek çok yetişkin bu dönemde kalır"
+          ],
+          [
+            "Gelenek sonrası (14 yaş ve üstü)",
+            "5. Sosyal sözleşme",
+            "Kanunlar göreli ve demokratik olarak değiştirilebilir; özgürlük, eşitlik; yetişkinlerin ancak %25'i ulaşır"
+          ],
+          [
+            "Gelenek sonrası (14 yaş ve üstü)",
+            "6. Evrensel ahlak ilkeleri",
+            "Adalet, eşitlik, insan hakları gibi soyut üst düzey değerler; adalet yasaların üzerindedir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Etik ve İnançlardan Davranışa",
+      "content": "**Lumpkin, Stoll ve Beller**'e (2003) göre inançlar değerleri, değerler ilkeleri, ilkeler de yazılı ve yazılı olmayan kurallar çerçevesinde davranışı belirler. Etik, **felsefenin** ahlaklılık ve ahlaki değerle ilgili alt dalı veya disiplinidir; ahlaklılığı konu edinerek insan varlığının pratik boyutu üzerine yükselir. Etik ve ahlak genellikle karıştırılır: ahlak, toplumlar tarafından insanların birbirleriyle olan davranışlarını düzenlemek amacıyla geliştirilmiş **normlar, kurallar ve değerler bütünüdür**; etik ise ahlak ve ahlaklılık olgusu üzerine **felsefi bir düşünüm** ya da sorgulamadır. İkisi arasındaki en önemli fark **ahlakın yerel**, etiğin **genel ve evrensel** olmasıdır. Hayatta ve sporda uyulması gereken etik kurallar birbirinden farklılık göstermemelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "İkisi arasındaki en önemli fark, ahlakın yerel olduğu yerde, etiğin genel ve evrensel olmasında meydana gelir.",
+        "figure_or_table": "Şekil 4.1"
+      },
+      "list": [
+        "İnançlar",
+        "Değerler",
+        "İlkeler",
+        "Davranış (yazılı kurallar - yazılı olmayan kurallar)"
+      ]
+    },
+    {
+      "id": "C026",
+      "title": "Okul Beden Eğitiminde Fair Play Eğitimi",
+      "content": "Beden eğitimi dersleri ahlaki gelişimde önemli etkenlerden biridir. Organize sporlara göre daha göz önünde olması, **başarı baskısının daha az** olması, rekabet ortamının profesyonel spora oranla yüksek olmaması ve **pedagojik bir plan** ve program çerçevesinde ilerlemesi bakımından ahlaki değerlerin verilebilmesi için uygun bir ortam sunar. Beden eğitimi dersi hariç **hiçbir eğitim programında** fiziksel aktivitenin üzerinde durulmaz; bu bile tek başına beden eğitiminin karakter eğitimini gerçekleştirebileceği fikri için yeterlidir, çünkü ahlaki davranış **uygulamalı bir aktivite** içerisinde çok daha rahat verilebilir. Beden eğitimciler işbirliğine dayalı oyunlar, grup çalışmaları, bireysel farklılıklara saygı, problem çözme ve **empatik beceriler** gibi kazanımları sağlamalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Okul Beden Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Beden eğitimi dersi hariç hiçbir eğitim programında fiziksel aktivitenin üzerinde durulmaz."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Antrenör Eğitiminde Fair Play: Görev Yönelimi",
+      "content": "Antrenörler sporcularının karakter gelişimi üzerinde diğer spor çevrelerine oranla **en büyük paya** sahip kişilerdir. Bir antrenör sporcusunun **ego yönelimini** geliştirirse fair play kurallarına tamamen zıt davranışlar ortaya çıkar; **görev yönelimini** desteklerse fair play'e yönelik davranışları görmek daha mümkün olur. Antrenörün algısı hiçbir zaman 'ne pahasına olursa olsun kazanma' prensibine yönelik olmamalıdır. 'Antrenörlerin **gözleri top üzerinde değil** çocuğun üzerinde olmalı' ya da '**sporcu ilk, kazanmak ikinci** sıradadır' sloganları ön planda tutulmalıdır. Fair play eğitiminde **sihirli bir reçete yoktur**; sporcularda fair play eğitimi sistematik bir şekilde bizzat antrenörün bu konudaki bilinci ile gerçekleşebilir. ",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Eğer bir antrenör sporcusunun ego yönelimini geliştirirse karşımıza fair play kurallarına tamamen zıt davranışlar çıkar."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Antrenörün Fair Play Görevleri: Empati ve İş Birliği",
+      "content": "Ahlakın köklerinin **empatide** bulunduğu düşüncesinden hareketle antrenörler sporcularında empatik becerilerin gelişmesi için farklı yöntemler kullanmalıdır. **Piaget** çocukta adalet kavramının **iş birliği sonucunda** geliştiğini ve adalet duygusunun gelişimi için çocukların kendi aralarında **karşılıklı saygı ve dayanışmadan** başka bir şeyin gerekli olmadığını belirtir. Isınma sırasında ya da antrenman sonrası eğlence amaçlı eğitsel oyunlar iş birliği gerektirecek türden seçilebilir; antrenör işbirliğinde bulunmazlarsa oyunun sonuçlanamayacağını söylemelidir. Takım arkadaşına yönelik **prososyal** (yardımlaşmaya yönelik) davranışlar ve hatalı hareketten sonra birbirine cesaret verme gibi davranışların önemi üzerinde durulmalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Örneğin, Piaget çocukta adalet kavramının iş birliği sonucunda geliştiğini ve adalet duygusunun gelişimi için çocukların kendi aralarında karşılıklı saygı ve dayanışmadan başka bir şeyin gerekli olmadığını belirtmektedir."
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Duyguları Kabullenme ve Fair Play Konuşmaları",
+      "content": "Spor ortamında sporcuların kendi **duygularını kabullenmeleri** geliştirilmesi gereken bir durumdur. Mağlup takım oyuncularının oto kontrollerini kaybederek erdemsiz ve acımasız davrandıkları sık gözlenir; bu yöndeki ilk adım **acı veren duyguları kabullenmeyi** ve onlarla başa çıkmayı öğrenmektir. Bunun koşulu antrenörün de ölçülü davranışlar sergileyebilmesi ve **pozitif rol model** olmasıdır. Antrenörler sık sık fair play ile ilgili **pozitif örnekler** üzerinde durmalı; uygun ve uygun olmayan davranışlarla ilgili tartışma ortamları yaratmalı, örnek sporcuların videoları izletilmeli, fair play'e aykırı durumlar mutlaka konuşulmalıdır. Kural bilinci eğitiminde sporcular kuralları **otorite baskısıyla değil** neden önemli olduğunu kavrayarak içselleştirmelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Bu yöndeki ilk adım acı veren duyguları kabullenmeyi, onlarla başa çıkmayı öğrenmektir."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Antrenörün Bütünsel Eğitim Anlayışı",
+      "content": "Fair play kazanımına yönelik tüm içerikler antrenörler tarafından sporcuların **yaş gruplarına** ve kazanımlarına uygun şekilde oluşturulmalı ve sistematik olarak verilmelidir. Küçük yaşlardan itibaren spor ortamında bulunmaları sporcuların karakter gelişimini birinci dereceden etkiler; antrenörler bu durumun **mimarları** olarak rehberlik eder. Antrenörlerin her sporcusu elit olmayacağından bakış açısı **sadece performans sporcusu** yetiştirmek olmamalı; çok boyutlu bir bakışla '**öğrenme**' ön planda olmalı, fiziksel kapasite yanında **psikososyal özelliklerin** gelişimi de desteklenmelidir. Genç yaşlarda verilecek bütünsel eğitim ileriki yaşlardaki davranışları da etkiler.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu anlamda antrenörlerin bakış açısı sadece performans sporcusu yetiştirmek olmamalıdır."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Empati Kavramı",
+      "content": "Empati; birinin içsel duygu durumunu doğru olarak algılamak ve onun duygusal unsurlarını ve anlamlarını o kimse '**kendisi imiş gibi**' yaşamak ve bu 'mış gibi' olma koşulunu mutlaka yerine getirmektir (**Roger, 1983**). Genellikle yetişkinler üzerinde araştırılan empatinin **küçük yaşlarda** kazandırılması gerekir. Empatik tavırda **objektif** olunmalı, kişi kendi duygularını bir tarafa bırakarak karşı tarafın duygularını anlamaya çalışmalıdır. Empatinin alt boyutlarından **sosyal perspektif alma** becerisi; oyunu, müsabakaları ve sporu bakış açısı yeteneğinin gelişmesinde kullanır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Empati; birinin içsel duygu durumunu doğru olarak algılamak ve onun duygusal unsurlarını ve anlamlarını o kimse ‘kendisi imiş gibi’ yaşamak ve bu “mış gibi” olma koşulunu mutlaka yerine getirmektir (Roger, 1983)."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Spor ve Empati İlişkisi",
+      "content": "Oyun ve müsabakalar gelişim çağındaki çocuğa sosyal rol ve kural deneyimini sağlayan **minyatür sosyal sistemlerdir**. Kurallar ve stratejiler üzerine vurgular çocuklara **8 ve 12 yaşları** arasında yavaş yavaş verilmelidir; çünkü kural bilinci çocuklarda **10 yaş civarında** gelişmeye başlar. Sporun sosyal bakış açısı kazanma becerisini artırma potansiyeline rağmen rekabetin rol almayı engellediği de ortaya çıkmıştır; özellikle rekabet yönelimli spor ortamının **empatiyi azalttığı** yönünde sonuçlar vardır. **Bireysel sporlarla uğraşan antrenörlerin** takım sporları antrenörlerinden daha fazla empatik duyarlılığa sahip olduğu bulunmuştur.  nokta empatinin **empatik insanlardan** öğrenilebilecek olmasıdır. Profesyonel sporcularda empati becerisi yüksek olanın fair play'e yönelik davranışları da fazladır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Çünkü kural bilinci de çocuklarda 10 yaş civarında gelişmeye başlamaktadır."
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Antrenörlerin Empati Alıştırmaları",
+      "content": "Empatik insan yetiştirme sürecinde sporcuların rol ve bakış açısı alma, empatik düşünme becerilerini geliştiren aktivitelere yer verilmelidir. Öncelikle empati eğitim programında empati ile yakından ilişkili '**merhamet**' duygusu spor yoluyla geliştirilmelidir; böylece sporda '**saldırgan davranışlar**'ın önüne geçilmeye çalışılır. Rekabetin yoğun olduğu ortamda sporcuların **farklı duygu durumlarını** tartışabilecekleri ortam yaratılmalı ('Kadro dışı kaldınız, kendinizi nasıl hissederdiniz?' gibi senaryolarla). Bir diğer uygulama **örnek senaryoların** kullanımıdır ('Arkadaşın maçın son saniyelerinde golü kaçırıyor...'). Spor ortamında empati kazanımı için öncelikle **antrenörlerin empatik beceriye** sahip olması gerekir; iyi bir antrenör empatik bir atmosfer oluşturabilmelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Öncelikle empati eğitimi programında empati ile yakından ilişkisi bulunan ‘merhamet’ duygusu spor yoluyla geliştirilmelidir."
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Fair Play'e Aykırılığın Kaynağı: Performans Baskısı",
+      "content": "Özellikle profesyonel alanda sporcuların fair play prensiplerine aykırı davranışlara yönelmeleri bireysel ve toplumsal beklentilerin **başarı yoluyla karşılanması** çabasından kaynaklanır. Kamuoyu, taraftarlar, medya, sponsorlar, politik çevreler, tıp dünyası, kulüp, antrenör ve spor örgütü sporcular üzerinde şiddetli bir **performans baskısı** uygular; bu da onları **yalın faydacı** başarı imkânlarını aramaya yönlendirir. Sporda yazılı ya da yazısız kurallar sadece müsabaka hırsı, duygusal uyarımlar ve oyun dinamiği nedeniyle ihlal edilmemekte; faullü oynama veya faul yapılmış gibi davranma antrenörlerin **taktik anlayışlarının bir parçası** olarak sporculara sistematik olarak öğretilmektedir. ",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Özellikle profesyonel alanda sporcuların fair play prensiplerine aykırı davranışlara yönelmeleri, bireysel ve toplumsal beklentilerin başarı yoluyla karşılanması çabasından kaynaklanmaktadır."
+      }
+    },
+    {
+      "id": "C035",
+      "title": "Sporcu ve Sorumlulukları",
+      "content": "Sporcular rakiplere, hakemlere ve taraftarlarına saygılı davranarak yarışmaları **dostluk çerçevesinde** sürdürmelidir. Sporcuya **rakibinin sağlığının** başarıdan daha önemli olduğu vurgulanmalı ve **kaybetmenin suç olmadığı**, bizzat rakibin başarısının öğrenildiği anlatılmalıdır. Sporcuların adalet, eşitlik, doğruluk gibi **ahlaksal değerler** ile sadakat, bağlılık, sorumluluk gibi sosyal değerlere sıkı sıkıya bağlı olmaları beklenir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Sporcuya, rakibinin sağlığının başarıdan daha önemli olduğu vurgulanmalı ve kaybetmenin suç olmadığı bizzat rakibin başarısının öğrenildiği anlatılmalıdır."
+      },
+      "list": [
+        "Yaptığı işten mutlu olmak",
+        "Kurallara ve sporun ruhuna uygun davranmak",
+        "Rakiplere karşı saygılı davranmak",
+        "Hakemlerin de insan olduğunu ve hata yapabileceklerini bilerek kararlarına saygı duymak",
+        "Toplum için pozitif rol model olmak",
+        "Saldırgan davranış, söz ya da açıklamalardan kaçınmak",
+        "Hileden ve aldatmadan uzak durmak",
+        "Kazanma ve kaybetme durumlarında ölçülü davranışlar sergilemek",
+        "Yardımlaşmanın önemine inanmak ve bunları özel hayatında da uygulamak"
+      ]
+    },
+    {
+      "id": "C036",
+      "title": "Antrenör ve Sorumlulukları",
+      "content": "Araştırmalar sporcu davranışlarının şekillenmesinde antrenörlerin etkisinin **ilk sırada** yer aldığını gösterir; bu nedenle her ülkede **etik ilkeler** belirlenir. Sporcu kendisine örnek olacak bir kişi arar ve genellikle bu kişi onu yetiştirecek **antrenörü**dür. Fair play konusunun gelişmesi **genç ve yardımcı antrenörlerin** eğitimine de bağlıdır; antrenörlerin sosyal ve ahlaksal değerlere sahip olmaları önem arz eder. Fair play konusuna **altyapı gruplarında** da dikkat edilmeli, genç antrenörler de iyi eğitilmiş ustalara karşı başarı hakkı elde edebilmelidir. Yarışmalara katılan takımlara veya sporculara antrenörlerin daha anlayışlı olmaları gerekir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Araştırmalar, sporcu davranışların şekillenmesinde antrenörlerin etkisinin ilk sırada yer aldığını göstermektedir."
+      }
+    },
+    {
+      "id": "C037",
+      "title": "Hakem ve Sorumlulukları; NASO Hakemlik Ahlak İlkeleri",
+      "content": "Hakem **oyunun şahidi** ve kurallara bağlı kalınıp kalınmadığına dair karar veren **tek kişidir**. Kişisel kontrol, moral cesareti ve psikolojik durum oyunun otoritesini sağlar. Hakemler **pedagojik** olarak eğitilmeli, gençlerin sağlığını tehdit eden suçlarda adli takibat yapmalı, yanlış teknik eğitim ya da psikolojik eğitim eksikliğinden ortaya çıkan suçları açıklamalı ve cezalandırmalıdır. Sporcuların çalışmalarında zaman zaman **hakemsiz oyun** şekli denenmeli, hakemlerin rolleri sporculara anlatılmalıdır. **NASO** (National Association of Sports Official), hakemlerin değerlendirilmesi ve sporun diğer katılımcılarınca yargılanması için kriterler temin etmek amacıyla 'hakemlik ahlak ilkelerini' oluşturmuştur.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "NASO (National Association of Sports Official) profesyonel davranış ilkeleri ve üzerinde uzlaşılmış uygulama standartları diğer hakemlerin değerlendirmesine sunmak ve sporun diğer katılımcılarına (sporcu, taraftar, yönetici, medya) hakemlerin yargılanması için kriterler temin etmek amacıyla “hakemlik ahlak ilkelerini” oluşturmuştur."
+      },
+      "list": [
+        "Hakemlerin karşılaşmalarda tarafsız ve adil karar vermekten başka yükümlülükleri yoktur; kişisel etkiler altında verilmiş kararlar kabul edilebilir değildir",
+        "Hakemler çatışma yaratacak hediye, fayda, özel uygulama, ayrıcalık, iş ya da bir kulüple kişisel ilişki gibi şeylerden kaçınmalıdır",
+        "Hakemler diğer hakemlere nezaket ve vakar içinde davranmalı, onları kamuoyu önünde eleştirmenin uygunsuz olduğunu kabul etmelidir",
+        "Hakemlerin kendilerini oyun, kurallar, oyun yönetiminin mekaniği ve teknikleri konularında yetiştirme yükümlülükleri vardır",
+        "Hakemler spor camiasını uygunsuz davranışlara karşı koruyacak ve hakemliğe olumsuz etki yapmasını önlemeye gayret edecektir",
+        "Hakemler hakemliğe giriş şansını haksızca sınırlamaya dönük hareketler içinde yer almayacaktır (ekonomik faktörler, ırk, renk, yaş, cinsiyet, fiziksel engel, milliyet ya da ulusal orijine dayanılmaması)"
+      ]
+    },
+    {
+      "id": "C038",
+      "title": "Taraftarın Sorumlulukları",
+      "content": "Sportif faaliyetleri izleyen veya aktif ya da pasif rol alarak katılanların sporun olumlu-olumsuz süreçlerine karşı sorumluluğu vardır. Seyirciye davranışını yönlendirici **anonslar** yapılmalı, seyircilerin hakeme ve rakip oyunculara karşı tahrik edici konuşmaları engellenmeli, taraftarlar **oyun kurallarını öğrenmeye** teşvik edilmelidir. Hakemlerin taraftarlardan çok daha deneyimli olduğu ve hata yapabileceği kabul edilmelidir; **hakem yoksa oyun da yoktur**. En keskin rakip bile **düşmanımız değildir**; kaybedildiğinde rakibin becerisi ve mücadele ruhu takdir edilmelidir. Rakipler ırk, kültür ya da dini nedeniyle aşağılanmamalı; **spor herkes içindir**. Sporun bütün geleceği işlerin her zaman istedikleri gibi gitmeyeceğini kabul eden **taraftara bağlıdır**.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporun bütün geleceği, işlerin her zaman istedikleri gibi gitmeyeceğini kabul eden taraftara bağlıdır."
+      }
+    },
+    {
+      "id": "C039",
+      "title": "Yönetici ve Sorumlulukları",
+      "content": "Yöneticiler spor kulüplerinin işletmesinde **söz sahibi** olan kişilerdir. Sporcu, taraftar ve basınla hoşgörülü ilişkiler kurabildiklerinde spor ahlakına ilişkin olumlu örnek davranışlar artar. Yöneticiler benmerkezci, küskünlük oluşturma, dedikodu, diktatörce yaklaşımlar, korkutma gibi davranışlardan uzak duran; herkese **eşit hak ve fırsat** sağlayan, anlama ve dinleme becerisine sahip, dürüst yönetim sergileyen kişilerden oluşmalıdır. İyi bir spor yöneticisi sporcuyu **ticari bir meta**, kulübünü kâr getiren bir işletme olarak görmemeli, sporcusunun transferinde onun da **görüşlerine başvurmalı** ve **hakem kararlarına** saygı göstermelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "İyi bir spor yöneticisi; sporcuyu ticari bir meta, kulübünü veya takımını kâr getiren bir işletme olarak görmemeli"
+      }
+    },
+    {
+      "id": "C040",
+      "title": "Medya ve Sorumlulukları",
+      "content": "Sporun yayılmasında basının **itici güç** olarak payı çok büyüktür; hitap ettiği alan geniş olduğundan medyanın sorumluluğu fair play için önemlidir. Haberciler profesyonel sporda oldukça etkilidir; haberlerinde **centilmenlik örneklerini** yansıtan davranışlara yer vermeli, kazanma motifinden çok **ahlakı ön planda** tutmalıdır. Medyanın sorumlulukları: spor olayı tarafsız değerlendirilmeli; spor programları **jeneriklerinde şiddet değil dostluk** görüntüleri kullanılmalı; taraftarı olunan takım ya da kulüp **kamuoyuna açıklanmamalı**; yorumlar taraftarlık bakışıyla yapılmamalı; hakemler eleştirilirken insanın **yanılabileceği** unutulmamalı; taraftarları kışkırtacak, şiddete yöneltecek şekilde davranılmamalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Sporun yayılmasında basının itici güç olarak payı çok büyüktür."
+      }
+    },
+    {
+      "id": "C041",
+      "title": "Aile ve Sorumlulukları",
+      "content": "Aileler çocuklarını bir kulübe kaydetmeden önce bu organizasyonu **araştırmakla yükümlüdür**: kuruluşun felsefesini, sporcu haklarının nasıl korunduğunu, çalışma şeklini ve kontrol mekanizmasını araştırmalıdır. Başarı beklentisi sonuç odaklı olmamalı, çocuğun **kişisel gelişimi** çerçevesinde kalmalıdır; başarı skor, en iyi pozisyonda oynamak ya da sürekli kadroda bulunmak olarak tanımlanmamalı ve çocuk üzerinde **baskı kurulmamalıdır**. Öncelikle **karakter gelişimi ön planda** tutulmalı, sonra başarı beklentisi içinde olunmalıdır. Aileler rakip oyunculara ya da takım arkadaşlarına karşı olumsuz geri bildirimlerden kaçınmalı; **yapıcı ve olumlu** yaklaşımlar sergilemelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Aileler, çocuklarını bir kulübe kaydetmeden önce bu organizasyonu araştırmakla yükümlüdür."
+      }
+    },
+    {
+      "id": "C042",
+      "title": "Spor Hekimi ve Sorumlulukları",
+      "content": "Sporda tıbbın kötü yönetimi sporcular için **örgütsel bir tehdittir**; doktor, fizyoterapist, diyetisyen, psikolog gibi tıbbi çevrenin etik dışı uygulamaları, çocuk koruma bilgi eksikliği ve gücün kötüye kullanılması ciddi tehditlerdir. **Uluslararası Olimpiyat Komitesi Sağlık Kodları** rıza, gizlilik-mahremiyet, bakım kalitesi ve tedavi edici unsurlar ile sporcunun özel isteklerinin dikkate alınmasına işaret eder. Tıp öğrencileri doktor olmadan önce **Hipokrat yemini** eder. Etik tıbbi karar vermeyi **sponsorluk**, yarışma programları, antrenör, aile, medya ve yakın çevre baskıları olumsuz etkileyebilir. Genç sporcularda **ağrı kesici, kas gevşetici ve antidepresanlar** yoğun reçetelenmemeli; sporcular **doping konusunda** mutlaka bilgilendirilmelidir.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Sporda tıbbın kötü yönetimi sporcular için örgütsel bir tehdittir."
+      }
+    },
+    {
+      "id": "C043",
+      "title": "Beden Eğitimi Öğretmeni ve Sorumlulukları",
+      "content": "Ahlak eğitimi öğrencinin ahlaki davranışını **doğrudan şekillendirme veya dolaylı** olarak etkilemeye yönelik eğitsel faaliyetlerdir. Ahlak eğitimini spor yoluyla kazandırma sürecinde sorumluluk **beden eğitimi öğretmenine** düşer. Fair play eğitiminin yönü **ilk ve ortaöğretim** çağı çocuk ve gençlerine çevrilmelidir; en geçerli gerekçesi geleceğin sporcu, antrenör, spor adamı, hakem, yazar ve seyircisinin **bu kitle içinden çıkacak** olmasıdır. Öğretmenler empatik birey yetiştirme sürecinde rol ve bakış açısı alma aktivitelerine yer vermeli, ahlaki akıl yürütme ve çözüm yolları bulma becerileri kazandırmalı; öğrencileri **görev yönelimi**, ölçülü davranış, kişilik oluşturma, kendi duygularını kabullenme gibi kazanımlara yönlendirmeli; sorumluluk vermeli ve hal, hareket, tavır ve sözleriyle **rol model** olmalıdır.",
+      "category": "Sporda Fair Play",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Bu nedenle, fair play eğitiminin yönü ilk ve ortaöğretim çağı çocuk ve gençlerine çevrilmelidir."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SPA2-B4-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporun yapılış amacı ekseninde sınıflandırılmasıyla karşımıza çıkan iki ana kategori hangisidir?",
+      "options": {
+        "A": "Amatörlük ve profesyonellik",
+        "B": "Ulusal ve uluslararası spor",
+        "C": "Rekreasyon ve rekabet",
+        "D": "Bireysel ve takım sporları",
+        "E": "Okul ve kulüp sporu"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporun yapılış amacına göre sınıflandırılmasıyla **amatörlük ve profesyonellik** kategorileri ortaya çıkar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Bu sınıflandırmayla birlikte karşımıza “amatörlük” ve “profesyonellik” olmak üzere iki ana kategori çıkmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Fair play anlayışına göre sporcu rakibini nasıl görmelidir?",
+      "options": {
+        "A": "Önemsiz bir figür",
+        "B": "Haksız dezavantajlarından yararlanılacak kişi",
+        "C": "Yenilmesi gereken bir düşman",
+        "D": "Yalnızca bir puan kaynağı",
+        "E": "Oyunun gerçekleşmesini sağlayan, eşdeğer haklara sahip birey ve partner"
+      },
+      "correct_answer": "E",
+      "explanation": "Fair play'de rakip düşman değil, eşdeğer haklara sahip birey ve **partner** olarak görülür.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "rakibi düşman değil; aksine oyunun gerçekleşmesini sağlayan, eşdeğer haklara sahip birey ve partner olarak görmeleri ve değer vermeleri çabalarında kendini göstermektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Modern olimpiyatlarda katılacak ölçüde performansa gerçek amatörlerin ulaşamayacağı anlaşılınca amatörlük için ne söylenmeye başlanmıştır?",
+      "options": {
+        "A": "Yasaklanması gerektiği",
+        "B": "Sporun tek gerçek biçimi olduğu",
+        "C": "Profesyonellikten daha başarılı olduğu",
+        "D": "Gizli profesyonellikten başka bir şey olmadığı",
+        "E": "Yalnızca okul sporunda kalması gerektiği"
+      },
+      "correct_answer": "D",
+      "explanation": "Amatörlüğün **gizli profesyonellikten** başka bir şey olmadığı söylenmeye başlanmıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "gerçekten amatör olanların ulaşamayacakları anlaşılarak amatörlüğün gizli profesyonellikten başka bir şey olmadığı da söylenmeye başlanmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Son yıllarda yetişkin sporculara yönelik yoğun bilinçlendirme kampanyalarının fair play anlayışını yerleştirmedeki etkisi nasıl değerlendirilir?",
+      "options": {
+        "A": "Sadece amatörlerde başarılı olmuştur",
+        "B": "Profesyonelleri dönüştürmüştür",
+        "C": "Tamamen başarılı olmuştur",
+        "D": "Hiç uygulanmamıştır",
+        "E": "Yetersiz kaldığı bilinmektedir"
+      },
+      "correct_answer": "E",
+      "explanation": "Yetişkinlere yönelik kampanyaların fair play'i yerleştirmekte **yetersiz kaldığı** bilinmektedir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "son yıllardaki yetişkin sporculara yönelik yoğun bilinçlendirme kampanyalarının ise “Fair Play” anlayışını yerleştirmekte yetersiz kaldığı bilinmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q005",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Amatör kelimesi hangi sözcükten gelmektedir?",
+      "options": {
+        "A": "Oyun anlamındaki Yunanca 'agon'",
+        "B": "Para kazanmak anlamındaki 'amortis'",
+        "C": "Sevmek, hoşlanmak anlamındaki Latince 'amere'",
+        "D": "Çalışmak anlamındaki 'amator'",
+        "E": "Yarışmak anlamındaki 'certare'"
+      },
+      "correct_answer": "C",
+      "explanation": "Amatör, sevmek-hoşlanmak anlamındaki Latince **'amere'** sözcüğünden gelir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Amatör kelimesi, sevmek hoşlanmak anlamına gelen Latince “amere” sözcüğünden gelmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q006",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "18 ve 19. yüzyılda İngiltere'de soylu sınıfın amatör kurallar oluşturma amacı nedir?",
+      "options": {
+        "A": "Çalışan kesimi belirli spor dallarından uzak tutmak",
+        "B": "Profesyonelliği teşvik etmek",
+        "C": "Kadınları spora katmak",
+        "D": "Okul sporunu yaygınlaştırmak",
+        "E": "Olimpiyatları canlandırmak"
+      },
+      "correct_answer": "A",
+      "explanation": "Soylu sınıf amatör kurallarla **çalışan kesimi** belirli dallardan uzak tutmak istemiştir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "18 ve 19. yüzyıla gelindiğinde ise, İngiltere'de soylu sınıf, çalışan kesimi belirli spor dallarından uzak tutmak amacı ile amatör kurallar oluşturmuştur."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q007",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antik dönemde profesyonelliğin doğuşu olimpiyat ruhunu nasıl etkilemiştir?",
+      "options": {
+        "A": "Dejenerasyonuna neden olmuştur",
+        "B": "Kadınların katılımını sağlamıştır",
+        "C": "Hiç etkilememiştir",
+        "D": "Güçlendirmiştir",
+        "E": "Amatörlüğü yaygınlaştırmıştır"
+      },
+      "correct_answer": "A",
+      "explanation": "Profesyonellik antik sporun gelişimine katkı sunmuş ancak **olimpiyat ruhunun dejenerasyonuna** neden olmuştur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 93,
+        "pdf_page": 101,
+        "quote": "Profesyonelliğin doğuşu zamanla antik sporun gelişimine büyük katkılar sunmuş, ancak olimpiyat ruhunun dejenerasyonuna neden olmuştur."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q008",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Para kazanmak amacı ve mukavele ile bir organizasyona bağlı olan kişiye ne denir?",
+      "options": {
+        "A": "Amatör sporcu",
+        "B": "Profesyonel sporcu",
+        "C": "Gönüllü sporcu",
+        "D": "Rekreatif sporcu",
+        "E": "Centilmen sporcu"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **profesyonel sporcuya** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Profesyonel sporcu, para kazanmak amacı ve mukavele ile bir organizasyona bağlı olan kişidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q009",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yirminci yüzyıla yaklaşırken centilmen amatörlerin yerini kimler almıştır?",
+      "options": {
+        "A": "Soylular",
+        "B": "Askerler",
+        "C": "Gladyatörler",
+        "D": "Profesyoneller",
+        "E": "Öğrenciler"
+      },
+      "correct_answer": "D",
+      "explanation": "Yirminci yüzyıla yaklaşırken **centilmen amatörlerin** yerini profesyoneller almıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Yirminci yüzyıla yaklaşırken, centilmen amatörlerin yerini profesyoneller almıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q010",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Baron Pierre de Coubertin modern olimpiyat oyunlarının nasıl yapılmasını amaçlamıştır?",
+      "options": {
+        "A": "Yalnızca soyluların katılımıyla",
+        "B": "Profesyonel sporcularla",
+        "C": "Ticari sponsorlukla",
+        "D": "Devlet kontrolünde",
+        "E": "Her türlü politikadan ve maddi çıkardan uzak, tamamen amatörlük ruhu içinde"
+      },
+      "correct_answer": "E",
+      "explanation": "Coubertin oyunların tamamen **amatörlük ruhu** içinde yapılmasını amaçlamıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Olimpiyat oyunlarının yeniden canlanmasını sağlayan Baron Pierre de Coubertin, oyunların her türlü politikadan, maddi çıkarlardan uzak kalarak tamamen amatörlük ruhu içinde yapılmasını amaçlamıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q011",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Günümüzde amatör kavramı nasıl bir anlam kazanmıştır?",
+      "options": {
+        "A": "Sporun en yüce biçimi",
+        "B": "Para kazanan sporcu",
+        "C": "Yeni başlayan antrenör",
+        "D": "Yalnızca olimpik sporcular",
+        "E": "Profesyoneldeki ustalık ve gelişkinliğin eksikliğini ima eden olumsuz bir anlam"
+      },
+      "correct_answer": "E",
+      "explanation": "Amatör kavramı **ustalık eksikliğini** ima eden olumsuz bir anlam kazanmıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Günümüzde ise spor profesyonelleşmiş; bu çerçevede amatör kavramı neredeyse anlamını kaybetmiş ve profesyoneldeki ustalık ve gelişkinliğin eksikliğini ima eden olumsuz bir anlam kazanmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q012",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Araştırmalara göre özellikle takım sporlarında hangi grup informal fair play'e daha yüksek oranda uymamaktadır?",
+      "options": {
+        "A": "Okul sporcuları",
+        "B": "Genç sporcular",
+        "C": "Profesyonel sporcular",
+        "D": "Amatör sporcular",
+        "E": "Kadın sporcular"
+      },
+      "correct_answer": "C",
+      "explanation": "**Profesyonel sporcular** amatörlere göre daha yüksek oranda informal fair play'e uymaz.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "profesyonel sporcuların amatörlere göre daha yüksek bir oranda informal fair play'e uymadığını söylemek mümkündür."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q013",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuların birçoğu hangi durumda formal fair play kurallarına da uymamaktadır?",
+      "options": {
+        "A": "Hakeme yakalanmayacaklarına inandıklarında",
+        "B": "Maçı kaybederken",
+        "C": "Hava kötü olduğunda",
+        "D": "Antrenör izin verdiğinde",
+        "E": "Taraftar istediğinde"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporcular **hakeme yakalanmayacaklarına** inandıklarında formal kurallara da uymaz.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Sporcuların birçoğu hakeme yakalanmayacaklarına inandıklarında formal fair play kurallarına da uymamaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q014",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Amatör ve profesyonel futbolcular karşılaştırıldığında hangisi doğrudur?",
+      "options": {
+        "A": "Profesyoneller kurallara daha fazla uyar",
+        "B": "İki grup arasında hiç fark yoktur",
+        "C": "Profesyoneller informal fair play'e daha çok uyar",
+        "D": "Amatörler hakemi daha çok aldatır",
+        "E": "Amatörler kurallara daha fazla riayet eder; profesyoneller hakemi aldatıcı davranışlara daha çok yönelir"
+      },
+      "correct_answer": "E",
+      "explanation": "Amatör futbolcular kurallara **daha fazla riayet** eder; profesyoneller hakemi aldatıcı davranışlara daha çok yönelir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 94,
+        "pdf_page": 102,
+        "quote": "Aynı zamanda, profesyonel sporcular, amatörlere oranla hakemi aldatıcı ve yanıltıcı davranışlara daha çok yönelmektedirler."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q015",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Okul sporlarında kural ihlallerinin ahlak değil taktik açısından değerlendirildiğinin en önemli kanıtlarından biri nedir?",
+      "options": {
+        "A": "Seyirci sayısının düşmesi",
+        "B": "Disiplin cezalarının yıldan yıla büyük artış göstermesi",
+        "C": "Okul liglerinin kapanması",
+        "D": "Madalya sayısının artması",
+        "E": "Antrenör sayısının azalması"
+      },
+      "correct_answer": "B",
+      "explanation": "Okul sporlarında **disiplin cezalarının** yıldan yıla büyük artış göstermesi önemli kanıttır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Bunun en önemli kanıtlarından biri okul sporlarında alınan disiplin cezalarının yıldan yıla büyük bir artış göstermesidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q016",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör sporda erdemli davranışın gerekliliğine bizzat inanmıyorsa ne olur?",
+      "options": {
+        "A": "Sporcular daha erdemli olur",
+        "B": "Hakemler daha dikkatli olur",
+        "C": "Antrenmanlar bu eğitsel talep için zayıf kalır",
+        "D": "Takım daha başarılı olur",
+        "E": "Hiçbir etkisi olmaz"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör **bizzat inanmıyorsa** antrenmanlar bu eğitsel talep için zayıf kalır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Şayet antrenör, sporda erdemli davranışın gerekliliğine bizzat inanmıyorsa antrenmanlar bu eğitsel talep için zayıf kalacaktır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q017",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Norm, adet, gelenek, görenek gibi yazılı olmayan kurallara uygun davranmayı esas alan fair play türü hangisidir?",
+      "options": {
+        "A": "Amatör fair play",
+        "B": "Formal fair play",
+        "C": "Taktik fair play",
+        "D": "İnformal fair play",
+        "E": "Profesyonel fair play"
+      },
+      "correct_answer": "D",
+      "explanation": "Yazılı olmayan kurallara uygun davranmak **informal fair play**'dir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Formal fair play oyunun yazılı kurallarına uygun davranmayı, informal fair play ise norm, adet, gelenek, görenek gibi yazılı olmayan kurallara uygun davranmayı esas alır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q018",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Oyunun yazılı kurallarına uygun davranmayı esas alan fair play türü hangisidir?",
+      "options": {
+        "A": "Geleneksel fair play",
+        "B": "Sosyal fair play",
+        "C": "Empatik fair play",
+        "D": "İnformal fair play",
+        "E": "Formal fair play"
+      },
+      "correct_answer": "E",
+      "explanation": "Yazılı kurallara uygun davranmak **formal fair play**'dir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Formal fair play oyunun yazılı kurallarına uygun davranmayı"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q019",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcunun özsaygısı ve temel ahlaki düşüncelerinin erdemsiz oynamayı engellemesi fair play'e uyma nedenlerinin hangi aşamasındadır?",
+      "options": {
+        "A": "İkinci aşama (informal fair play)",
+        "B": "Üçüncü aşama",
+        "C": "İlk aşama (formal fair play)",
+        "D": "Hazırlık aşaması",
+        "E": "Ceza aşaması"
+      },
+      "correct_answer": "A",
+      "explanation": "Özsaygı ve temel ahlaki düşünceler **ikinci aşamadaki (informal)** nedenlerdendir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Sporcunun özsaygısı ve temel ahlaki düşünceleri erdemsiz oynamayı engeller."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q020",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcunun 'dopingci damgası yeme' korkusuyla kurallara uyması fair play'e uyma nedenlerinden hangisine örnektir?",
+      "options": {
+        "A": "İnsanlık erdemine inanma",
+        "B": "Kural bilinci",
+        "C": "Medyada ve kamu vicdanında mahkûm olmaktan ve prestij kaybından korkma",
+        "D": "Rövanş faulünden çekinme",
+        "E": "Özsaygı"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu örnek **medyada ve kamu vicdanında** mahkûm olma korkusudur.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Medyada ve kamu vicdanında mahkûm olmaktan ve buna bağlı prestij kaybından korkar (Örn; dopingci damgası yeme)"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q021",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sarı veya kırmızı kart nedeniyle sonraki maçta oynamama cezası alma korkusu fair play'e uyma nedenlerinden hangisine örnektir?",
+      "options": {
+        "A": "İnsanlık erdemi",
+        "B": "Prestij kaybı korkusu",
+        "C": "Takımı için de dezavantaj oluşturacak cezalandırma korkusu",
+        "D": "Özsaygı",
+        "E": "Rövanş faulü korkusu"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu örnek takımı için de dezavantaj oluşturacak **cezalandırma korkusudur**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Örneğin, sarı veya kırmızı kart nedeniyle sonraki maçta oynamama cezası alma korkusu, sporcuyu kurallara uygun davranmaya zorlar."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q022",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun 'ne pahasına olursa olsun kazanmak' anlayışına kapılmasına neden olan nedir?",
+      "options": {
+        "A": "Karşılıklı menfaatlere dayalı beklentiler ağı",
+        "B": "Hakemlerin yanlılığı",
+        "C": "Takım arkadaşlarının baskısı",
+        "D": "Antrenman eksikliği",
+        "E": "Kuralların yetersizliği"
+      },
+      "correct_answer": "A",
+      "explanation": "Karşılıklı menfaatlere dayalı **beklentiler ağı** bu anlayışa kapılmaya neden olur.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "Karşılıklı menfaatlere dayalı beklentiler ağı, birbirinden beslenen bir ilişki tarzının oluşmasına ve sporcunun kendi yararına da olacak çevresel beklentilerin karşılanması için “ne pahasına olursa olsun kazanmak” anlayışına kapılmasına neden olmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q023",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuyu çevreleyen toplumsal beklentiler ağında medyanın başarılı sporcuya gereksinim duyma nedeni nedir?",
+      "options": {
+        "A": "Reklamını yaptırmak",
+        "B": "Tirajını arttırmak",
+        "C": "Ülkeyi temsil ettirmek",
+        "D": "Özdeşleşmek",
+        "E": "Tanınmak ve ödül kazanmak"
+      },
+      "correct_answer": "B",
+      "explanation": "Medya **tirajını arttırmak** için başarılı sporcuya gereksinim duyar.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "medya, tirajını arttırmak"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q024",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuyu çevreleyen beklentiler ağında seyircinin başarılı sporcuya gereksinim duyma nedeni nedir?",
+      "options": {
+        "A": "Özdeşleşmek",
+        "B": "Reklam yaptırmak",
+        "C": "Tirajını arttırmak",
+        "D": "Madalya elde etmek",
+        "E": "Ülkeyi temsil ettirmek"
+      },
+      "correct_answer": "A",
+      "explanation": "Seyirci **özdeşleşmek** için başarılı sporcuya gereksinim duyar.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+        "page": 95,
+        "pdf_page": 103,
+        "quote": "seyirci, özdeşleşmek için başarılı sporcuya ve sporda başarıya gereksinim duymaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q025",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların fiziksel ve/veya mental performanslarını yapay olarak arttırmaya yönelik doğal ya da sentetik yasaklı madde veya yöntemlere başvurmalarına ne denir?",
+      "options": {
+        "A": "Şike",
+        "B": "Doping",
+        "C": "Hatır şikesi",
+        "D": "Kural ihlali",
+        "E": "Faul"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **dopinge** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "Doping, sporcuların fiziksel ve/veya mental performanslarını yapay olarak arttırmaya yönelik doğal ya da sentetik yasaklı madde veya yöntemlere başvurmaları anlamına gelmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q026",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcular arasında yaygınlaşan 'no dope, no hope' kanısı ne anlama gelir?",
+      "options": {
+        "A": "Doping umutsuzluktur",
+        "B": "Doping yoksa umut da yoktur",
+        "C": "Umut dopingden güçlüdür",
+        "D": "Doping yapmayan kazanır",
+        "E": "Umut varsa doping gereksizdir"
+      },
+      "correct_answer": "B",
+      "explanation": "'No dope, no hope' **doping yoksa umut da yoktur** anlamına gelir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "Öyle ki, ‘no dope, no hope’ (doping yoksa umut da yoktur) kanısı sporcular arasında artık iyice yaygınlaşmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q027",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Modern sporda 'eşitlik' ne anlama gelir?",
+      "options": {
+        "A": "Meşru yollarla edinilen performansların kıyaslanabilmesinde eşit rekabet ortamının yaratılması",
+        "B": "Doping testlerinin herkese uygulanması",
+        "C": "Tüm sporcuların aynı ücreti alması",
+        "D": "Herkesin madalya alması",
+        "E": "Her takımın aynı sayıda oyuncusu olması"
+      },
+      "correct_answer": "A",
+      "explanation": "Modern sporda eşitlik meşru performansların kıyaslanabilmesi için **eşit rekabet ortamının** yaratılmasıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "Günümüz sporunda yüksek başarıya ulaşmada en yaygın olarak kullanılan yanlış yollarından biri dopingdir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q028",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Doğu Alman kadın yüzücüler 1976 olimpiyatlarında yüzmede verilen 13 madalyadan kaçını kazanmıştır?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "6",
+        "E": "13"
+      },
+      "correct_answer": "C",
+      "explanation": "Doğu Alman kadın yüzücüler 13 madalyadan **12'sini** kazanmıştır.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 96,
+        "pdf_page": 104,
+        "quote": "Doğu Alman kadın sporculardan gelen “kalın ve derin sesler”e kamuoyunun dikkati 1976 olimpiyatlarında yüzmede verilen 13 madalyadan 12'sini kazandıklarında yoğunlaşmış"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q029",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping testini zorunlu kılmak sorumlu bir eğitim sisteminin hangi adımı olmalıdır?",
+      "options": {
+        "A": "Gereksiz bir adımı",
+        "B": "İlk adımı",
+        "C": "Tek adımı",
+        "D": "Son adımı",
+        "E": "Orta adımı"
+      },
+      "correct_answer": "D",
+      "explanation": "Doping testini zorunlu kılmak sorumlu bir eğitim sisteminin ilk değil **son adımı** olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Doping testini zorunlu kılmak, sorumlu bir eğitim sisteminin ilk adımı değil, son adım olmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q030",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dopingin bir sistem sorunu olduğunu gösteren tespit hangisidir?",
+      "options": {
+        "A": "Doping kontrolleri problemi tamamen çözmüştür",
+        "B": "Hekimler olmadan doping yapılması neredeyse imkansızdır",
+        "C": "Spor sektörü küçük bir alandır",
+        "D": "Doping yalnızca amatörlerde görülür",
+        "E": "Sporcular dopingi kendi başına kolayca yapar"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcuya ciddi bir servis gerekir; **hekimler olmadan** doping yapılması neredeyse imkansızdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Hatta insan sağlığı için yemin etmiş hekimler olmadan doping yapılması neredeyse imkansızdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q031",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dopingi etik dışı bulmayan felsefenin özünde hangi düşünce yatmaktadır?",
+      "options": {
+        "A": "Kazanmak uğruna her şeyin mübah olduğu",
+        "B": "Fırsat eşitliği",
+        "C": "Sağlığın her şeyden önemli olduğu",
+        "D": "Kurallara saygı",
+        "E": "Amatörlük ruhu"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu felsefenin özünde kazanmak uğruna **her şeyin mübah** olduğu düşüncesi yatar.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Âdil olmayan bir yarışta kazanmayı etik sayabilen bu felsefenin özünde kazanmak uğruna her şeyin mübah olduğu düşüncesi yatmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q032",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Maddi veya manevi çıkar karşılığı anlaşma ile maçın sonucunu değiştirme, danışıklı spor karşılaşması yapmaya ne denir?",
+      "options": {
+        "A": "Doping",
+        "B": "Şike",
+        "C": "Taktik ihlal",
+        "D": "Hatır gösterme",
+        "E": "Faul"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **şikeye** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 97,
+        "pdf_page": 105,
+        "quote": "Şike, “maddi veya manevi çıkar karşılığı anlaşma ile maçın sonucunu değiştirme, danışıklı spor karşılaşması yapma” anlamına gelmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q033",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Fransızca kökenli 'şike' sözcüğü Türkçede hangi ifadeyle bilinir?",
+      "options": {
+        "A": "Kirli zafer",
+        "B": "Danışıklı dövüş",
+        "C": "Hileli oyun",
+        "D": "Satılık maç",
+        "E": "Gizli anlaşma"
+      },
+      "correct_answer": "B",
+      "explanation": "Şike Türkçede **danışıklı dövüş** olarak bilinir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Fransızca kökenli “şike” sözcüğü Türkçede “danışıklı dövüş” olarak bilinmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q034",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antik olimpiyatlarda şike tespit edilen 'onursuz' sporculara hangi ceza verilirdi?",
+      "options": {
+        "A": "Para cezası",
+        "B": "Kaidelerine adlarının ve suçlarının yazıldığı kendi heykellerini yaptırma",
+        "C": "Hapis",
+        "D": "Ölüm",
+        "E": "Sürgün"
+      },
+      "correct_answer": "B",
+      "explanation": "Onursuz sporculara adlarının ve suçlarının yazıldığı **kendi heykellerini** yaptırma cezası verilirdi.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Kötü örneğin sürekli hatırlanması için “onursuz” sporculara, kaidelerine adlarının ve işledikleri suçun yazıldığı kendi heykellerini yaptırma cezası veriliyordu."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q035",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antik Çağ'da şike daha çok hangi sporlarda görülürdü?",
+      "options": {
+        "A": "Yüzmede",
+        "B": "Araba yarışlarında",
+        "C": "Disk ve cirit atmada",
+        "D": "Sıklet sporlarında, güreş ve boksta",
+        "E": "Koşu ve atlamada"
+      },
+      "correct_answer": "D",
+      "explanation": "Antik Çağ'da şike daha çok **sıklet sporlarında, güreş ve boksta** görülürdü.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Antik Çağ'da şike daha çok sıklet sporlarında, güreş ve boksta görülüyordu."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q036",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ülkemizde üçüncü tarafın haksız avantaj kazanmasına yönelik şike olayları genellikle hangi adla ortaya çıkar?",
+      "options": {
+        "A": "Gizli doping",
+        "B": "Saha avantajı",
+        "C": "Danışıklı dövüş",
+        "D": "Hatır şikesi",
+        "E": "Teşvik primi"
+      },
+      "correct_answer": "D",
+      "explanation": "Ülkemizde bu tür şike olayları genellikle **hatır şikesi** olarak ortaya çıkar.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Üçüncü tarafın haksız avantaj kazanmasına yönelik şike olayları yaygındır ve ülkemizde genellikle “hatır şikesi” olarak ortaya çıkmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q037",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporun tüm paydaşları için ilginç olan tarafı nedir?",
+      "options": {
+        "A": "Sonucun önceden mutlak olarak bilinemez olması",
+        "B": "Ödüllerin büyüklüğü",
+        "C": "Hakemin her zaman haklı olması",
+        "D": "Sonucun önceden belli olması",
+        "E": "Yalnızca güçlünün kazanması"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporun ilginç tarafı sonucun **önceden mutlak olarak bilinemez** olmasıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Sporun, sporcu, antrenör, yönetici veya izleyici tüm paydaşları için ilginç olan tarafı, sonucun önceden mutlak olarak bilinemez olması, diğer bir ifadeyle her türlü ihtimale açık oluşudur."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q038",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Şike adil bir oyunun öncelikli şartı olan hangi ilkeyi çiğner?",
+      "options": {
+        "A": "Fırsat eşitliği",
+        "B": "Hakem otoritesi",
+        "C": "Amatörlük",
+        "D": "Profesyonellik",
+        "E": "Sponsorluk"
+      },
+      "correct_answer": "A",
+      "explanation": "Şike adil oyunun öncelikli şartı olan **fırsat eşitliği** ilkesini çiğner.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Doping, Şike ve Fair Play",
+        "page": 98,
+        "pdf_page": 106,
+        "quote": "Şike, adil bir oyunun öncelikli şartı olan fırsat eşitliği ilkesini çiğnemektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q039",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin genç sporcuların değer öğrenimi üzerinde durmasının gerekçesi nedir?",
+      "options": {
+        "A": "Etik davranışlar kalıtsaldır",
+        "B": "Değerler yalnızca ailede öğrenilir",
+        "C": "Etik davranışlar doğuştan kazanılmaz, sonradan öğrenilir",
+        "D": "Gençler etikten etkilenmez",
+        "E": "Değerler yalnızca okulda öğretilir"
+      },
+      "correct_answer": "C",
+      "explanation": "Etik davranışlar doğuştan değil **sonradan öğrenilmektedir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Çünkü etik davranışlar doğuştan kazanılan davranışlar değildir ve sonradan öğrenilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q040",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün birinci sorumluluğu ne olmalıdır?",
+      "options": {
+        "A": "Hakemlerle iyi ilişki kurmak",
+        "B": "Her maçı kazanmak",
+        "C": "Sporcularına her türden durum için iyi ve kötü arasındaki farkı öğretmek",
+        "D": "Yalnızca teknik beceri öğretmek",
+        "E": "En iyi oyuncuyu korumak"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcularına **iyi ve kötü arasındaki farkı** öğretmek antrenörün birinci sorumluluğu olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Antrenörler sporcularına her türden durum için iyi ve kötü arasındaki farkı öğretmelidir. Bu anlayış, antrenörün birinci sorumluluğu olmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q041",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporda fair play dışı davranışları azaltmak için hangi yönelimler kontrol altında tutulmalıdır?",
+      "options": {
+        "A": "Fair play ve dostluk",
+        "B": "Empati ve işbirliği",
+        "C": "Görev yönelimi ve sosyal algı yönelimi",
+        "D": "Ego yönelimi ve sosyal statü yönelimi",
+        "E": "Kural bilinci ve sorumluluk"
+      },
+      "correct_answer": "D",
+      "explanation": "**Ego yönelimi ve sosyal statü yönelimi** kontrol altında tutulmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Sporda fair play dışı davranışları azaltabilmek için ise ego yönelimi ve sosyal statü yönelimi kontrol altında tutulmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q042",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Deneyimlerden hareketle doğru ve yanlış belirlemesi yapmayı içeren inanç türü hangisidir?",
+      "options": {
+        "A": "Betimsel (varoluşçu) inanç",
+        "B": "Yasaklayıcı inanç",
+        "C": "Değerlendirmeci inanç",
+        "D": "Sosyal inanç",
+        "E": "Dini inanç"
+      },
+      "correct_answer": "A",
+      "explanation": "Doğru-yanlış belirlemesi **betimsel ya da varoluşçu** inançtır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Betimsel ya da varoluşçu inançlar, deneyimlerden hareketle doğru ve yanlış belirlemesi yapmayı"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q043",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İstenen veya istenmeyen düşünce ve davranışları yargılamayı içeren inanç türü hangisidir?",
+      "options": {
+        "A": "Varoluşçu inanç",
+        "B": "Betimsel inanç",
+        "C": "Araçsal inanç",
+        "D": "Değerlendirmeci inanç",
+        "E": "Yasaklayıcı inanç"
+      },
+      "correct_answer": "E",
+      "explanation": "İstenen/istenmeyen davranışları yargılamak **yasaklayıcı** inançtır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "yasaklayıcı inançlar, istenen veya istenmeyen düşünce ve davranışları yargılamayı içermektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q044",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Doping kullanmaya karar veren sporcunun davranışının zararlı olduğunu bilmesine rağmen performansını kolay ve hızlı artırmayı istemesi hangi inanç türüne örnektir?",
+      "options": {
+        "A": "Varoluşçu inanç",
+        "B": "Değer verici inanç",
+        "C": "Yasaklayıcı inanç",
+        "D": "Betimsel inanç",
+        "E": "Sosyal inanç"
+      },
+      "correct_answer": "B",
+      "explanation": "Performansı kolay ve hızlı artırmayı istemek **değer verici** inançtır.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "ancak performansını daha kolay ve hızlı bir biçimde artırmayı istemektedir (değer verici inanç)."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q045",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tutumlar hangi üç öğeden oluşur?",
+      "options": {
+        "A": "Ahlak, etik ve değer",
+        "B": "Düşünce, duygu ve davranış",
+        "C": "Kural, norm ve gelenek",
+        "D": "İnanç, değer ve ilke",
+        "E": "Bilgi, beceri ve tutum"
+      },
+      "correct_answer": "B",
+      "explanation": "Tutumlar **düşünce, duygu ve davranışlarla** ilgili üç öğeden oluşur.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Tutumlar bireyin düşünce, duygu ve davranışlarıyla ilgili olmak üzere üç öğeden oluşmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q046",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doğrudan gözlemlenebilen bir özellik olmayan, bireyin gözlenebilen değerlerinden çıkarsanan, davranışa hazırlayıcı eğilime ne denir?",
+      "options": {
+        "A": "İnanç",
+        "B": "Etik",
+        "C": "Ahlak",
+        "D": "Değer",
+        "E": "Tutum"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **tutuma** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 100,
+        "pdf_page": 108,
+        "quote": "Tutumlar, doğrudan gözlemlenebilen bir özellik değil, ancak bireyin gözlenebilen değerlerinden çıkarsama yapılabilen ve o bireye atfedilen davranışa hazırlayıcı bir eğilimdir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q047",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişilerin ideal davranış tarzları ve yaşam hedefleri hakkındaki inançları olup yaşamına rehberlik eden çok yönlü standartlara ne denir?",
+      "options": {
+        "A": "İlkeler",
+        "B": "Tutumlar",
+        "C": "Kurallar",
+        "D": "Değerler",
+        "E": "Normlar"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım **değerlere** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Değerler, kişilerin ideal davranış tarzları ve yaşam hedefleri hakkındaki inançları olup kişinin yaşamına rehberlik eden çok yönlü standartlardır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q048",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Allport, Vernon ve Lindzey'in değer teorisinde siyasi değerlerde ağırlıklı kavram hangisidir?",
+      "options": {
+        "A": "Fayda",
+        "B": "Güç",
+        "C": "Şekil ve ahenk",
+        "D": "Gerçeklik",
+        "E": "Sevgi"
+      },
+      "correct_answer": "B",
+      "explanation": "Siyasi değerlerde ağırlıklı kavram **güçtür**.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Allport, Vernon ve Lindzey'in değer teorisi incelendiğinde; estetik, teorik, ekonomik, siyasi, sosyal ve dinî olmak üzere altı boyutun olduğu görülür."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q049",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Graves'in değer teorisinde kaç var olma düzeyi vardır?",
+      "options": {
+        "A": "Yedi",
+        "B": "Beş",
+        "C": "Üç",
+        "D": "Altı",
+        "E": "On sekiz"
+      },
+      "correct_answer": "A",
+      "explanation": "Graves **yedi** var olma düzeyi belirlemiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Graves'in belirlediği yedi tane var olma düzeyi bulunmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q050",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Graves'e göre insanların temel fizyolojik ihtiyaçlarını gidermeye çalıştığı ilk düzey hangisidir?",
+      "options": {
+        "A": "Geleneksel var olma",
+        "B": "Ben merkezli olma",
+        "C": "Materyalist var olma",
+        "D": "Varoluş",
+        "E": "Tepkisel var olma"
+      },
+      "correct_answer": "E",
+      "explanation": "Birinci düzey **tepkisel var olmadır**.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 101,
+        "pdf_page": 109,
+        "quote": "Toplumsal var olma düzeyi altıncı düzeyi oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q051",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Rokeach araçsal değerleri hangi iki gruba ayırmıştır?",
+      "options": {
+        "A": "Ahlaki değerler ve yeterlilik değerleri",
+        "B": "Bireysel ve kolektif değerler",
+        "C": "Temel ve terminal değerler",
+        "D": "Sosyal ve dini değerler",
+        "E": "Estetik ve teorik değerler"
+      },
+      "correct_answer": "A",
+      "explanation": "Rokeach araçsal değerleri **ahlaki değerler ve yeterlilik değerleri** olarak ikiye ayırmıştır.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Rokeach (1973), araçsal değerleri de ahlaki değerler ve yeterlilik değerleri olmak üzere ikiye ayırmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q052",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Rokeach'a göre hayatın amacını belirleyen ve buna hizmet eden değerler hangisidir?",
+      "options": {
+        "A": "Yeterlilik değerleri",
+        "B": "Temel (terminal) değerler",
+        "C": "Ahlaki değerler",
+        "D": "Kolektif değerler",
+        "E": "Araçsal değerler"
+      },
+      "correct_answer": "B",
+      "explanation": "Hayatın amacını belirleyen değerler **temel (terminal)** değerlerdir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Temel (terminal) değerler, hayatın amacını belirleyen ve buna hizmet eden değerler şeklinde açıklanabilir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q053",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi birincil ahlaksal değerlerdendir?",
+      "options": {
+        "A": "Adalet",
+        "B": "İşbirliği",
+        "C": "Sadakat",
+        "D": "Arkadaşlık",
+        "E": "Bağlılık"
+      },
+      "correct_answer": "A",
+      "explanation": "Birincil ahlaksal değerler doğruluk, **adalet**, sorumluluktur; diğerleri sosyal değerlerdir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Değerleri ahlaki ve sosyal değerler olarak ayırdığımız zaman birincil ahlaksal değerleri doğruluk, adalet, sorumluluk; sosyal değerleri ise sadakat, bağlılık, işbirliği, çok çalışma ve arkadaşlık gibi kavramlar oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q054",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireyde var olan değerler sisteminin gelişimsel süreç içinde ortaya çıkmasına ne denir?",
+      "options": {
+        "A": "Etik",
+        "B": "Değer yargısı",
+        "C": "Ahlak gelişimi",
+        "D": "Sosyalleşme",
+        "E": "Kişilik gelişimi"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu sürece **ahlak gelişimi** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Bireyde var olan değerler sistemi, gelişimsel bir süreç içinde ortaya çıkmaktadır. Bu sürece ahlak gelişimi denir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q055",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Freud'a göre ahlak gelişimi nasıl elde edilir?",
+      "options": {
+        "A": "Akran baskısıyla",
+        "B": "Çocuğun kişiliğinde süperegonun gelişmesiyle",
+        "C": "Koşullanmayla",
+        "D": "Taklit ve model almayla",
+        "E": "Zihinsel gelişime paralel evrelerle"
+      },
+      "correct_answer": "B",
+      "explanation": "Freud'a göre ahlak gelişimi **süperegonun** gelişmesiyle elde edilir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 102,
+        "pdf_page": 110,
+        "quote": "Psikanalitik kuramın kurucusu Freud'a göre, ahlak gelişimi çocuğun kişiliğinde süperego'nun (üst benlik) gelişmesi ile elde edilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q056",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Eysenck'e göre hangi kişilik yapısı daha güç koşullanır?",
+      "options": {
+        "A": "Duygusal tutarlı",
+        "B": "Yumuşak başlı",
+        "C": "Nevrotik",
+        "D": "Dışa dönük",
+        "E": "İçe dönük"
+      },
+      "correct_answer": "D",
+      "explanation": "Eysenck'e göre **dışa dönük** kişilik yapısı daha güç koşullanır.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Ona göre, dışa dönük kişilik yapısı, içe dönük kişilik yapısına göre daha güç koşullanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q057",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kohlberg'e göre ahlak gelişimi kaç düzey ve kaç aşamadan oluşur?",
+      "options": {
+        "A": "6 düzey, 3 aşama",
+        "B": "2 düzey, 4 aşama",
+        "C": "4 düzey, 8 aşama",
+        "D": "3 düzey, 7 aşama",
+        "E": "3 düzey, 6 aşama"
+      },
+      "correct_answer": "E",
+      "explanation": "Kohlberg'e göre **3 düzey içinde 6 aşama** vardır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Kohlberg bu durum ve benzerleri için aldığı cevapları sınıflandırmış ve insanların 6 yargı aşaması geçirdiklerini belirtmiştir. Bu 6 aşama, 3 düzey içinde yer almaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q058",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kohlberg'e göre sosyal sözleşme aşamasına yetişkinlerin yüzde kaçı gelebilir?",
+      "options": {
+        "A": "%25",
+        "B": "%75",
+        "C": "%10",
+        "D": "%5",
+        "E": "%50"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu düzeye yetişkinlerin ancak **%25**'i gelebilir.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Bu ahlak gelişimi düzeyine yetişkinlerin ancak %25'i gelebilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q059",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kohlberg'e göre 'Kuvvetli olan kazanır' düşüncesinin hâkim olduğu düzey hangisidir?",
+      "options": {
+        "A": "Evrensel ahlak ilkeleri",
+        "B": "Gelenek sonrası düzey (14 yaş ve üstü)",
+        "C": "Geleneksel düzey (9-14 yaş)",
+        "D": "Sosyal sözleşme",
+        "E": "Gelenek öncesi düzey (3-9 yaş)"
+      },
+      "correct_answer": "E",
+      "explanation": "'Kuvvetli olan kazanır' düşüncesi **gelenek öncesi düzeye** aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Gelenek Öncesi Düzey (3-9 yaş): Bu dönemde temel olan kişinin kendi gereksinimlerini doyurması yönünde davranmasıdır. Kendi çıkarları ön plandadır. ‘Kuvvetli olan Kazanır’ düşüncesine sahiptirler."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q060",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kohlberg'e göre pek çok yetişkinin genelde kaldığı aşama hangisidir?",
+      "options": {
+        "A": "Evrensel ahlak ilkeleri",
+        "B": "Sosyal sözleşme",
+        "C": "Kanun ve düzen eğilimi",
+        "D": "İyi çocuk eğilimi",
+        "E": "Saf çıkarcı eğilim"
+      },
+      "correct_answer": "C",
+      "explanation": "Pek çok yetişkin **kanun ve düzen eğilimi** aşamasında kalır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "Pek çok yetişkin genelde bu dönemde kalır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q061",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etik ile ahlak arasındaki en önemli fark nedir?",
+      "options": {
+        "A": "İkisi tamamen aynıdır",
+        "B": "Etik yalnızca sporda geçerlidir",
+        "C": "Etik yereldir, ahlak evrenseldir",
+        "D": "Ahlak yereldir, etik genel ve evrenseldir",
+        "E": "Ahlak yazılı, etik yazısızdır"
+      },
+      "correct_answer": "D",
+      "explanation": "En önemli fark **ahlakın yerel**, etiğin genel ve evrensel olmasıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "İkisi arasındaki en önemli fark, ahlakın yerel olduğu yerde, etiğin genel ve evrensel olmasında meydana gelir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q062",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lumpkin, Stoll ve Beller'e göre inançlardan davranışa giden doğru sıra hangisidir?",
+      "options": {
+        "A": "Değerler → İnançlar → İlkeler → Davranış",
+        "B": "İnançlar → Değerler → İlkeler → Davranış",
+        "C": "İlkeler → Değerler → İnançlar → Davranış",
+        "D": "Davranış → İlkeler → Değerler → İnançlar",
+        "E": "İnançlar → İlkeler → Değerler → Davranış"
+      },
+      "correct_answer": "B",
+      "explanation": "Sıra **inançlar → değerler → ilkeler → davranış** şeklindedir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play ile İlgili Temel Kavramlar",
+        "page": 103,
+        "pdf_page": 111,
+        "quote": "İnançlar Değerler İlkeler Davranış"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q063",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Beden eğitiminin karakter eğitimini gerçekleştirebileceği fikri için tek başına yeterli olan gerekçe nedir?",
+      "options": {
+        "A": "Beden eğitiminde not verilmemesi",
+        "B": "Beden eğitiminin zorunlu olmaması",
+        "C": "Beden eğitimi dersi hariç hiçbir eğitim programında fiziksel aktivite üzerinde durulmaması",
+        "D": "Profesyonel sporcuların ders vermesi",
+        "E": "Rekabetin çok yüksek olması"
+      },
+      "correct_answer": "C",
+      "explanation": "Beden eğitimi hariç **hiçbir eğitim programında** fiziksel aktivite üzerinde durulmaz; ahlaki davranış uygulamalı aktivitede daha rahat verilir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Okul Beden Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Beden eğitimi dersi hariç hiçbir eğitim programında fiziksel aktivitenin üzerinde durulmaz."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q064",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi beden eğitimi derslerinin ahlaki değerlerin verilebilmesi için uygun ortam sunma nedenlerinden biri değildir?",
+      "options": {
+        "A": "Başarı baskısının çok yüksek olması",
+        "B": "Başarı baskısının daha az olması",
+        "C": "Pedagojik bir plan ve program çerçevesinde ilerlemesi",
+        "D": "Rekabet ortamının profesyonel spora oranla yüksek olmaması",
+        "E": "Organize sporlara göre daha az göz önünde olması"
+      },
+      "correct_answer": "A",
+      "explanation": "Beden eğitiminde **başarı baskısı daha azdır**; çok yüksek başarı baskısı bir neden değildir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Okul Beden Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Organize sporlara göre (profesyonel, amatör) daha az göz önünde olması, başarı baskısının daha az olması, rekabet ortamının profesyonel spora oranla yüksek olmaması ve pedagojik bir plan ve program çerçevesinde ilerlemesi bakımından beden eğitimi dersleri ahlaki değerlerin verilebilmesi için uygun bir ortam sunmaktadır."
+      },
+      "flags": [
+        "Kitapta (s.104) 'Organize sporlara göre ... daha az göz önünde olması' yazıyor; kart ve şıkta bu ifade kullanıldı."
+      ]
+    },
+    {
+      "id": "SPA2-B4-Q065",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör sporcusunun hangi yönelimini desteklerse fair play kurallarına yönelik davranışları görmek daha mümkün olur?",
+      "options": {
+        "A": "Görev yönelimi",
+        "B": "Kazanma yönelimi",
+        "C": "Sonuç yönelimi",
+        "D": "Ego yönelimi",
+        "E": "Sosyal statü yönelimi"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenör **görev yönelimini** desteklerse fair play davranışları daha mümkün olur; ego yönelimi zıt davranışlar doğurur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Eğer bir antrenör sporcusunun ego yönelimini geliştirirse karşımıza fair play kurallarına tamamen zıt davranışlar çıkar."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q066",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcularda fair play eğitimi nasıl gerçekleşebilir?",
+      "options": {
+        "A": "Kendiliğinden",
+        "B": "Sihirli bir reçeteyle",
+        "C": "Yalnızca ödüllerle",
+        "D": "Sistematik bir şekilde bizzat antrenörün bu konudaki bilinci ile",
+        "E": "Yalnızca cezalarla"
+      },
+      "correct_answer": "D",
+      "explanation": "Fair play eğitimi sistematik olarak **bizzat antrenörün bilinci** ile gerçekleşebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Fair play eğitiminde sihirli bir reçete yoktur. Sporcularda fair play eğitimi sistematik bir şekilde bizzat antrenörün bu konudaki bilinci ile gerçekleşebilir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q067",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör eğitiminde ön planda tutulması gereken slogan hangisidir?",
+      "options": {
+        "A": "Kazanan her şeyi alır",
+        "B": "Ne pahasına olursa olsun kazan",
+        "C": "Hakem görmezse faul yoktur",
+        "D": "Sporcu ilk, kazanmak ikinci sıradadır",
+        "E": "Gol atan haklıdır"
+      },
+      "correct_answer": "D",
+      "explanation": "**Sporcu ilk, kazanmak ikinci sıradadır** sloganı ön planda tutulmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 104,
+        "pdf_page": 112,
+        "quote": "Sporda sıklıkla karşılaştığımız “antrenörlerin gözleri top üzerinde değil çocuğun üzerinde olmalı” ya da “sporcu ilk, kazanmak ikinci sıradadır” sloganları ön planda tutulmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q068",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Piaget'e göre çocukta adalet kavramı neyin sonucunda gelişir?",
+      "options": {
+        "A": "Ödül",
+        "B": "Rekabet",
+        "C": "Otorite baskısı",
+        "D": "Ceza",
+        "E": "İş birliği"
+      },
+      "correct_answer": "E",
+      "explanation": "Piaget'e göre adalet kavramı **iş birliği** sonucunda gelişir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Örneğin, Piaget çocukta adalet kavramının iş birliği sonucunda geliştiğini"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q069",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Prososyal davranış ne anlama gelir?",
+      "options": {
+        "A": "Kural dışı davranış",
+        "B": "Rekabetçi davranış",
+        "C": "Bireysel davranış",
+        "D": "Saldırgan davranış",
+        "E": "Yardımlaşmaya yönelik davranış"
+      },
+      "correct_answer": "E",
+      "explanation": "Prososyal davranış **yardımlaşmaya yönelik** davranıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Takım arkadaşlarına yönelik prososyal (yardımlaşmaya yönelik) davranışlar yine antrenmanlar içerisinde sporculara verilebilir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q070",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Mağlubiyet sonrası erdemsiz davranışların önlenmesinde ilk adım nedir?",
+      "options": {
+        "A": "Antrenmanı artırmak",
+        "B": "Duyguları bastırmak",
+        "C": "Acı veren duyguları kabullenmeyi ve onlarla başa çıkmayı öğrenmek",
+        "D": "Rakibe karşılık vermek",
+        "E": "Hakemi suçlamak"
+      },
+      "correct_answer": "C",
+      "explanation": "İlk adım **acı veren duyguları kabullenmeyi** öğrenmektir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Bu yöndeki ilk adım acı veren duyguları kabullenmeyi, onlarla başa çıkmayı öğrenmektir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q071",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kural bilinci eğitiminde sporcular kuralları nasıl içselleştirmelidir?",
+      "options": {
+        "A": "Ceza korkusuyla",
+        "B": "Hakem baskısıyla",
+        "C": "Taraftar baskısıyla",
+        "D": "Ezberleyerek",
+        "E": "Otorite baskısıyla değil, neden önemli olduğunu kavrayarak"
+      },
+      "correct_answer": "E",
+      "explanation": "Sporcular kuralları **otorite baskısı ile değil**, neden önemli olduğunu kavrayarak içselleştirmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Sporcular kuralları otorite baskısı ile değil neden önemli olduğunu kavrayarak içselleştirecek duruma getirebilmelidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q072",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin bakış açısı neden sadece performans sporcusu yetiştirmek olmamalıdır?",
+      "options": {
+        "A": "Performans sporu yasak olduğundan",
+        "B": "Ekonomik nedenlerle",
+        "C": "Her sporcusu elit düzeyde olmayacak, aksine elit sporcu sayısı az olacağından",
+        "D": "Sporcular istemediğinden",
+        "E": "Federasyonlar yasakladığından"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenörlerin her sporcusu elit olmayacağından **sadece performans sporcusu** yetiştirmek amaçlanmamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Antrenör Eğitiminde Fair Play",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu anlamda antrenörlerin bakış açısı sadece performans sporcusu yetiştirmek olmamalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q073",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Birinin içsel duygu durumunu doğru algılamak ve onu 'kendisi imiş gibi' yaşamak olarak tanımlanan kavram hangisidir?",
+      "options": {
+        "A": "Kural bilinci",
+        "B": "Empati",
+        "C": "Prososyal davranış",
+        "D": "Sempati",
+        "E": "Merhamet"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **empatiye** aittir (Roger, 1983).",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Empati; birinin içsel duygu durumunu doğru olarak algılamak ve onun duygusal unsurlarını ve anlamlarını o kimse ‘kendisi imiş gibi’ yaşamak ve bu “mış gibi” olma koşulunu mutlaka yerine getirmektir (Roger, 1983)."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q074",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Empatik bir tavır alınırken nasıl davranılmalıdır?",
+      "options": {
+        "A": "Duygusal tepki vermeli",
+        "B": "Yalnızca öneriler sunmalı",
+        "C": "Objektif olunmalı, kişi kendi duygularını bir tarafa bırakarak karşı tarafın duygularını anlamaya çalışmalı",
+        "D": "Kendi duyguları çerçevesinde anlamalı",
+        "E": "Karşı tarafı yargılamalı"
+      },
+      "correct_answer": "C",
+      "explanation": "Empatide **objektif** olunmalı, kişi kendi duygularını bir tarafa bırakmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Empatik bir tavır alınırken objektif olunmalı ve kişi kendi duygularını bir tarafa bırakarak, karşı tarafın duygularını anlamaya çalışmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q075",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kural bilinci çocuklarda hangi yaş civarında gelişmeye başlar?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "6",
+        "E": "14"
+      },
+      "correct_answer": "B",
+      "explanation": "Kural bilinci çocuklarda **10 yaş** civarında gelişmeye başlar.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Çünkü kural bilinci de çocuklarda 10 yaş civarında gelişmeye başlamaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q076",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Empatik duyarlılık çalışmalarına göre hangi antrenörler daha fazla empatik duyarlılığa sahiptir?",
+      "options": {
+        "A": "Takım sporları antrenörleri",
+        "B": "Profesyonel lig antrenörleri",
+        "C": "Altyapı antrenörleri",
+        "D": "Yardımcı antrenörler",
+        "E": "Bireysel sporlarla uğraşan antrenörler"
+      },
+      "correct_answer": "E",
+      "explanation": "**Bireysel sporlarla uğraşan** antrenörler daha fazla empatik duyarlılığa sahiptir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Empatik duyarlılık üzerine yapılan çalışmalarda, bireysel sporlarla uğraşan antrenörlerin takım sporları ile uğraşan antrenörlerden daha fazla empatik duyarlılığa sahip olduğu sonucuna ulaşılmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q077",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Profesyonel sporcularda empati becerisi ile fair play davranışları arasındaki ilişki nasıldır?",
+      "options": {
+        "A": "Empati becerisi yüksek olanın fair play'e yönelik davranışları da fazladır",
+        "B": "Fair play empatiyi azaltır",
+        "C": "Empati yalnızca amatörlerde etkilidir",
+        "D": "İlişki yoktur",
+        "E": "Empati arttıkça fair play azalır"
+      },
+      "correct_answer": "A",
+      "explanation": "Empati becerisi **yüksek** olanın fair play davranışları da fazladır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Profesyonel sporcularda empati becerisi yüksek olanın fair playe yönelik davranışları da fazladır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q078",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Empati eğitimindeki kritik nokta nedir?",
+      "options": {
+        "A": "Empatinin yalnızca yetişkinlerde gelişmesi",
+        "B": "Empatinin doğuştan gelmesi",
+        "C": "Empatinin yalnızca kitaplardan öğrenilmesi",
+        "D": "Empatinin öğretilememesi",
+        "E": "Empati becerisinin empatik insanlardan öğrenilebilecek olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Kritik nokta empatinin **empatik insanlardan** öğrenilebilecek olmasıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Bu eğitimdeki kritik nokta ise empati becerisinin empatik insanlardan öğrenilebilecek olmasıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q079",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Empati eğitim programında öncelikle spor yoluyla geliştirilmesi gereken, empati ile yakından ilişkili duygu hangisidir?",
+      "options": {
+        "A": "Rekabet",
+        "B": "Merhamet",
+        "C": "Öfke",
+        "D": "Gurur",
+        "E": "Hırs"
+      },
+      "correct_answer": "B",
+      "explanation": "Öncelikle **merhamet** duygusu geliştirilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Öncelikle empati eğitimi programında empati ile yakından ilişkisi bulunan ‘merhamet’ duygusu spor yoluyla geliştirilmelidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q080",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor ortamında empati kazanımı için öncelikle ne gereklidir?",
+      "options": {
+        "A": "Sporcuların yaşının büyük olması",
+        "B": "Medyanın destek vermesi",
+        "C": "Hakemlerin eğitilmesi",
+        "D": "Antrenörlerin empatik beceriye sahip olması",
+        "E": "Takımın kazanması"
+      },
+      "correct_answer": "D",
+      "explanation": "Öncelikle **antrenörlerin empatik beceriye** sahip olması gerekir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Ancak elbette ki spor ortamında empati kazanımı için öncelikle antrenörlerin empatik beceriye sahip olması ve bu beceriyi sporcularına nasıl kazandıracaklarını bilmeleri gerekmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q081",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Profesyonel alanda sporcuların fair play prensiplerine aykırı davranışlara yönelmeleri neden kaynaklanır?",
+      "options": {
+        "A": "Kuralların bilinmemesinden",
+        "B": "Bireysel ve toplumsal beklentilerin başarı yoluyla karşılanması çabasından",
+        "C": "Antrenman eksikliğinden",
+        "D": "Fiziksel yorgunluktan",
+        "E": "Hakem yetersizliğinden"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu davranışlar **beklentilerin başarı yoluyla karşılanması** çabasından kaynaklanır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Özellikle profesyonel alanda sporcuların fair play prensiplerine aykırı davranışlara yönelmeleri, bireysel ve toplumsal beklentilerin başarı yoluyla karşılanması çabasından kaynaklanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q082",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Faullü oynama veya faul yapılmış gibi davranma sporculara nasıl öğretilmektedir?",
+      "options": {
+        "A": "Taraftarlar tarafından",
+        "B": "Antrenörlerin taktik anlayışlarının bir parçası olarak sistematik biçimde",
+        "C": "Yalnızca maç sırasında kendiliğinden",
+        "D": "Medya aracılığıyla",
+        "E": "Hiç öğretilmemektedir"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu davranışlar antrenörlerin **taktik anlayışlarının** parçası olarak sistematik öğretilmektedir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "faullü oynama veya faul yapılmış gibi davranma, antrenörlerin taktik anlayışlarının bir parçası olarak sporculara sistematik olarak öğretilmekte ve uygulattırılmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q083",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuya neyin başarıdan daha önemli olduğu vurgulanmalıdır?",
+      "options": {
+        "A": "Transfer ücretinin",
+        "B": "Takımın puanının",
+        "C": "Rakibinin sağlığının",
+        "D": "Kendi rekorlarının",
+        "E": "Madalyanın"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcuya **rakibinin sağlığının** başarıdan daha önemli olduğu vurgulanmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Sporcuya, rakibinin sağlığının başarıdan daha önemli olduğu vurgulanmalı ve kaybetmenin suç olmadığı bizzat rakibin başarısının öğrenildiği anlatılmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q084",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi sporcunun sorumlulukları arasında yer almaz?",
+      "options": {
+        "A": "Toplum için pozitif rol model olmak",
+        "B": "Hakemlerin hata yapabileceğini bilerek kararlarına saygı duymak",
+        "C": "Kazanma ve kaybetmede ölçülü davranmak",
+        "D": "Hile ile kazanmayı taktik olarak görmek",
+        "E": "Yardımlaşmanın önemine inanmak"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporcu **hileden ve aldatmadan** uzak durmalıdır; hileyi taktik görmek sorumluluklar arasında yer almaz.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Sporcuların adalet, eşitlik, doğruluk gibi ahlaksal değerler ile sadakat, bağlılık, sorumluluk gibi sosyal değerlere sıkı sıkıya bağlı olmaları beklenmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q085",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Araştırmalara göre sporcu davranışlarının şekillenmesinde ilk sırada kimin etkisi yer alır?",
+      "options": {
+        "A": "Ailelerin",
+        "B": "Taraftarların",
+        "C": "Medyanın",
+        "D": "Hakemlerin",
+        "E": "Antrenörlerin"
+      },
+      "correct_answer": "E",
+      "explanation": "Sporcu davranışlarının şekillenmesinde **antrenörlerin** etkisi ilk sırada yer alır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Araştırmalar, sporcu davranışların şekillenmesinde antrenörlerin etkisinin ilk sırada yer aldığını göstermektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q086",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fair play konusunun gelişmesi ayrıca kimlerin eğitimine bağlıdır?",
+      "options": {
+        "A": "Yalnızca baş antrenörlerin",
+        "B": "Kulüp başkanlarının",
+        "C": "Genç ve yardımcı antrenörlerin",
+        "D": "Sponsorların",
+        "E": "Spor yazarlarının"
+      },
+      "correct_answer": "C",
+      "explanation": "Fair play'in gelişmesi **genç ve yardımcı antrenörlerin** eğitimine de bağlıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Bunun yanında fair play konusunun gelişmesi genç ve yardımcı antrenörlerin eğitimine de bağlıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q087",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Oyunun şahidi ve kurallara bağlı kalınıp kalınmadığına dair karar veren tek kişi kimdir?",
+      "options": {
+        "A": "Kaptan",
+        "B": "Yönetici",
+        "C": "Hakem",
+        "D": "Antrenör",
+        "E": "Spor hekimi"
+      },
+      "correct_answer": "C",
+      "explanation": "Oyunun şahidi ve karar veren tek kişi **hakemdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Hakem, oyunun şahidi ve kurallara bağlı kalınıp kalınmadığına dair karar veren tek kişidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q088",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "'Hakemlik ahlak ilkelerini' oluşturan kuruluş hangisidir?",
+      "options": {
+        "A": "WADA",
+        "B": "UEFA",
+        "C": "NASO (National Association of Sports Official)",
+        "D": "IOC",
+        "E": "FIFA"
+      },
+      "correct_answer": "C",
+      "explanation": "Hakemlik ahlak ilkelerini **NASO** oluşturmuştur.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "NASO (National Association of Sports Official) profesyonel davranış ilkeleri ve üzerinde uzlaşılmış uygulama standartları diğer hakemlerin değerlendirmesine sunmak ve sporun diğer katılımcılarına (sporcu, taraftar, yönetici, medya) hakemlerin yargılanması için kriterler temin etmek amacıyla “hakemlik ahlak ilkelerini” oluşturmuştur."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q089",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "NASO hakemlik ahlak ilkelerine göre aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Hakemlerin kendilerini yetiştirme yükümlülüğü yoktur",
+        "B": "Hakemler kulüplerle kişisel ilişki kurabilir",
+        "C": "Hakemler hediye kabul edebilir",
+        "D": "Hakemler diğer hakemleri kamuoyu önünde eleştirmenin uygunsuz olduğunu kabul etmelidir",
+        "E": "Hakemlik seçimlerinde ırk ve cinsiyet dikkate alınabilir"
+      },
+      "correct_answer": "D",
+      "explanation": "Hakemler diğer hakemleri **kamuoyu önünde eleştirmenin** uygunsuz olduğunu kabul etmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Hakemler diğer hakemlere nezaket ve vakar içinde davranmalı, diğer hakemleri kamuoyu önünde eleştirmenin uygunsuz olduğunu kabul etmelidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q090",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporun bütün geleceği hangi taraftara bağlıdır?",
+      "options": {
+        "A": "Rakibi aşağılayan taraftara",
+        "B": "Sahaya nesne atan taraftara",
+        "C": "Hakeme baskı yapan taraftara",
+        "D": "İşlerin her zaman istedikleri gibi gitmeyeceğini kabul eden taraftara",
+        "E": "Her zaman kazanmayı bekleyen taraftara"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporun geleceği işlerin her zaman istedikleri gibi **gitmeyeceğini kabul eden** taraftara bağlıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporun bütün geleceği, işlerin her zaman istedikleri gibi gitmeyeceğini kabul eden taraftara bağlıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q091",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Taraftarın sorumluluklarına göre en keskin rakip nasıl görülmelidir?",
+      "options": {
+        "A": "Görmezden gelinecek kişi",
+        "B": "Tehdit",
+        "C": "Yenilmesi gereken düşman",
+        "D": "Düşman değil",
+        "E": "Aşağılanması gereken kişi"
+      },
+      "correct_answer": "D",
+      "explanation": "En keskin rakip bile **düşmanımız değildir**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Hakem yoksa oyun da yoktur. Her iyi oyun için iyi bir rakip gerekir. En keskin rakip bile düşmanımız değildir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q092",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi bir spor yöneticisi sporcuyu nasıl görmemelidir?",
+      "options": {
+        "A": "Ticari bir meta olarak",
+        "B": "Takımın parçası olarak",
+        "C": "Kulübün değeri olarak",
+        "D": "Bir insan olarak",
+        "E": "Rol model olarak"
+      },
+      "correct_answer": "A",
+      "explanation": "İyi bir yönetici sporcuyu **ticari bir meta** olarak görmemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "İyi bir spor yöneticisi; sporcuyu ticari bir meta, kulübünü veya takımını kâr getiren bir işletme olarak görmemeli"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q093",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İyi bir spor yöneticisinin sporcusunun kiralanma veya transferinde yapması gereken nedir?",
+      "options": {
+        "A": "Sporcuya haber vermeden karar vermeli",
+        "B": "Yalnızca menajerle görüşmeli",
+        "C": "Onun da görüşlerine başvurmalı",
+        "D": "Taraftarlara danışmalı",
+        "E": "Medyaya açıklamalı"
+      },
+      "correct_answer": "C",
+      "explanation": "Yönetici transferde sporcusunun da **görüşlerine başvurmalıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "sporcusunun kiralanma veya transferinde onun da görüşlerine başvurmalı"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q094",
+      "card_ids": [
+        "C040"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Medyanın sorumluluklarına göre spor programlarının jeneriklerinde hangi görüntüler kullanılmalıdır?",
+      "options": {
+        "A": "Şiddet görüntüleri",
+        "B": "Dostluk görüntüleri",
+        "C": "Tartışma görüntüleri",
+        "D": "Taraftar kavgaları",
+        "E": "Yalnızca gol görüntüleri"
+      },
+      "correct_answer": "B",
+      "explanation": "Jeneriklerde şiddet değil **dostluk** görüntüleri kullanılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "spor programları jeneriklerinde şiddet değil dostluk görüntüleri kullanılmalı"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q095",
+      "card_ids": [
+        "C040"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi medyanın sorumluluklarından biri değildir?",
+      "options": {
+        "A": "Taraftarları kışkırtmamak",
+        "B": "Hakemleri eleştirirken insanın yanılabileceğini unutmamak",
+        "C": "Yorumları taraftarlık bakışıyla yapmamak",
+        "D": "Taraftarı olunan takımı kamuoyuna açıklamak",
+        "E": "Spor olayını tarafsız değerlendirmek"
+      },
+      "correct_answer": "D",
+      "explanation": "Taraftarı olunan takım ya da kulüp kamuoyuna **açıklanmamalıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "taraftarı olunan takım ya da kulüp kamuoyuna açıklanmamalı"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q096",
+      "card_ids": [
+        "C041"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aileler çocuklarını bir kulübe kaydetmeden önce ne yapmakla yükümlüdür?",
+      "options": {
+        "A": "Federasyona başvurmakla",
+        "B": "Taraftar olmakla",
+        "C": "Çocuklarını test etmekle",
+        "D": "Organizasyonu araştırmakla",
+        "E": "Antrenöre para vermekle"
+      },
+      "correct_answer": "D",
+      "explanation": "Aileler kayıttan önce bu **organizasyonu araştırmakla** yükümlüdür.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Aileler, çocuklarını bir kulübe kaydetmeden önce bu organizasyonu araştırmakla yükümlüdür."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q097",
+      "card_ids": [
+        "C041"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ailenin çocuktan beklentisinde öncelik ne olmalıdır?",
+      "options": {
+        "A": "Madalya kazanmak",
+        "B": "Skor",
+        "C": "En iyi pozisyonda oynamak",
+        "D": "Karakter gelişimi",
+        "E": "Sürekli kadroda bulunmak"
+      },
+      "correct_answer": "D",
+      "explanation": "Öncelikle **karakter gelişimi** ön planda tutulmalı, sonra başarı beklenmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Öncelikle sporcuda karakter gelişimi ön planda tutulmalı, daha sonra başarı beklentisi içinde olunmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q098",
+      "card_ids": [
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporda tıbbın kötü yönetimi sporcular için nasıl bir tehdittir?",
+      "options": {
+        "A": "Örgütsel bir tehdit",
+        "B": "Bireysel bir sorun",
+        "C": "Önemsiz bir durum",
+        "D": "Geçici bir aksaklık",
+        "E": "Yalnızca ekonomik bir sorun"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporda tıbbın kötü yönetimi **örgütsel bir tehdittir**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Sporda tıbbın kötü yönetimi sporcular için örgütsel bir tehdittir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q099",
+      "card_ids": [
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Tıp öğrencilerinin doktor olmadan önce ettikleri, hastaları zarardan korumaya yönelik etik ilkeleri içeren yemin hangisidir?",
+      "options": {
+        "A": "Hakem yemini",
+        "B": "Cenevre sözleşmesi",
+        "C": "Olimpiyat yemini",
+        "D": "Sporcu yemini",
+        "E": "Hipokrat yemini"
+      },
+      "correct_answer": "E",
+      "explanation": "Tıp öğrencileri **Hipokrat yemini** eder.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Doktor olmadan önce tüm tıp öğrencileri Hipokrat yemini ederler."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q100",
+      "card_ids": [
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor hekiminin sorumlulukları açısından genç sporcularda yoğun reçetelenmemesi gereken ilaçlar hangileridir?",
+      "options": {
+        "A": "Aşılar",
+        "B": "Vitaminler",
+        "C": "Ağrı kesiciler, kas gevşeticiler ve antidepresanlar",
+        "D": "Sıvı takviyeleri",
+        "E": "Mineraller"
+      },
+      "correct_answer": "C",
+      "explanation": "**Ağrı kesiciler, kas gevşeticiler ve antidepresanlar** yoğun reçetelenmemelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Genç sporcularda bile ağrı kesiciler, kas gevşeticiler ve antidepresanların çok sık kullanıldığı görülmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q101",
+      "card_ids": [
+        "C043"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Fair play eğitiminin yönü hangi kitleye çevrilmelidir?",
+      "options": {
+        "A": "Emekli sporculara",
+        "B": "Profesyonel sporculara",
+        "C": "Yalnızca yöneticilere",
+        "D": "Yalnızca hakemlere",
+        "E": "İlk ve ortaöğretim çağı çocuk ve gençlerine"
+      },
+      "correct_answer": "E",
+      "explanation": "Fair play eğitiminin yönü **ilk ve ortaöğretim** çağı çocuk ve gençlerine çevrilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Bu nedenle, fair play eğitiminin yönü ilk ve ortaöğretim çağı çocuk ve gençlerine çevrilmelidir."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q102",
+      "card_ids": [
+        "C043"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fair play eğitiminin ilk ve ortaöğretim çağına yöneltilmesinin en geçerli gerekçesi nedir?",
+      "options": {
+        "A": "Okullarda spor yapılmaması",
+        "B": "Bu yaşta rekabetin çok yüksek olması",
+        "C": "Gençlerin profesyonel olması",
+        "D": "Ailelerin talebi",
+        "E": "Geleceğin sporcu, antrenör, hakem, yazar ve seyircisinin bu kitle içinden çıkacak olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Geleceğin spor paydaşları **bu kitle içinden çıkacaktır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Fair Play: Sorumlular ve Sorumluluklar",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Bunun en geçerli gerekçesi, geleceğin sporcu, antrenör, spor adamı, hakem, yazar ve seyircisinin bu kitle içinden çıkacak olmasıdır."
+      }
+    },
+    {
+      "id": "SPA2-B4-Q103",
+      "card_ids": [
+        "C028",
+        "C029"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi fair play uygulamalarından biri değildir?",
+      "options": {
+        "A": "İşbirliği-Takım arkadaşlığı aktiviteleri",
+        "B": "Empati Eğitimi",
+        "C": "Fair play oyunları",
+        "D": "Fair playi konuşma",
+        "E": "Teknik-taktik çalışmalar"
+      },
+      "correct_answer": "E",
+      "explanation": "İşbirliği aktiviteleri, empati eğitimi, fair play oyunları ve fair play üzerine konuşmalar **fair play uygulamalarıdır**; teknik-taktik çalışmalar değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Aşağıdakilerden hangisi fair play uygulamalarından biri değildir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q104",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir antrenörün sporcusuna empatik duyarlılıkla yaklaşımında aşağıdakilerden hangisi yer almaz?",
+      "options": {
+        "A": "Sporcusunun duygularını anlamak",
+        "B": "Sporcusunu kendi duyguları çerçevesinde anlamaya çalışmak",
+        "C": "Sporcusunun duygularını hissetmek",
+        "D": "Objektif bir tutum sergilemek",
+        "E": "Sporcusuna onu anladığını hissettirmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Empatide kişi **kendi duygularını bir tarafa bırakarak** karşı tarafın duygularını anlamaya çalışmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Bir antrenörün sporcusuna empatik duyarlılıkla yaklaşımında aşağıdakilerden hangisi yer almaz?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q105",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Antrenörün sporcusunda 'kural bilincinin' artırılmasına yönelik olarak aşağıdakilerden hangisini uygulaması gerekmektedir?",
+      "options": {
+        "A": "Kuralları tanıtma, öğretme ve içselleştirme",
+        "B": "Kurallar karşısında edilgen uyum sağlama",
+        "C": "Kurallara uymayanın ciddi şekilde cezalandırılması",
+        "D": "Kurallara karşı korku oluşturulması",
+        "E": "Kurallara uymayanların cezalandırılması"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporcular kuralları otorite baskısıyla değil neden önemli olduğunu kavrayarak **içselleştirmelidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Antrenörün sporcusunda “kural bilincinin” artırılmasına yönelik olarak aşağıdakilerden hangisini uygulaması gerekmektedir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q106",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcunun başarısını genelde haksız yollara başvurarak, hakemleri aldatarak sağlaması, sporcunun hangi değer türüne sahip olmadığını göstermektedir?",
+      "options": {
+        "A": "Ahlaksal değerler",
+        "B": "Sosyal Değerler",
+        "C": "Yasaklayıcı Değerler",
+        "D": "Varoluşçu Değerler",
+        "E": "Betimsel Değerler"
+      },
+      "correct_answer": "A",
+      "explanation": "Başarısını haksız yollarla, hakemleri aldatarak sağlayan sporcuda **ahlaksal değerlerden** bahsedilemez.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Sporcunun başarısını genelde haksız yollara başvurarak, hakemleri aldatarak sağlaması, sporcunun hangi değer türüne sahip olmadığını göstermektedir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q107",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi suçluların cezalandırılmasından ziyade doping kullanımının önlenebilmesi için yapılacak uygulamalardandır?",
+      "options": {
+        "A": "Doping kullananların cezalandırılması",
+        "B": "Doping kullanımını ortaya çıkaracak teknolojinin geliştirilmesi",
+        "C": "Dopingin spor için ne kadar etik dışı olduğunu gösteren eğitim programlarının kullanılması",
+        "D": "Doping kullanan sporcuların spor ortamından uzaklaştırılması",
+        "E": "Doping testlerinin artırılması"
+      },
+      "correct_answer": "C",
+      "explanation": "Dopingin etik dışı olduğunu gösteren **eğitim programları** ile suçluların cezalandırılmasından ziyade kullanım önlenebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Aşağıdakilerden hangisi suçluların cezalandırılmasından ziyade doping kullanımının önlenebilmesi için yapılacak uygulamalardandır?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q108",
+      "card_ids": [
+        "C031",
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Eylül antrenör, sporcularının kaybettikleri ve aşırı tepki verdikleri bir karşılaşma sonrasında 'Yenilgiden dolayı hayal kırıklığı yaşıyorsunuz. Tabii ki kaybetmek pek hoş değil. Fakat bu oyunu siz kazanmış olsaydınız ve rakipleriniz oyun sonunda sizlerle kavga etmek, ya da galibiyetinizi tesadüfi olarak kazanılmış bir başarı olarak yorumlasaydı kendinizi nasıl hissederdiniz?' diyerek konuşma ortamı yaratmıştır. Bu yaklaşım antrenörün hangi becerisini gösterir?",
+      "options": {
+        "A": "İşbirliği",
+        "B": "Kural bilinci",
+        "C": "Takım Arkadaşlığı",
+        "D": "Empati",
+        "E": "Sadakat"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporcuyu karşı tarafın duygularını anlamaya yönlendirmek **empati** becerisidir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Eylül antrenörün bu yaklaşımı onun aşağıdaki becerilerden hangisine sahip olduğunu göstermektedir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q109",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "İngiltere'de Soylular tarafından 18. ve 19. yüzyılda uygulanan amatör kuralların konulma nedeni aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "options": {
+        "A": "Profesyonel sporcuların daha nitelikli olması",
+        "B": "Profesyonel sporcuların belirli branşlarda yarışması",
+        "C": "Amatör sporcuların profesyonel sporculardan ayrılma isteği",
+        "D": "Soylu sınıfın, çalışan kesimi belirli spor dallarından uzak tutmak amacı",
+        "E": "Amatör sporcuların tecrübe kazanmasının engellenmesi"
+      },
+      "correct_answer": "D",
+      "explanation": "Soylu sınıf amatör kuralları **çalışan kesimi** belirli spor dallarından uzak tutmak amacıyla oluşturmuştur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "İngiltere'de Soylular tarafından 18. ve 19. yüzyılda uygulanan amatör kuralların konulma nedeni aşağıdakilerden hangisinde doğru olarak verilmiştir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q110",
+      "card_ids": [
+        "C028",
+        "C029"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörün fair play eğitiminde kullanacağı yöntemler arasında yer almaz?",
+      "options": {
+        "A": "İşbirliğine yönlendirme",
+        "B": "Kural bilinci oluşturma",
+        "C": "Kural dışı davranışlar için korku durumu yaratma",
+        "D": "Empati becerisi geliştirme",
+        "E": "Takım arkadaşlığı geliştirme"
+      },
+      "correct_answer": "C",
+      "explanation": "Kurallar **otorite baskısı ile değil** kavranarak içselleştirilmelidir; korku yaratmak bir yöntem değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Aşağıdakilerden hangisi antrenörün fair play eğitiminde kullanacağı yöntemler arasında yer almaz?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q111",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi fair play'e uyma nedenlerinden biri değildir?",
+      "options": {
+        "A": "Sporcunun özsaygısı",
+        "B": "Sporcunun kural bilincine sahip olması",
+        "C": "Sporcunun empatik beceriye sahip olması",
+        "D": "Sporcunun kazanma hırsının önde olması",
+        "E": "Sporcunun otokontrolü"
+      },
+      "correct_answer": "D",
+      "explanation": "Kazanma hırsının önde olması fair play'e uyma değil, **'ne pahasına olursa olsun kazanma'** anlayışına götürür.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Aşağıdakilerden hangisi fair play'e uyma nedenlerinden biri değildir?"
+      }
+    },
+    {
+      "id": "SPA2-B4-Q112",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcunun fair play davranışı üzerinde en etkili olan sorumlu kesim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hakemler",
+        "B": "Antrenörler",
+        "C": "Hekimler",
+        "D": "Medya",
+        "E": "Taraftarlar"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcu davranışlarının şekillenmesinde **antrenörlerin** etkisi ilk sırada yer alır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Sporcunun fair play davranışı üzerinde en etkili olan sorumlu kesim aşağıdakilerden hangisidir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        93
+      ],
+      "card_ids": [
+        "C001",
+        "C002"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q001",
+        "SPA2-B4-Q002",
+        "SPA2-B4-Q003",
+        "SPA2-B4-Q004"
+      ]
+    },
+    {
+      "section": "Amatör ve Profesyonel Sporda Fair Play Anlayışı",
+      "pages": [
+        93,
+        94,
+        95
+      ],
+      "card_ids": [
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q005",
+        "SPA2-B4-Q006",
+        "SPA2-B4-Q007",
+        "SPA2-B4-Q008",
+        "SPA2-B4-Q009",
+        "SPA2-B4-Q010",
+        "SPA2-B4-Q011",
+        "SPA2-B4-Q012",
+        "SPA2-B4-Q013",
+        "SPA2-B4-Q014",
+        "SPA2-B4-Q015",
+        "SPA2-B4-Q016"
+      ]
+    },
+    {
+      "section": "Sporcuların Fair Play'e Uyma ve Uymama Nedenleri",
+      "pages": [
+        95
+      ],
+      "card_ids": [
+        "C008",
+        "C009",
+        "C010"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q017",
+        "SPA2-B4-Q018",
+        "SPA2-B4-Q019",
+        "SPA2-B4-Q020",
+        "SPA2-B4-Q021",
+        "SPA2-B4-Q022",
+        "SPA2-B4-Q023",
+        "SPA2-B4-Q024"
+      ]
+    },
+    {
+      "section": "Doping, Şike ve Fair Play",
+      "pages": [
+        96,
+        97,
+        98
+      ],
+      "card_ids": [
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q025",
+        "SPA2-B4-Q026",
+        "SPA2-B4-Q027",
+        "SPA2-B4-Q028",
+        "SPA2-B4-Q029",
+        "SPA2-B4-Q030",
+        "SPA2-B4-Q031",
+        "SPA2-B4-Q032",
+        "SPA2-B4-Q033",
+        "SPA2-B4-Q034",
+        "SPA2-B4-Q035",
+        "SPA2-B4-Q036",
+        "SPA2-B4-Q037",
+        "SPA2-B4-Q038"
+      ]
+    },
+    {
+      "section": "Fair Play ile İlgili Temel Kavramlar",
+      "pages": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "card_ids": [
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q039",
+        "SPA2-B4-Q040",
+        "SPA2-B4-Q041",
+        "SPA2-B4-Q042",
+        "SPA2-B4-Q043",
+        "SPA2-B4-Q044",
+        "SPA2-B4-Q045",
+        "SPA2-B4-Q046",
+        "SPA2-B4-Q047",
+        "SPA2-B4-Q048",
+        "SPA2-B4-Q049",
+        "SPA2-B4-Q050",
+        "SPA2-B4-Q051",
+        "SPA2-B4-Q052",
+        "SPA2-B4-Q053",
+        "SPA2-B4-Q054",
+        "SPA2-B4-Q055",
+        "SPA2-B4-Q056",
+        "SPA2-B4-Q057",
+        "SPA2-B4-Q058",
+        "SPA2-B4-Q059",
+        "SPA2-B4-Q060",
+        "SPA2-B4-Q061",
+        "SPA2-B4-Q062"
+      ]
+    },
+    {
+      "section": "Okul Beden Eğitiminde Fair Play",
+      "pages": [
+        104
+      ],
+      "card_ids": [
+        "C026"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q063",
+        "SPA2-B4-Q064"
+      ]
+    },
+    {
+      "section": "Antrenör Eğitiminde Fair Play",
+      "pages": [
+        104,
+        105,
+        106
+      ],
+      "card_ids": [
+        "C027",
+        "C028",
+        "C029",
+        "C030"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q065",
+        "SPA2-B4-Q066",
+        "SPA2-B4-Q067",
+        "SPA2-B4-Q068",
+        "SPA2-B4-Q069",
+        "SPA2-B4-Q070",
+        "SPA2-B4-Q071",
+        "SPA2-B4-Q072"
+      ]
+    },
+    {
+      "section": "Fair Play Anlayışının Geliştirilmesinde Empati Eğitimi",
+      "pages": [
+        106,
+        107,
+        108
+      ],
+      "card_ids": [
+        "C031",
+        "C032",
+        "C033"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q073",
+        "SPA2-B4-Q074",
+        "SPA2-B4-Q075",
+        "SPA2-B4-Q076",
+        "SPA2-B4-Q077",
+        "SPA2-B4-Q078",
+        "SPA2-B4-Q079",
+        "SPA2-B4-Q080"
+      ]
+    },
+    {
+      "section": "Fair Play: Sorumlular ve Sorumluluklar",
+      "pages": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "card_ids": [
+        "C034",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C039",
+        "C040",
+        "C041",
+        "C042",
+        "C043"
+      ],
+      "question_ids": [
+        "SPA2-B4-Q081",
+        "SPA2-B4-Q082",
+        "SPA2-B4-Q083",
+        "SPA2-B4-Q084",
+        "SPA2-B4-Q085",
+        "SPA2-B4-Q086",
+        "SPA2-B4-Q087",
+        "SPA2-B4-Q088",
+        "SPA2-B4-Q089",
+        "SPA2-B4-Q090",
+        "SPA2-B4-Q091",
+        "SPA2-B4-Q092",
+        "SPA2-B4-Q093",
+        "SPA2-B4-Q094",
+        "SPA2-B4-Q095",
+        "SPA2-B4-Q096",
+        "SPA2-B4-Q097",
+        "SPA2-B4-Q098",
+        "SPA2-B4-Q099",
+        "SPA2-B4-Q100",
+        "SPA2-B4-Q101",
+        "SPA2-B4-Q102"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        119,
+        120
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPA2-B4-Q103",
+        "SPA2-B4-Q104",
+        "SPA2-B4-Q105",
+        "SPA2-B4-Q106",
+        "SPA2-B4-Q107",
+        "SPA2-B4-Q108",
+        "SPA2-B4-Q109",
+        "SPA2-B4-Q110",
+        "SPA2-B4-Q111",
+        "SPA2-B4-Q112"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 112,
+      "pdf_page": 120,
+      "note": "s.112 sol sütundaki taraftar/seyirci sorumlulukları metninin önünde ayrı bir alt başlık yok (Resim 4.7 açıklaması: 'Sporun bütün geleceği taraftara bağlıdır'). Kart başlığı 'Taraftarın Sorumlulukları' olarak verildi."
+    },
+    {
+      "page": 104,
+      "pdf_page": 112,
+      "note": "Beden eğitiminin uygun ortam sunma nedenlerinde 'organize sporlara göre (profesyonel, amatör) daha az göz önünde olması' yazıyor; ilgili soruda bu ifade kullanıldı."
+    },
+    {
+      "page": 119,
+      "pdf_page": 127,
+      "note": "Neler Öğrendik 1: 'Fair play uygulamaları' başlığı metinde liste olarak verilmiyor; şıklar metindeki antrenör uygulamalarından (işbirliği, empati, eğitsel oyunlar, fair play konuşmaları) türetilmiş. Anahtar E metinle uyumlu."
+    },
+    {
+      "page": 101,
+      "pdf_page": 109,
+      "note": "Graves düzeyleri arasında 'Toplumsal var olma düzeyi altıncı düzeyi oluşturmaktadır' ifadesi var; diğer düzeyler 'birinci...yedinci' sırasıyla anlatılmış, tabloya aynen aktarıldı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

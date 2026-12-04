@@ -1,0 +1,149 @@
+@page "/sinav"
+@page "/sinav/cevapli"
+@implements IDisposable
+@inject ExamRunner Runner
+@inject NavigationManager Nav
+@inject IJSRuntime Js
+
+<PageTitle>@(Mode == ExamMode.Answered ? "Sınav (Cevaplı)" : "Sınav")</PageTitle>
+
+<div class="page has-bottom-bar">
+    @if (Runner.Paper is not { } paper)
+    {
+        <div class="card center muted">Sınav hazırlanıyor…</div>
+    }
+    else
+    {
+        var index = Runner.CurrentIndex;
+        var question = paper.Questions[index];
+        var book = paper.BookOf(index);
+        var selected = Runner.SelectedAt(index);
+        var reveal = paper.Mode == ExamMode.Answered && Runner.IsLockedAt(index);
+
+        <div class="row between small" style="margin-bottom:.6rem">
+            <span class="chip">@(paper.Mode == ExamMode.Answered ? "Cevaplı" : "Sınav")</span>
+            <span class="chip">⏱ @Scoring.FormatDuration(Runner.Elapsed)</span>
+        </div>
+
+        <div class="card book @BookStyles.CssClass(book)">
+            <div class="question-head">
+                <span class="question-book">@book.Title</span>
+                <span class="question-counter">@(index + 1) / @paper.Count</span>
+            </div>
+
+            <QuestionTextView Question="question.Question" />
+
+            <OptionList Presented="question" Selected="selected" Reveal="reveal"
+                        OnSelect="key => SelectAsync(key)" />
+
+            @if (reveal)
+            {
+                <AnswerDetails Question="question.Question" />
+            }
+            else if (selected is not null)
+            {
+                <div class="row" style="margin-top:.7rem">
+                    <button class="btn-sm btn-ghost" @onclick="ClearAsync">Cevabı kaldır</button>
+                </div>
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-head">
+                <h3>Soru haritası</h3>
+                <span class="spacer faint">@Runner.AnsweredCount cevaplı · @Runner.BlankCount boş</span>
+            </div>
+            <div class="map">
+                @for (var i = 0; i < paper.Count; i++)
+                {
+                    var target = i;
+                    var css = "";
+                    if (Runner.SelectedAt(target) is not null)
+                    {
+                        css += " answered";
+                    }
+
+                    if (target == index)
+                    {
+                        css += " current";
+                    }
+
+                    <button class="@(BookStyles.CssClass(paper.BookOf(target)) + css)"
+                            @onclick="() => GoAsync(target)">
+                        @(target + 1)
+                    </button>
+                }
+            </div>
+        </div>
+
+        <div class="bottom-bar">
+            <div class="inner">
+                <button disabled="@(index == 0)" @onclick="() => GoAsync(index - 1)">← Geri</button>
+                @if (index == paper.Count - 1)
+                {
+                    <button class="btn-green grow" @onclick="FinishAsync">Bitir</button>
+                }
+                else
+                {
+                    <button class="btn-primary grow" @onclick="() => GoAsync(index + 1)">İleri →</button>
+                }
+                <button class="btn-ghost btn-sm" @onclick="FinishAsync">Bitir</button>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private Timer? _timer;
+
+    private ExamMode Mode => Nav.Uri.Contains("cevapli", StringComparison.OrdinalIgnoreCase)
+        ? ExamMode.Answered
+        : ExamMode.Normal;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!Runner.HasExam || Runner.Paper!.Mode != Mode)
+        {
+            await Runner.StartAsync(Mode);
+        }
+
+        // Süre, sınav açıldığı andan "Bitir"e kadar duvar saatiyle sayılır.
+        _timer = new Timer(_ => InvokeAsync(StateHasChanged), null, 1000, 1000);
+    }
+
+    private async Task SelectAsync(string originalKey)
+    {
+        await Runner.SelectAsync(Runner.CurrentIndex, originalKey);
+
+        // Cevaplı modda cevap gösterildiği için otomatik ilerlemeyiz; kullanıcı okur, sonra geçer.
+    }
+
+    private Task ClearAsync() => Runner.ClearAsync(Runner.CurrentIndex);
+
+    private async Task GoAsync(int index)
+    {
+        await Runner.GoToAsync(index);
+        await Js.InvokeVoidAsync("kad2.scrollTop");
+    }
+
+    private async Task FinishAsync()
+    {
+        var blanks = Runner.BlankCount;
+        if (blanks > 0)
+        {
+            var ok = await Js.InvokeAsync<bool>(
+                "kad2.confirm",
+                $"{blanks} soru boş. Sınavı bitirmek istiyor musun?");
+
+            if (!ok)
+            {
+                return;
+            }
+        }
+
+        await Runner.FinishAsync();
+        Nav.NavigateTo("sonuc");
+    }
+
+    public void Dispose() => _timer?.Dispose();
+}

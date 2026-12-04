@@ -1,0 +1,2831 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SPA2",
+    "title": "Sporda Psikososyal Alanlar II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SPA2-B6",
+    "number": 6,
+    "title": "Antrenörlük Meslek Etiği I",
+    "pages": [
+      158,
+      175
+    ],
+    "pdf_pages": [
+      166,
+      183
+    ],
+    "keywords": [
+      "Meslek",
+      "Etik",
+      "Spor",
+      "Antrenör"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Meslek ve Etik",
+        "text": "Meslek ve etik kavramlarını tanımlayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Meslek ve Etik",
+        "text": "Antrenörlüğü bir meslek olarak ifade edebilme"
+      },
+      {
+        "id": 3,
+        "title": "Mesleki Etik İlkeler ve Önemi",
+        "text": "Mesleki etik ilkelerin önemini açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Sporda Meslek Etiği",
+        "text": "Sporda meslek etiği kavramının önemini açıklayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "text": "Sporcu sağlığına ilişkin antrenörlük meslek etik ilkelerini ifade edebilme"
+      },
+      {
+        "id": 6,
+        "title": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "text": "Sporcu güvenliğine ilişkin antrenörlük meslek etik ilkelerini ifade edebilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Sporda Temel Eğitici Kadro: Antrenörler",
+      "content": "Spor; kendine özgü kuralları ile tek başına ya da toplu yapılabilen, yarışmaya dayalı, fiziksel ve zihinsel gelişime zemin sağlayan **eğlenceli ve eğitici** bir uğraştır. Sporda **temel eğitici kadro** denildiğinde akla ilk gelen antrenörlerdir. Sporun gelişmesinde temel yapı taşları olan antrenörlerin, sporun tüm taraflarına (sporcu, yönetici, hakem, basın vb.) karşı sorumluluklarını **adalet, eşitlik, saygı** gibi temel ahlaki değerlere bağlı yerine getirmesi sporun doğru eksende gelişmesi için son derece önemlidir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Giriş",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Sporda temel eğitici kadro denildiği zaman akla ilk gelen “Antrenörler”dir."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "İşini Bilmenin Bedeli",
+      "content": "Bir fabrikada arızalanan ana makineyi teknisyenler çalıştıramayınca dışarıdan uzman çağrılır; uzman makinenin belli bir noktasına çekiçle dikkatlice sert bir vuruş yapar ve makine çalışır. Gönderdiği 1.000 dolarlık faturanın ayrıntısı şöyledir: makineye çekiçle vurma bedeli **1 dolar**, **nereye vuracağını bilme bedeli 999 dolar**. Bu öykü mesleki bilginin, yani işini bilmenin değerini gösterir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Giriş",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Nereye vuracağını bilme bedeli…999 dolar"
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Meslek ve Etiğin Önemi",
+      "content": "Bir meslek sahibi olmak bireyler için **kendini gerçekleştirme**, toplumda var olma, değer görme, kısacası sosyal, zihinsel ve fiziksel iyi olma anlamında son derece önemlidir. Meslekler toplumların sağlık, eğitim, güvenlik gibi temel ihtiyaçlarını karşılarken meslek sahiplerinin **işe yaradığı duygusunu** yaşamasına imkân verir. Mesleklerin kabulü ve değer görmesi sadece üretilen mal ve sunulan hizmetle gerçekleşmez; üretim ve sunuşun **tüm aşamalarında** bir takım değerlere sahip olmak gerekir. Etik toplumsal hayatı düzenlediği gibi meslek hayatını da düzenleyen ilke ve kuralları ortaya koyarak **sağlıklı bir iş ortamı** sağlar; bu nedenle spor etiği, tıp etiği, siyaset etiği, sanat etiği, yönetim etiği gibi **tüm iş kollarında** etiğe ihtiyaç duyulur.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek ve Etik",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Etiğin gerekli olmadığı bir iş kolu yok denebilir."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Meslek Tanımı ve Sınıflandırılması",
+      "content": "Meslek; belli bir eğitim ile kazanılan **sistemli bilgi ve becerilere** dayalı, insanlığa yararlı mal üretmek, hizmet vermek ve karşılığında para kazanmak için yapılan, kuralları toplumca belirlenen ve **etik değerlere sahip etkinlikler bütünüdür**. Kimileri para kazanmak için yapılan bütün etkinlikleri meslek olarak tanımlarken kimileri tanımın bazı koşulları barındırması gerektiğini belirtir. Meslekler alınan eğitim düzeyi ve görevin niteliğine göre '**Uzman Meslekler**' ve '**Beceriye Dayalı Meslekler**' olarak sınıflandırılır: uzman meslekler daha çok **akademik eğitim** ağırlıklı bir eğitim, beceriye dayalı meslekler mesleki eğitim ve beceri eğitimi gerektirir. Mesleğin en önemli özelliklerinden biri etik değerlere sahip olmasıdır; meslek erbapları mesleklerini **sadece para kazanma aracı** olarak görmemelidir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek Kavramı",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Meslek, belli bir eğitim ile kazanılan sistemli bilgi ve becerilere dayalı, insanlığa yararlı mal üretmek, hizmet vermek ve karşılığında para kazanmak için yapılan, kuralları toplumca belirlenen ve etik değerlere sahip etkinlikler bütünüdür."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Bir Uğraşın Meslek Olabilmesi İçin Özellikler",
+      "content": "Bir uğraşın meslek olabilmesi için taşıması gereken **altı temel özellik** vardır. Meslek hem kişinin kendi değerlerini hem de **başkalarına fayda** sağlamayı gözeten bir uğraştır: bir antrenör mesleğini yalnızca maddi kazanç için değil, sporcularının başarılarını ve gelişimlerini sağlamak için de yapar.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Uğraşın Meslek Olabilmesi İçin Taşıması Gereken Özellikler",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Örneğin bir antrenör mesleğini yalnızca maddi kazanç elde etmek için değil sporcularının başarılarını ve gelişimlerini sağlamak için de yapar."
+      },
+      "list": [
+        "Toplumda önemli bir işlev görmeli; eğitim, sağlık, güvenlik gibi kaçınılmaz bir gereksinimi karşılamalı",
+        "Sadece kişinin kendi doyumunu değil, karşı tarafın da yararını gerektirir",
+        "Sistemli bilgi ve becerilerden oluşan belirli bir eğitimle kazanılır",
+        "Kendine özgü teknikleri vardır; bunlar araştırmalarla bilgi birikiminin artmasıyla olur",
+        "Ekonomik kazanç sağlar ancak yalnızca bunun için yapılmaz; insan kendini gerçekleştirmek için meslek sahibi olur",
+        "Kendine özgü değer ve etik ilkeleri vardır (öğretmenlik, antrenörlük, polislik meslek etiği)"
+      ]
+    },
+    {
+      "id": "C006",
+      "title": "Antrenörlük Mesleği ve Yasal Tanım",
+      "content": "Antrenörlük mesleği; sporcuların ve spor takımlarının performansını geliştirmeyi ve **optimize etmeyi**, antrenman planlaması yapmayı, eğitim programlarını organize etmeyi, sporcuların teknik ve taktik becerilerini geliştirerek yarışmaya hazırlamayı hedefleyen bir meslektir. Antrenör Eğitimi Yönetmeliğine göre antrenör, kademeler itibariyle **temel eğitim ve uygulama eğitiminden** oluşan antrenör eğitim programını tamamlayan, **Spor Bakanlığı ve ilgili spor federasyonlarından** antrenörlük belgesini alan kişidir. Antrenör ayrıca bilimin ışığında bilgileri sporcunun başarısı için kullanan, bunları spor becerileri ve stratejilerle birleştirip **farklı mizaçlardaki** insanlara uygulayabilen kişidir; iyi bir organizatör, yönetici, motive edici ve sporcuya **bağımsızlığını, yeterliliğini** kazandıran bir eğitimci olmalıdır.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Antrenör Eğitimi Yönetmeliğine göre antrenör, kademeler itibariyle temel eğitim ve uygulama eğitiminden oluşan antrenör eğitim programını tamamlayan Spor Bakanlığı ve ilgili spor federasyonlarından antrenörlük belgesini alan kişidir"
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Antrenör Sporun Temel Taşıdır",
+      "content": "Antrenör sorumluluklarının farkında olmasının yanı sıra yeni gelişme ve uygulamaları takip etmeli, kuramsal bilgiler ile uygulama alanı arasında bağ kurmalı ve **teoriyi uygulamaya** aktarmalıdır. Antrenör spor bilimcilerinden, spor hekimlerinden ve spor psikologlarından aldığı bilgileri **yorumlayıp içselleştirip** sporcularının eğitiminde kullanmalıdır. Antrenör **sporun temel taşıdır**: antrenöre ne kadar imkân sağlanır, ne kadar iyi eğitilir ve yeterlilikleri geliştirilirse yetiştireceği sporcular da **o kadar iyi performans** gösterir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Tanımlardan da anlaşıldığı gibi antrenör, sporun temel taşı olmaktadır."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "İdeal Antrenörün Özellikleri",
+      "content": "İdeal bir antrenörde iyi bir **branş bilgisi**, iyi bir **genel kültür** bilgisi ve **kişisel ve karakter** özelliklerinin uygunluğu bulunmalıdır. Branş bilgisinin yanında **spor hekimliği, biyomekanik, pedagoji, istatistik** gibi yardımcı disiplinlerde derinlemesine ve köklü bir eğitim gerekir. Genel kültür, antrenörün karakterini ve sporcuyla ilişkisini olumlu etkileyebilir ve çevreyle iletişimine yardımcı olur. Branş ve genel kültür bilgisi eğitimle kazandırılabildiği halde, kişisel ve karakter özelliğinin uygunluğu herhangi bir disipline dayalı bilgiyle kazandırılamaz; yalnızca **kendini sürekli geliştirmekle** sağlanabilir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "antrenörün kişisel ve karakter özelliğinin uygunluğu herhangi bir disipline dayalı bilgiyle kazandırılmamaktadır. Bu özellik, yalnızca kendini sürekli geliştirmekle sağlanabilmektedir."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Antrenör Bir Rol Modeldir",
+      "content": "Antrenörün sporcuların eğitimindeki rolü yalnızca müsabakalara hazırlamak değil, aynı zamanda sporcusuna **rol model olmaktır**. Unutulmaması gereken maddeler vardır. Atatürk: 'Spor yalnız beden kabiliyetinin bir üstünlüğü sayılmaz. İdrak ve ahlak da bu işe yardım eder. Zeka ve kavrayışı kısa olan kuvvetliler, zeka kavrayışı yerinde olan daha az kuvvetliler ile başa çıkamazlar. Ben sporcunun **zeki, çevik ve aynı zamanda ahlaklısını** severim.'",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Ancak antrenörün sporcuların eğitimindeki rolü yalnızca müsabakalara hazırlamak değil, aynı zamanda sporcusuna rol model olmaktır."
+      },
+      "list": [
+        "Antrenörün NE bildiği kadar, bildiğini NASIL aktardığı önemlidir",
+        "İlkokul öğretmeni temel değerleri kazandırmada ne kadar önemliyse sporcu için de ilk antrenör doğru örnek olma adına o kadar önemlidir",
+        "Sporcular çoğu zaman anne babalarından çok antrenörleriyle zaman geçirir ve onları rol model alır",
+        "Gençlikte edinilen temel değerler sporcuları hayatları boyunca takip eder"
+      ]
+    },
+    {
+      "id": "C010",
+      "title": "Etik ve Ahlak",
+      "content": "Hangi davranışın iyi, hangisinin kötü olduğunu felsefe bilimine göre insanın **vicdanı** belirler. **Felsefenin bir disiplini** olan etik, insan davranışlarını mevcut ahlakilik koşulları altında değerlendiren, ahlaki değerlerin ve ilkelerin temellerini ve özünü araştıran bir bilimdir. Ahlak doğru-yanlış, iyi-kötü ile yaptığımız davranışları ve sonuçlarını değerlendirmeyi; etik ise ahlaki tutumlarımızın arkasında yatan yargıları ele alır. Etik bir davranışın doğru ya da yanlış olduğunu belirleyen ilkeler iken ahlak bu davranışın yaşama aktarılmasıdır; yani **etik ilke, ahlak ise davranıştır**. Türk Dil Kurumu etiği '**töre bilimi**; çeşitli meslek kolları arasında tarafların uyması gereken davranışlar bütünü; ahlaki, ahlak ile ilgili' olarak tanımlar.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Etik, bir davranışın doğru ya da yanlış olduğunu belirleyen ilkeler iken, ahlak bu davranışın yaşama aktarılmasıdır. Yani etik ilke, ahlak ise davranıştır."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Etiğin İki Yönü",
+      "content": "Etiğin **toplumsal ve kişisel** olmak üzere iki yönü vardır: biri kişinin iç boyutlarını yansıtan **vicdanı ile ilişkili**, diğeri toplumsal yönü oluşturan **kültürel ve sosyal yaşam** süreçleriyle ilişkilidir. Etik yalnızca öznel değer yargılarının oluşturduğu kurallardan değil, toplum tarafından oluşturulan ve benimsenen genel değer yargılarından da oluşur; bu yargılar toplum içindeki düzeni ve insan davranışlarının olumlu yönde şekillenmesini sağlar. İnsanların doğru ile yanlış arasında yaptıkları tercihler **etiğin konusunu** oluşturur. Etik insanların toplum içinde verdikleri kararları, niyetlerini ve yaptıklarını inceler; yaşamda nihai değeri olan şeyleri ve **adil bir toplumda** neler olması gerektiğini tartışır.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Etiğin hem toplumsal hem de kişisel olmak üzere iki yönü vardır."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Meslek Etiği ve Evrensel Mesleki Etik İlkeler",
+      "content": "Türk Dil Kurumu sözlüğü meslek etiğini 'çeşitli meslek kolları arasında tarafların **uyması veya kaçınması gereken** davranışlar bütünü' olarak tanımlar. Meslek etiği bir mesleğin uygulamasındaki **standartların** ne olduğunu ortaya koyar ve iş dünyasında aynı meslek gruplarının **ortak etik ilkelere** sahip olmasını sağlar. Bir meslek alanındaki yeterlilik sadece o alana ait bilgi ve becerilere değil, **doğru tutum ve davranışlara** sahip olmakla da ilişkilidir; bu tutum ve davranışlar evrensel boyutta kabul görmüş değerlere uygun olmalıdır. Meslek gruplarının evrensel değerler temelinde mesleki etik ilkelere sahip olmaları beklenir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 162,
+        "pdf_page": 170,
+        "quote": "Bir meslek alanındaki yeterlilik sadece o alana ait bilgi ve becerilere sahip olmakla değil, o alana ilişkin doğru tutum ve davranışlara sahip olmakla da ilişkilidir."
+      },
+      "list": [
+        "Adalet",
+        "Eşitlik",
+        "Dürüstlük ve Doğruluk",
+        "Tarafsızlık",
+        "Sorumluluk",
+        "Hümanizm",
+        "Bağlılık",
+        "Hukukun Üstünlüğü",
+        "Sevgi",
+        "Hoşgörü",
+        "Laiklik",
+        "Saygı",
+        "Tutumluluk",
+        "Demokrasi",
+        "Olumlu İnsan İlişkileri",
+        "Açıklık",
+        "Hak ve Özgürlükler",
+        "Emeğin Hakkını Verme",
+        "Yasadışı Emirlere Karşı Direnme"
+      ]
+    },
+    {
+      "id": "C013",
+      "title": "Mesleki Etik İlkelerin Amaçları ve Görevleri",
+      "content": "Mesleki etik belirli bir meslek grubu tarafından oluşturulan, uyulması yönünde zorlayan, **uymayanları meslekten dışlayan**, meslek ortamını düzenleyen kurallar ve ilkeler bütünüdür. Her mesleğin **kendine özgü etik ilkeleri** bulunur.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "Mesleki etik belirli bir meslek grubu tarafından oluşturulan, uyulması yönünde zorlayan, uymayanları meslekten dışlayan, meslek ortamını düzenleyen kurallar ve ilkeler bütünüdür."
+      },
+      "list": [
+        "Meslek üyelerinin birbirleri üzerinde kurdukları baskıyla etik davranışı teşvik eder",
+        "Yönetici ya da patronların çalışanlar üzerinde despot olmalarını önler",
+        "Belirsiz durumlarda nasıl davranılacağı konusunda yol gösterir",
+        "Meslek üyelerini doğru davranışa motive ederek daha az yanlış davranış sergilenmesini sağlar",
+        "Meslek çıkarlarını her zaman korur"
+      ]
+    },
+    {
+      "id": "C014",
+      "title": "Mesleki Etik İlkelerin Önemi",
+      "content": "İnsanlar meslek hayatlarında karşılaştıkları **ikilemlerde** neyin doğru neyin yanlış olduğuna, nasıl davranmaları gerektiğine karar veremediklerinde mesleki etik ilkeleri onlara **yol gösterir**; doğru olanı seçmeyi, etik davranmayı ve etik dışı davranışlardan uzak durmayı sağlar. Etik kurallar ve standartlar meslek mensuplarının çalışma ortamlarını **düzenleyen, iyileştiren ve geliştiren** imkânlar sağlar. Önceden oluşturulan standartlar ve kurallar bir işin nasıl yapılacağını netleştirirken işi herkesin **aynı düzende** yapmasında, dürüstlük, güven, sorumluluk gibi ilkelerle kişilerarası ilişkilerin düzenlenmesinde ve kurum içindeki ahlaki eylemlerin gerçekleştirilmesinde önemlidir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "İnsanlar meslek hayatlarında karşılaştıkları ikilemlerde, neyin doğru neyin yanlış olduğuna, nasıl davranmaları gerektiğine ya da ne yapacakları konusunda karar veremediklerinde mesleki etik ilkeleri onlara yol gösterir."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Sporda Meslek Etiği: Neden Gerekli?",
+      "content": "Spor toplumumuzun **kültürel ve ahlaki değerlerini** içinde bulunduran ve sporcuların bu değerlerle tanışmasını sağlayan bir unsurdur. Spor ortamları çözülmesi gereken **ahlaki ikilemler** sunmanın yanı sıra **doğruluk, dürüstlük, sorumluluk ve alçak gönüllülük** gibi ahlaki erdemleri geliştirmek için fırsatlar da verir; ancak spor ortamları yalnızca ahlaki değerlerle donatılmamıştır. **New Mexico** Üniversitesi futbol takımı oyuncusunun rakibi tarafından saçlarından tutulup yerde sürüklenmesi, basketbol taraftarlarının rakibin dikkatini dağıtmak için küfür etmesi, oyuncunun rakibi üzecek şeyleri kasten söylemesi gibi etik dışı davranışların sporda hızla artması sporda meslek etiği kavramının **gerekliliğini** ortaya koyar.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "etik dışı davranışların sporda gün geçtikçe hızla artması sporda meslek etiği kavramının gerekliliğini ortaya koymaktadır."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Sporda Meslek Etiği Kavramı",
+      "content": "Mesleki etik her meslek grubunun **evrensel değerlere bağlı** kalarak kendine özgü oluşturduğu ilke ve kurallar bütünüdür; adalet, eşitlik, saygı, hoşgörü, sevgi gibi evrensel değerleri içerir. Spor da bu meslek gruplarından biridir; sporcu, antrenör, hakem gibi **tüm paydaşların** sporda etik değerleri önemsemesi gerekir. Spor **etik temele dayalı** ve değerli, kültürel bir uygulamadır. Sporda yaşanan etik davranışlar bireylerin ve toplumların karakterlerini olumlu etkiler. Sonuca odaklanan sporcuların **hile, şiddet ve şike** gibi etik dışı davranışlarının tüm toplum tarafından **hoş görülmemesi** bu olayların azalmasını sağlar.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Spor etik temele dayalı ve değerli, kültürel bir uygulamadır."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Sporda Etik Davranış Örnekleri",
+      "content": "2013'te 19 Yaş Altı Milli Takımı'nın Rusya ile maçında **Salih Uçan** sakatlanan rakibini omuzlayıp saha dışına taşımıştır. Harb-İşspor-Yenikent kızlar voleybol maçında Melek Arslan son sette 20-19 öndeyken hakemin lehine verdiği sayıyı '**sayı rakibimizin**' diyerek rakibe verdirmiştir. 11 yaşındaki minik sporcu Muğla'daki kros seçmelerinde başlangıçta düşen arkadaşını yarışı bırakarak **ambulansa kadar** taşımıştır. Fair-play gereği topu karşı takıma vermek isteyen Muhammet Emin Sarıkaya'nın vuruşu Hırvat kalecinin hatasıyla gol olunca, santra sonrası kaleci Murat Akşit topu **kendi ağlarına** göndererek rakibin mağduriyetini telafi etmiş ve maç 1-1 bitmiştir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Santra vuruşu sonrası meşin yuvarlağı ayağıyla kontrol eden kaleci Murat Akşit, topu kendi ağlarına göndererek rakibin mağduriyetini telafi etmiş"
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Spor Etiği ve Önemi",
+      "content": "Spor etiği genel anlamda sporun gelişmesinde önemli rol oynayan sporun tarafları olarak antrenör, hakem, sporcu ve spor yöneticilerinin görev ve sorumluluklarını **dürüstlük, adalet, açıklık, tarafsızlık ve saygı** gibi evrensel değerler doğrultusunda yerine getirmeleridir. Sporun gerçek anlamı ile varlığının sürdürülmesinde davranışların etik ilkelere uygunluğu son derece önemlidir; sporun gerçek amacından saptırılıp çıkarlar için araç haline gelmesi ve ahlak değerlerinin yerini **maddi değerlerin** alması spor etiğine duyulan ihtiyacı ortaya koyar. Spor etiğinin temel amacı bireylere evrensel etik ilkeleri benimsetip bu ilkelerin sportif ortamlarda **davranış boyutunda** sergilenmesini sağlamaktır. Davranışları sporcularca **sürekli gözlenen** antrenörlerin spor etiği konusunda eğitilmesi önemlidir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Spor etiğinin temel amacı da bireylere spor alanında kabul görmüş evrensel etik ilkelerin benimsetilerek bu ilkelerin sportif ortamlarda davranış boyutunda sergilenmesini sağlamaktır."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Antrenörlük Neden Bir Meslektir?",
+      "content": "Antrenörler sporcular için **temel rol modeldir**; bu nedenle antrenörlük meslek etiği ilkelerine uygun davranarak bugünün sporcularının yarının **yetkin ve ahlaklı** antrenörleri olarak yetiştirilmesinden sorumludurlar. Antrenörlük beş özelliği nedeniyle bir meslektir. Ayrıca bir antrenör '**Genel Prensipler**' çerçevesinde görevini yerine getirmelidir: işleri ile ilgili **yüksek standartlara** sahip olmak, **kendi eksikliklerini bilmek** ve bunları eğitim, antrenman ve deneyimlerle giderecek yeterliliğe sahip olmak, dürüstlük, profesyonel sorumluluk, **katılımcılara saygı** ve yaptığı işin sorumluluğunu almak.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 165,
+        "pdf_page": 173,
+        "quote": "Antrenörler sporcular için temel rol modeldir."
+      },
+      "list": [
+        "Sistemli bir eğitim gerektirmesi",
+        "Toplumun spor alanında gelişmesinde en önemli rolü üstlenmesi",
+        "Yapılan işin karşılığında para kazanılmasıyla birlikte sporcuların başarısıyla manevi bir doyum sağlaması",
+        "Araştırma ve deneylerle geliştirilerek kendine özgü tekniklere sahip olması",
+        "Kendine özgü etik ilkelere sahip olması"
+      ]
+    },
+    {
+      "id": "C020",
+      "title": "Metin Oktay'ın Jübilesi",
+      "content": "Metin Oktay 1968-1969 sezonundaki jübile maçında Fenerbahçe ile karşılaşmak ister. Fenerbahçe yöneticisi Eşref Aydın **10 dakikalığına** da olsa Fenerbahçe formasını giymesini ister; Metin Oktay '**Şeref duyarım**' cevabını verir. Jübile maçında Metin Oktay ile **Can Bartu** formalarını değiştirir; 10 dakikalığına Metin Oktay Fenerbahçe, Can Bartu Galatasaray forması ile mücadele eder. Metin Oktay 23 Ağustos 1969'da İstanbul'da son kez seyircisinin karşısına çıkar; maçın 52. dakikasında omuzlara alınarak Mithatpaşa'ya veda eder ve maç 1-1 berabere biter.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "Metin Oktay, Fenerbahçeli yöneticinin bu isteğine “Şeref duyarım” cevabını verir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Gelişimin Dört Temel Alanı",
+      "content": "Antrenörler gelişimin fiziksel gelişimle birlikte sosyal, zihinsel ve duygusal olmak üzere **dört boyutta** sağlıklı olması gerektiğini unutmamalıdır; fiziksel, zihinsel, sosyal ve duygusal gelişim alanları birbirleriyle **sürekli etkileşim** içindedir. Yetkin bir antrenör sporcular arasında bu gelişim düzeylerinde önemli farklılıklar olabileceğini unutmamalı, **gelişimsel farklılıkları** dikkate alarak antrenman planlaması yapmalıdır; bu planlamada temel değer **sporcu sağlığı ve güvenliğidir**.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "Bu planlamada temel değer sporcu sağlığı ve güvenliğidir."
+      },
+      "table": {
+        "columns": [
+          "Gelişim alanı",
+          "Tanımladığı"
+        ],
+        "rows": [
+          [
+            "Fiziksel",
+            "Fizyolojik yapıdaki değişimler (boy, ağırlık, vücut yapısı, vücut kompozisyonu, fiziksel sağlık, motor beceri koordinasyonu, esneklik, dayanıklılık, kuvvet)"
+          ],
+          [
+            "Zihinsel",
+            "Karar verme ve oyun kuralları ile takım kavramlarını anlamayı etkileyen hafıza, bilgi işleme, düşünme yetenekleri, dil ve algılamalar"
+          ],
+          [
+            "Sosyal",
+            "İnsanlarla etkili etkileşimde olma ve iyi geçinme (sporcu-antrenör, sporcu-takım arkadaşları); takım içindeki rolleri anlama"
+          ],
+          [
+            "Duygusal",
+            "Kişilik gelişiminin parçası; duyguları kontrol edebilme yeteneği (maç öncesi, sırası ve sonrası sinir ve kaygı kontrolü)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Minik ve Yıldızlarda Gelişim Özellikleri",
+      "content": "Minik ve yıldızlar kategorilerinde yarışan sporcuların fiziksel, zihinsel, sosyal ve duygusal gelişim özellikleri dikkate alınarak gelişimlerine zarar vermeden antrenman planlaması yapılmalıdır. Bu dönemde fiziksel büyümedeki **ani artış** motor gelişimi olumsuz etkileyebilir; **ince motor beceri koordinasyonunda** zorluklara ve hareketlerin hantal yapılmasına neden olabilir. Sporcu zamanlama ve koordinasyon gerektiren yeni becerileri öğrenmede zorlanabilir. Gelişmedeki hızlı artış **kuvvet kaybına**, bu da tekniğin bozulmasına, diğer vücut bölgelerine gereksiz yük binmesine ve sakatlanmaya neden olabilir. Bu dönemde ruh hallerinde kısa süreli ani değişimler ve **duygusal patlamalar** görülür; yeni bir beceriyi öğrenmede zorlanan sporcuda **aşırı sinirlilik** görülebilir, **düşme korkusu** kaygı yaratır.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "Örneğin bu dönemde fiziksel büyümedeki ani artış sporcunun motor gelişiminde olumsuz bir etkiye yol açabilir"
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Sporcu Sağlığına İlişkin Etik İlkeler",
+      "content": "Minik ve yıldızlar gruplarında görev alan antrenörler sporcu sağlığına ilişkin etik ilkeleri benimseyerek davranışlarında sergilemelidir. Antrenör sporcularının **sağlıklarını kazanmanın önünde** tutar.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "sporcularının sağlıklarını kazanmanın öneminden üstün tutar"
+      },
+      "list": [
+        "Sakatlığı önleyici tedbirleri alır (saha, malzeme vb.)",
+        "Sporcularını yarışma için fiziksel olarak hazırlar",
+        "Sakatlanmalarda uygun müdahaleyi sağlar; şiddetli sakatlanmalarda ani kriz yönetimini sağlar",
+        "Sakatlanmalarda daha yetkin sağlık personelini önerir ve yönlendirir",
+        "Sakatlanmış sporcuların güvenli dönüşü için sağlık personeli/fizyoterapistle çalışır",
+        "Sporcularının sağlıklarını kazanmanın öneminden üstün tutar",
+        "Rakibi sakatlamaya yönelik davranışlara izin vermez",
+        "Sakatlanan sporcuyu oyundan alır",
+        "Zarar verecek antrenman tekniklerinden kaçınır",
+        "Zararlı ilaç kullanımına karşı bilgilendirerek önleyici tutum sergiler",
+        "Doktor reçete ile yazmadıkça ilaç kullanımı konusunda tavsiyede bulunmaz",
+        "Tütün maddesi ve alkol kullanmamalarını destekler"
+      ]
+    },
+    {
+      "id": "C024",
+      "title": "Yanlış Antrenman ve Sakatlıklar",
+      "content": "Antrenör sporcusu için çok önemli bir yere sahiptir; **düzgün bir antrenman metodu** uygulanmayan sporcularda sıklıkla sakatlıklar meydana gelir. Bir zamanlar Galatasaray futbol takımını çalıştıran **Igor Tudor** uyguladığı antrenmanların ağır olması sebebiyle eleştiri almış, sporcularda çeşitli sakatlıklar meydana gelmiştir. Beşiktaş takımında da yapılan antrenmanlar sonucu müsabakada ortaya çıkan sakatlıklar eleştirilere yol açmıştır. **Dizler** sakatlanmanın en sık yaşandığı yerdir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 168,
+        "pdf_page": 176,
+        "quote": "Düzgün bir antrenman metodu uygulanmayan sporcularda sıklıkla sakatlıklar meydana gelir."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Sporcu Güvenliğine İlişkin Etik İlkeler",
+      "content": "Antrenörlerin önemle üzerinde durmaları gereken temel konulardan biri sporcu güvenliğidir. Antrenman esnasında, yarışma sırasında ve seyahatlerde sporcu güvenliği **başta antrenör** olmak üzere ilgili yetkililer tarafından sağlanmalıdır. 'Sporcularınız bir anne babanın size emanet ettiği **en değerli varlıklarıdır**! Her bir sporcunuzu **kendi evladınızı** korur gibi korumalısınız.'",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Güvenliği",
+        "page": 168,
+        "pdf_page": 176,
+        "quote": "Sporcularınız bir anne babanın size emanet ettiği en değerli varlıklarıdır!"
+      },
+      "list": [
+        "Yarışma ve antrenmanlarda güvenli bir çevre sağlar",
+        "Antrenmanlarda sporcularının fiziksel özelliklerine uygun malzeme kullanır",
+        "Sahada herhangi bir tütün maddesi/alkollü içecek kullanmaz",
+        "Sporcuların güvenliğini kazanmanın öneminden üstün tutar",
+        "Sporcuların güvenliklerini tehdit edecek antrenman tekniklerinden kaçınır",
+        "Malzeme seçiminde sporcuların güvenliğine dikkat eder"
+      ]
+    },
+    {
+      "id": "C026",
+      "title": "Etik İlkelere Neden İhtiyaç Duyulur?",
+      "content": "Tüm meslekler için meslek üyelerinin davranışlarına **sınır çizen bir taslak** oluşturarak kişisel meyli, isteği veya yeterli bilgiye sahip olmamasından kaynaklı etik dışı davranışların önüne geçmek için etik ilkelere ihtiyaç duyulur. Etik ilkelere uymayan meslek üyeleri için uygulanan yaptırımlar; ihlalin düzeyine göre **adli cezalar**, **uyarı veya kınama** gibi ya da sivil toplum örgütleri tarafından verilen **caydırma cezaları** olabilir.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 174,
+        "pdf_page": 182,
+        "quote": "Etik ilkelere uymayan meslek üyeleri için uygulanan yaptırımlar; ihlalin düzeyine göre adli cezalar; uyarı veya kınama gibi ya da sivil toplum örgütleri tarafından verilen caydırma cezaları olabilir."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Çocuk Koruma ve Sporda Çocuk Koruma Programı",
+      "content": "Çocuk koruma kavramı 'çocuğa yönelik her türlü şiddet, ihmal, istismar ve taciz olaylarının gerçekleşmesini **önlemek ve bu tür olaylara hemen müdahale etmek**' şeklinde tanımlanır. Sporda çocuk koruma programı; çocukların katıldığı spor faaliyetlerini yöneten bütün örgüt ve organizasyonlarda çocuğun fiziksel, sosyal, duygusal, ekonomik, kültürel ve etnik olmak üzere **tüm yönlerden korunması**, görevli tüm unsurların konu hakkında eğitilmesi, istismar olaylarının **oluşmadan önlenmesi** ve ihbarlara en hızlı ve uygun şekilde müdahale edilebilmesi için gerekli düzenlemelerin **uygulamada ve hukuki zeminde** sağlanmasıdır.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Güvenliği",
+        "page": 175,
+        "pdf_page": 183,
+        "quote": "Çocuk koruma kavramı “Çocuğa yönelik her türlü şiddet, ihmal, istismar ve taciz olaylarının gerçekleşmesini önlemek ve bu tür olaylara hemen müdahale etmek” şeklinde tanımlanmaktadır."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Özet: Meslek, Etik ve Antrenörlük",
+      "content": "Meslek, belirli bir eğitim süreci içinde sistemli bilgi ve beceri kazanarak topluma faydası ve karşılığında maddi kazancı olan bir uğraştır. Etik ise çeşitli meslek kolları arasında meslek üyelerinin uyması gereken **ahlaki davranışlar bütünüdür**; her mesleğin kendine özgü etik değerleri olmalıdır. Mesleki etik ilkeler meslekte düzenin sağlanmasında, iş ortamının **güvenli ve adil** olmasında, ahlaki ikilemlerde yol göstermesinde, **bilgisizlikten** kaynaklanacak yanlış davranıştan uzaklaştırmada ve yönetici-çalışan arasında sağlıklı iletişimde önemlidir. Antrenör sporcu güvenliği için sporcunun fiziksel özelliklerini dikkate alarak planlama ve malzeme seçimi yapar, çevre güvenliğini sağlar, zararlı maddeleri kullanmaz ve **kötü örnek olmaz**.",
+      "category": "Antrenörlük Meslek Etiği",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 170,
+        "pdf_page": 178,
+        "quote": "Etik ise çeşitli meslek kolları arasında meslek üyelerinin uyması gereken ahlaki davranışlar bütünüdür."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SPA2-B6-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporun doğru eksende gelişmesi için antrenörlerin sporun tüm taraflarına karşı sorumluluklarını nasıl yerine getirmesi gerekir?",
+      "options": {
+        "A": "Basının beklentilerine göre",
+        "B": "Kendi kişisel kazancını önceleyerek",
+        "C": "Sadece sportif başarıyı gözeterek",
+        "D": "Adalet, eşitlik, saygı gibi temel ahlaki değerlere bağlı",
+        "E": "Yalnızca kulübün çıkarlarına göre"
+      },
+      "correct_answer": "D",
+      "explanation": "Sorumluluklar **adalet, eşitlik, saygı** gibi temel ahlaki değerlere bağlı yerine getirilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Giriş",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "sporun tüm taraflarına (sporcu, yönetici, hakem, basın vb.) karşı sorumluluklarını adalet, eşitlik, saygı gibi temel ahlaki değerlere bağlı yerine getirmesi"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kendine özgü kuralları ile tek başına ya da toplu yapılabilen, yarışmaya dayalı, fiziksel ve zihinsel gelişime zemin sağlayan eğlenceli ve eğitici uğraş hangisidir?",
+      "options": {
+        "A": "Spor",
+        "B": "Antrenman",
+        "C": "Beden eğitimi",
+        "D": "Oyun",
+        "E": "Rekreasyon"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **spora** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Giriş",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Kendine özgü kuralları ile tek başına ya da toplu olarak yapılabilen spor, yarışmaya dayalı fiziksel ve zihinsel gelişime zemin sağlayan eğlenceli ve eğitici bir uğraştır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Fabrikadaki arızalı makineyi çekiçle tek vuruşla çalıştıran uzmanın 1.000 dolarlık faturasında 999 doların karşılığı nedir?",
+      "options": {
+        "A": "Fabrikada bekleme süresi",
+        "B": "Nereye vuracağını bilme bedeli",
+        "C": "Yedek parça bedeli",
+        "D": "Yol ve ulaşım masrafı",
+        "E": "Çekiçle vurma bedeli"
+      },
+      "correct_answer": "B",
+      "explanation": "Faturada çekiçle vurma 1 dolar, **nereye vuracağını bilme bedeli 999 dolardır**; bu mesleki bilginin değerini gösterir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Giriş",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Nereye vuracağını bilme bedeli…999 dolar"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q004",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Meslek ve etik ilişkisiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Etik meslek hayatını düzenleyen ilke ve kuralları ortaya koyar; etiğin gerekli olmadığı bir iş kolu yok denebilir",
+        "B": "Etik yalnızca tıp alanında gereklidir",
+        "C": "Mesleklerin kabulü yalnızca üretilen mal ve hizmetle gerçekleşir",
+        "D": "Etik yalnızca toplumsal hayatı düzenler, meslek hayatını düzenlemez",
+        "E": "Spor etiğe ihtiyaç duymayan bir alandır"
+      },
+      "correct_answer": "A",
+      "explanation": "Etik meslek hayatını da düzenler; **tüm iş kollarında** etiğe ihtiyaç duyulur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek ve Etik",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Etiğin gerekli olmadığı bir iş kolu yok denebilir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q005",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Belli bir eğitim ile kazanılan sistemli bilgi ve becerilere dayalı, insanlığa yararlı mal üretmek, hizmet vermek ve karşılığında para kazanmak için yapılan, kuralları toplumca belirlenen ve etik değerlere sahip etkinlikler bütünü nedir?",
+      "options": {
+        "A": "Ahlak",
+        "B": "Etik",
+        "C": "Meslek",
+        "D": "Kurum",
+        "E": "Hobi"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tanım **mesleğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek Kavramı",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Meslek, belli bir eğitim ile kazanılan sistemli bilgi ve becerilere dayalı"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q006",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Meslekler alınan eğitim düzeyi ve görevin niteliğine göre hangi iki gruba ayrılır?",
+      "options": {
+        "A": "Bedensel ve zihinsel meslekler",
+        "B": "Geleneksel ve modern meslekler",
+        "C": "Uzman meslekler ve beceriye dayalı meslekler",
+        "D": "Kamu ve özel meslekler",
+        "E": "Ücretli ve gönüllü meslekler"
+      },
+      "correct_answer": "C",
+      "explanation": "Meslekler **uzman meslekler** ve **beceriye dayalı meslekler** olarak sınıflandırılır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek Kavramı",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Meslekler alınan eğitim düzeyi ve yapılan görevin niteliğine göre “Uzman Meslekler” ve “Beceriye Dayalı Meslekler” olarak sınıflandırılmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q007",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akademik eğitim ağırlıklı bir eğitim gerektiren meslek grubu hangisidir?",
+      "options": {
+        "A": "Uzman meslekler",
+        "B": "Beceriye dayalı meslekler",
+        "C": "Gönüllü meslekler",
+        "D": "Geleneksel meslekler",
+        "E": "Zanaat meslekleri"
+      },
+      "correct_answer": "A",
+      "explanation": "**Uzman meslekler** akademik eğitim, beceriye dayalı meslekler mesleki ve beceri eğitimi gerektirir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Meslek Kavramı",
+        "page": 159,
+        "pdf_page": 167,
+        "quote": "Uzman meslekler daha çok akademik eğitim ağırlıklı bir eğitim gerektirirken, beceriye dayalı meslekler mesleki eğitimi ve beceri eğitimini gerektirmektedirler."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q008",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir uğraşın meslek olabilmesi için taşıması gereken özelliklerle ilgili hangisi yanlıştır?",
+      "options": {
+        "A": "Meslek toplumda önemli bir işlev görmelidir",
+        "B": "Meslek yalnızca ekonomik kazanç için yapılan bir etkinliktir",
+        "C": "Mesleklerin kendilerine özgü değer ve etik ilkeleri vardır",
+        "D": "Meslek sistemli bilgi ve becerilerden oluşan belirli bir eğitimle kazanılır",
+        "E": "Mesleklerin kendine özgü teknikleri vardır"
+      },
+      "correct_answer": "B",
+      "explanation": "Meslek ekonomik kazanç sağlar ancak **yalnızca bunun için** yapılan bir etkinlik değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Uğraşın Meslek Olabilmesi İçin Taşıması Gereken Özellikler",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Meslekler ekonomik kazanç sağlayan bir uğraştır. Ancak yalnızca bunun için yapılan bir etkinlik değildir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q009",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir antrenörün mesleğini yalnızca maddi kazanç için değil, sporcularının başarı ve gelişimi için de yapması mesleğin hangi özelliğini yansıtır?",
+      "options": {
+        "A": "Mesleğin araştırmalarla gelişmesi",
+        "B": "Mesleğin kendine özgü teknikleri olması",
+        "C": "Mesleğin kişinin kendi doyumunun yanında karşı tarafın yararını da gerektirmesi",
+        "D": "Mesleğin belirli bir eğitimle kazanılması",
+        "E": "Mesleğin yasal bir statüsünün olması"
+      },
+      "correct_answer": "C",
+      "explanation": "Meslek hem kişinin kendi değerlerini hem de **başkalarına fayda** sağlamayı gözetir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Uğraşın Meslek Olabilmesi İçin Taşıması Gereken Özellikler",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Meslek sadece kişinin kendi doyumunu sağlamaz, aynı zamanda karşı tarafın da yararını gerektirir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q010",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenör Eğitimi Yönetmeliğine göre antrenör kimdir?",
+      "options": {
+        "A": "Temel eğitim ve uygulama eğitiminden oluşan antrenör eğitim programını tamamlayıp Spor Bakanlığı ve ilgili federasyondan antrenörlük belgesi alan kişi",
+        "B": "Bir kulüpte en az beş yıl sporculuk yapmış kişi",
+        "C": "Herhangi bir takımda kaptanlık yapmış kişi",
+        "D": "Yalnızca üniversite mezunu kişi",
+        "E": "Beden eğitimi öğretmenliği diploması olan herkes"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenör **temel eğitim ve uygulama eğitiminden** oluşan programı tamamlayıp **Spor Bakanlığı ve ilgili spor federasyonlarından** belge alan kişidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Antrenör Eğitimi Yönetmeliğine göre antrenör"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q011",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlük mesleğinin hedefleri arasında sayılmamıştır?",
+      "options": {
+        "A": "Sporcuların ve takımların performansını geliştirmek ve optimize etmek",
+        "B": "Sporcuların transfer sözleşmelerini yapmak",
+        "C": "Antrenman planlaması yapmak",
+        "D": "Eğitim programlarını organize etmek",
+        "E": "Teknik ve taktik becerileri geliştirerek yarışmaya hazırlamak"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörlük **performansı optimize etmeyi**, planlamayı, eğitim programlarını ve yarışmaya hazırlamayı hedefler.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Antrenörlük mesleği, sporcuların ve spor takımlarının performansını geliştirmeyi ve optimize etmeyi"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q012",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenör spor bilimcilerinden, spor hekimlerinden ve spor psikologlarından aldığı bilgileri nasıl kullanmalıdır?",
+      "options": {
+        "A": "Yalnızca yöneticilere raporlamalı",
+        "B": "Kendi deneyimine aykırıysa yok saymalı",
+        "C": "Yorumlayıp içselleştirip sporcularının eğitiminde kullanmalı",
+        "D": "Olduğu gibi sporculara ezberletmeli",
+        "E": "Yalnızca yarışma dönemlerinde kullanmalı"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör bu bilgileri **yorumlayıp içselleştirip** kullanmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Antrenör, spor bilimcilerinden, spor hekimlerinden ve spor psikologlarından aldığı bilgileri yorumlayıp, içselleştirip sporcularının eğitiminde kullanmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q013",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenöre ne kadar imkân sağlanır ve ne kadar iyi eğitilirse ne olur?",
+      "options": {
+        "A": "Sporcuların performansı değişmez",
+        "B": "Sporcular antrenöre daha az ihtiyaç duyar",
+        "C": "Hakem kararları iyileşir",
+        "D": "Kulübün mali yükü azalır",
+        "E": "Yetiştireceği sporcular da o kadar iyi performans gösterir"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenör **sporun temel taşıdır**; iyi eğitilen antrenörün sporcuları **o kadar iyi performans** gösterir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 160,
+        "pdf_page": 168,
+        "quote": "Tanımlardan da anlaşıldığı gibi antrenör, sporun temel taşı olmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q014",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İdeal bir antrenörün özelliklerinden hangisi herhangi bir disipline dayalı bilgiyle kazandırılamaz, yalnızca kendini sürekli geliştirmekle sağlanabilir?",
+      "options": {
+        "A": "İyi bir branş bilgisi",
+        "B": "Kişisel ve karakter özelliğinin uygunluğu",
+        "C": "İyi bir genel kültür bilgisi",
+        "D": "Biyomekanik bilgisi",
+        "E": "İstatistik bilgisi"
+      },
+      "correct_answer": "B",
+      "explanation": "**Kişisel ve karakter** özelliğinin uygunluğu yalnızca **kendini sürekli geliştirmekle** sağlanır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "antrenörün kişisel ve karakter özelliğinin uygunluğu herhangi bir disipline dayalı bilgiyle kazandırılmamaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q015",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İyi bir branş bilgisinin yanında antrenörün bilgilenmesi gereken yardımcı disiplinler arasında hangisi sayılmamıştır?",
+      "options": {
+        "A": "Pedagoji",
+        "B": "Biyomekanik",
+        "C": "İstatistik",
+        "D": "Muhasebe",
+        "E": "Spor hekimliği"
+      },
+      "correct_answer": "D",
+      "explanation": "Yardımcı disiplinler: **spor hekimliği, biyomekanik, pedagoji, istatistik**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "bazı yardımcı disiplinler (spor hekimliği, biyomekanik, pedagoji, istatistik v.b.)"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q016",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün rol model olmasıyla ilgili unutulmaması gereken maddelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Antrenörün rolü yalnızca müsabakaya hazırlamak değil, rol model olmaktır",
+        "B": "Sporcular çoğu zaman anne babalarından çok antrenörleriyle zaman geçirir",
+        "C": "Antrenörün ne bildiği önemlidir; bildiğini nasıl aktardığı önemli değildir",
+        "D": "Gençlikte edinilen temel değerler sporcuları hayatları boyunca takip eder",
+        "E": "Sporcu için ilk antrenör doğru örnek olma adına son derece önemlidir"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenörün **NE bildiği kadar, bildiğini NASIL aktardığı** önemlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Antrenörün NE bildiği kadar, bildiğini NASIL aktardığı önemlidir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q017",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Mustafa Kemal Atatürk'ün 'Ben sporcunun ... severim.' sözünde boş bırakılan yere hangisi gelir?",
+      "options": {
+        "A": "disiplinli ve sabırlısını",
+        "B": "cesur ve hırslısını",
+        "C": "uzun boylu ve kuvvetlisini",
+        "D": "zeki, çevik ve aynı zamanda ahlaklısını",
+        "E": "güçlü, hızlı ve kazananını"
+      },
+      "correct_answer": "D",
+      "explanation": "Atatürk: 'Ben sporcunun **zeki, çevik ve aynı zamanda ahlaklısını** severim.'",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Bir Meslek Olarak Antrenörlük",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Ben sporcunun zeki, çevik ve aynı zamanda ahlaklısını severim."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q018",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etik ve ahlak arasındaki ilişki hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Etik ve ahlak tamamen aynı kavramlardır",
+        "B": "Ahlak felsefenin bir disiplinidir, etik ise değildir",
+        "C": "Etik davranış, ahlak ise ilkedir",
+        "D": "Etik ilke, ahlak ise davranıştır",
+        "E": "Etik yalnızca bireysel, ahlak yalnızca toplumsaldır"
+      },
+      "correct_answer": "D",
+      "explanation": "**Etik ilke, ahlak ise davranıştır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Yani etik ilke, ahlak ise davranıştır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q019",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnsan davranışlarını mevcut ahlakilik koşulları altında değerlendiren, ahlaki değerlerin ve ilkelerin temellerini ve özünü araştıran felsefe disiplini hangisidir?",
+      "options": {
+        "A": "Sosyoloji",
+        "B": "Mantık",
+        "C": "Estetik",
+        "D": "Etik",
+        "E": "Ahlak"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım felsefenin bir disiplini olan **etiğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Felsefenin bir disiplini olan etik, insan davranışlarını mevcut ahlakilik koşulları altında değerlendiren, ahlaki değerlerin ve ilkelerin temellerini ve özünü araştıran bir bilimdir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q020",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Türk Dil Kurumu etiği nasıl tanımlar?",
+      "options": {
+        "A": "Töre bilimi; çeşitli meslek kolları arasında tarafların uyması gereken davranışlar bütünü; ahlaki, ahlak ile ilgili",
+        "B": "Sporda kazanmanın yolları",
+        "C": "Toplumun ekonomik düzeni",
+        "D": "Bireyin kendi zevklerine göre davranması",
+        "E": "Yalnızca yasal kurallar bütünü"
+      },
+      "correct_answer": "A",
+      "explanation": "TDK etiği **töre bilimi** ve meslek kolları arasında uyulması gereken davranışlar bütünü olarak tanımlar.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Türk Dil Kurumu ise etiği “töre bilimi; çeşitli meslek kolları arasında tarafların uyması gereken davranışlar bütünü; ahlaki, ahlak ile ilgili” olarak tanımlamaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q021",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Felsefe bilimine göre hangi davranışın iyi, hangisinin kötü olduğunu ne belirler?",
+      "options": {
+        "A": "İnsanın vicdanı",
+        "B": "Yasalar",
+        "C": "Ekonomik çıkar",
+        "D": "Gelenekler",
+        "E": "Toplumsal statü"
+      },
+      "correct_answer": "A",
+      "explanation": "Felsefeye göre iyi ve kötüyü insanın **vicdanı** belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Hangi davranışın iyi hangi davranışın kötü olduğunu ise felsefe bilimine göre insanın vicdanı belirlemektedir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q022",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Etiğin iki yönü ve ilişkili oldukları hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Kişisel yönü yasalarla, toplumsal yönü ekonomiyle ilişkilidir",
+        "B": "İki yönü de yalnızca dinle ilişkilidir",
+        "C": "Kişisel yönü sporla, toplumsal yönü siyasetle ilişkilidir",
+        "D": "Etiğin tek bir yönü vardır",
+        "E": "Kişisel yönü vicdanla, toplumsal yönü kültürel ve sosyal yaşam süreçleriyle ilişkilidir"
+      },
+      "correct_answer": "E",
+      "explanation": "Etiğin **toplumsal ve kişisel** iki yönü vardır: kişisel yön **vicdanla**, toplumsal yön kültürel ve sosyal yaşamla ilişkilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Etiğin hem toplumsal hem de kişisel olmak üzere iki yönü vardır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q023",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnsanların doğru ile yanlış arasında yaptıkları tercihler neyin konusunu oluşturur?",
+      "options": {
+        "A": "Ekonominin",
+        "B": "Estetiğin",
+        "C": "Etiğin",
+        "D": "Mantığın",
+        "E": "Hukukun"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tercihler **etiğin konusunu** oluşturur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Etik Kavramı",
+        "page": 161,
+        "pdf_page": 169,
+        "quote": "Bu durumlarda yaptıkları tercihler ise etiğin konusunu oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q024",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Türk Dil Kurumu sözlüğüne göre 'çeşitli meslek kolları arasında tarafların uyması veya kaçınması gereken davranışlar bütünü' hangi kavramın tanımıdır?",
+      "options": {
+        "A": "Meslek etiği",
+        "B": "Ahlak",
+        "C": "Spor etiği",
+        "D": "Hukuk",
+        "E": "Meslek"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **meslek etiğine** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 162,
+        "pdf_page": 170,
+        "quote": "Türk Dil Kurumu sözlüğü tarafından meslek etiği “çeşitli meslek kolları arasında tarafların uyması veya kaçınması gereken davranışlar bütünü” olarak tanımlanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q025",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi evrensel mesleki etik ilkeler arasında sayılmamıştır?",
+      "options": {
+        "A": "Yasadışı emirlere karşı direnme",
+        "B": "Hukukun üstünlüğü",
+        "C": "Adalet",
+        "D": "Rekabetçilik",
+        "E": "Tarafsızlık"
+      },
+      "correct_answer": "D",
+      "explanation": "Evrensel ilkeler arasında adalet, tarafsızlık, **hukukun üstünlüğü**, yasadışı emirlere karşı direnme gibi değerler vardır; rekabetçilik sayılmamıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 162,
+        "pdf_page": 170,
+        "quote": "Evrensel mesleki etik ilkeleri"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q026",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir meslek alanındaki yeterlilik neye bağlıdır?",
+      "options": {
+        "A": "Yalnızca kıdeme",
+        "B": "Hem o alana ait bilgi ve becerilere hem de doğru tutum ve davranışlara sahip olmaya",
+        "C": "Yalnızca diploma derecesine",
+        "D": "Yalnızca o alana ait bilgi ve becerilere",
+        "E": "Yalnızca kazanılan paraya"
+      },
+      "correct_answer": "B",
+      "explanation": "Yeterlilik bilgi ve becerinin yanında **doğru tutum ve davranışlara** sahip olmakla da ilişkilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 162,
+        "pdf_page": 170,
+        "quote": "Bir meslek alanındaki yeterlilik sadece o alana ait bilgi ve becerilere sahip olmakla değil, o alana ilişkin doğru tutum ve davranışlara sahip olmakla da ilişkilidir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q027",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Belirli bir meslek grubu tarafından oluşturulan, uyulması yönünde zorlayan, uymayanları meslekten dışlayan ve meslek ortamını düzenleyen kurallar ve ilkeler bütününe ne denir?",
+      "options": {
+        "A": "Mesleki etik",
+        "B": "Meslek yasası",
+        "C": "Mesleki beceri",
+        "D": "Kurum kültürü",
+        "E": "İş sözleşmesi"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **mesleki etiğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "Mesleki etik belirli bir meslek grubu tarafından oluşturulan, uyulması yönünde zorlayan, uymayanları meslekten dışlayan, meslek ortamını düzenleyen kurallar ve ilkeler bütünüdür."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q028",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Mesleki etik ilkelerin yöneticiler ve çalışanlar arasındaki ilişkiye etkisi nedir?",
+      "options": {
+        "A": "Çalışanların yöneticiyi denetlemesini sağlar",
+        "B": "Yöneticilerin yaptırım gücünü artırır",
+        "C": "Yönetici ya da patronların çalışanlar üzerinde despot olmalarını önler",
+        "D": "Patronların kârını artırır",
+        "E": "Yönetici-çalışan ilişkisini ortadan kaldırır"
+      },
+      "correct_answer": "C",
+      "explanation": "Mesleki etik ilkeler yöneticilerin **despot** olmalarını önler.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "Yönetici ya da patronların çalışanları üzerinde despot olmalarını önler."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q029",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnsanlar meslek hayatlarında karşılaştıkları ikilemlerde nasıl davranacaklarına karar veremediklerinde onlara ne yol gösterir?",
+      "options": {
+        "A": "Mesleki etik ilkeler",
+        "B": "Kişisel çıkarlar",
+        "C": "Tesadüfi seçimler",
+        "D": "Rakiplerin davranışları",
+        "E": "Medyanın yorumları"
+      },
+      "correct_answer": "A",
+      "explanation": "İkilemlerde **mesleki etik ilkeler yol gösterir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "karar veremediklerinde mesleki etik ilkeleri onlara yol gösterir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q030",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etik kurallar ve standartların meslek mensuplarının çalışma ortamına etkisi hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "İşin herkes tarafından farklı düzende yapılmasını sağlar",
+        "B": "Çalışma ortamında belirsizliği artırır",
+        "C": "Çalışma ortamını düzenleyen, iyileştiren ve geliştiren imkânlar sağlar",
+        "D": "Yalnızca yöneticilere fayda sağlar",
+        "E": "Kişilerarası ilişkileri zayıflatır"
+      },
+      "correct_answer": "C",
+      "explanation": "Etik kurallar çalışma ortamını **düzenleyen, iyileştiren ve geliştiren** imkânlar sağlar ve işin herkesçe **aynı düzende** yapılmasını sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "Etik kurallar ve standartlar meslek mensuplarının çalışma ortamlarını düzenleyen, iyileştiren ve geliştiren imkanlar sağlamaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q031",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor ortamlarının sunduğu fırsatlarla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Ahlaki ikilemler sunmanın yanı sıra doğruluk, dürüstlük, sorumluluk ve alçak gönüllülük gibi erdemleri geliştirme fırsatı verir",
+        "B": "Spor ortamları yalnızca fiziksel gelişim fırsatı verir",
+        "C": "Spor ortamları yalnızca ahlaki değerlerle donatılmıştır",
+        "D": "Spor ortamları ahlaki ikilem içermez",
+        "E": "Spor ortamları kültürel değerlerden bağımsızdır"
+      },
+      "correct_answer": "A",
+      "explanation": "Spor ortamları **ahlaki ikilemler** sunar ve **doğruluk, dürüstlük, sorumluluk ve alçak gönüllülük** gibi erdemleri geliştirme fırsatı verir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "doğruluk, dürüstlük, sorumluluk ve alçak gönüllülük gibi ahlaki erdemleri geliştirmek için fırsatlar da vermektedir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q032",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporda meslek etiği kavramının gerekliliğini ortaya koyan durum hangisidir?",
+      "options": {
+        "A": "Spor müsabakalarının sayısının azalması",
+        "B": "Sporcuların gelirlerinin artması",
+        "C": "Tesislerin yetersiz olması",
+        "D": "Hakem sayısının yetersizliği",
+        "E": "Etik dışı davranışların sporda gün geçtikçe hızla artması"
+      },
+      "correct_answer": "E",
+      "explanation": "Etik dışı davranışların hızla artması sporda meslek etiğinin **gerekliliğini** ortaya koyar.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 163,
+        "pdf_page": 171,
+        "quote": "etik dışı davranışların sporda gün geçtikçe hızla artması sporda meslek etiği kavramının gerekliliğini ortaya koymaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q033",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporda meslek etiğiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Spor etik temele dayalı ve değerli, kültürel bir uygulamadır",
+        "B": "Mesleki etik ilkeleri adalet, eşitlik, saygı gibi evrensel değerleri içerir",
+        "C": "Sporda etik değerleri önemseme sorumluluğu yalnızca antrenörlere aittir",
+        "D": "Sporda yaşanan etik davranışlar toplumların karakterlerini olumlu etkiler",
+        "E": "Hile, şiddet ve şikenin toplumca hoş görülmemesi bu olayları azaltır"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcu, antrenör, hakem gibi **tüm paydaşların** sporda etik değerleri önemsemesi gerekir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Spor etik temele dayalı ve değerli, kültürel bir uygulamadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q034",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "2013'te 19 Yaş Altı Milli Takımı'nın Rusya ile oynadığı maçta sakatlanan rakibini omuzlayıp saha dışına taşıyan milli futbolcu kimdir?",
+      "options": {
+        "A": "Can Bartu",
+        "B": "Muhammet Emin Sarıkaya",
+        "C": "Salih Uçan",
+        "D": "Murat Akşit",
+        "E": "Metin Oktay"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu örnek davranışı **Salih Uçan** sergilemiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "milli futbolcu Salih Uçan, sakatlanan rakibini omuzlayıp saha dışına taşıyarak örnek bir davranış sergilemiştir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q035",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Voleybolcu Melek Arslan'ın son sette 20-19 öndeyken hakemin lehine verdiği sayıyı rakibe verdirmesi neye örnektir?",
+      "options": {
+        "A": "Şikeye",
+        "B": "Hakem hatasından yararlanmaya",
+        "C": "Kural ihlaline",
+        "D": "Sporda etik (centilmence) davranışa",
+        "E": "Taktiksel oyuna"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu davranış sporda **etik davranış** ve centilmenlik örneğidir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Melek Arslan son sette 20-19 öndeyken hakemin lehine verdiği sayıyı, kimsenin görmediği pozisyonda “sayı rakibimizin diye centilmenlik örneği göstermiş"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q036",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör, hakem, sporcu ve spor yöneticilerinin görev ve sorumluluklarını dürüstlük, adalet, açıklık, tarafsızlık ve saygı gibi evrensel değerler doğrultusunda yerine getirmeleri neyin tanımıdır?",
+      "options": {
+        "A": "Spor hukuku",
+        "B": "Spor yönetimi",
+        "C": "Fair play bildirgesi",
+        "D": "Spor sosyolojisi",
+        "E": "Spor etiği"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **spor etiğine** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Spor etiği genel anlamda sporun gelişmesinde önemli rol oynayan sporun tarafları olarak antrenör, hakem, sporcu ve spor yöneticilerinin görev ve sorumluluklarını dürüstlük, adalet, açıklık, tarafsızlık ve saygı gibi evrensel değerler doğrultusunda yerine getirmeleri olarak tanımlanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q037",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor etiğinin temel amacı nedir?",
+      "options": {
+        "A": "Sporcuların yalnızca kazanmasını sağlamak",
+        "B": "Kulüplerin gelirini artırmak",
+        "C": "Sporu yalnızca seyirciler için eğlenceli kılmak",
+        "D": "Evrensel etik ilkeleri benimsetip bu ilkelerin sportif ortamlarda davranış boyutunda sergilenmesini sağlamak",
+        "E": "Hakemlerin sayısını artırmak"
+      },
+      "correct_answer": "D",
+      "explanation": "Spor etiğinin amacı evrensel ilkeleri benimsetip **davranış boyutunda** sergilenmesini sağlamaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Spor etiğinin temel amacı da bireylere spor alanında kabul görmüş evrensel etik ilkelerin benimsetilerek bu ilkelerin sportif ortamlarda davranış boyutunda sergilenmesini sağlamaktır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q038",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor etiğine duyulan ihtiyacı daha iyi ortaya koyan durum hangisidir?",
+      "options": {
+        "A": "Antrenörlük eğitiminin yaygınlaşması",
+        "B": "Spor tesislerinin çoğalması",
+        "C": "Sporcu sayısının artması",
+        "D": "Sporun gerçek amacından saptırılıp çıkarlar için araç haline gelmesi ve ahlak değerlerinin yerini maddi değerlerin alması",
+        "E": "Uluslararası müsabakaların artması"
+      },
+      "correct_answer": "D",
+      "explanation": "Ahlak değerlerinin yerini **maddi değerlerin** alması spor etiğine ihtiyacı ortaya koyar.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 164,
+        "pdf_page": 172,
+        "quote": "Son zamanlarda sporun gerçek amacından saptırılarak bir takım çıkarlar için araç haline gelmesi ve ahlak değerlerinin yerini maddi değerlerin alması bu alanda spor etiğine duyulan ihtiyacı daha iyi ortaya koymaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q039",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük meslek etiği ilkelerine uygun davranan antrenörler neyden sorumludur?",
+      "options": {
+        "A": "Federasyon seçimlerinden",
+        "B": "Bugünün sporcularının yarının yetkin ve ahlaklı antrenörleri olarak yetiştirilmesinden",
+        "C": "Hakemlerin eğitiminden",
+        "D": "Yalnızca bu sezonun şampiyonluğundan",
+        "E": "Kulübün mali dengesinden"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörler **temel rol modeldir**; yarının **yetkin ve ahlaklı** antrenörlerinin yetiştirilmesinden sorumludur.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 165,
+        "pdf_page": 173,
+        "quote": "Antrenörler sporcular için temel rol modeldir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q040",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörün görevini yerine getirirken uyması gereken 'Genel Prensipler' arasında yer almaz?",
+      "options": {
+        "A": "Kendi eksikliklerini bilip bunları giderecek yeterliliğe sahip olmak",
+        "B": "İşleri ile ilgili yüksek standartlara sahip olmak",
+        "C": "Her koşulda kazanmayı önceliklendirmek",
+        "D": "Profesyonel sorumluluk",
+        "E": "Katılımcılara saygı"
+      },
+      "correct_answer": "C",
+      "explanation": "Genel prensipler: **yüksek standartlar**, eksiklikleri bilmek, dürüstlük, profesyonel sorumluluk, **katılımcılara saygı**, işin sorumluluğunu almak.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 165,
+        "pdf_page": 173,
+        "quote": "Bir antrenör aşağıda belirtilen “Genel Prensipler” çerçevesinde görevini yerine getirmelidir"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q041",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi antrenörlüğün bir meslek olmasının nedenleri arasında sayılmamıştır?",
+      "options": {
+        "A": "Toplumun spor alanında gelişmesinde en önemli rolü üstlenmesi",
+        "B": "Sistemli bir eğitimi gerektirmesi",
+        "C": "Araştırma ve deneylerle geliştirilerek kendine özgü tekniklere sahip olması",
+        "D": "Kendine özgü etik ilkelere sahip olması",
+        "E": "Yalnızca belirli branşlarda yapılabilmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörlük sistemli eğitim, toplumsal rol, maddi-manevi doyum, **kendine özgü teknikler** ve **etik ilkeler** nedeniyle bir meslektir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 165,
+        "pdf_page": 173,
+        "quote": "kendine özgü etik ilkelere sahip olması nedeni ile bir MESLEKTİR."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q042",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Metin Oktay'ın jübile maçında 10 dakikalığına giydiği forma ve formasını değiştirdiği oyuncu hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Fenerbahçe forması; Eşref Aydın",
+        "B": "Fenerbahçe forması; Can Bartu",
+        "C": "Galatasaray forması; Cevdet Sunay",
+        "D": "Göztepe forması; İslam Çupi",
+        "E": "Beşiktaş forması; Can Bartu"
+      },
+      "correct_answer": "B",
+      "explanation": "Metin Oktay **Can Bartu** ile formalarını değiştirip 10 dakikalığına Fenerbahçe formasıyla oynamıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporda Meslek Etiği",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "Metin Oktay, Fenerbahçeli yöneticinin bu isteğine “Şeref duyarım” cevabını verir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q043",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Gelişimin dört temel alanı hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Duygusal, ekonomik, siyasal ve kültürel",
+        "B": "Fiziksel, zihinsel, sosyal ve duygusal",
+        "C": "Zihinsel, ahlaki, dini ve sosyal",
+        "D": "Fiziksel, ekonomik, sosyal ve kültürel",
+        "E": "Fiziksel, teknik, taktik ve mental"
+      },
+      "correct_answer": "B",
+      "explanation": "Gelişimin dört alanı **fiziksel, zihinsel, sosyal ve duygusal** gelişimdir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "Antrenörler gelişimin fiziksel gelişimle birlikte sosyal, zihinsel ve duygusal olmak üzere dört boyutta sağlıklı bir şekilde olması gerektiğini unutmamalıdırlar."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q044",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireyin karar verme ve oyun kuralları ile takım kavramlarını anlamayı etkileyen hafıza, bilgi işleme, düşünme yetenekleri, dil ve algılamalarını tanımlayan gelişim alanı hangisidir?",
+      "options": {
+        "A": "Sosyal gelişim",
+        "B": "Fiziksel gelişim",
+        "C": "Duygusal gelişim",
+        "D": "Zihinsel gelişim",
+        "E": "Motor gelişim"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım **zihinsel gelişime** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "Bireyin karar verme ve oyun kuralları ile takım kavramlarını anlamayı etkileyen, hafıza, bilgi işleme, düşünme yetenekleri, dil ve algılamalarını tanımlar."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q045",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Takım sporlarında sporcuların takım içindeki rollerini anlaması ve insanlarla iyi geçinmesi hangi gelişim alanıyla ilgilidir?",
+      "options": {
+        "A": "Duygusal gelişim",
+        "B": "Motor gelişim",
+        "C": "Zihinsel gelişim",
+        "D": "Fiziksel gelişim",
+        "E": "Sosyal gelişim"
+      },
+      "correct_answer": "E",
+      "explanation": "İnsanlarla etkili etkileşim ve takımdaki rolleri anlama **sosyal gelişimle** ilgilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "Bireyin insanlarla etkili bir etkileşimde olma ve onlarla iyi geçinmelerini tanımlar"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q046",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yetkin bir antrenörün sporcuların gelişimsel farklılıklarını dikkate alarak yaptığı antrenman planlamasında temel değer nedir?",
+      "options": {
+        "A": "Seyirci memnuniyeti",
+        "B": "Şampiyonluk",
+        "C": "Kulübün bütçesi",
+        "D": "Sporcu sağlığı ve güvenliği",
+        "E": "Antrenörün kariyeri"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu planlamada temel değer **sporcu sağlığı ve güvenliğidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "Bu planlamada temel değer sporcu sağlığı ve güvenliğidir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q047",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Boy, ağırlık, vücut kompozisyonu, motor beceri koordinasyonu ve esneklik gibi değişimler hangi gelişim alanı kapsamındadır?",
+      "options": {
+        "A": "Ahlaki gelişim",
+        "B": "Duygusal gelişim",
+        "C": "Sosyal gelişim",
+        "D": "Zihinsel gelişim",
+        "E": "Fiziksel gelişim"
+      },
+      "correct_answer": "E",
+      "explanation": "Fizyolojik yapıdaki değişimler **fiziksel gelişimi** tanımlar.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+        "page": 166,
+        "pdf_page": 174,
+        "quote": "boy, ağırlık, vücut yapısı, vücut kompozisyonu, fiziksel sağlık, motor beceri koordinasyonu (göz-ayak, el-ayak), esneklik, dayanıklılık, kuvvet"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q048",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Minik ve yıldızlar döneminde gelişmedeki hızlı artışın olası sonuçları hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Sakatlanma riskinin ortadan kalkması",
+        "B": "Kuvvet kaybı, tekniğin bozulması, diğer vücut bölgelerine gereksiz yük ve sakatlanma",
+        "C": "Kuvvetin hızla artması ve tekniğin gelişmesi",
+        "D": "Koordinasyonun kendiliğinden iyileşmesi",
+        "E": "Duygusal dengenin artması"
+      },
+      "correct_answer": "B",
+      "explanation": "Hızlı gelişme **kuvvet kaybına**, tekniğin bozulmasına ve **sakatlanmaya** neden olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "Gelişmedeki hızlı artış kuvvet kaybına bu da sporcunun hareketleri yaparken tekniği bozarak"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q049",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir maçı kaybettikten sonra gözyaşı döküp kısa süre sonra gülerek alanı terk eden minik sporcuların bu davranışı neyle açıklanır?",
+      "options": {
+        "A": "Zihinsel gelişimin tamamlanmasıyla",
+        "B": "Sosyal gelişim eksikliğiyle",
+        "C": "Bu dönemde ruh hallerinde kısa süreli ani değişimler ve duygusal patlamalar görülmesiyle",
+        "D": "Antrenörün yanlış planlamasıyla",
+        "E": "Fiziksel büyümenin durmasıyla"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu dönemde **ruh hallerinde ani değişimler** ve **duygusal patlamalar** görülür.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "Yine bu dönemde bireylerin ruh hallerindeki kısa süreli ani değişimler ve duygusal patlamalar görülür."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q050",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcu sağlığına ilişkin etik ilkelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Antrenör sporcuların tütün ve alkol kullanmamalarını destekler",
+        "B": "Antrenör kazanmayı sporcularının sağlığının önünde tutar",
+        "C": "Antrenör rakibi sakatlamaya yönelik davranışlara izin vermez",
+        "D": "Antrenör doktor reçete ile yazmadıkça ilaç tavsiyesinde bulunmaz",
+        "E": "Antrenör sakatlanan sporcuyu oyundan alır"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenör sporcularının **sağlıklarını kazanmanın önünde** tutar.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "sporcularının sağlıklarını kazanmanın öneminden üstün tutar"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q051",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sakatlanmış sporcuların oyuna güvenli dönüşü için antrenör ne yapar?",
+      "options": {
+        "A": "Sağlık personeli/fizyoterapistle birlikte çalışır",
+        "B": "Sporcunun ailesine sorumluluğu bırakır",
+        "C": "Sporcuyu hemen oyuna sokar",
+        "D": "Sporcuyu takımdan çıkarır",
+        "E": "Kendi bildiği ilaçları önerir"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenör güvenli dönüş için **sağlık personeli/fizyoterapist** ile çalışır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "sakatlanmış sporcuların oyuna güvenli bir şekilde dönebilmeleri için sağlık personelleri / fizyoterapist ile birlikte çalışır"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q052",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün sporcularına ilaç kullanımı konusunda tavsiyede bulunması hangi koşulda mümkündür?",
+      "options": {
+        "A": "Yalnızca müsabaka öncesinde",
+        "B": "Doktor reçete ile yazmadıkça hiçbir ilaç tavsiyesinde bulunmaz",
+        "C": "Sporcunun ailesi onaylarsa",
+        "D": "Ağrı kesiciler için her zaman",
+        "E": "Sporcu isterse her zaman"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenör **doktor reçete ile** yazmadıkça ilaç tavsiyesinde bulunmaz.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 167,
+        "pdf_page": 175,
+        "quote": "sporcularına doktor reçete ile yazmadıkça herhangi bir ilaç kullanımı konusunda tavsiyede bulunmaz"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q053",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uyguladığı antrenmanların ağır olması nedeniyle eleştiri alan ve sporcularında çeşitli sakatlıklar meydana gelen dönemin Galatasaray antrenörü örneği neyi göstermektedir?",
+      "options": {
+        "A": "Antrenörün sakatlıkta hiçbir rolü olmadığını",
+        "B": "Düzgün bir antrenman metodu uygulanmayan sporcularda sıklıkla sakatlıklar meydana geldiğini",
+        "C": "Sakatlıkların yalnızca şanssızlıktan kaynaklandığını",
+        "D": "Sakatlıkların yalnızca maçta oluştuğunu",
+        "E": "Ağır antrenmanların sakatlığı önlediğini"
+      },
+      "correct_answer": "B",
+      "explanation": "**Düzgün bir antrenman metodu** uygulanmayan sporcularda sıklıkla sakatlıklar oluşur.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Sağlığı",
+        "page": 168,
+        "pdf_page": 176,
+        "quote": "Düzgün bir antrenman metodu uygulanmayan sporcularda sıklıkla sakatlıklar meydana gelir."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q054",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman, yarışma ve seyahatlerde sporcu güvenliğini sağlama sorumluluğu öncelikle kime aittir?",
+      "options": {
+        "A": "Yalnızca seyircilere",
+        "B": "Yalnızca sporcunun ailesine",
+        "C": "Yalnızca sporcunun kendisine",
+        "D": "Yalnızca hakemlere",
+        "E": "Başta antrenör olmak üzere ilgili yetkililere"
+      },
+      "correct_answer": "E",
+      "explanation": "Sporcu güvenliği **başta antrenör** olmak üzere ilgili yetkililerce sağlanmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Güvenliği",
+        "page": 168,
+        "pdf_page": 176,
+        "quote": "Antrenman esnasında, yarışma sırasında, seyahatlerde sporcu güvenliği başta antrenör olmak üzere ilgili yetkililer tarafından sağlanmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q055",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcu güvenliğine ilişkin mesleki etik ilkelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Antrenmanlarda sporcunun gelişimi için onu fiziksel olarak zorlayacak malzeme kullanır",
+        "B": "Malzeme seçiminde sporcuların güvenliğine dikkat eder",
+        "C": "Sporcuların güvenliğini kazanmanın öneminden üstün tutar",
+        "D": "Yarışma ve antrenmanlarda güvenli bir çevre sağlar",
+        "E": "Sahada tütün maddesi veya alkollü içecek kullanmaz"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenör sporcularının **fiziksel özelliklerine uygun** malzeme kullanır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Güvenliği",
+        "page": 168,
+        "pdf_page": 176,
+        "quote": "antrenmanlarda sporcularının fiziksel özelliklerine uygun malzeme kullanır"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q056",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Etik ilkelere uymayan meslek üyelerine uygulanabilecek yaptırımlar arasında hangisi sayılmamıştır?",
+      "options": {
+        "A": "Sivil toplum örgütlerinin verdiği caydırma cezaları",
+        "B": "Kınama",
+        "C": "Uyarı",
+        "D": "İhlalin düzeyine göre adli cezalar",
+        "E": "Ödüllendirme"
+      },
+      "correct_answer": "E",
+      "explanation": "Yaptırımlar: **adli cezalar**, **uyarı veya kınama** ve sivil toplum örgütlerinin **caydırma cezaları**.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 174,
+        "pdf_page": 182,
+        "quote": "Etik ilkelere uymayan meslek üyeleri için uygulanan yaptırımlar"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q057",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Mesleki etik ilkelere neden ihtiyaç duyulur?",
+      "options": {
+        "A": "Meslek üyelerinin gelirini artırmak için",
+        "B": "Mesleği gizli tutmak için",
+        "C": "Yalnızca yöneticileri korumak için",
+        "D": "Rakip meslekleri engellemek için",
+        "E": "Davranışlara sınır çizen bir taslak oluşturarak kişisel meyil, istek veya bilgi eksikliğinden kaynaklı etik dışı davranışları önlemek için"
+      },
+      "correct_answer": "E",
+      "explanation": "Etik ilkeler davranışlara **sınır çizen bir taslak** oluşturarak etik dışı davranışları önler.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 174,
+        "pdf_page": 182,
+        "quote": "Tüm meslekler için meslek üyelerinin davranışlarına sınır çizen bir taslak oluşturarak"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q058",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "'Çocuğa yönelik her türlü şiddet, ihmal, istismar ve taciz olaylarının gerçekleşmesini önlemek ve bu tür olaylara hemen müdahale etmek' şeklinde tanımlanan kavram hangisidir?",
+      "options": {
+        "A": "Spor etiği",
+        "B": "Mesleki etik",
+        "C": "Çocuk hakları bildirgesi",
+        "D": "Çocuk koruma",
+        "E": "Fair play"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım **çocuk koruma** kavramına aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Sporcu Güvenliği",
+        "page": 175,
+        "pdf_page": 183,
+        "quote": "Çocuk koruma kavramı “Çocuğa yönelik her türlü şiddet, ihmal, istismar ve taciz olaylarının gerçekleşmesini önlemek ve bu tür olaylara hemen müdahale etmek” şeklinde tanımlanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q059",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Mesleki etik ilkelerin meslek hayatındaki önemiyle ilgili hangisi yanlıştır?",
+      "options": {
+        "A": "Bilgisizlikten kaynaklanacak yanlış davranıştan uzaklaştırır",
+        "B": "Ahlaki ikilemlerde yol gösterir",
+        "C": "İş ortamının güvenli ve adil olmasını sağlar",
+        "D": "Meslekte düzenin sağlanmasında önemlidir",
+        "E": "Yönetici ile çalışan arasındaki iletişimi zorlaştırır"
+      },
+      "correct_answer": "E",
+      "explanation": "Mesleki etik ilkeler yönetici ile çalışan arasında **sağlıklı bir iletişim** sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 170,
+        "pdf_page": 178,
+        "quote": "meslekte düzenin sağlanmasında, iş ortamının güvenli ve adil olmasında, ahlaki ikilemlerde yol göstermesinde"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q060",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Çeşitli meslek kolları arasında meslek üyelerinin uyması gereken ahlaki davranışlar bütünü nedir?",
+      "options": {
+        "A": "Antrenörlük",
+        "B": "Meslek",
+        "C": "Gelenek",
+        "D": "Hukuk",
+        "E": "Etik"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **etiğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Mesleki Etik İlkeler ve Önemi",
+        "page": 170,
+        "pdf_page": 178,
+        "quote": "Etik ise çeşitli meslek kolları arasında meslek üyelerinin uyması gereken ahlaki davranışlar bütünüdür."
+      }
+    },
+    {
+      "id": "SPA2-B6-Q061",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi sporda temel eğitici kadro denildiğinde akla ilk gelen kişilerdendir?",
+      "options": {
+        "A": "Beden Eğitimi Öğretmenleri",
+        "B": "Antrenörler",
+        "C": "Spor Yöneticileri",
+        "D": "Hakemler",
+        "E": "Sınıf Öğretmenleri"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporda temel eğitici kadro denildiğinde akla ilk gelen **antrenörlerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Aşağıdakilerden hangisi sporda temel eğitici kadro denildiğinde akla ilk gelen kişilerdendir?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q062",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "'------- belli bir eğitim ile kazanılan sistemli bilgi ve becerilere dayalı, insanlığa yararlı mal üretmek, hizmet vermek ve karşılığında para kazanmak için yapılan etkinlikler bütünüdür.' Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "Eğitim",
+        "B": "Spor",
+        "C": "Öğretim",
+        "D": "Etik",
+        "E": "Meslek"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **mesleğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q063",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "roman_numeral",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I. Toplumda önemli bir işlevi yerine getirmesi, toplumun eğitim, sağlık, güvenlik gibi kaçınılmaz olan bir gereksinimi karşılaması\nII. Sistemli bilgi ve becerilerden oluşan belirli bir eğitimle kazanılması\nIII. Bireye yalnızca ekonomik kazanç sağlaması\nIV. Tüm mesleklerin ortak etik ilkelere sahip olması\nYukarıdakilerden hangileri bir uğraşın meslek olabilmesi için taşıması gereken özelliklerdendir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve IV"
+      },
+      "correct_answer": "C",
+      "explanation": "Meslek yalnızca ekonomik kazanç için yapılmaz ve her mesleğin **kendine özgü** etik ilkeleri vardır; doğru olanlar **I ve II**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Yukarıdakilerden hangileri bir uğraşın meslek olabilmesi için taşıması gereken özelliklerdendir?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q064",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "roman_numeral",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I. İyi bir branş bilgisine sahip olmalı\nII. Daima katı kurallara sahip olmalı\nIII. İyi bir genel kültür bilgisine sahip olmalı\nIV. Aynı antrenman tekniğini uygulamalı\nİdeal bir antrenörde olması gereken özellikler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız IV",
+        "C": "I ve III",
+        "D": "II ve IV",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "C",
+      "explanation": "İdeal antrenörde **iyi bir branş bilgisi** ve **iyi bir genel kültür bilgisi** bulunmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "İdeal bir antrenörde olması gereken özellikler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q065",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bireyin kişilik gelişiminin bir parçası olarak duygularını kontrol edebilme yeteneği aşağıdaki gelişim alanlarının hangisi ile açıklanmaktadır?",
+      "options": {
+        "A": "Zihinsel Gelişim",
+        "B": "Fiziksel Gelişim",
+        "C": "Sosyal Gelişim",
+        "D": "Duygusal Gelişim",
+        "E": "Devinişsel Gelişim"
+      },
+      "correct_answer": "D",
+      "explanation": "Duyguları kontrol edebilme yeteneği **duygusal gelişimle** açıklanır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Bireyin kişilik gelişiminin bir parçası olarak duygularını kontrol edebilme yeteneği aşağıdaki gelişim alanlarının hangisi ile açıklanmaktadır?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q066",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi mesleki etik ilkelerin görevlerinden biri değildir?",
+      "options": {
+        "A": "Hizmet içi rekabeti düzenlemek",
+        "B": "Belirsiz durumlarda nasıl davranacağı konusunda meslek mensuplarına yol göstermek",
+        "C": "Yöneticilerin çalışanlar üzerindeki yaptırımını artırmak",
+        "D": "Meslek üyelerini doğru davranış sergilemesi konusunda motive etmek",
+        "E": "Meslek ideallerini her zaman korumak"
+      },
+      "correct_answer": "C",
+      "explanation": "Mesleki etik ilkeler yöneticilerin çalışanlar üzerinde **despot olmalarını önler**; yaptırımlarını artırmaz.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Aşağıdakilerden hangisi mesleki etik ilkelerin görevlerinden biri değildir?"
+      },
+      "flags": [
+        "A şıkkı (hizmet içi rekabeti düzenlemek) da metindeki görev listesinde yer almıyor; yanıt anahtarı C. Metne en açık aykırı olan C olduğu için anahtar korundu."
+      ]
+    },
+    {
+      "id": "SPA2-B6-Q067",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "'-------. insanlığın var olduğu günden bugüne sosyal bir olgu olarak karşımıza çıkan ve kendine özgü kuralları ile tek başına ya da toplu olarak yapılabilen, yarışmaya dayalı fiziksel ve zihinsel olarak da ele alınan bir olgudur.' Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?",
+      "options": {
+        "A": "Egzersiz",
+        "B": "Spor",
+        "C": "Fiziksel Aktivite",
+        "D": "Antrenman",
+        "E": "Eğitsel Oyun"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **spora** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q068",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "roman_numeral",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I. Sporcularını yarışma için fiziksel olarak hazırlar.\nII. Sakatlanmalarda uygun olan müdahaleyi sağlar.\nIII. Sporcularına zarar verecek antrenman tekniklerinden kaçınır.\nIV. Kazanmayı sporcuların sağlıklarının öneminden üstün tutar.\nV. Sakatlanan sporcuyu oyundan alır.\nYukarıdakilerden hangileri minik ve yıldızlar kategorisinde çalışan antrenörlerin sporcu sağlığını koruyabilmesi için benimsemesi gereken etik ilkelerden biri değildir?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenör sporcularının **sağlıklarını kazanmanın önünde** tutar; IV yanlıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 172,
+        "pdf_page": 180,
+        "quote": "Yukarıdakilerden hangileri minik ve yıldızlar kategorisinde çalışan antrenörlerin sporcu sağlığını koruyabilmesi için benimsemesi gereken etik ilkelerden biri değildir?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q069",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "roman_numeral",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I. Yarışma ve antrenmanlarda güvenli bir çevre sağlar.\nII. Antrenmanlarda sporcularının gelişimi için fiziksel olarak zorlayacak malzeme kullanır.\nIII. Sporcuların güvenliklerini tehdit edecek antrenman tekniklerinden kaçınır.\nIV. Sahada herhangi bir tütün maddesi/alkollü içecek kullanmaz.\nV. Malzeme seçiminde sporcuların güvenliğine dikkat eder.\nYukarıdakilerden hangileri minik ve yıldızlar kategorisinde çalışan antrenörlerin sporcu güvenliğini sağlayabilmesi için benimsemesi gereken etik ilkelerden biri değildir?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenör sporcularının **fiziksel özelliklerine uygun** malzeme kullanır; II yanlıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 173,
+        "pdf_page": 181,
+        "quote": "Yukarıdakilerden hangileri minik ve yıldızlar kategorisinde çalışan antrenörlerin sporcu güvenliğini sağlayabilmesi için benimsemesi gereken etik ilkelerden biri değildir?"
+      }
+    },
+    {
+      "id": "SPA2-B6-Q070",
+      "card_ids": [
+        "C018",
+        "C015"
+      ],
+      "type": "roman_numeral",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I. Spor etiğinin temel amacı bireylere spor alanında kabul görmüş evrensel etik ilkelerin benimsetilerek bu ilkelerin sportif ortamlarda davranış boyutunda sergilenmesini sağlamaktır.\nII. Spor, sporculara doğruluk, dürüstlük, sorumluluk ve alçak gönüllülük gibi ahlaki erdemlerin geliştirmesini sağlayacak ortamlar sunmalıdır.\nIII. Sporcular tarafından davranışları sürekli gözlemlenen antrenörlerin spor etiği konusunda eğitilerek, etik ilkeleri davranış boyutunda sergileyebilir düzeyde olmaları gerekmektedir.\nIV. Antrenör ahlaki ikilemde kendi çıkarlarını göz önünde tutarak karar almalıdır.\nSporda meslek etiği ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız IV",
+        "C": "I ve III",
+        "D": "II ve IV",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E",
+      "explanation": "I, II ve III doğrudur; antrenör ahlaki ikilemde **kendi çıkarlarına** göre değil etik ilkelere göre davranmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 6",
+        "section": "Neler Öğrendik?",
+        "page": 173,
+        "pdf_page": 181,
+        "quote": "Sporda meslek etiği ile ilgili yukarıdaki ifadelerden hangileri doğrudur?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        159
+      ],
+      "card_ids": [
+        "C001",
+        "C002"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q001",
+        "SPA2-B6-Q002",
+        "SPA2-B6-Q003"
+      ]
+    },
+    {
+      "section": "Meslek ve Etik",
+      "pages": [
+        159
+      ],
+      "card_ids": [
+        "C003"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q004"
+      ]
+    },
+    {
+      "section": "Meslek Kavramı",
+      "pages": [
+        159
+      ],
+      "card_ids": [
+        "C004"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q005",
+        "SPA2-B6-Q006",
+        "SPA2-B6-Q007"
+      ]
+    },
+    {
+      "section": "Bir Uğraşın Meslek Olabilmesi İçin Taşıması Gereken Özellikler",
+      "pages": [
+        160
+      ],
+      "card_ids": [
+        "C005"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q008",
+        "SPA2-B6-Q009"
+      ]
+    },
+    {
+      "section": "Bir Meslek Olarak Antrenörlük",
+      "pages": [
+        160,
+        161
+      ],
+      "card_ids": [
+        "C006",
+        "C007",
+        "C008",
+        "C009"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q010",
+        "SPA2-B6-Q011",
+        "SPA2-B6-Q012",
+        "SPA2-B6-Q013",
+        "SPA2-B6-Q014",
+        "SPA2-B6-Q015",
+        "SPA2-B6-Q016",
+        "SPA2-B6-Q017"
+      ]
+    },
+    {
+      "section": "Etik Kavramı",
+      "pages": [
+        161
+      ],
+      "card_ids": [
+        "C010",
+        "C011"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q018",
+        "SPA2-B6-Q019",
+        "SPA2-B6-Q020",
+        "SPA2-B6-Q021",
+        "SPA2-B6-Q022",
+        "SPA2-B6-Q023"
+      ]
+    },
+    {
+      "section": "Mesleki Etik İlkeler ve Önemi",
+      "pages": [
+        162,
+        163,
+        170,
+        174
+      ],
+      "card_ids": [
+        "C012",
+        "C013",
+        "C014",
+        "C026",
+        "C028"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q024",
+        "SPA2-B6-Q025",
+        "SPA2-B6-Q026",
+        "SPA2-B6-Q027",
+        "SPA2-B6-Q028",
+        "SPA2-B6-Q029",
+        "SPA2-B6-Q030",
+        "SPA2-B6-Q056",
+        "SPA2-B6-Q057",
+        "SPA2-B6-Q059",
+        "SPA2-B6-Q060"
+      ]
+    },
+    {
+      "section": "Sporda Meslek Etiği",
+      "pages": [
+        163,
+        164,
+        165,
+        166
+      ],
+      "card_ids": [
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q031",
+        "SPA2-B6-Q032",
+        "SPA2-B6-Q033",
+        "SPA2-B6-Q034",
+        "SPA2-B6-Q035",
+        "SPA2-B6-Q036",
+        "SPA2-B6-Q037",
+        "SPA2-B6-Q038",
+        "SPA2-B6-Q039",
+        "SPA2-B6-Q040",
+        "SPA2-B6-Q041",
+        "SPA2-B6-Q042"
+      ]
+    },
+    {
+      "section": "Minik ve Yıldızlar Kategorisinde Antrenman Planlama ve Uygulanmasında Temel Değerler",
+      "pages": [
+        166,
+        167
+      ],
+      "card_ids": [
+        "C021"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q043",
+        "SPA2-B6-Q044",
+        "SPA2-B6-Q045",
+        "SPA2-B6-Q046",
+        "SPA2-B6-Q047"
+      ]
+    },
+    {
+      "section": "Sporcu Sağlığı",
+      "pages": [
+        167,
+        168
+      ],
+      "card_ids": [
+        "C022",
+        "C023",
+        "C024"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q048",
+        "SPA2-B6-Q049",
+        "SPA2-B6-Q050",
+        "SPA2-B6-Q051",
+        "SPA2-B6-Q052",
+        "SPA2-B6-Q053"
+      ]
+    },
+    {
+      "section": "Sporcu Güvenliği",
+      "pages": [
+        168,
+        175
+      ],
+      "card_ids": [
+        "C025",
+        "C027"
+      ],
+      "question_ids": [
+        "SPA2-B6-Q054",
+        "SPA2-B6-Q055",
+        "SPA2-B6-Q058"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        172,
+        173
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPA2-B6-Q061",
+        "SPA2-B6-Q062",
+        "SPA2-B6-Q063",
+        "SPA2-B6-Q064",
+        "SPA2-B6-Q065",
+        "SPA2-B6-Q066",
+        "SPA2-B6-Q067",
+        "SPA2-B6-Q068",
+        "SPA2-B6-Q069",
+        "SPA2-B6-Q070"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 172,
+      "pdf_page": 180,
+      "note": "Neler Öğrendik 6: anahtar C. A şıkkı ('Hizmet içi rekabeti düzenlemek') de metindeki görev listesinde yok; C metne açıkça aykırı (etik ilkeler despotluğu önler). Soruya flag eklendi."
+    },
+    {
+      "page": 172,
+      "pdf_page": 180,
+      "note": "Neler Öğrendik 7'deki tanım ('insanlığın var olduğu günden bugüne sosyal bir olgu...') giriş metnindeki spor tanımıyla uyumlu; anahtar B."
+    },
+    {
+      "page": 172,
+      "pdf_page": 180,
+      "note": "Neler Öğrendik 6 E şıkkı 'Meslek ideallerini her zaman korumak', metinde 'Meslek çıkarlarını her zaman korur' olarak geçiyor."
+    },
+    {
+      "page": 174,
+      "pdf_page": 182,
+      "note": "Araştır 2 ve 4 yanıtlarındaki içerik (etik ihlali yaptırımları, çocuk koruma tanımı) kartlara alındı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

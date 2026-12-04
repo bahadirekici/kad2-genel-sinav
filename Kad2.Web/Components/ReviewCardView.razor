@@ -1,0 +1,42 @@
+@* İnceleme / tekrar kartı: şıklar orijinal sırada ve orijinal harfle. *@
+
+<div class="card book @BookStyles.ClassFor(Question.BookId)">
+    <div class="question-head">
+        <span class="question-book">@(BookCatalog.FindById(Question.BookId)?.Title ?? Question.BookId)</span>
+        @if (Header is not null)
+        {
+            <span class="question-counter">@Header</span>
+        }
+    </div>
+
+    <div class="faint" style="margin-bottom:.4rem">@Question.ChapterNumber. Bölüm · @Question.ChapterTitle</div>
+
+    <QuestionTextView Question="Question" />
+
+    <OptionList Presented="OptionShuffler.PresentOriginal(Question)" Selected="SelectedOriginalKey" Reveal="true" />
+
+    <div class="row small" style="margin-top:.6rem">
+        @if (SelectedOriginalKey is null)
+        {
+            <span class="badge flat">Boş bıraktın</span>
+        }
+        else
+        {
+            <span class="badge fail">Senin cevabın: @SelectedOriginalKey</span>
+        }
+        <span class="badge pass">Doğru: @Question.CorrectKey</span>
+    </div>
+
+    <AnswerDetails Question="Question" />
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public Question Question { get; set; } = default!;
+
+    [Parameter]
+    public string? SelectedOriginalKey { get; set; }
+
+    [Parameter]
+    public string? Header { get; set; }
+}

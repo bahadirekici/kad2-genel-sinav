@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Kad2.Core/Kad2.Core.csproj" />
+  <Project Path="Kad2.Web/Kad2.Web.csproj" />
+</Solution>

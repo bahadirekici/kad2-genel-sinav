@@ -1,0 +1,5311 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SPY2",
+    "title": "Spor Yönetimi II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SPY2-B4",
+    "number": 4,
+    "title": "Sporda İletişim ve Halkla İlişkiler II",
+    "pages": [
+      63,
+      82
+    ],
+    "pdf_pages": [
+      71,
+      90
+    ],
+    "keywords": [
+      "İletişim",
+      "Kişilerarası İletişim",
+      "Halkla İlişkiler",
+      "Spor",
+      "Sporda İletişim",
+      "Etik"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Kişilerarası İletişim",
+        "text": "Kişilerarası iletişim ile ilgili temel kavramları açıklayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "text": "İletişimin önündeki engelleri kavrayabilme"
+      },
+      {
+        "id": 3,
+        "title": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "text": "İletişim ve ikna sürecini açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "text": "Halkla ilişkiler faaliyet alanları açıklayabilme ve aşamalarının hangi süreçlerden geçtiğini kavrayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Halkla İlişkilerde Etik",
+        "text": "Kavramsal olarak etik ve halkla ilişkiler faaliyetlerinde etik kavramını ifade edebilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "İletişim: Doğumla Başlayan Süreç",
+      "content": "İnsan hayatın her evresinde çevresiyle iletişim kurma ihtiyacı duyar. Bir bebek henüz konuşmayı öğrenmeden anne babasıyla iletişim kurmaya başlar; karnı acıktığında, altının değiştirilmesi gerektiğinde ağlayarak rahatsızlığını gösterir, ihtiyaçları karşılanınca ağlamayı bırakır. Bu bakımdan iletişim **doğumla başlayıp son nefese** kadar gerçekleşen bir süreçtir. İletişim süreçleri içinde en önemli beceri bireyin **profesyonel olarak iletişim kurma** becerisidir. Sporcularıyla doğru iletişim kurabilen antrenörler onların başarı elde etmelerinde, madalya kazanmalarında **en önemli faktör**dür. Küçük yaşta spora başlamış bir çocuğun sporu **sevip sevmemesi** de antrenörünün ilgisine ve iletişim kurma becerisine bağlıdır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Bu bakımdan iletişim süreci için doğumla başlayıp son nefese kadar gerçekleşen bir süreçtir denilebilir."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Kişilerarası İletişim ve İletişim Araçlarının Gelişimi",
+      "content": "İletişim başlı başına bir süreçtir. İnsanoğlunun var olduğu ilk andan itibaren **kendini ifade etme** çabası, birbiriyle iletişim kurma ihtiyacı öylesine kuvvetliymiş ki yeri gelmiş **mağara duvarlarına** şekiller çizmiş, yeri gelmiş **dumanla** haberleşmiştir. İnsanoğlu birbiriyle ilişki kurarak güçlenmenin farkına varmış, hep daha fazla insana ulaşabilmenin yollarını aramıştır. İnsanlık bugün kullandığı iletişim araçlarını yüzyıllar öncesinde daha fazla insana ulaşmak için çabalayan **atalarına borçludur**; insanoğlu her zaman **en kısa ve en hızlı** yoldan iletişim kurmak istemiştir. Konuşmak, mesaj yazmak, görüntülü aramak gibi eylemler insanın kendini ifade etme ve anlatma ihtiyacından kaynaklanır. Doğru iletişim kurmanın **ilk koşulu** iletişimle ilgili temel kavramları öğrenmiş olmaktır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Tüm bunlardan yola çıkarak kişilerarası iletişimin önemini kavramak, doğru iletişim kurmanın ilk koşulunun iletişimle ilgili temel kavramları öğrenmiş olmaktan geçtiğini bilmek gerekmektedir."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "İletişimin Tanımı ve Türleri (TDK)",
+      "content": "**Türk Dil Kurumu** iletişimi \"Duygu, düşünce veya bilgilerin akla gelebilecek her türlü yolla başkalarına aktarılması, **bildirişim, haberleşme, komünikasyon**\" şeklinde tanımlar. İletişim süreci kişinin kendisi ile gerçekleşebileceği gibi başka birisiyle (**kişiden kişiye**), bir gruba karşı (**kişiden guruba**) ya da iki veya daha fazla grup arasında (**gruptan gruba**) yaşanan bir süreç de olabilir. Bu tanım başlı başına yeterli değildir; iletişim temel olarak birtakım ögelerden oluşur ve bu ögelerin işleyiş biçimi iletişim sürecinin gerçekleşmesini sağlar. İletişim kaç kişi arasında olursa olsun **hep aynı** süreçten geçer; kişi sayısı, alan veya araç değişebilir ancak basit süreç ya da temel kural hep aynıdır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "İletişim; Türk Dil Kurumu, iletişimi “Duygu, düşünce veya bilgilerin akla gelebilecek her türlü yolla başkalarına aktarılması, bildirişim, haberleşme, komünikasyon” şeklinde tanımlamaktadır."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "İletişim Süreci ve Kaynak (Verici)",
+      "content": "İletişim süreci şu ögelerle gerçekleşir: Kaynak, Hedef ya da Alıcı, Kanal, Mesaj, Hedef ve **Geri Bildirim**. İletişimi başlatan ögeye **kaynak** denir; **verici** de kaynağı ifade eden kelimelerden biridir. Kaynak ya da verici kısaca iletişim sürecini başlatan kişidir ve karşısında mutlaka bir alıcının ya da hedefin olması gerekir. İletişim **çift taraflı** bir süreçtir; kaynak ile alıcı arasında iletişim süreci gerçekleşirken alıcı ve verici **yer değiştirir**. Kaynağın verdiği mesajı kendi sürecinden geçiren, algılayan, anlayan alıcı iletişim sürecini tamamlamak için cevap vererek kaynak durumuna geçebilir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kaynak ya da verici kısaca iletişim sürecini başlatan kişidir ve karşısında mutlaka bir alıcının ya da yine başka bir deyişle hedefin olması gerekmektedir."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Alıcı (Hedef)",
+      "content": "Vericinin gönderdiği iletiyi, mesajı alan kişiye **alıcı ya da hedef** denir. Alıcı ya da hedef bazen bir birey, bazen **bir grup** olabilir. Örneğin yarışma öncesi sporcularına teknik-taktik antrenman anlatan antrenör kaynak, sporcu grubu alıcıdır; antrenmandan sonra bir sporcuyu yanına çağırıp özel konuşmak **kişiden kişiye** iletişimdir ve hedef bir bireydir. Alıcı (hedef) kaynağın iletişimi başlatmak için seçtiği taraftır; kısaca kendisinde **tutum ve davranış değişikliği** yaratılmak istenen kişi, kişiler, kurum ve kuruluşlardır (Aziz, 2016).",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kısaca kendisinde tutum ve davranış değişikliği yaratılmak istenen kişi-kişiler, kurum ve kuruluşlardır (Aziz, 2016: 31)."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "İleti (Mesaj)",
+      "content": "Kaynak ile hedef arasında gerçekleşen iletiye, aktarıma kısaca **mesaj** denir. Mesajın anlaşılır olması iletişim süreci açısından önemlidir. Kaynağın antrenör olduğu varsayılırsa antrenörün mesajı **açık ve anlaşılır** olmalıdır; **komplike**, karışık cümleler kurmak kişiyi daha iyi bir antrenör yapmaz. Sporcuların yaş, cinsiyet, sosyolojik ve kültürel yapıları ile aile tipleri iletişimde göz önünde bulundurulmalıdır. Bireylerin **eğitim seviyelerindeki** farklılıklar mesajın alıcı tarafından anlaşılmasında çoğu zaman büyük bir engel olarak tanımlanır. Mesajın **süslü ve uzun** cümlelerden oluşması değil, alıcı tarafından net şekilde anlaşılıp anlaşılmadığı önemlidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Komplike, karışık cümleler kurmak kişiyi daha iyi bir antrenör yapmaz."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Mesajın Doğru Zamanda ve Yerde Aktarılması",
+      "content": "Mesajla ilgili önemli bir nokta iletilmek istenen mesajın **doğru zamanda, doğru yerde** aktarılmasıdır. Örneğin antrenörün sporcusuna müsabakayla ilgili motivasyon konuşmasını müsabakadan **iki ay önce** yapması ile müsabakanın hemen öncesinde yapması arasında ciddi sonuç farklılıkları olur. Müsabakaya hazırlık döneminde yapılan konuşmalar sporcuyu hedefine odaklayan, **şartlandıran** konuşmalar olarak kabul edilirken müsabaka öncesi ya da müsabaka aralarında yapılan konuşmalar **doğrudan motivasyon** konuşması olarak değerlendirilir. Bu iki konuşma şekli yapısı itibarıyla birbirinden çok **farklı tonlamada** yapılan ve farklı hedeflere hizmet eden konuşmalardır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Mesajla ilgili önemli bir nokta da iletilmek istenilen mesajın doğru zamanda, doğru yerde aktarılmasıdır."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Kanal: Sözlü İletişim",
+      "content": "Kanal **iletinin aktarılma şekli**dir; mesajın iletilmesi kanal aracılığıyla gerçekleşir. Mesajın iletilme süreci temel olarak iki şekildedir: sözlü ve yazılı; bu iki yöntem **klasik yöntem**dir. İçinde bulunulan yüzyıl çok daha fazlasını sunmaktadır; sözlü ve yazılı iletişime **sözsüz ve görsel** iletişimi de eklemek gerekir. Sözlü iletişimde mesaj kanal aracılığıyla **yüz yüze ve uzaktan** olmak üzere iki şekilde iletilir. Yüz yüze iletişim mesajın en temel hâli ile alıcıya doğrudan aktarılma şeklidir; yüz yüze iletişimde kişi bir bakıma **kanalın kendisi**dir. Mesajın doğru aktarılması için ses tonu, kıyafet, mimikler, el hareketleri yani **vücut dili** etkilidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yüz yüze iletişimde kişi, bir bakıma, kanalın kendisidir."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Kanal: Yazılı İletişim ve El İlanları",
+      "content": "Yazılı iletişim kısaca gazete, dergi, kitap gibi **süreli yayınları** kapsar; iletilmek istenen mesajın kitlelere aynı anda ulaştırılmasında **en başarılı yöntem** kabul edilir. Teknolojik gelişmelerle iletişim ve haberleşme araçlarının sayısı ve şekli artmaktadır; internet siteleri ve elektronik görsel medya bu kapsamdadır. Örneğin triatloncular Türkiye **Triatlon Federasyonu** sitesindeki duyuruları takip edebilir. El ilanları **en basit ve ucuz** propaganda araçlarıdır; hem ucuz hem **çemberi daraltan** bir yöntemdir. Spor kulübü olan bir antrenör el ilanlarıyla kulübüyle ilgili farkındalık yaratıp sporcu sayısını artırabilir. Beşiktaş'ta spor okulu açacak kişinin ulusal basına ilan vermesi bir şey kazandırmaz; mesajın doğru yere ve kişilere ulaştırılması **kanalın doğru kullanılması**nı gerektirir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yazılı iletişim, iletilmek istenen mesajın kitlelere aynı anda ulaştırma açısından en başarılı yöntem olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Geri Bildirim",
+      "content": "İletişim sürecini başlatan kaynağın (vericinin) ilettiği mesaja hedefin (alıcının) verdiği cevaba kısaca **geri bildirim** denir. Geri bildirim en az verilmek istenen **mesaj kadar önemli**dir. Geri bildirim ilk olarak kaynağın ilettiği mesajın alıcı tarafından **doğru anlaşılıp anlaşılmadığını** ortaya çıkarır. Alıcı verdiği geri bildirim sayesinde kaynak ile **yer değiştirerek** iletişim sürecinin devam etmesini sağlar.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Geri bildirim en az verilmek istenen mesaj kadar önemlidir."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Defleur Modeli",
+      "content": "İletişim sürecini şemayla açıklamada **en yaygın** olanı Defleur modelidir. Defleur Modeli'ndeki en önemli fark iletişimin **çift taraflı** olması, gürültünün herhangi bir anlamda iletiyi etkileyebileceği, dönüt ve kitle iletişim aracının eklenmesidir. Defleur'un modeli **Shanon ve Weaver**'in Matematiksel İletişim Modeli'nin geliştirilmiş hâlidir. Defleur, Matematiksel İletişim Modeli'ndeki gürültü faktörünün yanında sürece geri bildirimi de ekleyerek süreci **çizgisel modelden döngüsel** modele dönüştürmüştür. Önemli olan gönderici ve alıcının mesajın anlamı üzerinde **uzlaşmaları**dır. Modelde ögeler: kaynak, iletici, kanal, alıcı, hedef; ortada gürültü; kitle iletişim aracı ve **geri besleme aracı** yer alır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Defleur’un iletişim modeli aslında Shanon ve Weaver’in Matematiksel İletişim Modeli’nin geliştirilmiş hâlidir.",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Kodlama ve Gürültü",
+      "content": "Mesajın doğru algılanması kaynağın alıcıya **doğru kodlama** ile mesajı iletmesine bağlıdır. Kaynak doğru kanal ve kodlamayı yapabilmek için **alıcıyı tanımalı**, alıcı hakkında en temel düzeyde fikir edinmiş olmalıdır. Gürültü mesaj iletilirken gerçekleşen **olumsuz bir süreç**tir ve mesajın sağlıklı biçimde karşı tarafa iletilmesini engeller. Yüksek seste müzik çalınan ortamda mesaj aktarımı sağlıklı olmayacağından müzik gürültü kabul edilir. Gürültü denildiğinde sadece dikkat dağıtıcı unsurlar akla gelmemelidir: yolda telefonla konuşurken **sinyalde** azalma da gürültüdür. Kültürel farklılıklar, **şive ya da ağız** yapısı ve alıcının konuya olan **isteksizliği** de gürültü kapsamında sayılabilir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Gürültü, mesajın sağlıklı bir biçimde karşı tarafa iletilmesini engeller."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "İletişimin Temel Amacı: İkna",
+      "content": "İletişimin en temel amacı **ikna etmektir**; insanların birbirleriyle iletişim kurma nedenlerinin başında karşılarındakini ikna etme amacı bulunur. Konuya hâkim olmak tek başına yeterli değildir çünkü ikna bir **inandırma yöntemi**dir. Birini ikna etmek için öncelikle kişinin kendisini bunu başarabileceğine ikna etmesi gerekir; bunun en temel yolu öncelikle **iç iletişimden** geçer. Görüşmeden önce kişi süreci düşünmeli, ilk iletişimi kendisiyle gerçekleştirmelidir, böylece riskleri öngörüp istediği sonuca daha hızlı ulaşabilir. Görüşmeyi önceden beyninde canlandırarak bir nevi **zihinsel antrenman** yapmış olur. Antrenör \"Kuralları ben belirledim, herkes uymak zorunda\" diyen kişi değildir; iyi antrenör **müzakere yöntemlerini** iyi bilen, uygulayabilen ve empati yapabilen kişidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "İletişimin en temel amacı ikna etmektir."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "İletişim Engelleri: Gürültü ve Kişisel Engeller",
+      "content": "Kaynak ile hedef arasındaki **en önemli iletişim sorunu gürültüdür**; ancak gürültü dışında da iletişim sürecini engelleyen unsurlar vardır. Karşı tarafı ikna edebilmek için öncelikle iletişimi engelleyen faktörler bilinmelidir. Kişisel engellerin temelinde **güven konusu** yatar: hedef kaynağa güvensizlik duyuyorsa göndereceği mesaj konusunda da aynı güvensizliği duyar ve mesajı ya **görmezden gelir** ya da değiştirir. Kaynak ile hedef arasında kültür düzeyi, eğitim düzeyi, **önyargılar**, davranış, düşünce, tutum vb. açısından farklılıklar vardır; bunlar ve güven konusu iletişim için engel teşkil edebilir. Fiziksel ve teknik engeller iletişim sürecinde **kanal ögesinden** kaynaklanan teknik problemlerdir; çevresel faktörlerin engellerinden kaynaklanır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Kişisel engellerin temelinde güven konusu yatar."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Dil Engelleri ve Vücut Dilinin Yanlış Kullanımı",
+      "content": "İletişim kurabilmenin en temel yolu kaynak ile hedefin **aynı dile hâkim** olabilmelerinden geçer. Ortak bir farklı dili aynı düzeyde bilmeyen kaynak ve hedef arasında oluşan engele \"**dil engeli**\" denir. Hedefin dile farklı anlamlar yüklemesi de sorun yaratır; farklı **lehçeler** de dil engelidir. Örneğin **Meksikalılar ve İspanyollar** aynı dili konuştukları hâlde iletişim problemleri yaşar. Yüz yüze iletişimde mesajın doğru anlaşılması kaynağın vücut dilini doğru kullanmasına bağlıdır; araştırmalar bu oranın en az **%60**'lık etkiye sahip olduğunu gösterir; mimikler, vücudun pozisyonu, eller ve kolların yerinde kullanımı iletişimi destekler. **El işaretleri** kültürlere göre farklılık gösterdiğinden karşı tarafın kültüründe ne anlama geldiği bilinmelidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Araştırmalar göstermektedir ki bu oran en az %60’lık bir etkiye sahiptir."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Dinleme Özensizliği ve Sosyokültürel-Psikolojik Engeller",
+      "content": "Başarılı iletişim kaynağın mesajı doğru aktarması kadar alıcının mesajı **dikkatli dinlemesine** bağlıdır. Antrenör bilgi aktarırken sporcuların **cep telefonları** ya da dikkat dağıtıcı unsurlarla ilgilenmeleri antrenman ve müsabakaya yansır; dikkatli dinlemediği için istenileni yapamayan sporcu **başarısızlığa** neden olur. Farklı aile, çevre ya da milliyetten gelen sporcular ilk dönemlerinde veya yeni kulüplerinde zorluk yaşar; kültürel farklılıklar, konuşma tarzları, duygusal tepkiler **sosyokültürel ve psikolojik** engellerdir. Bu sorunların ortadan kalkması genellikle **zaman sürecine** bağlıdır. Uyum gösteremeyenler ya kendilerini dışlayarak uzaklaşır ya da dışlanır; iletişim kanalları **tamamen kapan**abilir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Bu tip iletişim sorunlarının ortadan kalkması genellikle zaman sürecine bağlıdır."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Müzakere ve Stuart Diamond'ın Altı Müzakere Yöntemi",
+      "content": "İletişim bir bakıma karşı tarafla **müzakere süreci**dir; müzakerenin asıl amacı **istenen sonucu** elde edebilmektir. Bir diğer önemli başlık empati yapabilme becerisidir; başkalarını ikna edebilmek onları anlamaktan ve kendinizi onların yerine koyabilmekten geçer. **Stuart Diamond** (2015)'a göre **altı** farklı müzakere yöntemi vardır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Stuart Diamond (2015)’a göre altı farklı müzakere yöntemi vardır"
+      },
+      "table": {
+        "columns": [
+          "Yöntem",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "Sakin olmak",
+            "Duyguları kontrol etmek, stresle başa çıkmak; aksi hâlde istenen hiçbir şey elde edilemez"
+          ],
+          [
+            "Birkaç saniye düşünüp zihni toplamak",
+            "Örn. sponsorluk toplantısında son bir kez zihni amaca yöneltip ne konuşulacağını düşünmek"
+          ],
+          [
+            "Karar merciini bulmak",
+            "Kapıları kim açacaksa ona yoğunlaşmak; karar yetkisi olmayanla geçen süre zaman kaybı"
+          ],
+          [
+            "Kimin haklı olduğuna değil amacına yoğunlaşmak",
+            "Kendini haklı görüp üste çıkmaya çalışmak iletişimi baltalar; sorunu çözmeye odaklanmak"
+          ],
+          [
+            "İnsanlarla iletişim kurmak",
+            "Sağlıklı iletişim akışı süreci gerçekleştirir; insanlara ve düşüncelerine değer vermek"
+          ],
+          [
+            "Karşıdakinin durumunu kabullenmek ve değer vermek",
+            "İnsanların egosuna hitap edilirse onlar da yeni yollar açar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Empati ve Sempati",
+      "content": "\"**Başına gelmesini istemediğin** şeyi başkasına yapma\" sözünün tam karşılığı empatidir. Empati; kişinin kendisini karşısındakinin yerine koyarak onun bakış açısıyla inançlarını, arzularını, duygu ve düşüncelerini kendininkileri empoze etmeden hissedip anlaması ve \"tekrar **kendi benliğine dönmesi**\"dir. Sempati ise kişinin kendini karşısındakinin yerine koyup onun bakış açısıyla bakıp duygu ve düşüncelerini anlaması ve hissetmesidir. Arkadaşın kaygısına sadece üzülüp bir şey yapmamak sempatik yaklaşımdır. Sempatide duygu esastır, **duygudaşlık** söz konusudur; olumsuz duyguları paylaşmaya odaklıdır, **katılmayı ve onaylamayı** kapsar. Empatide katılalım ya da katılmayalım **önemli olan anlamak**tır; empati **yardıma yönelik** bir davranış, sempati ise kişinin kendi karakteriyle ilgili bir durumdur.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Empati yardıma yönelik bir davranış, sempati ise kişinin daha çok kendi karakteri ile ilgili bir durumdur."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Empati Yeteneği ve Antrenör",
+      "content": "Empati yeteneği gelişmiş bireyler **ayakları yere sağlam** basan, herkesten önce kendisini tanıyan ve olaylara farklı bakış açılarıyla bakabilen bireylerdir. Empati **her meslek dalında** gerekli bir olgudur. İletişim kurmada başarılı olabilmenin yolu empati yapabilmekten geçer; çoğu antrenörün sporcularıyla iletişim kurarken zorlandığı şey **empati kurmaktır**. Sporcudan beklenen başarı sadece antrenman yaptırmakla elde edilemez; sporcusunu iyi tanıyan, sorunlarını anlayan, empati kurabilen antrenörler verim elde edebilir. Başarısız sporcudan vazgeçmek **en kolay iş**tir; sporcuyu anlamak antrenörün görev ve sorumluluğudur. Küçük yaştaki sporcular için antrenör çoğu zaman **anne, baba** ya da ağabey, abla gibi görülür. Yarının **olimpiyat şampiyonlarını** yetiştirmek onları anlayabilmekten geçer.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Kısacası, iletişim kurmada başarılı olabilmenin yolu empati yapabilmekten geçmektedir."
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Duygusal Zekâ ve İyi Antrenör",
+      "content": "İyi bir antrenör aynı zamanda **duygusal zekâları gelişmiş** iyi bir yöneticidir. Başarılı yöneticiler aynı zamanda **başarılı liderler**dir. Liderlerin kişisel tarzları değişkenlik gösterir; bazıları **sakin ve analitik** olur, bazıları dağların zirvesinden manifestolarını haykırır. Farklı durumlar farklı liderlik türleri gerektirir; ancak liderlerin hepsi duygusal zekâya bir ölçüde sahip kişilerdir (**Goleman**, 2013). Antrenörlerin karakteristik özellikleri ne olursa olsun, iyi antrenör duygusal zekâsını kullanabilen ve bu sayede **empati yapabilme** becerisini gösterebilen kişidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Çünkü iyi bir antrenör aynı zamanda duygusal zekâları gelişmiş iyi bir yöneticidir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Halkla İlişkiler Kavramı",
+      "content": "Halkla ilişkiler **sosyal bilimler** arasında en önemli bilim dallarındandır. Eğitim, spor, sağlık, ticaret gibi **tüm hizmet alanlarında** halkla ilişkiler faaliyetlerine ihtiyaç duyulur. Halkla ilişkiler kurumun hedef kitlesi ile arasında gerçekleşen **doğrudan iletişim faaliyetlerinin temeli**ni oluşturur; kurumun organizasyon yapısını ve **kurum içi iletişim** stratejilerini de halkla ilişkiler faaliyetleri belirler. Örneğin bir spor kulübünün tüm stratejik iletişim hedefleri ve buna bağlı pazarlama iletişim ve faaliyetleri başarılı halkla ilişkiler faaliyetlerine bağlıdır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Halkla ilişkiler, sosyal bilimler arasında en önemli bilim dallarındandır."
+      },
+      "list": [
+        "Kamu yararına olabilecek her türlü faaliyetin planlı ve programlı şekilde hayata geçirilmesidir",
+        "Temel amacı hedef kitlesi içindeki kişi ve kuruluşların sempatisini kazanmaktır",
+        "İtibar yönetimi açısından ilişki içindeki kişi ve kurumları inandırma ve ikna etme amacıyla yürütülen faaliyetler bütünüdür"
+      ]
+    },
+    {
+      "id": "C022",
+      "title": "Halkla İlişkiler Süreci ve Kampanyası",
+      "content": "Halkla ilişkiler faaliyetlerinde amaç hedef kitlenin **etkilenmesi ve ikna edilmesi**dir. İstenen amaçlara doğru halkla ilişkiler kampanyasıyla ulaşılır. Bir halkla ilişkiler kampanyası **araştırma, planlama, aksiyon** ve iletişim sonuçlarının değerlendirilmesinden oluşan süreci mutlaka yaşamalı; bu sürece ilişkin amaçlar belirlenerek strateji ve taktikler geliştirilmelidir. Süreci işletmenin dışındaki olaylar da etkiler: **çevre işletmenin amaçlarını**, işletmenin amaçları ise halkla ilişkiler programını belirler. Halkla ilişkiler görevlileri kurumun hedeflerini, planlarını, güçlü ve zayıf yönlerini, fırsat ve engelleri bilmeli, **SWOT analizi** yapmalıdır (Peltekoğlu, 2016).",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Halkla ilişkiler faaliyetlerinde amaç, hedef kitlenin etkilenmesi ve ikna edilmesidir."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Halkla İlişkiler Sürecinin Dört Aşaması",
+      "content": "Halkla ilişkiler süreci sırasıyla **araştırma, planlama, uygulama ve değerlendirme** olmak üzere **dört aşama**dan oluşur; bu süreçler birbirini takip eden ve herhangi birinin başarısız olma şansı bulunmayan bir bütündür. Peltekoğlu (2016) bu süreçleri şöyle ifade eder: durum saptama (araştırma) aşamasında \"**Durum nedir** ve şu anda ne oluyor?\"; planlama ve programlama aşamasında \"Nasıl?\", \"**Ne yapmalıyız**?\", \"Niçin?\"; uygulama/aksiyon ve iletişim aşamasında \"Nasıl uygulanmalı, ne zaman söylemeliyiz?\"; değerlendirmede \"**Dördüncü adımda** neler yaptık?\" sorularına cevap aranır. Halkla ilişkilere dayalı işlemler reaktif uygulamayı reddederek dört adımın birbirini izlediği **proaktif** halkla ilişkiler esaslarına göre oluşturulur.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler süreci dört aşamadan oluşmaktadır. Bunlar sırasıyla araştırma, planlama, uygulama ve değerlendirme şeklindedir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Araştırma ve Planlama Aşamaları",
+      "content": "Halkla ilişkiler sürecinin **ilk aşaması** **hedef kitle hakkında** bilgi sahibi olmak, yani araştırma yapmaktır; kurumun ya da hedef kitlenin genel yapısı ve özellikleri hakkında bilgi edinilir. Planlama **ikinci önemli** faktördür: gelecekte yapılacak tüm eylem ve faaliyetlerin önceden planlanarak oluşabilecek sonuçların önceden görülmesidir. Halkla ilişkiler faaliyetlerinin tamamı planlı ve programlıdır; kısacası halkla ilişkiler **macerayı sevmez**, gözü kapalı hesap kitap yapmadan bir sürece girmez. Örneğin **Şampiyonlar Ligi** finali ya da uluslararası bir triatlon yarışı için haberleşme araçları, bütçe, faaliyetin süresi, organizasyonlar, hedef kitleye ulaştırılacak mesajlar ve araçlar ile kampanyanın son sonuçları baştan öngörülerek kampanya programının hazırlanması planlama sürecindedir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Kısacası halkla ilişkiler macerayı sevmez, gözü kapalı hesap kitap yapmadan bir sürecin içerisine girmez denilebilir."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Uygulama ve Değerlendirme Aşamaları",
+      "content": "Uygulama kampanya sürecinin **üçüncü adım**ıdır; toplanan bilgiler çerçevesinde hazırlanan tanıtma mesajları önceden belirlenen araçlarla, belirlenen bölgelerde hedef kitlelere uygulanır. Uygulamanın planlama süreciyle **doğru orantılı** olması gerekir; aksaklıklar olası olduğundan sürprizlere karşı **soğukkanlı** ve hazırlıklı olunmalıdır. **Son aşama** olan değerlendirme, belirli plan dâhilinde gerçekleştirilen faaliyetlerin çıktılarının belirlenip **ölçümlenmesi**dir. Planlamanın doğruluğu, hedeflere ulaşılıp ulaşılmadığı, iletişim araçlarının etkisi ve bütçe kullanımı sorgulanır. Değerlendirme süreci çoğu zaman gerek görülmediğinden ya da **finansal** yetersizliklerden dolayı yapılmaz; ancak çıktıların değerlendirilmesi faaliyetin sonraki süreçleri açısından önemlidir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler sürecinin son aşaması olan değerlendirme, belirli bir plan dahilinde gerçekleştirilen halkla ilişkiler faaliyetlerinin çıktılarının belirlenip ölçümlenmesidir."
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Halkla İlişkilerde Etik ve Şeffaflık",
+      "content": "Stratejik iletişim etik değerler çerçevesinde gerçekleştirilmelidir. Halkla ilişkilerle ilgili bilinen en temel cümle \"Halkla ilişkiler **şeffaflık ilkelerine** dayanmaktadır\" şeklindedir. Şeffaflık **dürüstlük** demektir; halkla ilişkileri **reklamdan ayıran** en önemli özellik budur. Şeffaflık ilkesi etik olmayı gerektirir. TDK'ya göre etik \"**Töre bilimi**, çeşitli meslek kolları arasında tarafların uymaları veya kaçınmaları gereken davranışlar bütünü, etik bilimi, ahlaki, ahlakla ilgili\" olarak tanımlanır. Kâr etmek zorunda olan şirketlerin hedef kitlenin olumlu tutumunu kazanmak için yürüttüğü faaliyetler etik çerçevede olmalıdır. \"**Her yol mübahtır**\" düşüncesi halkla ilişkilerle ilişkilendirilemeyecek kadar uzaktır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Halkla ilişkiler, şeffaflık ilkelerine dayanmaktadır."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Durumsal ve Durumsal Olmayan Etik Yaklaşım",
+      "content": "Halkla ilişkilerde etik üzerine onlarca araştırma ve modellemeden söz edilebilir; en çok öne çıkan iki yaklaşım durumsal etik yaklaşım ve durumsal olmayan etik yaklaşımdır. **Durumsal etik** yaklaşıma göre bireysel olarak karşılaşılan her durum **tek ve bağımsız**dır; **evrensel etik değerler**den söz etmek anlamsızdır, genel ilkelerle değil doğru yargılarla ilgilenilmelidir. Bu yaklaşımı savunanlara göre halkla ilişkiler uzmanları her biri birbirinden bağımsız, her biri \"tek\" olan olaylarla karşılaşır; bu nedenle **genel etik ilkeler** halkla ilişkiler alanında yetersiz kalır (Bayar, 2006). Durumsal olmayan etik yaklaşım kendi içinde **pragmatik yaklaşım ve diyalog** yaklaşımı olmak üzere iki temel yaklaşımdır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Durumsal olmayan etik yaklaşım kendi içerisinde, pragmatik yaklaşım ve diyalog yaklaşımı olmak üzere iki temel yaklaşım olarak nitelendirilir."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Pragmatik Yaklaşım ve Diyalog Yaklaşımı",
+      "content": "**Pragmatik** yaklaşıma göre halkla ilişkiler uzmanları mesleklerini profesyonelce yerine getirmeli, belirtilen ve kendilerinden uymaları beklenen **etik kod** ve ilkelere uyacak biçimde davranmalı, mesleklerine ve topluma karşı sorumluluklarını yerine getirmelidir. Araştırmalar \"**güven**\"in son derece büyük öneme sahip olduğunu göstermiştir; **meslek andı** profesyonellik otoritesinin temelini oluşturur. Diyalog yaklaşımı halkla ilişkiler faaliyetlerinde iletişim açısından **hedef kitleyi merkezine** alan bir yaklaşımdır. Hedef kitle ve toplumun sorunlarıyla yakından ilgilenerek problemlerinin giderilmeye çalışılması ve **sinerjiye** dayalı iletişim ortamlarının yaratılması diyalog yaklaşımının temelini oluşturur.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Diyalog yaklaşım halkla ilişkiler faaliyetlerinde iletişim açısından hedef kitleyi merkezine alan bir yaklaşımdır."
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Halkla İlişkilerin Etiğe Dayalı Esas Değerleri (PRSA)",
+      "content": "Amerika Halkla İlişkiler Derneği (**PRSA**: **Public Relations Society of America**) üyeleri etik anlayışlarının temelini oluştururken halkla ilişkiler kurumunun standartlarını profesyonel biçimde belirlemiştir; bu değerler davranış ve karar verme aşamalarında **rehberlik** ederek yol gösterir (Seitel, 2016).",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Amerika Halkla İlişkiler Derneği üyeleri (PRSA: Public Relations Society of America) etik anlayışlarının temelini oluştururken halkla ilişkiler kurumunun da standartlarını profesyonel bir biçimde belirlemişlerdir."
+      },
+      "table": {
+        "columns": [
+          "Değer",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "Savunma",
+            "Temsil edilen kişileri müdafaa ederek hizmet; ikilemlerin düzelmesi için kamuyu bilgilendirme"
+          ],
+          [
+            "Dürüstlük",
+            "Doğruluğun en yüksek seviyede olması gerektiğine inanmak"
+          ],
+          [
+            "Uzmanlık",
+            "Deneyim ve bilgide uzmanlaşmanın sorumluluğu; araştırma ve eğitimle ilerletmek, güven inşa etmek"
+          ],
+          [
+            "Bağımsızlık",
+            "Tarafsızlık ilkeleri doğrultusunda danışmanlık; tüm yaptıklarından kendini sorumlu tutmak"
+          ],
+          [
+            "Sadakat",
+            "Kamu yararına hizmetleri üst düzeye taşıma yolunda temsil edilenlere güven sağlamak"
+          ],
+          [
+            "Adalet",
+            "Tüm çevreyle dürüstlük çerçevesinde adil ilişki; tüm fikirlere saygı ve ifade özgürlüğünü savunmak"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C030",
+      "title": "İletişim: Stratejik Bir Silah",
+      "content": "İletişim insan hayatını çerçeveleyen, **olmazsa olmaz** denebilecek güçlü bir süreçtir; insanlığın ilk varoluşundan günümüze süregelen ve tüm hızıyla devam edecek bir süreçtir. Farklı yöntemler insanlığı teknolojik yönden araştırmaya yöneltmiş ve iletişim sadece isteklerin iletildiği bir boyuttan çıkarak **stratejik bir silah** hâline gelmiştir. Geriye kalan tek şey bu **teknolojiye hâkim** olmak ve stratejik etkili iletişim yöntemlerini öğrenerek gerçek hayatta uygulayabilmektir. Sporcularıyla doğru iletişim kurma becerisine sahip antrenörler doğru iletişim teknikleri sayesinde yarının **olimpiyat sporcularını** yetiştirir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Doğal olarak iletişim sadece isteklerin iletildiği bir boyuttan çıkarak bir stratejik bir silah hâline geldi."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "İletişim Engelleri ve İkna: Özet",
+      "content": "Okur yazar olmak, **konuşma ve duyma** yetisi iletişim için yeterli değildir; iletişim kurabilmek aktarılmak istenen mesajın alıcıya aktarılması ve alıcı tarafından **doğru anlaşılmasının** sağlanması demektir. İletişim sürecini engelleyen psikolojik, fiziki, kişisel ve dil engelleri gibi birçok faktör vardır. İletişimin önündeki engeller denilince en çok yapılan hataların başında **karşı tarafı suçlamak** ya da hedefin mesajı algılayamaması sorunlarından bahsedilir; ancak iletişim **kaynakla başlayan** bir süreçtir ve kaynak tüm engelleri öngörmelidir. İletişim aynı zamanda bir **ikna sürecidir**; önemli olan başarısız olunan bir süreçte bile **yeniden deneyip** karşı tarafı ikna yolunda gitmektir. Doğru müzakere için sakin olmak, zihni müzakere öncesi hazırlamak ve mental açıdan hazırlanmak gerekir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Ancak unutulmamalıdır ki iletişim kaynakla başlayan bir süreçtir ve kaynak iletmek istediği mesajı aktarırken iletişim sürecini engelleyecek, ya da tamamen baltalayacak tüm engelleri öngörmeli ve süreci tüm bu faktörlere göre başlatmalıdır."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Halkla İlişkilerin Önemi ve Şeffaf Yapısı",
+      "content": "Halkla ilişkiler **en çok bilinen meslek** grubu olmasına karşın önemini kavrayamamış kişi ve şirketler vardır. Oysa en küçük işletmeden dev şirketlere kadar her kesimin başarı oranları yaptıkları halkla ilişkiler faaliyetleriyle **doğru orantılı**dır. Halkla ilişkiler diğer sosyal bilim dallarına destek veren, onları örgütleyen ve strateji oluşturmalarına yardımcı olan bir bilim dalıdır. Halkla ilişkiler faaliyetleri pazarlama iletişimi ve buna bağlı **reklam faaliyetleri gibi çalışmaz**; şeffaflığa önem verir. Halkla ilişkilerde \"**Sorun varsa çözüm de vardır**\" ilkesi mutlak olarak benimsenir; kriz anında da rutin faaliyetlerde de **kurum itibarı** üst düzeyde tutulur ve etik kavramlar önceliklidir. Tabiri caizse halkla ilişkiler faaliyetleri **camdan, şeffaf** bir yapıdır.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Tabiri caizse halkla ilişkiler faaliyetleri camdan, şeffaf bir yapıdır."
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Empati, Sakinlik ve Kurumsal İtibar",
+      "content": "İletişimde bazen fiziki engellerle, bazen yanlış vücut dilinden kaynaklanan iletişimsizliklerle karşılaşılır. İletişim kurmada bireylere yardımcı olan **en önemli faktörlerin** başında empati yapabilme becerisi gelir. İletişim bilgi, aynı zamanda **tecrübe işi**dir. **Ateş hiçbir zaman ateşle söndürülmez**; iletişim kurmanın ilk koşulu **sakin olmak**tır, sakin konuşmaktır. Halkla ilişkiler faaliyetleri şeffaf olmalıdır; kriz dönemlerinde bile kurum bunu hedef kitlesi ve paydaşlarıyla paylaşmalı, kendini sorgulamalı ve krizi bu doğrultuda yönetmelidir; aksi takdirde kuruma karşı güven kaybolur. Güven **bir gecede** elde edilen bir süreç değildir; güven **kurum itibarı**dır. Kurumsal itibar ancak etik ilkelere dayalı kurumsal itibar yönetimiyle gerçekleşir.",
+      "category": "Sporda İletişim ve Halkla İlişkiler II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Güven, kurum itibarıdır."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SPY2-B4-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim süreci ne zaman başlar ve ne zamana kadar sürer?",
+      "options": {
+        "A": "Yetişkinlikte başlar",
+        "B": "Okula başlayınca başlar",
+        "C": "Doğumla başlar, son nefese kadar sürer",
+        "D": "Konuşmayı öğrenince başlar",
+        "E": "İş hayatıyla sınırlıdır"
+      },
+      "correct_answer": "C",
+      "explanation": "İletişim **doğumla başlayıp son nefese kadar** süren bir süreçtir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Bu bakımdan iletişim süreci için doğumla başlayıp son nefese kadar gerçekleşen bir süreçtir denilebilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim süreçleri içinde en önemli beceri hangisidir?",
+      "options": {
+        "A": "Yabancı dil bilmek",
+        "B": "Yüksek sesle konuşmak",
+        "C": "Sosyal medya kullanmak",
+        "D": "Hızlı yazma",
+        "E": "Bireyin profesyonel olarak iletişim kurma becerisi"
+      },
+      "correct_answer": "E",
+      "explanation": "En önemli beceri **profesyonel olarak iletişim kurma** becerisidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "İletişim süreçleri içerisinde en önemli olan beceri, bireyin profesyonel olarak iletişim kurma becerisidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q003",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların başarı elde etmesinde ve madalya kazanmasında en önemli faktör olarak kim yer alır?",
+      "options": {
+        "A": "Hakemler",
+        "B": "Yalnızca sponsorlar",
+        "C": "Medya",
+        "D": "Sporcularıyla doğru iletişim kurabilen antrenörler",
+        "E": "Sadece taraftarlar"
+      },
+      "correct_answer": "D",
+      "explanation": "En önemli faktör **doğru iletişim kurabilen antrenörlerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "sporcularıyla doğru iletişim kurabilen antrenörler onların başarı elde etmelerinde, madalya kazanmalarında en önemli faktör olarak yer almaktadırlar"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q004",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Küçük yaşta spora başlamış bir çocuğun sporu sevip sevmemesi neye bağlıdır?",
+      "options": {
+        "A": "Maç sayısına",
+        "B": "Forma rengine",
+        "C": "Tesisin büyüklüğüne",
+        "D": "Antrenörünün ilgisine ve iletişim kurma becerisine",
+        "E": "Yalnızca ailesinin gelirine"
+      },
+      "correct_answer": "D",
+      "explanation": "Çocuğun sporu sevmesi **antrenörün ilgisine ve iletişim becerisine** bağlıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Giriş",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Küçük yaşta spora yeni başlamış bir çocuğun sporu sevip sevmemesi de yine aynı şekilde antrenörünün ilgisine ve kendisiyle iletişim kurma becerisine bağlıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnsanoğlunun ilk dönemlerdeki iletişim kurma çabasına örnek hangisidir?",
+      "options": {
+        "A": "Telefonla aramak",
+        "B": "Mağara duvarlarına şekiller çizmek ve dumanla haberleşmek",
+        "C": "Radyo yayını",
+        "D": "E-posta göndermek",
+        "E": "Gazete basmak"
+      },
+      "correct_answer": "B",
+      "explanation": "İnsanoğlu **mağara duvarlarına şekil çizmiş, dumanla haberleşmiştir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "yeri gelmiş mağara duvarlarına şekiller çizmiş, yeri gelmiş dumanla haberleşmiş"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q006",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İnsanlık bugün kullandığı iletişim araçlarını neye borçludur?",
+      "options": {
+        "A": "Daha fazla insana ulaşmak için çabalayan atalarına",
+        "B": "Tesadüflere",
+        "C": "Yalnızca son yüzyıldaki mühendislere",
+        "D": "Sadece devletlere",
+        "E": "Askerî ihtiyaçlara"
+      },
+      "correct_answer": "A",
+      "explanation": "İletişim araçları **daha fazla insana ulaşmak için çabalayan atalara** borçludur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "İnsanlık, bugün kullandığı iletişim araçlarını yüzyıllar öncesinde daha fazla insana ulaşmak için çabalayan atalarına borçludur."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q007",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Konuşmak, mesaj yazmak, görüntülü aramak gibi iletişim eylemleri neden kaynaklanır?",
+      "options": {
+        "A": "Reklam etkisinden",
+        "B": "Sadece iş gereklerinden",
+        "C": "Yalnızca teknolojik merakından",
+        "D": "İnsanın kendini ifade etme ve anlatma ihtiyacından",
+        "E": "Zorunlu yasal düzenlemelerden"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu eylemler **kendini ifade etme ve anlatma ihtiyacından** kaynaklanır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "insanın kendini ifade etme ve anlatma ihtiyacından kaynaklanmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q008",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doğru iletişim kurmanın ilk koşulu nedir?",
+      "options": {
+        "A": "Çok konuşmak",
+        "B": "Pahalı bir telefon",
+        "C": "İletişimle ilgili temel kavramları öğrenmiş olmak",
+        "D": "Sosyal medya hesabı",
+        "E": "Yabancı dil bilmek"
+      },
+      "correct_answer": "C",
+      "explanation": "İlk koşul **iletişimle ilgili temel kavramları öğrenmektir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "doğru iletişim kurmanın ilk koşulunun iletişimle ilgili temel kavramları öğrenmiş olmaktan geçtiğini bilmek gerekmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q009",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Türk Dil Kurumu iletişimi nasıl tanımlar?",
+      "options": {
+        "A": "Duygu, düşünce veya bilgilerin her türlü yolla başkalarına aktarılması, bildirişim, haberleşme",
+        "B": "Sadece yüz yüze konuşma",
+        "C": "Bilgisayar ağı",
+        "D": "Yalnızca yazılı yazışma",
+        "E": "Reklam faaliyeti"
+      },
+      "correct_answer": "A",
+      "explanation": "TDK iletişimi **duygu, düşünce veya bilgilerin her türlü yolla başkalarına aktarılması** olarak tanımlar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "“Duygu, düşünce veya bilgilerin akla gelebilecek her türlü yolla başkalarına aktarılması, bildirişim, haberleşme, komünikasyon”"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q010",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İki ya da daha fazla grup arasında yaşanan iletişim nasıl adlandırılır?",
+      "options": {
+        "A": "Gruptan gruba",
+        "B": "Kişiden guruba",
+        "C": "Kitle iletişimi",
+        "D": "İç iletişim",
+        "E": "Kişiden kişiye"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **gruptan gruba** iletişimdir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "son olarak da iki ya da daha fazla grup arasında (gruptan gruba) yaşanan bir süreç de olabilir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q011",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişimi gerçekleştiren kişi sayısı veya kullanılan araç değişse de ne hep aynıdır?",
+      "options": {
+        "A": "Kanal türü",
+        "B": "Basit süreç ya da temel kural",
+        "C": "Kullanılan dil",
+        "D": "Mesajın uzunluğu",
+        "E": "Alıcının yaşı"
+      },
+      "correct_answer": "B",
+      "explanation": "Kişi sayısı ya da araç değişse de **basit süreç ya da temel kural** hep aynıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Ancak basit süreç ya da temel kural hep aynıdır. Bu da iletişim sürecinin kendisidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q012",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişim sürecinin gerçekleşmesini sağlayan nedir?",
+      "options": {
+        "A": "Tesadüf",
+        "B": "Sadece kanalın hızı",
+        "C": "Yalnızca alıcının yaşı",
+        "D": "İletişimi oluşturan ögelerin işleyiş biçimi",
+        "E": "Yalnızca kaynağın isteği"
+      },
+      "correct_answer": "D",
+      "explanation": "İletişim sürecini **ögelerin işleyiş biçimi** gerçekleştirir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Bu ögelerin işleyiş biçimi, iletişim sürecinin gerçekleşmesini sağlamaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q013",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişimi başlatan ögeye ne denir?",
+      "options": {
+        "A": "Kanal",
+        "B": "Geri bildirim",
+        "C": "Alıcı (hedef)",
+        "D": "Gürültü",
+        "E": "Kaynak (verici)"
+      },
+      "correct_answer": "E",
+      "explanation": "İletişimi başlatan öge **kaynak (verici)**'dır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kaynak ya da verici kısaca iletişim sürecini başlatan kişidir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q014",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişimin çift taraflı bir süreç olması ne anlama gelir?",
+      "options": {
+        "A": "İki mesaj aynı anda gönderilir",
+        "B": "Yalnızca kaynak konuşur",
+        "C": "İki kanal kullanılır",
+        "D": "İletişim sürecinde alıcı ve verici birbiriyle yer değiştirir",
+        "E": "Alıcı hiçbir zaman cevap vermez"
+      },
+      "correct_answer": "D",
+      "explanation": "Çift taraflı süreçte **alıcı ve verici yer değiştirir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Yani kaynak (verici) ile alıcı (hedef) arasında iletişim süreci gerçekleşirken alıcı ve verici birbirleriyle yer değiştirirler."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q015",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir iletişim sürecinin gerçekleşme şeklini gösteren formülde hangisi yer almaz?",
+      "options": {
+        "A": "Geri bildirim",
+        "B": "Reklam",
+        "C": "Mesaj",
+        "D": "Kanal",
+        "E": "Kaynak"
+      },
+      "correct_answer": "B",
+      "explanation": "Formül **kaynak, hedef/alıcı, kanal, mesaj, hedef ve geri bildirimden** oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kaynak, Hedef ya da Alıcı, Kanal, Mesaj, Hedef ve Geri Bildirim."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q016",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Vericinin gönderdiği iletiyi alan kişiye ne denir?",
+      "options": {
+        "A": "Alıcı ya da hedef",
+        "B": "Kaynak",
+        "C": "Gürültü",
+        "D": "Kanal",
+        "E": "İletici"
+      },
+      "correct_answer": "A",
+      "explanation": "Mesajı alan kişi **alıcı ya da hedeftir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Vericinin gönderdiği iletiyi, mesajı alan kişiye alıcı ya da hedef denir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q017",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aziz (2016)'e göre alıcı (hedef) kısaca nedir?",
+      "options": {
+        "A": "İletişimi başlatan kişi",
+        "B": "Mesajı bozan unsur",
+        "C": "Kitle iletişim aracı",
+        "D": "Mesajın aktarılma şekli",
+        "E": "Kendisinde tutum ve davranış değişikliği yaratılmak istenen kişi, kurum ve kuruluşlar"
+      },
+      "correct_answer": "E",
+      "explanation": "Alıcı **tutum ve davranış değişikliği yaratılmak istenen** taraftır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kısaca kendisinde tutum ve davranış değişikliği yaratılmak istenen kişi-kişiler, kurum ve kuruluşlardır (Aziz, 2016: 31)."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q018",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yarışma öncesi sporcularına teknik-taktik antrenman anlatan antrenör örneğinde hedef (alıcı) kimdir?",
+      "options": {
+        "A": "Antrenör",
+        "B": "Taraftar",
+        "C": "Sporcu grubu",
+        "D": "Federasyon",
+        "E": "Kanal"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu örnekte kaynak antrenör, hedef **sporcu grubudur**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Burada mesajı başlatan kaynak antrenörken hedef ya da alıcı bir gruptan (sporculardan) oluşmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q019",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün mesajıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sporcuların yaşı dikkate alınmamalı",
+        "B": "Ne kadar karmaşık olursa o kadar etkilidir",
+        "C": "Süslü ve uzun cümleler tercih edilmeli",
+        "D": "Eğitim düzeyi önemsizdir",
+        "E": "Açık ve anlaşılır olmalı; karışık cümleler kişiyi daha iyi antrenör yapmaz"
+      },
+      "correct_answer": "E",
+      "explanation": "Mesaj **açık ve anlaşılır** olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Komplike, karışık cümleler kurmak kişiyi daha iyi bir antrenör yapmaz."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q020",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Mesajın alıcı tarafından anlaşılmasında çoğu zaman büyük bir engel olarak tanımlanan nedir?",
+      "options": {
+        "A": "Bireylerin eğitim seviyelerindeki farklılıklar",
+        "B": "Mesajın kısa olması",
+        "C": "Hava durumu",
+        "D": "Kanalın hızı",
+        "E": "Kaynağın yaşı"
+      },
+      "correct_answer": "A",
+      "explanation": "Büyük engel **eğitim seviyesi farklılıklarıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "bireylerin eğitim seviyelerindeki farklılıklar mesajın alıcı (hedef) tarafından anlaşılmasında çoğu zaman büyük bir engel olarak tanımlanır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q021",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim kurma çabasında mesajla ilgili önemli olan nedir?",
+      "options": {
+        "A": "Mesajın süslü cümlelerden oluşması",
+        "B": "Mesajın alıcı tarafından net şekilde anlaşılıp anlaşılmadığı",
+        "C": "Yabancı kelime içermesi",
+        "D": "Mesajın uzun olması",
+        "E": "Hızlı söylenmesi"
+      },
+      "correct_answer": "B",
+      "explanation": "Önemli olan mesajın **net şekilde anlaşılmasıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Bunun için mesajın süslü ve uzun cümlelerden oluşması değil, mesajın çok net bir şekilde alıcı (hedef) tarafından anlaşılıp anlaşılmadığı önemlidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q022",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaynak ile hedef arasında gerçekleşen iletiye, aktarıma ne denir?",
+      "options": {
+        "A": "Gürültü",
+        "B": "Geri bildirim",
+        "C": "Mesaj",
+        "D": "Kanal",
+        "E": "Kod"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu aktarım **mesaj (ileti)**'dır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kaynak ile hedef arasında gerçekleşen iletiye, aktarıma kısaca mesaj denilmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q023",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün motivasyon konuşmasını müsabakadan iki ay önce ya da hemen öncesinde yapması arasındaki fark mesajla ilgili hangi noktayı gösterir?",
+      "options": {
+        "A": "Mesajın doğru zamanda, doğru yerde aktarılması",
+        "B": "Gürültünün varlığı",
+        "C": "Kaynağın yaşı",
+        "D": "Mesajın uzunluğu",
+        "E": "Kanalın türü"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu örnek mesajın **doğru zamanda, doğru yerde** aktarılmasının önemini gösterir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Mesajla ilgili önemli bir nokta da iletilmek istenilen mesajın doğru zamanda, doğru yerde aktarılmasıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q024",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Müsabaka öncesi ya da müsabaka aralarında yapılan konuşmalar nasıl değerlendirilir?",
+      "options": {
+        "A": "Teknik rapor",
+        "B": "Hedefe odaklayan şartlandırma konuşması",
+        "C": "Basın açıklaması",
+        "D": "Doğrudan motivasyon konuşması",
+        "E": "Disiplin konuşması"
+      },
+      "correct_answer": "D",
+      "explanation": "Bunlar **doğrudan motivasyon konuşmalarıdır**; hazırlık dönemindekiler şartlandırıcıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "müsabaka öncesi ya da müsabaka aralarında yapılan konuşmalar doğrudan motivasyon konuşması olarak değerlendirilmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q025",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Müsabakaya hazırlık döneminde yapılan konuşmalar nasıl kabul edilir?",
+      "options": {
+        "A": "Gereksiz konuşmalar",
+        "B": "Sporcuyu hedefine odaklayan, şartlandıran konuşmalar",
+        "C": "Disiplin konuşmaları",
+        "D": "Basın toplantıları",
+        "E": "Doğrudan motivasyon konuşmaları"
+      },
+      "correct_answer": "B",
+      "explanation": "Hazırlık dönemindeki konuşmalar **hedefe odaklayan, şartlandıran** konuşmalardır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Müsabakaya (yarışmaya) hazırlık döneminde yapılan konuşmalar sporcuyu hedefine odaklayan, şartlandıran konuşmalar olarak kabul edilirken"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q026",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletinin (mesajın) aktarılma şekline ne denir?",
+      "options": {
+        "A": "Geri bildirim",
+        "B": "Kaynak",
+        "C": "Alıcı",
+        "D": "Gürültü",
+        "E": "Kanal"
+      },
+      "correct_answer": "E",
+      "explanation": "İletinin aktarılma şekli **kanaldır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Kanal, iletinin aktarılma şeklidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q027",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sözlü iletişimde mesaj kanal aracılığıyla hangi iki şekilde iletilir?",
+      "options": {
+        "A": "Sözsüz ve görsel",
+        "B": "Gazete ve dergi",
+        "C": "Yazılı ve görsel",
+        "D": "Yüz yüze ve uzaktan",
+        "E": "Sesli ve sessiz"
+      },
+      "correct_answer": "D",
+      "explanation": "Sözlü iletişim **yüz yüze ve uzaktan** gerçekleşir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Sözlü iletişimde mesajın kanal aracılığı ile karşı tarafa iletilmesi iki şekilde gerçekleşmektedir: yüz yüze ve uzaktan iletişim."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q028",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yüz yüze iletişimde kişi bir bakıma neyin kendisidir?",
+      "options": {
+        "A": "Gürültünün",
+        "B": "Geri bildirimin",
+        "C": "Kanalın",
+        "D": "Alıcının",
+        "E": "Kodun"
+      },
+      "correct_answer": "C",
+      "explanation": "Yüz yüze iletişimde kişi **kanalın kendisidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yüz yüze iletişimde kişi, bir bakıma, kanalın kendisidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q029",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yüz yüze iletişimde mesajın doğru aktarılmasında ne etkilidir?",
+      "options": {
+        "A": "Sadece mesajın süresi",
+        "B": "Kaynağın yaşı",
+        "C": "Yalnızca kelime sayısı",
+        "D": "Hava durumu",
+        "E": "Ses tonu, kıyafet, mimikler ve el hareketleri yani vücut dili"
+      },
+      "correct_answer": "E",
+      "explanation": "Yüz yüze iletişimde **vücut dili** etkilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "ses tonu, kıyafeti, mimikleri, el hareketleri bir başka deyişle vücut dili mesajın aktarılmasında etkili olmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q030",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Klasik yöntemler olan sözlü ve yazılı iletişime günümüzde hangileri eklenmelidir?",
+      "options": {
+        "A": "El ilanları ve afişler",
+        "B": "Sözsüz ve görsel iletişim",
+        "C": "Radyo ve televizyon",
+        "D": "Gazete ve dergi",
+        "E": "Telefon ve faks"
+      },
+      "correct_answer": "B",
+      "explanation": "Sözlü ve yazılıya **sözsüz ve görsel** iletişim de eklenmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Sözlü ve yazılı ietişime, sözsüz ve görsel iletişimi de eklemek gerekir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q031",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletilmek istenen mesajın kitlelere aynı anda ulaştırılması açısından en başarılı yöntem hangisidir?",
+      "options": {
+        "A": "İç iletişim",
+        "B": "Telefonla iletişim",
+        "C": "Yüz yüze iletişim",
+        "D": "Yazılı iletişim",
+        "E": "Sözsüz iletişim"
+      },
+      "correct_answer": "D",
+      "explanation": "Kitlelere aynı anda ulaşmada en başarılı yöntem **yazılı iletişimdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yazılı iletişim, iletilmek istenen mesajın kitlelere aynı anda ulaştırma açısından en başarılı yöntem olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q032",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "En basit ve ucuz propaganda araçları hangisidir?",
+      "options": {
+        "A": "Televizyon reklamları",
+        "B": "Sponsorluklar",
+        "C": "Billboardlar",
+        "D": "El ilanları",
+        "E": "Ulusal gazete ilanları"
+      },
+      "correct_answer": "D",
+      "explanation": "En basit ve ucuz propaganda aracı **el ilanlarıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "El ilanları, en basit ve ucuz propaganda araçlarıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q033",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "El ilanı yöntemi için hangisi doğrudur?",
+      "options": {
+        "A": "Yalnızca ulusal düzeyde etkilidir",
+        "B": "Hem ucuz hem de çemberi daraltan bir yöntemdir",
+        "C": "Sadece internet üzerinden yapılır",
+        "D": "Pahalı ve geniş kitleye yöneliktir",
+        "E": "Hiçbir etkisi yoktur"
+      },
+      "correct_answer": "B",
+      "explanation": "El ilanı **ucuz ve çemberi daraltan** bir yöntemdir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "El ilanı yöntemi hem ucuz hem de çemberi daraltan bir yöntemdir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q034",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Beşiktaş'ta spor okulu açacak bir kişinin ulusal basına ilan vermesinin kazandırmayacak olması neyi gösterir?",
+      "options": {
+        "A": "Reklamın gereksiz olduğunu",
+        "B": "Spor okulu açmanın zor olduğunu",
+        "C": "El ilanlarının etkisiz olduğunu",
+        "D": "Ulusal basının her zaman en iyi kanal olduğunu",
+        "E": "Mesajın doğru yere ve kişilere ulaşması için kanalın doğru kullanılması gerektiğini"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnek **kanalın doğru kullanılmasının** önemini gösterir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "mesajın doğru yere ve kişilere ulaştırılması kanalın doğru kullanılmasını gerektirmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q035",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yazılı iletişim kısaca neyi kapsar?",
+      "options": {
+        "A": "Yalnızca telefon konuşmalarını",
+        "B": "Gazete, dergi, kitap gibi süreli yayınları",
+        "C": "Mimik ve jestleri",
+        "D": "Radyo yayınlarını",
+        "E": "Yüz yüze konuşmaları"
+      },
+      "correct_answer": "B",
+      "explanation": "Yazılı iletişim **gazete, dergi, kitap gibi süreli yayınları** kapsar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yazılı iletişim ise kısaca gazete, dergi, kitap gibi süreli yayınları kapsamaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q036",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaynağın ilettiği mesaja hedefin verdiği cevaba ne denir?",
+      "options": {
+        "A": "Kanal",
+        "B": "Geri bildirim",
+        "C": "Kodlama",
+        "D": "İleti",
+        "E": "Gürültü"
+      },
+      "correct_answer": "B",
+      "explanation": "Hedefin verdiği cevap **geri bildirimdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "İletişim sürecini başlatan kaynağın (vericinin) ilettiği mesaja hedef (alıcının) verdiği cevaba kısaca geri bildirim denir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q037",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Geri bildirimin önemi ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "En az verilmek istenen mesaj kadar önemlidir",
+        "B": "Sadece kaynağın isteğine bağlıdır",
+        "C": "Gereksizdir",
+        "D": "Mesajdan çok daha önemsizdir",
+        "E": "Yalnızca yazılı iletişimde önemlidir"
+      },
+      "correct_answer": "A",
+      "explanation": "Geri bildirim **en az mesaj kadar önemlidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Geri bildirim en az verilmek istenen mesaj kadar önemlidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q038",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Geri bildirim ilk olarak neyi ortaya çıkarır?",
+      "options": {
+        "A": "Gürültünün kaynağını",
+        "B": "Kaynağın yaşını",
+        "C": "Mesajın uzunluğunu",
+        "D": "Kanalın maliyetini",
+        "E": "Mesajın alıcı tarafından doğru anlaşılıp anlaşılmadığını"
+      },
+      "correct_answer": "E",
+      "explanation": "Geri bildirim **mesajın doğru anlaşılıp anlaşılmadığını** gösterir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Geri bildirim, ilk olarak kaynağın ilettiği mesajın alıcı tarafından doğru anlaşılıp anlaşılmadığını ortaya çıkartır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q039",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Defleur'un iletişim modeli hangi modelin geliştirilmiş hâlidir?",
+      "options": {
+        "A": "Berlo Modeli",
+        "B": "Shanon ve Weaver'in Matematiksel İletişim Modeli",
+        "C": "Lasswell Modeli",
+        "D": "Schramm Modeli",
+        "E": "Aristo'nun Retorik Modeli"
+      },
+      "correct_answer": "B",
+      "explanation": "Defleur modeli **Shanon ve Weaver'in Matematiksel İletişim Modeli**'nin geliştirilmiş hâlidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Defleur’un iletişim modeli aslında Shanon ve Weaver’in Matematiksel İletişim Modeli’nin geliştirilmiş hâlidir.",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q040",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Defleur, Matematiksel İletişim Modeli'ndeki gürültü faktörünün yanında sürece geri bildirimi ekleyerek modeli nasıl dönüştürmüştür?",
+      "options": {
+        "A": "Döngüsel modelden çizgisel modele",
+        "B": "Görsel modelden sözlü modele",
+        "C": "Çizgisel modelden döngüsel modele",
+        "D": "Kitle modelinden bireysel modele",
+        "E": "Tek yönlü modelden tek yönlü modele"
+      },
+      "correct_answer": "C",
+      "explanation": "Defleur süreci **çizgisel modelden döngüsel modele** dönüştürmüştür.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "süreci çizgisel modelden döngüsel modele dönüştürmüştür",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q041",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi Defleur Modeli'ndeki en önemli farklar arasında sayılmaz?",
+      "options": {
+        "A": "Kitle iletişim aracının eklenmesi",
+        "B": "İletişimin tek yönlü olması",
+        "C": "Dönütün eklenmesi",
+        "D": "İletişimin çift taraflı olması",
+        "E": "Gürültünün iletiyi etkileyebilmesi"
+      },
+      "correct_answer": "B",
+      "explanation": "Defleur modelinde iletişim **çift taraflıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "iletişimin çift taraflı olması, gürültünün herhangi bir anlamda iletiyi etkileyebileceği, dönüt ve kitle iletişim aracının eklenmesidir",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q042",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Defleur modelinde önemli olan nedir?",
+      "options": {
+        "A": "Gürültünün artması",
+        "B": "Kanalın pahalı olması",
+        "C": "Kaynağın sesinin yüksekliği",
+        "D": "Gönderici ve alıcının mesajın anlamı üzerinde uzlaşmaları",
+        "E": "Mesajın uzunluğu"
+      },
+      "correct_answer": "D",
+      "explanation": "Önemli olan **mesajın anlamı üzerinde uzlaşmadır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Burada önemli olan gönderici ve alıcının gönderilen mesajın anlamı üzerinde uzlaşmalarıdır.",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q043",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişim sürecini şemayla açıklamada en yaygın model hangisidir?",
+      "options": {
+        "A": "Defleur modeli",
+        "B": "SWOT modeli",
+        "C": "PRSA modeli",
+        "D": "Maslow modeli",
+        "E": "Fiedler modeli"
+      },
+      "correct_answer": "A",
+      "explanation": "En yaygın şema **Defleur modelidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "İletişim sürecini bir şema ile açıklamak gerekirse en yaygın olanı “Defleur modeli” örnek olarak verilebilir.",
+        "figure_or_table": "Şekil 4.1"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q044",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Mesaj iletilirken gerçekleşen ve mesajın sağlıklı biçimde karşı tarafa iletilmesini engelleyen olumsuz süreç nedir?",
+      "options": {
+        "A": "Gürültü",
+        "B": "Kaynak",
+        "C": "Kanal",
+        "D": "Geri bildirim",
+        "E": "Kodlama"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu olumsuz süreç **gürültüdür**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Gürültü, mesajın sağlıklı bir biçimde karşı tarafa iletilmesini engeller."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q045",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yolda telefonla konuşurken sinyalde azalma olması iletişim sürecinde ne olarak kabul edilir?",
+      "options": {
+        "A": "Gürültü",
+        "B": "Geri bildirim",
+        "C": "Kanal değişimi",
+        "D": "Mesaj",
+        "E": "Kodlama"
+      },
+      "correct_answer": "A",
+      "explanation": "Sinyal azalması **gürültü** kabul edilir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Örneğin yolda giderken telefonla konuşuyorsanız ve sinyalde bir azalma oluyorsa bu da gürültü olarak kabul edilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q046",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi gürültü kapsamında sayılmaz?",
+      "options": {
+        "A": "Mesajın açık ve anlaşılır olması",
+        "B": "Kültürel farklılıklar",
+        "C": "Yüksek sesle çalan müzik",
+        "D": "Alıcının konuya isteksizliği",
+        "E": "Şive ya da ağız yapısı"
+      },
+      "correct_answer": "A",
+      "explanation": "**Açık ve anlaşılır mesaj** gürültü değildir; diğerleri gürültü kapsamındadır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "kültürel farklılıklar, şive ya da ağız yapısı gibi unsurlar, alıcının konuya olan isteksizliği de gürültü kapsamı içerisinde sayılabilir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q047",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Mesajın doğru algılanması neye bağlıdır?",
+      "options": {
+        "A": "Mesajın uzun olmasına",
+        "B": "Gürültünün artmasına",
+        "C": "Kaynağın alıcıya doğru kodlama ile mesajı iletmesine",
+        "D": "Kanalın pahalı olmasına",
+        "E": "Alıcının hiç cevap vermemesine"
+      },
+      "correct_answer": "C",
+      "explanation": "Doğru algılama **doğru kodlamaya** bağlıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Mesajın doğru algılanması, kaynağın alıcıya doğru kodlama ile mesajı iletmesine bağlıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q048",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaynağın doğru kanal ve kodlamayı yapabilmesi için ne gerekir?",
+      "options": {
+        "A": "Gürültüyü artırması",
+        "B": "Mesajı uzatması",
+        "C": "Geri bildirimi engellemesi",
+        "D": "Kanalı değiştirmesi",
+        "E": "Alıcıyı tanıması"
+      },
+      "correct_answer": "E",
+      "explanation": "Kaynak doğru kodlama için **alıcıyı tanımalıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimin Ögeleri",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Kaynak doğru kanal ve kodlamayı yapabilmesi için alıcıyı tanıması gerekir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q049",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişimin en temel amacı nedir?",
+      "options": {
+        "A": "Tartışmak",
+        "B": "Emir vermek",
+        "C": "Bilgi saklamak",
+        "D": "Eğlenmek",
+        "E": "İkna etmek"
+      },
+      "correct_answer": "E",
+      "explanation": "İletişimin en temel amacı **ikna etmektir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "İletişimin en temel amacı ikna etmektir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q050",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişimde birini ikna etmek için konuya hâkim olmak neden tek başına yeterli değildir?",
+      "options": {
+        "A": "Çünkü ikna yalnızca yazılı yapılır",
+        "B": "Çünkü karşı taraf hiç dinlemez",
+        "C": "Çünkü ikna yasaktır",
+        "D": "Çünkü ikna bir inandırma yöntemidir",
+        "E": "Çünkü konu bilgisi gereksizdir"
+      },
+      "correct_answer": "D",
+      "explanation": "İkna **bir inandırma yöntemi** olduğundan konu bilgisi tek başına yetmez.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Çünkü ikna bir inandırma yöntemdir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q051",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Birini ikna etmek için kişinin önce kendisini ikna etmesinin en temel yolu nedir?",
+      "options": {
+        "A": "İç iletişim",
+        "B": "Sosyal medya",
+        "C": "Kitle iletişimi",
+        "D": "Reklam",
+        "E": "Yazılı iletişim"
+      },
+      "correct_answer": "A",
+      "explanation": "En temel yol **iç iletişimdir**.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bunu başarmanın en temel yolu ise öncelikle iç iletişimden geçmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q052",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireyin yapacağı görüşmeyi önceden beyninde canlandırması ne olarak nitelendirilir?",
+      "options": {
+        "A": "Geri bildirim",
+        "B": "Gürültü",
+        "C": "Zihinsel antrenman",
+        "D": "Empati",
+        "E": "Kodlama"
+      },
+      "correct_answer": "C",
+      "explanation": "Görüşmeyi önceden canlandırmak bir nevi **zihinsel antrenmandır**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Birey yapacağı görüşmeyi önceden beyninde canlandırarak bir nevi zihinsel antrenman yapmış olur."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q053",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi antrenör kimdir?",
+      "options": {
+        "A": "Hiç iletişim kurmayan kişi",
+        "B": "Yalnızca bağıran kişi",
+        "C": "Müzakere yöntemlerini bilen, uygulayan ve empati yapabilen kişi",
+        "D": "\"Kuralları ben belirledim, herkes uymak zorunda\" diyen kişi",
+        "E": "Sporcularını tanımayan kişi"
+      },
+      "correct_answer": "C",
+      "explanation": "İyi antrenör **müzakere yöntemlerini bilip uygulayan ve empati yapabilen** kişidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Kısacası iyi antrenör müzakere etmenin yöntemlerini iyi bilen, bu yöntemleri uygulayabilen ve empati yapabilmesini becerebilen kişidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q054",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaynak ile hedef arasındaki en önemli iletişim sorunu nedir?",
+      "options": {
+        "A": "Kodlama",
+        "B": "Gürültü",
+        "C": "Geri bildirim",
+        "D": "Kanal",
+        "E": "Mesaj"
+      },
+      "correct_answer": "B",
+      "explanation": "En önemli iletişim sorunu **gürültüdür**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Kaynak (verici) ile hedef (alıcı) arasındaki en önemli iletişim sorunu gürültüdür."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q055",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişisel engellerin temelinde ne yatar?",
+      "options": {
+        "A": "Dil",
+        "B": "Güven",
+        "C": "Para",
+        "D": "Teknoloji",
+        "E": "Mesafe"
+      },
+      "correct_answer": "B",
+      "explanation": "Kişisel engellerin temelinde **güven** yatar.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Kişisel engellerin temelinde güven konusu yatar."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q056",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hedef kaynağa güvensizlik duyuyorsa mesaja ne yapar?",
+      "options": {
+        "A": "Yazılı onaylar",
+        "B": "Ya görmezden gelir ya da değiştirir",
+        "C": "Aynen kabul eder",
+        "D": "Kaynağa teşekkür eder",
+        "E": "Hemen yayar"
+      },
+      "correct_answer": "B",
+      "explanation": "Güvensizlikte hedef mesajı **görmezden gelir ya da değiştirir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu durumda hedef, mesajı ya görmezden gelir ya da değiştirir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q057",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim sürecinde kanal ögesinden kaynaklanan teknik problemler hangi tür engeldir?",
+      "options": {
+        "A": "Sosyokültürel engeller",
+        "B": "Psikolojik engeller",
+        "C": "Fiziksel ve teknik engeller",
+        "D": "Kişisel engeller",
+        "E": "Dil engelleri"
+      },
+      "correct_answer": "C",
+      "explanation": "Kanal ögesinden kaynaklananlar **fiziksel ve teknik engellerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Fiziksel ve teknik problemler iletişim sürecinde kanal ögesinden kaynaklanan teknik problem olarak kabul edilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q058",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dumangöz (2019)'e göre kaynak ile hedef arasında iletişim için engel teşkil edebilecek farklılıklar arasında hangisi sayılmaz?",
+      "options": {
+        "A": "Eğitim düzeyi",
+        "B": "Tutum",
+        "C": "Boy uzunluğu",
+        "D": "Önyargılar",
+        "E": "Kültür düzeyi"
+      },
+      "correct_answer": "C",
+      "explanation": "Sayılan farklılıklar kültür, eğitim, önyargı, davranış, düşünce ve tutumdur.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "kültür düzeyi , eğitim düzeyi , önyargılar , davranış, düşünce, tutum vb. açısından farklılıklar vardır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q059",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaynak ile hedefin ortak farklı bir dile aynı düzeyde hâkim olmamasından doğan iletişim engeline ne denir?",
+      "options": {
+        "A": "Kişisel engel",
+        "B": "Gürültü",
+        "C": "Dil engeli",
+        "D": "Psikolojik engel",
+        "E": "Teknik engel"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **dil engelidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu duruma kısaca “dil engeli” denir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q060",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Meksikalılar ve İspanyolların aynı dili konuşmalarına rağmen iletişim problemleri yaşaması hangi engele örnektir?",
+      "options": {
+        "A": "Kişisel engel",
+        "B": "Gürültü",
+        "C": "Teknik engel",
+        "D": "Dil engeli (farklı lehçeler)",
+        "E": "Dinleme özensizliği"
+      },
+      "correct_answer": "D",
+      "explanation": "Farklı lehçeler de **dil engelidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Örneğin Meksikalılar, İspanyollar ile aynı dili (İspanyolca) konuştukları hâlde, bu iki farklı millet çoğu zaman iletişim problemleri yaşamaktadırlar."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q061",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Araştırmalara göre yüz yüze iletişimde vücut dilinin mesajın doğru anlaşılmasındaki etkisi en az yüzde kaçtır?",
+      "options": {
+        "A": "%20",
+        "B": "%10",
+        "C": "%40",
+        "D": "%80",
+        "E": "%60"
+      },
+      "correct_answer": "E",
+      "explanation": "Vücut dilinin etkisi **en az %60**'tır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Araştırmalar göstermektedir ki bu oran en az %60’lık bir etkiye sahiptir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q062",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "El işaretleri kullanılmadan önce neden karşı tarafın kültüründeki anlamı bilinmelidir?",
+      "options": {
+        "A": "Hiçbir anlamı olmadığı için",
+        "B": "El işaretleri yasak olduğu için",
+        "C": "El işaretleri kültürlere göre farklılık gösterdiği için",
+        "D": "Yalnızca sporcular kullandığı için",
+        "E": "Hepsi aynı anlama geldiği için"
+      },
+      "correct_answer": "C",
+      "explanation": "El işaretleri **kültürlere göre farklılık** gösterir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu el işaretleri kültürlere göre farklılıklar göstereceğinden iletişim engeli olmaması açısından kullanılmadan önce karşı tarafın kültüründe ne anlama geldiği iyi bilinmeli"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q063",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişimi büyük oranda destekleyen vücut dili unsurları hangileridir?",
+      "options": {
+        "A": "Mimikler, vücudun pozisyonu, eller ve kolların yerinde kullanımı",
+        "B": "Yalnızca kelimeler",
+        "C": "Sadece yazı tipi",
+        "D": "Kıyafet markası",
+        "E": "Telefon modeli"
+      },
+      "correct_answer": "A",
+      "explanation": "**Mimikler, vücut pozisyonu, el ve kol kullanımı** iletişimi destekler.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Mimikler, vücudun pozisyonu, eller ve kolların yerinde kullanımı iletişimi büyük oranda destekleyen unsurlardır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q064",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör bilgi aktarırken sporcunun cep telefonuyla ilgilenmesi hangi iletişim engeline örnektir?",
+      "options": {
+        "A": "Dil engeli",
+        "B": "İletişim esnasında dinleme özensizliği",
+        "C": "Teknik engel",
+        "D": "Sosyokültürel engel",
+        "E": "Kişisel güven engeli"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu **dinleme özensizliğidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Dikkatli dinlemediği için kendisinden istenileni yapamayan sporcu başarısızlığa neden olacaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q065",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sosyokültürel ve psikolojik iletişim sorunlarının ortadan kalkması genellikle neye bağlıdır?",
+      "options": {
+        "A": "Teknolojiye",
+        "B": "Zaman sürecine",
+        "C": "Cezaya",
+        "D": "Yasaya",
+        "E": "Para harcamaya"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu sorunların ortadan kalkması genellikle **zaman sürecine** bağlıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Bu tip iletişim sorunlarının ortadan kalkması genellikle zaman sürecine bağlıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q066",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kültürel farklılıklar, konuşma tarzları ve olaylar karşısındaki duygusal tepkiler hangi engellerdir?",
+      "options": {
+        "A": "Dil engelleri",
+        "B": "Sosyokültürel ve psikolojik engeller",
+        "C": "Gürültü",
+        "D": "Fiziksel ve teknik engeller",
+        "E": "Kanal engelleri"
+      },
+      "correct_answer": "B",
+      "explanation": "Bunlar **sosyokültürel ve psikolojik** engellerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Kültürel farklılıklar, konuşma tarzları, olaylar karşısında verdikleri duygusal tepkiler iletişimde sosyokültürel ve psikolojik engeller olarak görülmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q067",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Başarılı bir iletişim süreci, kaynağın mesajı doğru aktarması kadar neye bağlıdır?",
+      "options": {
+        "A": "Alıcının mesajı dikkatli dinlemesine",
+        "B": "Kaynağın sesinin yüksekliğine",
+        "C": "Gürültünün varlığına",
+        "D": "Mesajın uzunluğuna",
+        "E": "Kanalın pahalılığına"
+      },
+      "correct_answer": "A",
+      "explanation": "Başarılı iletişim **alıcının dikkatli dinlemesine** de bağlıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Başarılı bir iletişim sürecinde kaynağın mesajı doğru bir şekilde aktarabilmesi kadar hedefin yani alıcının da aynı oranda kaynağın aktardığı mesajı dikkatli dinlemesine bağlıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q068",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sosyokültürel uyumu gösteremeyen sporcular için ne olabilir?",
+      "options": {
+        "A": "Hemen kaptan olurlar",
+        "B": "Uyum zorunlu olmadığından etkilenmezler",
+        "C": "Kendilerini dışlayarak uzaklaşırlar ya da dışlanırlar",
+        "D": "Federasyon başkanı olurlar",
+        "E": "Daha çok sevilirler"
+      },
+      "correct_answer": "C",
+      "explanation": "Uyum gösteremeyenler **uzaklaşır ya da dışlanır**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişim Sürecinin Önündeki Engeller",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Bu uyumu gösteremeyenler olduğunda bir süre sonra ya da kendilerini dışlayarak içinde bulundukları topluluktan uzaklaşmaktalar ya da dışlanmaktadırlar."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q069",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Müzakerenin asıl amacı nedir?",
+      "options": {
+        "A": "Karşı tarafı küçük düşürmek",
+        "B": "İstenilen sonucu elde edebilmek",
+        "C": "Tartışmayı uzatmak",
+        "D": "Haklı çıkmak",
+        "E": "Zaman geçirmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Müzakerenin asıl amacı **istenen sonucu elde etmektir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Karşı Tarafı İkna Etmenin Yolları",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Müzakerenin asıl amacı ise istenilen sonucu elde edebilmektir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q070",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Stuart Diamond (2015)'a göre kaç farklı müzakere yöntemi vardır?",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "4"
+      },
+      "correct_answer": "B",
+      "explanation": "Stuart Diamond'a göre **altı** müzakere yöntemi vardır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Stuart Diamond (2015)’a göre altı farklı müzakere yöntemi vardır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q071",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Hedeflere ulaşmada kapıları kim açacaksa o kişiye yoğunlaşmak hangi müzakere yöntemidir?",
+      "options": {
+        "A": "Karar merciini bulmak",
+        "B": "Birkaç saniye düşünüp zihni toplamak",
+        "C": "Sakin olmak",
+        "D": "İnsanlarla iletişim kurmak",
+        "E": "Karşıdakinin durumunu kabullenmek"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **karar merciini bulmak** yöntemidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Karar yetkisi olmayanlarla geçirecek bir saniye bile sadece zaman kaybı olacaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q072",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Duyguları kontrol etmek, stresle başa çıkmak hangi müzakere yöntemiyle ilgilidir?",
+      "options": {
+        "A": "Sakin olmak",
+        "B": "Karar merciini bulmak",
+        "C": "Amacına yoğunlaşmak",
+        "D": "Zihni toplamak",
+        "E": "İnsanlarla iletişim kurmak"
+      },
+      "correct_answer": "A",
+      "explanation": "Duyguları kontrol etmek **sakin olmak** yöntemidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Duyguları kontrol etmek bir bakıma stresle başa çıkmak demektir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q073",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Stuart Diamond'a göre iletişim sürecini baltalayan en büyük etkenlerden biri nedir?",
+      "options": {
+        "A": "Karar merciini bulmak",
+        "B": "Kendini haklı görerek üste çıkmaya çalışmak",
+        "C": "Sakin olmak",
+        "D": "Zihni toplamak",
+        "E": "Karşı tarafa değer vermek"
+      },
+      "correct_answer": "B",
+      "explanation": "Kendini haklı görüp **üste çıkmaya çalışmak** iletişimi baltalar.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "İletişim sürecini baltalayan en büyük etkenlerden biri de kendini haklı görerek üste çıkmaya çalışmaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q074",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "\"İnsanların egosuna hitap etmeyi başarırsanız onlar da size yeni yollar açacaktır\" ifadesi hangi müzakere yöntemine aittir?",
+      "options": {
+        "A": "Sakin olmak",
+        "B": "Birkaç saniye düşünüp zihni toplamak",
+        "C": "Karar merciini bulmak",
+        "D": "Karşınızdaki insanın içinde bulunduğu durumu kabullenmek ve ona değer vermek",
+        "E": "Kimin haklı olduğuna değil amacına yoğunlaşmak"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **karşıdakinin durumunu kabullenmek ve değer vermek** yöntemidir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "İnsanların egosuna hitap etmeyi başarırsanız onlar da size yeni yollar açacaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q075",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sponsorluk toplantısı öncesinde son bir kez zihni amaca yöneltip ne konuşulacağını düşünmek hangi müzakere yöntemidir?",
+      "options": {
+        "A": "İnsanlarla iletişim kurmak",
+        "B": "Birkaç saniye düşünüp zihni toplamak",
+        "C": "Sakin olmak",
+        "D": "Karar merciini bulmak",
+        "E": "Amacına yoğunlaşmak"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu **birkaç saniye düşünüp zihni toplamak** yöntemidir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Müzakere Yöntemi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Toplantı günü geldiğinde son bir kez zihninizi amacınıza yöneltip birkaç saniye neler konuşacağınızı düşünüp zihninizi toparlamak size istediğiniz anlaşmayı elde etmeniz noktasında büyük avantaj sağlayacaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q076",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Başkalarını ikna edebilmek neyden geçer?",
+      "options": {
+        "A": "Onları susturmaktan",
+        "B": "Tehdit etmekten",
+        "C": "Ses yükseltmekten",
+        "D": "Sürekli konuşmaktan",
+        "E": "Onları anlamaktan ve kendini onların yerine koyabilmekten"
+      },
+      "correct_answer": "E",
+      "explanation": "İkna **anlamaktan ve kendini onların yerine koymaktan** geçer.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Karşı Tarafı İkna Etmenin Yolları",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Başkalarını ikna edebilmek, onları anlamaktan ve kendinizi onların yerine koyabilmekten geçmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q077",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "\"Başına gelmesini istemediğin şeyi başkasına yapma\" sözünün tam karşılığı nedir?",
+      "options": {
+        "A": "Sempati",
+        "B": "İkna",
+        "C": "Gürültü",
+        "D": "Müzakere",
+        "E": "Empati"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu sözün tam karşılığı **empatidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Bu sözün tam olarak karşılığı “empati”dir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q078",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Duygunun esas olduğu, duygudaşlığın söz konusu olduğu kavram hangisidir?",
+      "options": {
+        "A": "Sempati",
+        "B": "Müzakere",
+        "C": "Kodlama",
+        "D": "İkna",
+        "E": "Empati"
+      },
+      "correct_answer": "A",
+      "explanation": "Duygudaşlık **sempatide** söz konusudur.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Sempatide duygu esastır, merkezdedir, duygudaşlık söz konusudur."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q079",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Empati ve sempati arasındaki farkla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sempati yardıma yönelik, empati karakterle ilgilidir",
+        "B": "İkisi tamamen aynıdır",
+        "C": "Empati yardıma yönelik bir davranış, sempati kişinin kendi karakteriyle ilgili bir durumdur",
+        "D": "Sempatide onaylama yoktur",
+        "E": "Empatide duygu esastır"
+      },
+      "correct_answer": "C",
+      "explanation": "Empati **yardıma yönelik**, sempati **karakterle ilgilidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Empati yardıma yönelik bir davranış, sempati ise kişinin daha çok kendi karakteri ile ilgili bir durumdur."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q080",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Empatide önemli olan nedir?",
+      "options": {
+        "A": "Kendi fikrini empoze etmek",
+        "B": "Mutlaka onaylamak",
+        "C": "Katılalım ya da katılmayalım anlamak",
+        "D": "Aynı duyguyu yaşamak",
+        "E": "Karşıdakini eleştirmek"
+      },
+      "correct_answer": "C",
+      "explanation": "Empatide önemli olan **anlamaktır**.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "empatide ise katılalım ya da katılmayalım önemli olan şey anlamaktır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q081",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yakın bir arkadaşın kaygısından etkilenip sadece üzülmek ve sonucu değiştirecek bir şey yapmamak hangi yaklaşımdır?",
+      "options": {
+        "A": "Pragmatik yaklaşım",
+        "B": "Durumsal yaklaşım",
+        "C": "Diyalog yaklaşımı",
+        "D": "Empatik yaklaşım",
+        "E": "Sempatik yaklaşım"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **sempatik** bir yaklaşımdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Eğer bu olayın etkisinden kendimizi kurtaramadan sadece üzülüp bu konuda sonucu değiştirecek bir şey yapmadıysak bu sempatik bir yaklaşımdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q082",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Empati tanımında kişinin karşısındakinin duygu ve düşüncelerini anladıktan sonra ne yapması vurgulanır?",
+      "options": {
+        "A": "Tekrar kendi benliğine dönmesi",
+        "B": "Onu eleştirmesi",
+        "C": "Onun gibi düşünmeye devam etmesi",
+        "D": "Duygularını bastırması",
+        "E": "Kendi fikirlerini empoze etmesi"
+      },
+      "correct_answer": "A",
+      "explanation": "Empatide kişi **tekrar kendi benliğine döner**.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "kendininkileri empoze etmeden hissedip anlaması ve “tekrar kendi benliğine dönmesi”dir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q083",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim kurmada başarılı olabilmenin yolu nedir?",
+      "options": {
+        "A": "Teknik terim kullanmak",
+        "B": "Yüksek sesle konuşmak",
+        "C": "Empati yapabilmek",
+        "D": "Sürekli emir vermek",
+        "E": "Az konuşmak"
+      },
+      "correct_answer": "C",
+      "explanation": "Başarılı iletişimin yolu **empati yapabilmektir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Kısacası, iletişim kurmada başarılı olabilmenin yolu empati yapabilmekten geçmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q084",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Çoğu antrenörün sporcularıyla iletişim kurarken zorlandığı şey nedir?",
+      "options": {
+        "A": "Malzeme seçmek",
+        "B": "Maç izlemek",
+        "C": "Antrenman planlamak",
+        "D": "Taktik çizmek",
+        "E": "Empati kurmak"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörlerin zorlandığı şey **empati kurmaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Çoğu antrenörün sporcularıyla iletişim kurarken yapmakta zorlandıkları şey empati kurmaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q085",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Empati yeteneği gelişmiş bireylerin özellikleri nelerdir?",
+      "options": {
+        "A": "Kararsız ve pasif",
+        "B": "Başkalarını dinlemeyen",
+        "C": "Ayakları yere sağlam basan, kendini tanıyan, olaylara farklı açılardan bakabilen",
+        "D": "Duygusuz ve katı",
+        "E": "Yalnızca kendi bakış açısını kabul eden"
+      },
+      "correct_answer": "C",
+      "explanation": "Empati yeteneği gelişmiş bireyler **ayakları yere sağlam basan, kendini tanıyan, farklı bakabilen** kişilerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Empati yeteneği gelişmiş bireyler ayakları yere sağlam basan, herkesten önce kendisini tanıyan ve olaylara farklı bakış açılarıyla bakabilen bireylerdir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q086",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Başarısız olan sporcuyu gözden çıkarmak için ne söylenir?",
+      "options": {
+        "A": "Sporcuyu motive eder",
+        "B": "Antrenörün temel görevidir",
+        "C": "Yapılabilecek en kolay iştir; sporcuyu anlamak antrenörün görev ve sorumluluğudur",
+        "D": "Her zaman doğru karardır",
+        "E": "Empatinin gereğidir"
+      },
+      "correct_answer": "C",
+      "explanation": "Gözden çıkarmak **en kolay iştir**; antrenörün görevi sporcuyu anlamaktır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "sporcuyu gözden çıkarmak yapılabilecek en kolay iştir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q087",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Küçük yaştaki sporcular antrenörü çoğu zaman nasıl görür?",
+      "options": {
+        "A": "Anne, baba ya da ağabey, abla gibi",
+        "B": "Bir rakip gibi",
+        "C": "Yabancı biri gibi",
+        "D": "Bir patron gibi",
+        "E": "Bir hakem gibi"
+      },
+      "correct_answer": "A",
+      "explanation": "Küçük yaştaki sporcular antrenörü **anne, baba ya da ağabey, abla** gibi görür.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Özellikle küçük yaştaki sporcular için antrenör çoğu zaman anne, baba ya da bir ağabey, abla gibi görüldüğünden"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q088",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi bir antrenör aynı zamanda nasıl bir yöneticidir?",
+      "options": {
+        "A": "Duygularını hiç göstermeyen",
+        "B": "Sadece teknik bilgisi olan",
+        "C": "Yalnızca otoriter",
+        "D": "Duygusal zekâsı gelişmiş iyi bir yönetici",
+        "E": "Yalnızca bürokratik"
+      },
+      "correct_answer": "D",
+      "explanation": "İyi antrenör **duygusal zekâsı gelişmiş** iyi bir yöneticidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Çünkü iyi bir antrenör aynı zamanda duygusal zekâları gelişmiş iyi bir yöneticidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q089",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Goleman (2013)'a göre liderlerin ortak özelliği nedir?",
+      "options": {
+        "A": "Hepsi bir ölçüde duygusal zekâya sahiptir",
+        "B": "Hiçbiri duygusal zekâya sahip değildir",
+        "C": "Hepsi aynı tarzdadır",
+        "D": "Hepsi sakin ve analitiktir",
+        "E": "Hepsi manifesto haykırır"
+      },
+      "correct_answer": "A",
+      "explanation": "Goleman'a göre liderlerin hepsi **bir ölçüde duygusal zekâya** sahiptir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Ancak liderlerin hepsi duygusal zekâya bir ölçüde sahip kişilerdir (Goleman, 2013: 7)."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q090",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sosyal bilimler arasında en önemli bilim dallarından biri olarak tanımlanan hangisidir?",
+      "options": {
+        "A": "Biyoloji",
+        "B": "Matematik",
+        "C": "Fizik",
+        "D": "Muhasebe",
+        "E": "Halkla ilişkiler"
+      },
+      "correct_answer": "E",
+      "explanation": "**Halkla ilişkiler** sosyal bilimlerde en önemli dallardandır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Halkla ilişkiler, sosyal bilimler arasında en önemli bilim dallarındandır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q091",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerin temel amacı nedir?",
+      "options": {
+        "A": "Vergi toplamak",
+        "B": "Hedef kitlesi içindeki kişi ve kuruluşların sempatisini kazanmak",
+        "C": "Gizlilik sağlamak",
+        "D": "Rakipleri yok etmek",
+        "E": "Yalnızca satış yapmak"
+      },
+      "correct_answer": "B",
+      "explanation": "Temel amaç **hedef kitlenin sempatisini kazanmaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Temel amacı hedef kitlesi içerisinde olan kişi ve kuruluşların sempatisini kazanmaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q092",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kurumun hedef kitlesi ile arasındaki doğrudan iletişim faaliyetlerinin temelini ne oluşturur?",
+      "options": {
+        "A": "Bilgi işlem",
+        "B": "Lojistik",
+        "C": "Halkla ilişkiler",
+        "D": "Muhasebe",
+        "E": "Üretim"
+      },
+      "correct_answer": "C",
+      "explanation": "Doğrudan iletişimin temeli **halkla ilişkilerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Halkla ilişkiler, kurumun hedef kitlesi ile arasında gerçekleşen doğrudan iletişim faaliyetlerinin temelini oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q093",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi halkla ilişkilerin tanımları arasında yer almaz?",
+      "options": {
+        "A": "Kurumun hedef kitlesiyle doğrudan iletişim faaliyetlerinin temelidir",
+        "B": "İtibar yönetimi açısından inandırma ve ikna faaliyetleri bütünüdür",
+        "C": "Kamu yararına faaliyetlerin planlı ve programlı hayata geçirilmesidir",
+        "D": "Kurumun gizli tutulan kararlarının saklanmasıdır",
+        "E": "Hedef kitlenin sempatisini kazanmaktır"
+      },
+      "correct_answer": "D",
+      "explanation": "Halkla ilişkiler **şeffaflık** ilkesine dayanır; gizleme tanımda yer almaz.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Kamu yararına olabilecek her türlü faaliyetlin planlı ve programlı bir şekilde hayata geçirilmesidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q094",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler faaliyetlerinde amaç nedir?",
+      "options": {
+        "A": "Rakiplerin kötülenmesi",
+        "B": "Yalnızca reklam yapılması",
+        "C": "Ürün fiyatının artırılması",
+        "D": "Hedef kitlenin görmezden gelinmesi",
+        "E": "Hedef kitlenin etkilenmesi ve ikna edilmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Amaç **hedef kitlenin etkilenmesi ve ikna edilmesidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Halkla ilişkiler faaliyetlerinde amaç, hedef kitlenin etkilenmesi ve ikna edilmesidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q095",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkiler sürecinde işletmenin amaçlarını ne belirler?",
+      "options": {
+        "A": "Reklam ajansı",
+        "B": "Rakipler",
+        "C": "Çevre",
+        "D": "Halkla ilişkiler programı",
+        "E": "Muhasebe"
+      },
+      "correct_answer": "C",
+      "explanation": "**Çevre** işletmenin amaçlarını, işletmenin amaçları da halkla ilişkiler programını belirler.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Örneğin çevre işletmenin amaçlarını, işletmenin amaçları ise halkla ilişkiler programını belirlemektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q096",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Peltekoğlu (2016)'na göre halkla ilişkiler görevlileri kurumun güçlü-zayıf yönleri ile fırsat ve engellerini bilip hangi analizi yapmalıdır?",
+      "options": {
+        "A": "Fizibilite analizi",
+        "B": "Regresyon analizi",
+        "C": "SWOT analizi",
+        "D": "Maliyet analizi",
+        "E": "Doping analizi"
+      },
+      "correct_answer": "C",
+      "explanation": "Halkla ilişkiler görevlileri **SWOT analizi** yapmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "SWOT analizi yapmalı ve tüm stratejilerini bu bilgiler ışığında gerçekleştirmelidir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q097",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir halkla ilişkiler kampanyası hangi süreci mutlaka yaşamalıdır?",
+      "options": {
+        "A": "Yalnızca reklam",
+        "B": "Araştırma, planlama, aksiyon ve iletişim sonuçlarının değerlendirilmesi",
+        "C": "Sadece logo tasarımı",
+        "D": "Yalnızca bütçe onayı",
+        "E": "Sadece basın açıklaması"
+      },
+      "correct_answer": "B",
+      "explanation": "Kampanya **araştırma, planlama, aksiyon ve değerlendirme** sürecini yaşamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "araştırma, planlama, aksiyon ve iletişim sonuçlarının değerlendirilmesinden oluşan süreci mutlaka yaşamalı"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q098",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler süreci kaç aşamadan oluşur?",
+      "options": {
+        "A": "6",
+        "B": "2",
+        "C": "5",
+        "D": "3",
+        "E": "4"
+      },
+      "correct_answer": "E",
+      "explanation": "Halkla ilişkiler süreci **dört** aşamadan oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler süreci dört aşamadan oluşmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q099",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler sürecinin aşamalarının doğru sıralaması hangisidir?",
+      "options": {
+        "A": "Uygulama, araştırma, planlama, değerlendirme",
+        "B": "Değerlendirme, uygulama, planlama, araştırma",
+        "C": "Planlama, araştırma, değerlendirme, uygulama",
+        "D": "Araştırma, planlama, uygulama, değerlendirme",
+        "E": "Araştırma, uygulama, planlama, değerlendirme"
+      },
+      "correct_answer": "D",
+      "explanation": "Sıralama **araştırma, planlama, uygulama, değerlendirmedir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bunlar sırasıyla araştırma, planlama, uygulama ve değerlendirme şeklindedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q100",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "\"Durum nedir ve şu anda ne oluyor?\" sorusu halkla ilişkiler sürecinin hangi aşamasında cevaplandırılır?",
+      "options": {
+        "A": "Planlama ve programlama",
+        "B": "Uygulama / aksiyon ve iletişim",
+        "C": "Kriz yönetimi",
+        "D": "Durum saptama (araştırma)",
+        "E": "Değerlendirme"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu soru **durum saptama (araştırma)** aşamasındadır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "mevcut durumu anlamaya yönelik olarak “Durum nedir ve şu anda ne oluyor?” sorularının cevaplandırılması gerekir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q101",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "\"Nasıl?\", \"Ne yapmalıyız?\", \"Niçin?\" sorularına cevap arayan aşama hangisidir?",
+      "options": {
+        "A": "Durum saptama",
+        "B": "Araştırma",
+        "C": "Değerlendirme",
+        "D": "Uygulama",
+        "E": "Planlama ve programlama"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu sorular **planlama ve programlama** aşamasına aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "“Nasıl?, “Ne yapmalıyız?”, “Niçin” sorularına cevap aramaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q102",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "\"Dördüncü adımda neler yaptık?\" sorusu hangi aşamayla ilgilidir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Uygulama",
+        "C": "Durum saptama",
+        "D": "Değerlendirme",
+        "E": "Araştırma"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu soru **değerlendirme** aşamasıyla ilgilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "“Dördüncü adımda neler yaptık?” sorusuna alınan cevabın ışığında ise program aynen veya bazı değişikliklerle devam edecektir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q103",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkilere dayalı işlemler hangi esaslara göre oluşturulur?",
+      "options": {
+        "A": "Rastgele",
+        "B": "Gizlilik",
+        "C": "Yalnızca reaktif",
+        "D": "Tek adımlı",
+        "E": "Proaktif halkla ilişkiler"
+      },
+      "correct_answer": "E",
+      "explanation": "İşlemler dört adımın izlediği **proaktif** esaslara göre oluşturulur.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "reaktif uygulamayı reddetmeksizin planlarının dört adımının birbirini izlediği proaktif halkla ilişkiler esaslarına göre oluşturmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q104",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkiler sürecinin aşamaları ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Birbirini takip eden ve herhangi birinin başarısız olma şansı bulunmayan bir bütündür",
+        "B": "İstenen sırayla uygulanabilir",
+        "C": "Bir aşama atlanabilir",
+        "D": "Birbirinden bağımsızdır",
+        "E": "Sadece ikisi zorunludur"
+      },
+      "correct_answer": "A",
+      "explanation": "Aşamalar **birbirini takip eden bir bütündür**; hiçbirinin başarısız olma şansı yoktur.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bu süreçler birbirlerini takip eden ve içlerinden herhangi birinin başarısız olma şansı bulunmayan bir bütün olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q105",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler sürecinin ilk aşaması nedir?",
+      "options": {
+        "A": "Raporlama",
+        "B": "Uygulama",
+        "C": "Planlama",
+        "D": "Araştırma (hedef kitle hakkında bilgi sahibi olmak)",
+        "E": "Değerlendirme"
+      },
+      "correct_answer": "D",
+      "explanation": "İlk aşama **araştırmadır**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler sürecinin ilk aşaması hedef kitle hakkında bilgi sahibi olmaktır. Yani araştırma yapmaktır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q106",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "\"Halkla ilişkiler macerayı sevmez\" ifadesi hangi aşamanın önemini vurgular?",
+      "options": {
+        "A": "Planlama",
+        "B": "Uygulama",
+        "C": "Değerlendirme",
+        "D": "Araştırma",
+        "E": "Kriz"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu ifade **planlamanın** önemini vurgular.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Kısacası halkla ilişkiler macerayı sevmez, gözü kapalı hesap kitap yapmadan bir sürecin içerisine girmez denilebilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q107",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler sürecinde planlama kaçıncı aşamadır?",
+      "options": {
+        "A": "Üçüncü",
+        "B": "İkinci",
+        "C": "Dördüncü",
+        "D": "Beşinci",
+        "E": "Birinci"
+      },
+      "correct_answer": "B",
+      "explanation": "Planlama **ikinci** aşamadır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler süreçlerini aşamalandırma sırasında planlama ikinci önemli faktör olarak değerlendirilebilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q108",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler faaliyetlerinde gelecekte yapılacak tüm eylem ve faaliyetlerin önceden planlanarak olası sonuçların öngörülmesi nedir?",
+      "options": {
+        "A": "Uygulama",
+        "B": "Araştırma",
+        "C": "Değerlendirme",
+        "D": "Planlama",
+        "E": "Geri bildirim"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **planlama** tanımıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "gelecekte yapılacak olan tüm eylem ve faaliyetlerin bir anlamda önceden planlanarak oluşabilecek sonuçların ön görülmesi"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q109",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler kampanya sürecinin üçüncü adımı nedir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Raporlama",
+        "C": "Değerlendirme",
+        "D": "Uygulama",
+        "E": "Araştırma"
+      },
+      "correct_answer": "D",
+      "explanation": "Üçüncü adım **uygulamadır**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler ile ilgili faaliyetlerin kampanya sürecinin üçüncü adımını uygulama aşaması oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q110",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uygulama aşamasında dikkat edilmesi gereken önemli nokta nedir?",
+      "options": {
+        "A": "Plansız ilerlemesi",
+        "B": "Bütçenin aşılması",
+        "C": "Planlama süreciyle doğru orantılı olması",
+        "D": "Değerlendirmenin atlanması",
+        "E": "Hedef kitlenin değiştirilmesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Uygulama **planlama süreciyle doğru orantılı** olmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Uygulama aşamasında dikkat edilmesi gereken önemli nokta planlama süreciyle doğru orantılı olmasıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q111",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uygulama aşamasında aksaklıklar olası olduğundan nasıl olunmalıdır?",
+      "options": {
+        "A": "Pasif",
+        "B": "İlgisiz",
+        "C": "Sürprizlere karşı soğukkanlı ve hazırlıklı",
+        "D": "Kararsız",
+        "E": "Telaşlı"
+      },
+      "correct_answer": "C",
+      "explanation": "Uygulamada **soğukkanlı ve hazırlıklı** olunmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "uygulama esnasında oluşabilecek her türlü sürprizlere karşı soğukkanlı ve hazırlıklı olmak gerekir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q112",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Belirli bir plan dâhilinde gerçekleştirilen halkla ilişkiler faaliyetlerinin çıktılarının belirlenip ölçümlenmesi hangi aşamadır?",
+      "options": {
+        "A": "Planlama",
+        "B": "Durum saptama",
+        "C": "Araştırma",
+        "D": "Uygulama",
+        "E": "Değerlendirme"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **değerlendirme** aşamasıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Halkla ilişkiler sürecinin son aşaması olan değerlendirme, belirli bir plan dahilinde gerçekleştirilen halkla ilişkiler faaliyetlerinin çıktılarının belirlenip ölçümlenmesidir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q113",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkilerde değerlendirme süreci çoğu zaman neden yapılmaz?",
+      "options": {
+        "A": "Planlama yapılmadığı için",
+        "B": "Yasak olduğu için",
+        "C": "Hedef kitle istemediği için",
+        "D": "Gerek görülmediğinden ya da finansal yetersizliklerden",
+        "E": "Personel fazla olduğu için"
+      },
+      "correct_answer": "D",
+      "explanation": "Değerlendirme çoğu zaman **gerek görülmediğinden veya finansal yetersizlikten** yapılmaz.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "çoğu zaman gerek görülmediğinden ya da finansal açıdan yetersizliklerden dolayı yapılmamaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q114",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerle ilgili bilinen en temel cümle hangisidir?",
+      "options": {
+        "A": "Reklam her şeydir",
+        "B": "Gizlilik esastır",
+        "C": "Her yol mübahtır",
+        "D": "Kâr her şeydir",
+        "E": "Halkla ilişkiler şeffaflık ilkelerine dayanmaktadır"
+      },
+      "correct_answer": "E",
+      "explanation": "En temel cümle **\"Halkla ilişkiler şeffaflık ilkelerine dayanmaktadır\"**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Halkla ilişkilerle ilgili bilinen en temel cümle “Halkla ilişkiler, şeffaflık ilkelerine dayanmaktadır.” şeklindedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q115",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkileri reklamdan ayıran en önemli özellik nedir?",
+      "options": {
+        "A": "Bütçe büyüklüğü",
+        "B": "Kanal çeşitliliği",
+        "C": "Hız",
+        "D": "Şeffaflık (dürüstlük)",
+        "E": "Görsel tasarım"
+      },
+      "correct_answer": "D",
+      "explanation": "Halkla ilişkileri reklamdan ayıran özellik **şeffaflıktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Bu bakımdan şeffaflık, dürüstlük demektir. Halkla ilişkileri, reklamdan ayıran en önemli özellik budur."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q116",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerle ilişkilendirilemeyecek kadar uzak olan düşünce hangisidir?",
+      "options": {
+        "A": "Güven kurum itibarıdır",
+        "B": "Etik önceliklidir",
+        "C": "Şeffaflık esastır",
+        "D": "Her yol mübahtır",
+        "E": "Sorun varsa çözüm de vardır"
+      },
+      "correct_answer": "D",
+      "explanation": "**\"Her yol mübahtır\"** düşüncesi halkla ilişkilerden çok uzaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Başka bir deyişle “Her yol mübahtır.” düşüncesi halkla ilişkilerle ilişkilendirilemeyecek kadar uzak bir düşüncedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q117",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Şeffaflık ilkesi neyi gerektirir?",
+      "options": {
+        "A": "Rakip analizini",
+        "B": "Reklam yapmayı",
+        "C": "Etik olmayı",
+        "D": "Kâr maksimizasyonunu",
+        "E": "Gizliliği"
+      },
+      "correct_answer": "C",
+      "explanation": "Şeffaflık ilkesi **etik olmayı** gerektirir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Şeffaflık ilkesi etik olmayı gerektirmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q118",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Türk Dil Kurumuna göre \"Töre bilimi, çeşitli meslek kolları arasında tarafların uyması veya kaçınması gereken davranışlar bütünü\" olarak tanımlanan kavram hangisidir?",
+      "options": {
+        "A": "Etik",
+        "B": "İletişim",
+        "C": "Halkla ilişkiler",
+        "D": "Müzakere",
+        "E": "Empati"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu TDK'nın **etik** tanımıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "“Töre bilimi, çeşitli meslek kolları arasında tarafların uyması veya kaçınması gereken davranışlar bütünü, etik bilimi, ahlaki, ahlakla ilgili”"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q119",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerde etik konusunda en çok ön plana çıkan iki yaklaşım hangileridir?",
+      "options": {
+        "A": "Empati ve sempati",
+        "B": "Durumsal etik yaklaşım ve durumsal olmayan etik yaklaşım",
+        "C": "Proaktif ve reaktif",
+        "D": "Klasik ve modern",
+        "E": "Pragmatik ve bürokratik"
+      },
+      "correct_answer": "B",
+      "explanation": "İki yaklaşım **durumsal** ve **durumsal olmayan** etik yaklaşımdır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Ancak bunlar arasında en çok ön plana çıkan iki yaklaşımdan söz edilebilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q120",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bireysel olarak karşılaşılan her durumun tek ve bağımsız olduğunu savunan yaklaşım hangisidir?",
+      "options": {
+        "A": "PRSA yaklaşımı",
+        "B": "Durumsal olmayan etik yaklaşım",
+        "C": "Diyalog yaklaşımı",
+        "D": "Pragmatik yaklaşım",
+        "E": "Durumsal etik yaklaşım"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **durumsal etik yaklaşımdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "bireysel olarak karşılaşılan her durum tek ve bağımsızdır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q121",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Durumsal etik yaklaşımı savunanlara göre genel etik ilkeler halkla ilişkiler alanında nasıldır?",
+      "options": {
+        "A": "Gereksiz değildir",
+        "B": "Evrenseldir",
+        "C": "Yetersiz kalır",
+        "D": "Tamamen yeterlidir",
+        "E": "Zorunludur"
+      },
+      "correct_answer": "C",
+      "explanation": "Durumsal etik yaklaşıma göre genel etik ilkeler **yetersiz kalır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "bu nedenle de genel etik ilkeler halkla ilişkiler alanında yetersiz kalmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q122",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Durumsal olmayan etik yaklaşım kendi içinde hangi yaklaşımlara ayrılır?",
+      "options": {
+        "A": "Pragmatik yaklaşım ve diyalog yaklaşımı",
+        "B": "Durumsal ve evrensel",
+        "C": "Empati ve sempati",
+        "D": "Savunma ve sadakat",
+        "E": "Proaktif ve reaktif"
+      },
+      "correct_answer": "A",
+      "explanation": "Durumsal olmayan yaklaşım **pragmatik ve diyalog** yaklaşımlarına ayrılır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Durumsal olmayan etik yaklaşım kendi içerisinde, pragmatik yaklaşım ve diyalog yaklaşımı olmak üzere iki temel yaklaşım olarak nitelendirilir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q123",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler faaliyetlerinde iletişim açısından hedef kitleyi merkezine alan yaklaşım hangisidir?",
+      "options": {
+        "A": "Diyalog yaklaşımı",
+        "B": "Durumsal etik yaklaşım",
+        "C": "Reaktif yaklaşım",
+        "D": "Bürokratik yaklaşım",
+        "E": "Pragmatik yaklaşım"
+      },
+      "correct_answer": "A",
+      "explanation": "Hedef kitleyi merkeze alan **diyalog yaklaşımıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Diyalog yaklaşım halkla ilişkiler faaliyetlerinde iletişim açısından hedef kitleyi merkezine alan bir yaklaşımdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q124",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Pragmatik yaklaşımda yapılan araştırmalara göre son derece büyük öneme sahip olan nedir?",
+      "options": {
+        "A": "Hız",
+        "B": "Gizlilik",
+        "C": "Reklam",
+        "D": "Güven",
+        "E": "Kâr"
+      },
+      "correct_answer": "D",
+      "explanation": "Pragmatik yaklaşımda **güven** son derece önemlidir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Yapılan araştırmalar göstermiştir ki “güven” son derece büyük öneme sahiptir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q125",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Pragmatik yaklaşımda profesyonellik otoritesinin temelini ne oluşturur?",
+      "options": {
+        "A": "Meslek andı",
+        "B": "Maaş",
+        "C": "Unvan",
+        "D": "Diploma",
+        "E": "Reklam"
+      },
+      "correct_answer": "A",
+      "explanation": "Profesyonellik otoritesinin temeli **meslek andıdır**.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Bu bağlamda meslek andı, profesyonellik otoritesinin temelini oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q126",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Diyalog yaklaşımının temelini ne oluşturur?",
+      "options": {
+        "A": "Her durumu bağımsız görmek",
+        "B": "Hedef kitle ve toplumun sorunlarıyla ilgilenip sinerjiye dayalı iletişim ortamları yaratmak",
+        "C": "Kâr elde etmek",
+        "D": "Meslek andı içmek",
+        "E": "Yalnızca etik kodlara uymak"
+      },
+      "correct_answer": "B",
+      "explanation": "Diyalog yaklaşımının temeli **sorunlarla ilgilenmek ve sinerjiye dayalı iletişim** ortamlarıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "sinerjiye dayalı iletişim ortamlarının yaratılması diyalog yaklaşımının temelini oluşturmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q127",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkiler uzmanlarının mesleklerini profesyonelce yerine getirip etik kod ve ilkelere uyması gerektiğini savunan yaklaşım hangisidir?",
+      "options": {
+        "A": "Durumsal etik yaklaşım",
+        "B": "Sempati yaklaşımı",
+        "C": "Reaktif yaklaşım",
+        "D": "Diyalog yaklaşımı",
+        "E": "Pragmatik yaklaşım"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **pragmatik yaklaşımdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Pragmatik yaklaşıma göre halkla ilişkiler uzmanları, mesleklerini profesyonelce yerine getirmeli, belirtilen ve kendilerinden uymaları beklenen etik kod ve ilkelere uyacak biçimde davranmalı"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q128",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerin etiğe dayalı esas değerlerinden \"doğruluğun en yüksek seviyede olması gerektiğine inanmak\" hangisidir?",
+      "options": {
+        "A": "Bağımsızlık",
+        "B": "Uzmanlık",
+        "C": "Dürüstlük",
+        "D": "Savunma",
+        "E": "Sadakat"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **dürüstlük** değeridir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Dürüstlük: Doğruluğun en yüksek seviyede olması gerektiğine inanmak"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q129",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Temsil edilen kişilere tarafsızlık ilkeleri doğrultusunda danışmanlık hizmeti verme hangi esas değerdir?",
+      "options": {
+        "A": "Savunma",
+        "B": "Adalet",
+        "C": "Bağımsızlık",
+        "D": "Sadakat",
+        "E": "Uzmanlık"
+      },
+      "correct_answer": "C",
+      "explanation": "Tarafsız danışmanlık **bağımsızlık** değeridir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Bağımsızlık: Temsil ettikleri kişilere tarafsızlık ilkeleri doğrultusunda danışmanlık hizmeti vermek ve tüm yaptıklarından kendilerini sorumlu tutmak."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q130",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Tüm çevreyle dürüstlük çerçevesinde adil ilişki kurmak, fikirlere saygılı olmak ve ifade özgürlüğünü savunmak hangi esas değerdir?",
+      "options": {
+        "A": "Bağımsızlık",
+        "B": "Sadakat",
+        "C": "Uzmanlık",
+        "D": "Adalet",
+        "E": "Savunma"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **adalet** değeridir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Adalet: Müşterilerle, işverenlerle, rakiplerle, iş arkadaşlarıyla, satıcılarla medyayla kısacası tüm çevreyle dürüstlük çerçevesinde adil ilişki kurmak"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q131",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kamu yararına verilen hizmetleri en üst düzeye taşıma yolunda temsil edilen kişilere güven sağlamak hangi esas değerdir?",
+      "options": {
+        "A": "Adalet",
+        "B": "Savunma",
+        "C": "Dürüstlük",
+        "D": "Uzmanlık",
+        "E": "Sadakat"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **sadakat** değeridir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Sadakat: Kamu yararına verilen hizmetleri en üst düzeye taşıma yolunda temsil edilen kişilere karşı güven sağlamak."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q132",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Deneyim ve bilgide uzmanlaşmanın sorumluluğunu üstlenmek ve halkla ilişkileri araştırma ve eğitimle ileriye götürmek hangi esas değerdir?",
+      "options": {
+        "A": "Savunma",
+        "B": "Bağımsızlık",
+        "C": "Sadakat",
+        "D": "Uzmanlık",
+        "E": "Adalet"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **uzmanlık** değeridir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Uzmanlık: Deneyim ve bilgi konusunda uzmanlaşmış olmanın sorumluluğunu üstlenmek"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q133",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kamu yararına temsil ettikleri kişileri müdafaa ederek onlara hizmet vermek hangi esas değerdir?",
+      "options": {
+        "A": "Sadakat",
+        "B": "Dürüstlük",
+        "C": "Adalet",
+        "D": "Bağımsızlık",
+        "E": "Savunma"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **savunma** değeridir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Savunma: Sektördeki fikirlere, gerçeklere ve bakış açılarına yardım etmek amacıyla kamu yararına temsil ettikleri kişileri müdafaa ederek onlara hizmet vermek."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q134",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkilerin etiğe dayalı esas değerlerini profesyonel biçimde belirleyen kuruluş hangisidir?",
+      "options": {
+        "A": "Amerika Halkla İlişkiler Derneği (PRSA)",
+        "B": "UEFA",
+        "C": "IOC",
+        "D": "WADA",
+        "E": "Türk Dil Kurumu"
+      },
+      "correct_answer": "A",
+      "explanation": "Esas değerleri **PRSA** belirlemiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Amerika Halkla İlişkiler Derneği üyeleri (PRSA: Public Relations Society of America)"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q135",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Teknolojik gelişmelerle birlikte iletişim neye dönüşmüştür?",
+      "options": {
+        "A": "Stratejik bir silaha",
+        "B": "Gereksiz bir uğraşa",
+        "C": "Yalnızca yazışmaya",
+        "D": "Yasaklı bir faaliyete",
+        "E": "Sadece eğlenceye"
+      },
+      "correct_answer": "A",
+      "explanation": "İletişim sadece isteklerin iletildiği boyuttan çıkıp **stratejik bir silah** hâline gelmiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişim",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Doğal olarak iletişim sadece isteklerin iletildiği bir boyuttan çıkarak bir stratejik bir silah hâline geldi."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q136",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişimin önündeki engeller için kaynağın ne yapması gerekir?",
+      "options": {
+        "A": "İletişimi bırakmalıdır",
+        "B": "Yalnızca karşı tarafı suçlamalıdır",
+        "C": "Mesajı aktarırken engelleri öngörmeli ve süreci bu faktörlere göre başlatmalıdır",
+        "D": "Hiçbir hazırlık yapmamalıdır",
+        "E": "Sadece hedefe güvenmelidir"
+      },
+      "correct_answer": "C",
+      "explanation": "İletişim kaynakla başlar; kaynak **engelleri öngörmeli** ve süreci buna göre başlatmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Ancak unutulmamalıdır ki iletişim kaynakla başlayan bir süreçtir"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q137",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İkna süreci olarak iletişimde başarısız olunan bir süreçte önemli olan nedir?",
+      "options": {
+        "A": "İletişimi kesmek",
+        "B": "Yeniden deneyip karşı tarafı ikna yolunda gitmek",
+        "C": "Sesini yükseltmek",
+        "D": "Karşı tarafı suçlamak",
+        "E": "Hemen vazgeçmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Önemli olan **yeniden deneyip ikna yolunda gitmektir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Önemli olan başarısız olunan bir iletişim sürecinde bile yeniden deneyip karşı tarafı ikna yolunda gitmektir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q138",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkiler faaliyetleri tabiri caizse nasıl bir yapıdır?",
+      "options": {
+        "A": "Camdan, şeffaf bir yapı",
+        "B": "Tek yönlü bir yapı",
+        "C": "Yalnızca reklam yapısı",
+        "D": "Kapalı ve gizli bir yapı",
+        "E": "Bürokratik bir yapı"
+      },
+      "correct_answer": "A",
+      "explanation": "Halkla ilişkiler **camdan, şeffaf bir yapıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Tabiri caizse halkla ilişkiler faaliyetleri camdan, şeffaf bir yapıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q139",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Halkla ilişkilerde mutlak olarak benimsenen ilke hangisidir?",
+      "options": {
+        "A": "Gizlilik esastır",
+        "B": "Sorun varsa çözüm de vardır",
+        "C": "Sessiz kalmak en iyisidir",
+        "D": "Her yol mübahtır",
+        "E": "Önce kâr"
+      },
+      "correct_answer": "B",
+      "explanation": "Mutlak benimsenen ilke **\"Sorun varsa çözüm de vardır\"**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "“Sorun varsa çözüm de vardır.” ilkesi mutlak olarak benimsenir ve uygulanır"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q140",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Halkla ilişkiler faaliyetleri için hangisi doğrudur?",
+      "options": {
+        "A": "Kriz anında kurum itibarını önemsemez",
+        "B": "Pazarlama iletişimi ve reklam faaliyetleri gibi çalışmaz",
+        "C": "Şeffaflığa önem vermez",
+        "D": "Reklam faaliyetleriyle tamamen aynıdır",
+        "E": "Etiği ikinci plana atar"
+      },
+      "correct_answer": "B",
+      "explanation": "Halkla ilişkiler **reklam gibi çalışmaz**, şeffaflığa önem verir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Halkla ilişkiler faaliyetleri, pazarlama iletişimi ve pazarlama iletişimine bağlı çalışan reklam faaliyetleri gibi çalışmaz."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q141",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Güven ile kurum itibarı arasındaki ilişki nasıl ifade edilir?",
+      "options": {
+        "A": "İtibar gizlilikle korunur",
+        "B": "Güven bir gecede kazanılır",
+        "C": "Güvenin itibarla ilgisi yoktur",
+        "D": "İtibar yalnızca reklamla kazanılır",
+        "E": "Güven, kurum itibarıdır"
+      },
+      "correct_answer": "E",
+      "explanation": "**Güven kurum itibarıdır** ve bir gecede elde edilmez.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Güven, kurum itibarıdır."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q142",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "\"Ateş hiçbir zaman ateşle söndürülmez\" ifadesine göre iletişim kurmanın ilk koşulu nedir?",
+      "options": {
+        "A": "Sesini yükseltmek",
+        "B": "Karşı tarafı suçlamak",
+        "C": "Sert cevap vermek",
+        "D": "Konuşmayı kesmek",
+        "E": "Sakin olmak, sakin konuşmak"
+      },
+      "correct_answer": "E",
+      "explanation": "İletişim kurmanın ilk koşulu **sakin olmak, sakin konuşmaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Ateş hiçbir zaman ateşle söndürülmez."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q143",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kurumsal itibar nasıl gerçekleşir?",
+      "options": {
+        "A": "Krizleri gizleyerek",
+        "B": "Yalnızca reklamla",
+        "C": "Hedef kitleyi görmezden gelerek",
+        "D": "Etik ilkelere dayalı kurumsal itibar yönetimiyle",
+        "E": "Yalnızca maddi güçle"
+      },
+      "correct_answer": "D",
+      "explanation": "Kurumsal itibar **etik ilkelere dayalı itibar yönetimiyle** gerçekleşir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Halkla İlişkilerde Etik",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Kurumsal itibar ise ancak etik ilkelere dayalı kurumsal itibar yönetimiyle gerçekleşir."
+      }
+    },
+    {
+      "id": "SPY2-B4-Q144",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Duygu, düşünce veya bilgilerin akla gelebilecek her türlü yolla başkalarına aktarılması, bildirişim, haberleşme, komünikasyon şekline ne denir?",
+      "options": {
+        "A": "Haberleşme",
+        "B": "İletişim",
+        "C": "Öğrenme",
+        "D": "Dinleme",
+        "E": "Özümseme"
+      },
+      "correct_answer": "B",
+      "explanation": "TDK bu tanımla **iletişimi** açıklar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Duygu, düşünce veya bilgilerin akla gelebilecek her türlü yolla başkalarına aktarılması, bildirişim, haberleşme, komünikasyon şekline ne denir?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q145",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi iletişimin ögelerinden değildir?",
+      "options": {
+        "A": "Kaynak (verici)",
+        "B": "Alıcı (hedef)",
+        "C": "İleti (mesaj)",
+        "D": "Kanal",
+        "E": "İleti sayısı"
+      },
+      "correct_answer": "E",
+      "explanation": "**İleti sayısı** iletişimin ögelerinden değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Aşağıdakilerden hangisi iletişimin ögelerinden değildir?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q146",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "İletinin (mesajın) aktarılma şekline ne denir?",
+      "options": {
+        "A": "Geri bildirim",
+        "B": "Gürültü",
+        "C": "Kaynak (verici)",
+        "D": "Kanal",
+        "E": "İleti (mesaj)"
+      },
+      "correct_answer": "D",
+      "explanation": "İletinin aktarılma şekli **kanaldır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "İletinin (mesajın) aktarılma şekline ne denir?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q147",
+      "card_ids": [
+        "C014",
+        "C016"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi iletişim sürecinin önündeki temel engellerden biri değildir?",
+      "options": {
+        "A": "Kişisel engeller",
+        "B": "Fiziksel ve teknik engeller",
+        "C": "Grupsal engeller",
+        "D": "Dil engelleri",
+        "E": "Sosyokültürel ve psikolojik engeller"
+      },
+      "correct_answer": "C",
+      "explanation": "**Grupsal engeller** sayılan engeller arasında yoktur.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Aşağıdakilerden hangisi iletişim sürecinin önündeki temel engellerden biri değildir?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q148",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Stuart Diamond'a göre kaç farklı müzakere yöntemi vardır?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "correct_answer": "C",
+      "explanation": "Stuart Diamond'a göre **altı** müzakere yöntemi vardır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Stuart Diamond a göre kaç farklı müzakere yöntemi vardır?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q149",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Halkla ilişkiler süreci kaç aşamadan oluşmaktadır?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8",
+        "E": "10"
+      },
+      "correct_answer": "B",
+      "explanation": "Halkla ilişkiler süreci **dört** aşamadan oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Halkla ilişkiler süreci kaç aşamadan oluşmaktadır?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q150",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"Halkla ilişkiler sürecinin ilk aşaması hedef kitle hakkında bilgi sahibi olmaktır. Yani……… yapmaktır.\" Yukarıdaki ifadede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Araştırma",
+        "B": "Planlama",
+        "C": "Uygulama",
+        "D": "Örgütleme",
+        "E": "Değerlendirme"
+      },
+      "correct_answer": "A",
+      "explanation": "İlk aşama **araştırma** yapmaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "“Halkla ilişkiler sürecinin ilk aşaması hedef kitle hakkında bilgi sahibi olmaktır. Yani……… yapmaktır.”"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q151",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Halkla ilişkilerde \"durumsal olmayan etik yaklaşım\" kendi içinde kaç gruba ayrılmaktadır?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "correct_answer": "A",
+      "explanation": "Durumsal olmayan etik yaklaşım **pragmatik ve diyalog** olmak üzere iki gruba ayrılır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Halkla ilişkilerde “durumsal olmayan etik yaklaşım” kendi içerisinde kaç gruba ayrılmaktadır?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q152",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"Doğruluğun en yüksek seviyede olması gerektiğine inanmak\" halkla ilişkilerin etiğe dayalı esas değerlerinden hangisidir?",
+      "options": {
+        "A": "Savunma",
+        "B": "Uzmanlık",
+        "C": "Dürüstlük",
+        "D": "Bağımsızlık",
+        "E": "Sadakat"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **dürüstlük** değeridir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "“Doğruluğun en yüksek seviyede olması gerektiğine inanmak” halkla ilişkilerin etiğe dayalı esas değerlerinden hangisidir?"
+      }
+    },
+    {
+      "id": "SPY2-B4-Q153",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi halkla ilişkilerin etiğe dayalı esas değerlerinden biri değildir?",
+      "options": {
+        "A": "Dürüstlük",
+        "B": "Uzmanlık",
+        "C": "Bağımsızlık",
+        "D": "Adalet",
+        "E": "Saldırı"
+      },
+      "correct_answer": "E",
+      "explanation": "**Saldırı** esas değerlerden değildir; savunma, dürüstlük, uzmanlık, bağımsızlık, sadakat ve adalet esas değerlerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 4",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Aşağıdakilerden hangisi halkla ilişkilerin etiğe dayalı esas değerlerinden biri değildir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        65
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q001",
+        "SPY2-B4-Q002",
+        "SPY2-B4-Q003",
+        "SPY2-B4-Q004"
+      ]
+    },
+    {
+      "section": "Kişilerarası İletişim",
+      "pages": [
+        65,
+        77
+      ],
+      "card_ids": [
+        "C002",
+        "C030"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q005",
+        "SPY2-B4-Q006",
+        "SPY2-B4-Q007",
+        "SPY2-B4-Q008",
+        "SPY2-B4-Q135"
+      ]
+    },
+    {
+      "section": "Kavramsal Açıdan Kişilerarası İletişim ve İletişim Süreçleri",
+      "pages": [
+        65
+      ],
+      "card_ids": [
+        "C003"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q009",
+        "SPY2-B4-Q010",
+        "SPY2-B4-Q011",
+        "SPY2-B4-Q012"
+      ]
+    },
+    {
+      "section": "İletişimin Ögeleri",
+      "pages": [
+        66,
+        67,
+        68
+      ],
+      "card_ids": [
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q013",
+        "SPY2-B4-Q014",
+        "SPY2-B4-Q015",
+        "SPY2-B4-Q016",
+        "SPY2-B4-Q017",
+        "SPY2-B4-Q018",
+        "SPY2-B4-Q019",
+        "SPY2-B4-Q020",
+        "SPY2-B4-Q021",
+        "SPY2-B4-Q022",
+        "SPY2-B4-Q023",
+        "SPY2-B4-Q024",
+        "SPY2-B4-Q025",
+        "SPY2-B4-Q026",
+        "SPY2-B4-Q027",
+        "SPY2-B4-Q028",
+        "SPY2-B4-Q029",
+        "SPY2-B4-Q030",
+        "SPY2-B4-Q031",
+        "SPY2-B4-Q032",
+        "SPY2-B4-Q033",
+        "SPY2-B4-Q034",
+        "SPY2-B4-Q035",
+        "SPY2-B4-Q036",
+        "SPY2-B4-Q037",
+        "SPY2-B4-Q038",
+        "SPY2-B4-Q039",
+        "SPY2-B4-Q040",
+        "SPY2-B4-Q041",
+        "SPY2-B4-Q042",
+        "SPY2-B4-Q043",
+        "SPY2-B4-Q044",
+        "SPY2-B4-Q045",
+        "SPY2-B4-Q046",
+        "SPY2-B4-Q047",
+        "SPY2-B4-Q048"
+      ]
+    },
+    {
+      "section": "Kişilerarası İletişimde Müzakere Edebilme Becerisi, Empati ve Sempati Yapabilme",
+      "pages": [
+        69,
+        77,
+        81
+      ],
+      "card_ids": [
+        "C013",
+        "C031"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q049",
+        "SPY2-B4-Q050",
+        "SPY2-B4-Q051",
+        "SPY2-B4-Q052",
+        "SPY2-B4-Q053",
+        "SPY2-B4-Q136",
+        "SPY2-B4-Q137",
+        "SPY2-B4-Q142"
+      ]
+    },
+    {
+      "section": "İletişim Sürecinin Önündeki Engeller",
+      "pages": [
+        69,
+        70
+      ],
+      "card_ids": [
+        "C014",
+        "C015",
+        "C016"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q054",
+        "SPY2-B4-Q055",
+        "SPY2-B4-Q056",
+        "SPY2-B4-Q057",
+        "SPY2-B4-Q058",
+        "SPY2-B4-Q059",
+        "SPY2-B4-Q060",
+        "SPY2-B4-Q061",
+        "SPY2-B4-Q062",
+        "SPY2-B4-Q063",
+        "SPY2-B4-Q064",
+        "SPY2-B4-Q065",
+        "SPY2-B4-Q066",
+        "SPY2-B4-Q067",
+        "SPY2-B4-Q068"
+      ]
+    },
+    {
+      "section": "Müzakere Yöntemi",
+      "pages": [
+        70,
+        71
+      ],
+      "card_ids": [
+        "C017"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q070",
+        "SPY2-B4-Q071",
+        "SPY2-B4-Q072",
+        "SPY2-B4-Q073",
+        "SPY2-B4-Q074",
+        "SPY2-B4-Q075"
+      ]
+    },
+    {
+      "section": "İletişimde Empati ve Sempati Yapabilme Becerisi",
+      "pages": [
+        71
+      ],
+      "card_ids": [
+        "C018",
+        "C019",
+        "C020"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q077",
+        "SPY2-B4-Q078",
+        "SPY2-B4-Q079",
+        "SPY2-B4-Q080",
+        "SPY2-B4-Q081",
+        "SPY2-B4-Q082",
+        "SPY2-B4-Q083",
+        "SPY2-B4-Q084",
+        "SPY2-B4-Q085",
+        "SPY2-B4-Q086",
+        "SPY2-B4-Q087",
+        "SPY2-B4-Q088",
+        "SPY2-B4-Q089"
+      ]
+    },
+    {
+      "section": "Halkla İlişkiler Süreci ve Halkla İlişkiler Sürecinin Aşamaları",
+      "pages": [
+        72,
+        78
+      ],
+      "card_ids": [
+        "C021",
+        "C032"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q090",
+        "SPY2-B4-Q091",
+        "SPY2-B4-Q092",
+        "SPY2-B4-Q093",
+        "SPY2-B4-Q138",
+        "SPY2-B4-Q139",
+        "SPY2-B4-Q140"
+      ]
+    },
+    {
+      "section": "Halkla İlişkiler Süreci",
+      "pages": [
+        72
+      ],
+      "card_ids": [
+        "C022"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q094",
+        "SPY2-B4-Q095",
+        "SPY2-B4-Q096",
+        "SPY2-B4-Q097"
+      ]
+    },
+    {
+      "section": "Halkla İlişkiler Sürecinin Aşamaları",
+      "pages": [
+        73,
+        74
+      ],
+      "card_ids": [
+        "C023",
+        "C024",
+        "C025"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q098",
+        "SPY2-B4-Q099",
+        "SPY2-B4-Q100",
+        "SPY2-B4-Q101",
+        "SPY2-B4-Q102",
+        "SPY2-B4-Q103",
+        "SPY2-B4-Q104",
+        "SPY2-B4-Q105",
+        "SPY2-B4-Q106",
+        "SPY2-B4-Q107",
+        "SPY2-B4-Q108",
+        "SPY2-B4-Q109",
+        "SPY2-B4-Q110",
+        "SPY2-B4-Q111",
+        "SPY2-B4-Q112",
+        "SPY2-B4-Q113"
+      ]
+    },
+    {
+      "section": "Halkla İlişkilerde Etik",
+      "pages": [
+        74,
+        75,
+        81
+      ],
+      "card_ids": [
+        "C026",
+        "C027",
+        "C028",
+        "C029",
+        "C033"
+      ],
+      "question_ids": [
+        "SPY2-B4-Q114",
+        "SPY2-B4-Q115",
+        "SPY2-B4-Q116",
+        "SPY2-B4-Q117",
+        "SPY2-B4-Q118",
+        "SPY2-B4-Q119",
+        "SPY2-B4-Q120",
+        "SPY2-B4-Q121",
+        "SPY2-B4-Q122",
+        "SPY2-B4-Q123",
+        "SPY2-B4-Q124",
+        "SPY2-B4-Q125",
+        "SPY2-B4-Q126",
+        "SPY2-B4-Q127",
+        "SPY2-B4-Q128",
+        "SPY2-B4-Q129",
+        "SPY2-B4-Q130",
+        "SPY2-B4-Q131",
+        "SPY2-B4-Q132",
+        "SPY2-B4-Q133",
+        "SPY2-B4-Q134",
+        "SPY2-B4-Q141",
+        "SPY2-B4-Q143"
+      ]
+    },
+    {
+      "section": "İletişimde Karşı Tarafı İkna Etmenin Yolları",
+      "pages": [
+        70
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPY2-B4-Q069",
+        "SPY2-B4-Q076"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        79
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPY2-B4-Q144",
+        "SPY2-B4-Q145",
+        "SPY2-B4-Q146",
+        "SPY2-B4-Q147",
+        "SPY2-B4-Q148",
+        "SPY2-B4-Q149",
+        "SPY2-B4-Q150",
+        "SPY2-B4-Q151",
+        "SPY2-B4-Q152",
+        "SPY2-B4-Q153"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 80,
+      "pdf_page": 88,
+      "note": "Yanıt anahtarı 1B 2E 3D 4C 5C 6B 7A 8A 9C 10E metinle uyumlu."
+    },
+    {
+      "page": 81,
+      "pdf_page": 89,
+      "note": "Araştır 2 ve 4 yanıtlarındaki bilgiler (ateş ateşle söndürülmez, güven kurum itibarıdır) C033 kartına alındı. Bölüm özetindeki bilgiler C030-C032 kartlarına alındı."
+    },
+    {
+      "page": 67,
+      "pdf_page": 75,
+      "note": "Şekil 4.1 Defleur Modeli ögeleri C011 kartında metin olarak verildi."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

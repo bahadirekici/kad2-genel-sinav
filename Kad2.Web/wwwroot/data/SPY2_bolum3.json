@@ -1,0 +1,4657 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SPY2",
+    "title": "Spor Yönetimi II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SPY2-B3",
+    "number": 3,
+    "title": "Sporda Liderlik II",
+    "pages": [
+      48,
+      62
+    ],
+    "pdf_pages": [
+      56,
+      70
+    ],
+    "keywords": [
+      "Spor",
+      "Antrenör",
+      "Lider",
+      "Antrenör Sporcu İlişkisi",
+      "Yönetim",
+      "Sporda Liderlik"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Sporda Liderlik Fonksiyonları",
+        "text": "Liderlik fonksiyonları ile sporda liderlik yaklaşımları hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 2,
+        "title": "Lider Antrenörün Başarı Bileşenleri",
+        "text": "Başarılı bir antrenörde bulunması gereken bileşenler konusunda bilgi sahibi olabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Antrenör ve Liderlik",
+      "content": "Antrenör dendiğinde akla ilk gelecek tanımlama **yüz yüze yapılan liderlik** şeklidir; çeşitli geçmişe sahip kişilerin yetenek, deneyim ve tecrübelerini birleştirip karşısındaki birey ya da gruba doğru şekilde aktarmasıyla ortaya konur. Antrenör yetiştirdiği sporcuların **sorumluluk almalarını** sağlamak, başarı ve deneyim sahibi olmalarına yardımcı olmakla yükümlüdür. Antrenörlük sadece **teknik becerileri ezberletme** ve mükemmel oyun planları bulmak olarak görülmemelidir. Antrenörün görevi oyuncularını **önemsemesi ile başlar**, onlara inanıp yaklaşarak devam eder ve onlara gerçekten **değer vermesinden** geçer. İyi liderlik becerisine sahip antrenörler takımlarına her daim fikir/görüş vermeli ve bunun nasıl gerçeğe dönüştürülebileceğini bilmelidir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Antrenör dediğimizde aklımıza ilk gelecek olan tanımlama yüz yüze yapılan liderlik şekli diyebiliriz."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Spor Yönetiminde Liderlik Kavramı",
+      "content": "Spor yönetiminde liderlik, amaçların ve planların gerçekleşmesinde **en önemli etken** olarak kabul edilir. İyi bir lider örgüt üyelerinin kapasitelerini **maksimum kullanmaları** için ortam yaratmak ve motive etmek zorundadır. Liderlik, olabilecekler ile ilgili **öngörülü davranıp** diğer insanlara yön vermeyi gerektiren bir kavramdır. Etkili bir lider olma özelliğine sahip bireyler takım sporlarıyla ilişkili olarak **takım kültürünü** yaratmada çok başarılıdır. Liderlerin işlevlerini yürüttükleri ve yönettikleri nitelik, çeşit gibi vaziyetlere göre değişimler gözlenir; **yaş grupları, cinsiyet**, aktivite çeşitleri, amaçlar, grupların yapıları ve duruma bağlı nitelikler değişimi etkileyen faktörlerin başındadır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Spor yönetiminde liderlik kavramı ise amaçların ve planların gerçekleşmesinde en önemli etken olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Lider Antrenörün Başarısı",
+      "content": "Lider antrenörler için sporcu ve kendilerinin başarıya ulaşmaları yönünden önemli bir konu, kendine güven ve yeteneğin açığa çıkarılması için uygun ortamı sağlayacak **sporcu rehberliğini** yapabilmeleridir. Antrenörlerin liderlik başarılarını ölçmedeki önemli bir nokta **hedeflerine ulaşma** durumlarıdır. Bir antrenörün başarıya ulaşabilmesi için gerekli faktörlerin başında kendisinin **donanımlı olması** ve ihtiyaç olan **imkânların varlığı** gelir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Antrenörlerin liderlik başarılarını ölçmedeki önemli bir nokta, hedeflerine ulaşma durumlarıdır."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Takım Kültürü ve Lider Antrenör",
+      "content": "Takım kültürünün bileşenleri; takım sporcuları ve organizasyona katkıda bulunan kişiler ile yardımcıların **motivasyonunu, ödüllendirilmesini**, birleştirilmesini ve korunmasını kapsar. Bu yüzden lider antrenör **insan psikolojisi**ni ve beşerî ilişkilerini anlamak zorundadır. Başarı ve kazanma için teknik kapasitelerin yanı sıra sporcunun **psikolojik ve zihinsel** unsurlarının da en üst seviyede olması gerekir (Biçer, 1994). Lider antrenör başka birinin davranışını değiştirirken **kendi davranışını** da değiştirmeye hazırdır. Üst düzey yöneticilerin birçoğu yargılayıcı, rekabetçi, sabırsız ve iş sonuçlarına odaklıdır; oysa antrenör rekabetçi değil **eğitici bir rol** benimsemeli, yargılamak için değil **anlamak için** eleştirmeli ve gözlemelidir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Oysaki antrenör; rekabetçi değil, eğitici bir rol benimsemelidir."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Kulüplerin Lider Antrenör İhtiyacı",
+      "content": "Spor kulüpleri negatif durumlardan kurtulmak için camia tarafından tanınan, **camiayı bilen** ve kulübe hizmeti geçmiş, inandıkları lider antrenörlere ihtiyaç duyarlar. Bu konuda önemli faktör antrenör ile gideceği takım arasındaki geçmişten gelen **bağlılık ve maneviyat**tır. Başarısız sonuçların ardından takımın yeni nefes ya da **yeni bir kan** değişikliğine ihtiyaç duyması durumunda antrenörün **takımdan ayrılması** da lider antrenörün davranışları arasında yer alır (Bozkurt, 1998).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Bu konuda önemli olan faktör, antrenör ve gideceği takım arasındaki geçmişten gelen bağlılık ve maneviyatıdır."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Lider Antrenörlerle İlgili Öneriler",
+      "content": "Lider antrenörlerle ilgili araştırmalara dayanılarak çeşitli önerilerde bulunulmuştur (**Cox, 1990**). Sporcu ile antrenör arasındaki karşılıklı etkileşimi geliştirmede en etkili yol başarılı **iletişim becerilerine** sahip olmaktır. Liderlik davranışları **sonradan öğrenilip** geliştirilebilir bir kavramdır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Liderlik davranışları sonradan öğrenilip, geliştirilebilir bir kavramdır."
+      },
+      "list": [
+        "Bütün başarılı liderlerin birbirlerinden değişik ve ayrı özellikleri vardır",
+        "Kurum içinde arkadaşlık, yakınlık, güven, saygı ve sevgi ortamı yerleştirilmelidir",
+        "Başarılı liderler görev, kişi ve koşulları başarıyla birleştirir; antrenör kendini, oyuncuları, görev ve koşulları iyi tanımalıdır",
+        "Antrenör-sporcu etkileşiminin kalitesi takım başarısı için önemlidir; en etkili yol başarılı iletişim becerileridir",
+        "Yardımcı antrenörlerle bilgi alışverişi ve taktik-teknik tartışmalardan kaçınılmamalıdır",
+        "Sporcuların hedef belirlemesine ve hedefleri başarmasına yol gösterilmelidir",
+        "Sporcuların olgunluk düzeyleri ve yaşları ile ilgili dikkatli davranılmalıdır",
+        "Liderlik davranışları sonradan öğrenilip geliştirilebilir",
+        "Bazı özellikleri taşımamak için kaygılanılmamalıdır",
+        "Konferans, kurs, panel, seminer ve eğitimlere katılınmalıdır"
+      ]
+    },
+    {
+      "id": "C007",
+      "title": "Sporda Liderliğin Önemi",
+      "content": "Sporda liderlik konusu diğer yönetim alanlarına göre **daha fazla öneme** sahiptir; sebebi **spor kulüplerinin yapısı**dır. Spor olaylarında lider, belirlenmiş amaçlara doğru grubu etkilemek için her daim etkin yer alması gereken bir faktördür. Bu nedenle sporcular ve liderler çevreleri, takım ve birbirleri arasında **uzun süreli ilişkiler** içinde yer almalıdır. Liderler başarı duygusunu, hüznü, acıyı, sevinci, ihtişamı sporcularıyla **paylaşmalıdır**; bu takım içinde çok özel bir hava yaratır (Koruç, 1995). Takım performansını etkin basamaklamak için önceden kurulmuş takımların etkin çalışması liderlik yetenekleri ile sağlanır; grup üyelerini devamlı **güdülemek** için ortama ayak uydurabilen etkili bir lider tarzı benimsenmelidir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Sporda liderlik konusu, diğer yönetim alanlarına göre daha fazla öneme sahip bir konudur."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Antrenör (Lider) ve Çevresi",
+      "content": "Lider antrenör **tüm bölümlerle işbirliği** yapıp görüşmek, bu görüşmelerin çıktılarını değerlendirmek ve takımın başarılı olması amacıyla bir sonuca varmak durumundadır. Lider çeşitli gruplarla işbirliğini sağlayabilmek için **farklı rolleri** benimsemeli ve korumalıdır (**Yukl, 1981**). Lider antrenörün etkileşim içinde bulunduğu **paydaşlar**: okul yöneticileri, ulusal ve uluslararası antrenörlük kursları, yöneticiler, yardımcı antrenör, **menajer**, fakülte ve öğrenciler, eski sporcular, taraftar, sporcuların ailesi ve sporculardır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Bunun içinde lider çeşitli gruplarla işbirliğini sağlayabilmek amacıyla farklı rolleri benimsemeli ve her daim korumalıdır (Yukl, 1981).",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Sporda Liderlik Yaklaşımları ve Özellikler Yaklaşımı",
+      "content": "Sporda liderlik yaklaşımları araştırmacıların görüş ve metodolojik tercihlerine göre \"Özellikler Yaklaşımı\", \"Davranışsal Yaklaşım\" ve \"Durumsallık Yaklaşımı\" olmak üzere **üç ana grup**ta incelenir. Özellikler yaklaşımında varılmak istenen tek nokta, bazı insanların **doğal liderler** olduğu ve bu doğal liderleri başkalarından ayıran yetenek ve **fiziksel özellikler**e sahip oldukları düşüncesidir (Yukl, 1994). Liderin özellikleri liderlik sürecinin etkililiğine en temel etki eden etmen olduğundan antrenör kişilik ve fiziksel özellikler açısından sporculardan farklı olacaktır. **Zekâ, ileri görüşlü**lük, karar verme, dürüstlük, özgüven, yaş, boy gibi niteliklere sahip antrenörler başarılı kabul görür. Esas önemli olan, sporcuların antrenörün bu beceri ve özelliklere sahip olduğuna **gerçekten inanmaları**dır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Liderlikte özellikler yaklaşımı çalışmalarda ister lider tanımlanırken güç ve kontrol vurgulansın isterse grup ön plana çıkarılsın, varılmak istenilen tek nokta; bazı insanların doğal liderler olduğu"
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Özellikler Yaklaşımının Sınırlılıkları",
+      "content": "Başarılı antrenörlük niteliklerinin tespiti amacıyla kişilik özellikleri kuramı kullanılmış; bir araştırmada antrenörlerin **zorlu, katı, taraftar**, duygusal, otoriter bakımdan olgun, yönelimlerinde gerçekçi ve fikirlerinde bağımsız olma gibi nitelikleri çıkarılmaya çalışılmıştır; ancak bu profille ilgili **kesinleşmiş** ve herkesin desteğini almış çok çalışma yoktur (Konter, 1996). Antrenör kişilik yapısı nedeniyle sürekli aynı davranabilir; kişilik olarak **iddiacı** bir antrenör tüm durumlara karşı iddiacılık gösterecek ve farklılaşan olaylara karşı strateji geliştirmede zorlanacaktır. Liderliğin belli kişilik özelliklerine göre şekillendiğini iddia eden inanışlar araştırmalarda **destek bulamamaktadır**; sporda ideal antrenörlük tarzı kişilik özellikleri kuramıyla **açıklanamaz** (Konter, 1996).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Sporda ideal olan antrenörlük tarzı kişilik özellikler kuramıyla maalesef açıklanamaz"
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Davranışsal Yaklaşım",
+      "content": "Davranışsal yaklaşım antrenörlerin **davranış şekillerine** istinaden betimlenebilecekleri esasına dayanır. Bu yaklaşım üzerine yapılan araştırmalar özellikler yaklaşımını eleştirir; liderliğin **doğuştan kalıtımsal** olarak gelmediği ve **geliştirilebilir** bir nitelik olduğu fikri üzerine konumlanır. Davranışsal yaklaşımın odak noktası liderin sergilemiş olduğu davranış biçimleridir; liderlik kişiye özel olmaktan çok liderin grup/takım üyeleriyle ilişkilerinden kaynaklanan bir davranış tarzıdır. **Stodgill** başarılı liderlerin çalışanların yeteneklerini artırarak onlara odaklı ve göreve de odaklı olması gerektiğini belirtmiştir (Davis, 1994). Bazı antrenörler için tüm şartlarda sportif başarı en temel amaçtır; kimileri için sporcunun **ahlaklı ve sağlıklı** bir birey olarak toplumda yer alması önceliklidir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Davranışsal yaklaşım, antrenörlerin davranış şekillerine istinaden betimlenebilecekleri esasına dayanmaktadır."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Başarılı Antrenörün Davranışları",
+      "content": "Antrenör lider olarak bir takımı ele aldığında takımda olumlu ilişkiyi ve iletişimi yerleştirmeli, **net hedefler** belirlemelidir. Başarılı bir antrenör **etkili iletişim** kurma yeteneğine sahiptir. Başarılı liderlerin takım üyelerine etkili eğitim verebilme ve gösterimde bulunma davranışları vardır. Başarılı antrenörler **ne, neden, ne zaman, nasıl** yapılacakla ilgili etkili öğretimde bulunmalı; sporcularına yoğunluğu ve çabalarıyla çalışma şartlarıyla ilgili **teşvik**lerde bulunmalıdır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Başarılı bir antrenör etkili iletişim kurma yeteneğine sahiptir."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Durumsallık Yaklaşımı ve Liderlik Formülü",
+      "content": "Kişilik nitelikleri ve davranışsal yaklaşımlar insanlarla şartların etkileşimlerini göz önünde bulundurmadan **kişisel etmenlerin** önemini vurgular. Durumsallık yaklaşımı temelinde çok araştırma yapılmış, kuram ve modeller ileri sürülmüştür. Sporda başarılı lider olmak için gerekli etmenler takım özellikleri, takımın içinde olduğu durum ve bu durumun gerektirdikleridir. **Fiedler** yaklaşımına göre durum ve grup üçlemesi ile liderlik stili arasındaki ilişki grup başarısını ve tatminini etkiler. Durumsallık yaklaşımına göre liderlik şu formülle açıklanır (Leith, 1990): **L = l x a x s**. Bu formüle göre liderlik (L), **antrenörlük stili (l)**, **sporcu (a)** ve **durumun (s)** bir fonksiyonudur; üç faktörün her birindeki değişimler sonuca da etki eder.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Bu formüle göre liderlik (L), antrenörlük stili (l), sporcu (a) ve durumun (s) bir fonksiyonudur."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Durumsallık Yaklaşımında Antrenör Tarzı",
+      "content": "Durumsallık yaklaşımına göre antrenörün tarzı onun kendi gereksinimleri ve kişiliği aracılığıyla belirlenir; antrenörlük tarzı iyi örgütlenmiş **sabit bir kişilik** özelliğidir. Yaklaşıma göre iki yaklaşım tipi vardır: **göreve ve insana yönelik** liderlik tarzları. Sporda sporcu ve performansa yönelik tarzlarda etkinlik belirlenmeye çalışılmıştır (Martens, 1987). Özellikle nispeten genç sporcular üst düzey başarı, kişisel gelişim ve büyümeyle bağlantılı olarak **ilişki oryantasyonlu** antrenöre ihtiyaç duyar. Geleneksel spor antrenmanları **otokratik** davranışı daha fazla vurgular; bu sportif olgunlaşmaya **ket vurur**. Teknik direktörlerin liderliği hızla hareket edip düşünceleri eyleme dökmeyi gerektirir; bu durumlarda **demokratik tarzın** uygulanması oldukça zordur (Konter, 1996).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Yaklaşıma göre iki yaklaşım tipi bulunmaktadır. Bunlar; göreve ve insana yönelik liderlik tarzlarıdır."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Liderlik Özelliklerinin Geliştirilmesi ve Örnekler",
+      "content": "Durumsallık yaklaşımında özel durumlarda liderlik özellikleri **iki farklı biçimde** geliştirilebilir: ilki antrenörün kişiliğinde bazı değişikliklere gidilmesidir ki antrenör istemedikçe bu oldukça zordur; diğeri takımla birlikte içinde bulunulan durumun antrenörün **kişiliğine uyan** biçimde değiştirilmesidir. Yüksek düzeyde etkili liderlik için kişilikler ve durumlar **uyum içinde** olmalıdır. Fiedler'e göre bu yaklaşım bazı durumlarda başarılı, bazı durumlarda başarısız olabilir. Bryant'ın yerine gelen **Perkins** New York Knicks'te büyük zaferler kazanmış iyi bir lider olmasına rağmen yeni takımında çok kötü bir dönem geçirmiştir. Basketbol antrenörü **Pat Riley** ise birbirinden farklı tarzlarda kazanan takımlar yaratmış, çalışma şeklini zamanın şartlarına göre uyarlamayı başarmıştır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Yüksek düzeyde etkili liderlik için kişilikler ve durumlar uyum içerisinde olmalıdır"
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Liderlik Fonksiyonlarına Giriş",
+      "content": "Liderlerin işlevlerini yürüttükleri ve yönettikleri nitelik, çeşit gibi farklı vaziyetlere istinaden değişimler izlenebilir. Yaş grupları, cinsiyet, aktivite çeşitleri, amaçlar, grupların yapıları ve duruma bağlı nitelikler değişimi etkileyecek etkenlerdendir. Liderler gruplara taşıyabilecekleri **çeşitli görevler** vermek zorundadır (Türksoy ve Şarkıcı, 2013). Örgütlerin başarılı veya başarısızlığında liderlik fonksiyonları **çok önemli bir unsur**dur ve liderlerin üstlenmesi gereken **bir takım fonksiyonlar** vardır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Örgütlerin başarılı veya başarısızlığında liderlik fonksiyonları çok önemli bir unsurdur"
+      },
+      "list": [
+        "Uygulayıcı olarak lider (takipçi)",
+        "Sorun çözücü veya danışman olarak lider (arkadaş)",
+        "Güven sağlama",
+        "Ferdi sorumluluk",
+        "Özür yüklenme",
+        "Dostluğu pekiştirici",
+        "Katalize etme",
+        "Hedef belirleme",
+        "Planlama",
+        "Koordinatörlük",
+        "İç ilişkiler kontrolörlüğü",
+        "Kontrol",
+        "Ödüllendirme ve cezalandırma",
+        "Grup temsilcisi",
+        "Hakem ve arabulucu",
+        "Örnek olma"
+      ]
+    },
+    {
+      "id": "C017",
+      "title": "Uygulayıcı Olarak Lider (Takipçi)",
+      "content": "Liderin önemli rollerinin başında gruba ait faaliyetlerin **koordine edilmesi** gelir. Lider grubun her icraatını **takip etmek** zorundadır. Liderin değişmeyen görevlerinden biri **denetlemedir**. Yapılması gereken işler genel olarak lider tarafından gruptaki diğer üyelerin sorumluluğuna verilir; fakat bu uygulamada liderin **zayıf kalmaması** gerekir çünkü bu durum işlerin yürütülmesine, üyelerin grup etkinliklerine katılmalarına ve sorumluluk duygularının gelişmesine engel olabilir (Krech vd., 1983). Liderin uygulayıcı rolüyle bir işi **doğrudan yapması** spor takımlarında beklenmeyebilir; ancak karşılaşma öncesi veya sonrasında sporcuların yapması gerekenleri bilip koordine olması ve bu yönde görevini yerine getirmesini sağlamak uygulama fonksiyonudur.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Liderin değişmeyen görevlerinden birisi denetlemedir."
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Sorun Çözücü veya Danışman Olarak Lider (Arkadaş)",
+      "content": "Bir antrenör yeterince etkili ise gerekli durumlarda sporcunun **ailesinden bir fert**, akraba ve bunların yanı sıra bir **psikolog** olabilmelidir; bu özellikleri sporcuların istenen başarı motivasyonu ve performanslara erişmelerine yardımcı olur (Stewart, 1993). Sporcular bazı özel durumlarda takımın hedeflerinden sapmalar gösterebilir ve kulüp yöneticilerinin baskısına maruz kalabilir. Antrenörler böyle durumlarda sporcusunu korumak için onun **suçunu üstlenebilir**; bu davranış kimi zaman sporcular tarafından da beklenir ve liderin **doğal görevlerinden** biri olarak görülür (Erdoğan, 1994).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Bir antrenör yeterince etkili ise gerekli durumlarda, sporcunun ailesinden bir fert, akraba ve bunların yanı sıra bir psikolog olabilmelidir."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Güven Sağlama, Ferdi Sorumluluk, Özür Yüklenme, Dostluk",
+      "content": "Güven sağlama: sorunlar karşısında olumlu ve **iyimser tavır** takınmakla lider izleyicileri üzerinde güven duygusu uyandırabilir; sağlam bir güven duygusu örgütün amaç ve başarıya ulaşmasında anahtar rol oynar ancak liderin davranış ve tutumlarıyla değişebilir, **kolaylıkla sarsılabilir**. Ferdi sorumluluk: lidere güvenen kişiler birçok kararı ve kritik kararların sorumluluğunu lidere bırakır, lider de bunu **olduğu gibi kabullenir**. Özür yüklenme: liderler engeller ve güçlüklerle karşılaşmış, hayal kırıklığına uğramış gruplar içinde hedef olabilir; başarısızlık hâlinde yüklendikleri sorumluluklar kadar maruz kalacakları **hücumları karşılayabilmelidir**. Dostluğu pekiştirici: üyelerin birbirine **dostluk ve arkadaşlık** duygularıyla yaklaşmasını sağlayacak tedbirler geliştirmek.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Sağlam bir güven duygusu içerisinde olma örgütün, amaç ve başarıya ulaşmasında anahtar bir rol oynamaktadır."
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Katalize Etme ve Hedef Belirleme Fonksiyonu",
+      "content": "Örgüt içinde bir hareketi artırabilmek ve başlatmak için bir güce gereksinim vardır; bu güç lider tarafından kendisine bağlı sporcularda **çalışma arzusu** uyandırabilmek için bir **katalizör** olarak hareket etmek yoluyla sağlanır. Bir kurumdaki amaç ve hedefler liderin üstündeki bir güç aracılığıyla, bizzat ekip üyeleri veya liderlerin tümünün katılımıyla belirlenebilir. Grup **ortaklaşa** hedef belirlemelidir; belirlenmezse lider amaçları ve hedefleri ekibine izah etmeli, sahip çıkmalarında öncü olmalı ve **özümsenmelerine** ortam hazırlamalıdır (Donuk, 2007). Lider grubun hedeflerini oluşturan kişidir; sporcular ayrı inanç ve ideallere sahip olsalar bile takım hedeflerinden **sapmamalıdır** (Erdoğan, 1994).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Bu güç, lider tarafından kendisine bağlı sporcularda çalışma arzusu uyandırabilmek için bir katalizör olarak hareket etmek yolu ile sağlanır."
+      },
+      "list": [
+        "Grubun hedefi yukarıdan, grubun üstündeki otorite tarafından",
+        "Aşağıdan, grup üyelerinin tümünün katılımıyla",
+        "Liderin kendisi tarafından meydana gelebilir"
+      ]
+    },
+    {
+      "id": "C021",
+      "title": "Planlama Fonksiyonu",
+      "content": "Liderler ekibin hedeflerine ve amaçlarına ulaşmasının yollarını belirlemek için plan yapma ve hazırlama görevlerini üstlenir. Hızlı plan yapmanın yanında **ileriye dönük** planlama yapmak da fonksiyonlarındandır; lider planına tamamen hâkim olan ve sahip çıkan kişidir. Planlama amaçların ve bu amaçlara ulaşacak olanakların, metotların **tespiti, seçimi ve tayin** işlemidir. Liderler hedeflerini belirledikten sonra **kısa, orta ve uzun** süreli planlar yapar. Planlama **belirsizlik ve riskleri** en aza indirgemede önemlidir; planlamayı ihmal eden lider işlerin kontrolünü elinde tutamaz ve karar vermekte zorlanabilir. \"Ne? **Kim tarafından**? Ne zaman? Nasıl? Nerede? Hangi kaynaklar kullanarak? Hangi sürede? Neden yapılacak?\" sorularına cevap bulabilen liderin belirli bir plana sahip olduğu söylenebilir (Donuk, 2006).",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Planlama amaçların ve bu amaçlara ulaşacak olanakların, metotların tespiti, seçimi ve tayin işlemidir."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Koordinatörlük ve İç İlişkiler Kontrolörlüğü",
+      "content": "Koordinatörlük; ortak bir hedefe ulaşabilmek adına insanların çabalarının **art arda sıralanarak** işbirliğinin sağlanması, bütünleşmesi, uygun ortam, zaman ve oyuncuların bir araya getirilmesidir. Başarılı bir lider iyi planlama yapmalı, hedeflere ulaşmak için gerekli kişileri bir araya getirmeli ve **görev dağılımı**nı gerçekleştirmelidir. Lider gerekli **koordinasyonu sağlayamazsa** ne planlar ne de organizasyon istenen sonucu verebilir. İç ilişkiler kontrolörlüğü: grup yapısını **en ince ayrıntısına** kadar herhangi bir grup üyesinden daha iyi bilen lider, grup içindeki ilişkilerde kontrolör görevi üstlenebilecek **en uygun kişi**dir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Grup yapısını en ince ayrıntısına kadar herhangi bir grup üyesinden daha iyi bir şekilde bilen lider, grup içerisindeki ilişkilerde kontrolör görevi üstlenebilecek en uygun kişidir."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Kontrol Fonksiyonu",
+      "content": "Yönetim sürecinin **son basamağı**nı kontrol fonksiyonu temsil eder. Lider yapılmakta olan faaliyetlerin planda öngörülen amaçlara uygunluğunu sağlamak için çalışmalıdır. Kontrol, verilen emre, kabul edilmiş plana veya genişletilmiş prensiplere uygun şekilde yürütülüp yürütülmediğinin **saptandığı bir süreç**tir. Grup yapısını diğer üyelerden daha iyi bilen lider **kontrol mekanizması** görevini üstlenecek en doğru kişidir; planların grup üyelerinin amaçları doğrultusunda olup olmamasını kontrol etme yetkisine sahiptir. Grup ile takım adına belirlenmiş hedefler takımın **ortak hedefleri**dir. Sporcuları bu hedefler doğrultusunda kontrol altında bulundurmak, gerektiğinde **sınırlamalar** getirmek ve yönlendirmek antrenörlerin görevlerindendir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Yönetim sürecinin son basamağını, kontrol fonksiyonu temsil etmektedir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Ödüllendirme ve Cezalandırma Fonksiyonu",
+      "content": "Grubu meydana getiren üyelerin grup amaçlarına uyma ve belirlenmiş grup kurallarına göre davranışlarının değerlendirilerek belirli sınırlar içinde grup üyelerine ödül ve ceza uygulaması liderin fonksiyonlarındandır. Liderler bu özellikleri sayesinde grup üzerinde **kontrol imkânı** kazanır. Antrenör bu görevi yerine getirirken tüm sporculara **eşit davrandığından** emin olmalıdır; aksi hâlde antrenör ile sporcu arasındaki **güven zinciri kopar** ve takımda büyük kargaşa olur. Antrenörün sporcular üzerinde güçlü, saygı ve sevgiye dayanan otorite kurması, ceza ve ödül dağıtımındaki tutumu **adalet duygusu**yla yakından ilgilidir. Ödül ve cezalar uygun şekil ve metotlarla doğru zaman ve ortamlarda verilirse en üst performans sağlanır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Liderler bu özellikleri sayesinde grup üzerinde kontrol imkânı kazanır."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Grup Temsilcisi Fonksiyonu",
+      "content": "İletişim toplumsal yaşamın doğasında ve örgütsel yapının özünde, grup, birey ve örgüt arası ilişkilerde önemli bir unsurdur. İyi liderler aynı zamanda **iyi birer iletişimci**dir. Liderler kendi yönettiği grubun duygularını ve düşüncelerini en iyi şekilde ifade edebilen **sözcü ve temsilcisi**dir. Grup üyelerinin diğer grup ya da bireylerle direkt iletişimde bulunmaları mümkün olmayabilir; bu nedenle liderler grup temsilciliği görevini üstlenir. Grup içinden ve dışından içeri yönelen tüm ilişkilerde liderler **kanal olarak** kullanılır (Karaküçük, 1997). Antrenörler takımın temsilcileridir; müsabakalardan sonra takımı temsilen **basına beyanat** verir, seminer, konferans, sempozyum gibi etkinliklere katılarak temsilcilik görevi yaparlar.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Liderler karşısındaki grup veya kişiler kendi yönettiği grubun, duygularını düşüncelerini en iyi şekilde ifade edebilen sözcü ve temsilcisidir."
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Hakem ve Arabulucu Fonksiyonu ile Örnek Olma Fonksiyonu",
+      "content": "Grup üyeleri ve lider arasındaki ilişkilerin bozulması durumunda lider **aracı rolünü** üstlenir ve ilişkiyi düzenlemeye çalışır. Antrenörün ödül ve ceza vermesi bir bakıma takım içi çatışmalarda **hakem olması** anlamına gelebilir. Antrenör yalnızca tarafsız bir yargıç gibi karar veren bir savcı gibi takip edilen değil, bozulmuş ilişkileri düzelten ve çatışmaları kaldıran **uzlaştırıcı tavır** sergilemelidir (Akal, 1992). Örnek olma: grupların çoğunda liderler üye karşısında **örnek davranış** sergilemek durumundadır; antrenörün genel davranışı sporcuların neyi nasıl yapacakları konusunda örnek oluşturur. Lider grup tarafından örnek görülen kişi olduğundan **giyim kuşam**ında, yeme içme alışkanlıklarında, fikirleri ve konuşma tarzında dikkatli davranmak zorundadır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Antrenörün ödül ve ceza vermesi bir bakıma takım içi çatışmalarda hakem olması anlamına gelebilir."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Lider Antrenörün Başarı Bileşenleri: Vizyon Birliği",
+      "content": "Spor alanında lider bir antrenörün hem bireysel sporcusunu hem takımını zafere ve başarıya taşıyacak başarı bileşenlerine sahip olması gerekir. Takımlar sadece **ortak bir vizyona** sahip olduklarında başarıyı getirebilir; oyuncuların potansiyelleri ne olursa olsun bu unsur çok önemlidir. Farklı vizyonlara sahip oyunculardan oluşan bir takım **şampiyonluk kazanamaz**. Antrenör her oyuncuya takımın hedef ve vizyonunu iyi anlatmalıdır; belirtilen vizyona sahip olmayan oyuncular hedeflere ulaşmada **engel olur**. Şampiyonluğu hedefleyen takımdaki bazı oyuncuların **transfer** olabilecekleri başka takımları düşünmeleri takımı hedeften uzaklaştırır. Tüm oyuncuların tek bir hedef ve vizyon birliği içinde olmaları başarının **altın kuralı**dır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Bu sebep ile tüm takımdaki oyuncuların tek bir hedef ve vizyon birliği içinde olmalarını başarının altın kuralı olarak söyleyebiliriz."
+      },
+      "list": [
+        "Vizyon birliği",
+        "Yeteneklerin farklılığı",
+        "Oyuncu potansiyelini artırma",
+        "Lider oyuncu bulma",
+        "Oyuncular ile iletişim",
+        "Örnek model olma",
+        "Düzen değişikliği"
+      ]
+    },
+    {
+      "id": "C028",
+      "title": "Yeteneklerin Farklılığı ve Oyuncu Potansiyelini Artırma",
+      "content": "Birçok oyunda takımın **farklı yeteneklere** ihtiyacı kaçınılmazdır. Tüm basketbol takımının pivot ya da futbol takımının forvetlerden oluştuğunu düşünmek başarıyı getirmez; takımın her mevkide oynayacak farklı yeteneklere ihtiyacı vardır. Antrenör lig veya kupa organizasyonları için her oyun pozisyonunda **en az iki oyuncu** bulundurmalıdır; **ceza ve sakatlıkların** önceden hesap edilmesi gerekir. Aksi hâlde forvet savunmada, savunmacı forvette oynatılmak zorunda kalınır. Farklı yetenekleri olan iyi oyunculara sahip olmanın önemi büyüktür; antrenörün başarısı iyi oyunculardan **aldığı verime** bağlıdır. Yetkilendirme, motivasyon, yönlendirme, ödül-ceza sistemi, oyunculara **eşit mesafede** yaklaşma ve **hak eden oyuncuya** forma verme oyuncu potansiyelini artıran etkenlerdendir.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Takımın antrenörü, mücadele edecekleri lig veya kupa organizasyonları için her oyun pozisyonunda en az iki oyuncu bulundurulmalıdır."
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Lider Oyuncu Bulma",
+      "content": "İyi liderler takımının kazanması için yol bulurlar. Lider oyuncular takımını saha içinde organize eden, yöneten, **en ümitsiz hâllerde** bile takım arkadaşları üzerinde gerekli motivasyonu sağlayarak başarıda pay sahibi olan oyunculardır. Bu tarz oyuncular saha içinde **antrenörün sözcüsü** konumundadır. **Pele** Brezilya için **üç Dünya Kupası** kazandırarak eşi benzeri olmayan bir başarıya imza atmıştır. **Magic Johnson**, Michael Jordan ve Larry Bird NBA'de liderlik vasıflarıyla takımlarının şampiyonluklar kazanmasında rol oynamıştır. Her grubun bir lidere ihtiyacı vardır; lider oyuncunun antrenörün direktiflerini karşılaşma sırasında arkadaşlarına hatırlatması ve yönlendirmesi antrenörün işini kolaylaştırır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Bu tarz oyuncular saha içerisinde antrenörün sözcüsü konumundadırlar."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Oyuncular ile İletişim",
+      "content": "İletişim becerisi karşı tarafı anlama, duygu ve düşüncelerini algılayarak hissetme duyarlılığı kazanmadır. Her spor branşında iletişimin tüm aşamaları (**yazılı, sözlü, görsel**) gerçekleşir. Sporcularla etkili iletişim kurmak antrenörlerin **eşsiz bir yeteneği**dir. Grubun amaçları (bilinçlenme, bütünleşme) ancak güvenli, destek verici ve her üyenin **kendini rahatça** anlatabildiği ortamda olur. İki tarafın da sabırlı, anlayışlı ve **karşılıklı güven** duygusuna sahip olması gerekir. Antrenör mesajları doğru iletme ve gelen mesajları doğru anlayabilme kabiliyetini geliştirmeli; sadece anlaşılır olmak yeterli değildir. Antrenör müsabaka öncesi kadar **sonrasında da** sporcularla doğru iletişime geçmelidir çünkü bir sonraki karşılaşmaya hazırlığın altyapısı bu iletişime bağlıdır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Sporcularla etkili iletişim kurmak antrenörlerin sahip olması ve sürdürmeleri gereken eşsiz bir yetenektir."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Örnek Model Olma ve Düzen Değişikliği",
+      "content": "Lider grup tarafından örnek görülen kişidir. Liderler **söylediklerini uygulayarak** model ve örnek oluşturur; işbirliği gerektiren aktivitelerde içtenlik bakımından inandırıcı ve yalın olmalı, **hareketler ile sözler** uyumlu olmalıdır. Lider olmak için gereken özgüven tekrar tekrar yapmaktan, başarısızlıktan ve **hatalardan ders** çıkarmaktan, yeni bilgiler öğrenip tekrardan yapmaktan oluşur; vizyonunu gerçekleştirebilen lider diğerlerine model olabilir. **Düzen değişikliği**: antrenörler yeni takımlarında personel, transfer, tesis düzeni ve çalışma saatlerinde değişikliğe gidebilir. Farklı kursa ya da ülkeye gidip çalışmak **yaratıcılığını** geliştirir. Düzen değişikliği hem antrenörlere hem oyunculara **olumlu dönüş** sağlar.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Bu bakımdan ele aldığımızda düzen değişikliği hem antrenörlere hem de oyunculara olumlu bir dönüş sağlamalarına sebep olmaktadır."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Lider ve Liderlik Tanımları",
+      "content": "Lider bir grup insanı belirli amaçlar için etrafında toplayarak onları etkileme ve harekete geçirme bilgisine ve becerisine sahip; nereye ve nasıl gidileceğine dair takipçilerine her daim **yol gösteren** kişidir. Liderin en önemli özellikleri **misyon ve vizyon** belirleyebilen, kavrama ve hedefleri olan, önsezi, yaratıcılık, ekip çalışmasına yatkınlık, kararlılık, sadakat, dürüstlük, iletişim yeteneği, sezgisel düşünme ve problem çözme yeteneği ve ilham olarak sıralanır. Liderlik, **resmî ya da gayriresmî** yollardan çıkılarak belirlenmiş hedeflere ulaşmak için grup üyelerini etki altına alma kabiliyetidir. Başka bir tanımda liderlik, örgütsel amaçların başarıya ulaşması yönünde başarılı ve istekli çalışabilmeleri için bireyleri **etkileme sürecidir**.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "Liderlik, resmî ya da gayriresmî yollardan çıkılarak belirlenmiş hedeflere ulaşmak için grup üyelerini etki altına alma kabiliyetidir."
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Başarılı Lider Antrenörün Özellikleri",
+      "content": "Takım yönetiminde zorluklarla baş etmesi gereken kişi lider antrenördür. Başarılı antrenörler bilgi ve becerilerini aktarmanın yanı sıra **psikolojik süreçleri** de yönetmek durumundadır. Bireyleri **tek tek ele almak**, onlara değer vermek ve destek olmak başarılı antrenörlerin lider özelliklerindendir. Lider olmanın gerekliliği yönetici pozisyonundan, görev ve yetkilerin ötesinde eğitici olmak, **inisiyatif almak**, beceri ve bilgisini aktarmak olarak ayrılır. Lider antrenörler sporcularını yeteneklerine göre yönlendirmeli, anlamalı, hedeflere göre hazırlayabilmeli; örnek tavır ve spor bilgisiyle başarıya odaklanmalıdır. Sporcularına **aidiyet duygusu**nu aşılayan, birlik ve beraberlik ile **dürüstlük ilkesi**ni elden bırakmayan antrenör diğerlerinden ayrılır.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "Lider olmanın gerekliliği yönetici pozisyonundan, görev ve yetkilerinin ötesinde daha ileri bir noktada eğitici olmak, inisiyatif almak, beceri ve bilgisini aktarmak olarak ayrılmaktadır."
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Lideri Lider Yapan Vasıflar",
+      "content": "Lider olan kişide şu vasıfların bir **bileşkesi**nin bulunması onu grup tarafından lider yapar: akıllı, bilgili, adaletli, namuslu, vakur, cömert, cesur, yumuşak huylu, vefalı, doğru sözlü, şefkatli, merhametli, sabırlı, affedici, şükredici ve **aceleci olmama**. Bir liderde bütün bu vasıfların toplanması **mümkün değildir**; ancak mevcut vasıfların liderde bir **saygı, direktif verme ve teşvik** etme özelliği kazandırması gerekir. Lider her alanda değil, grubun ihtiyaçları, şahsi özellikleri ve grup içinde elde ettiği **makama uygun** rol ve fonksiyon icra eder. Lider icraatçı özelliğiyle öne çıkabilir; planlayan, grubun siyasetini tayin eden, üst otoritenin tayin ettiği siyaseti uygulayan, ortaklaşa verilen kararları uygulayan, iç ilişkileri kontrol eden ve düzenleyen olarak görev icra eder.",
+      "category": "Sporda Liderlik II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Bir liderde bütün bu vasıfların toplanması ne yazık ki mümkün değildir."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SPY2-B3-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör denildiğinde akla ilk gelecek tanımlama hangisidir?",
+      "options": {
+        "A": "Bürokratik denetim",
+        "B": "Uzaktan yönetim",
+        "C": "Yüz yüze yapılan liderlik şekli",
+        "D": "Mali müşavirlik",
+        "E": "Hakemlik"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör, **yüz yüze yapılan liderlik** şeklidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Antrenör dediğimizde aklımıza ilk gelecek olan tanımlama yüz yüze yapılan liderlik şekli diyebiliriz."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün görevi ilk etapta neyle başlar?",
+      "options": {
+        "A": "Basın açıklamasıyla",
+        "B": "Oyuncularını önemsemesiyle",
+        "C": "Tesis kiralamasıyla",
+        "D": "Transfer yapmasıyla",
+        "E": "Oyun planı yazmasıyla"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörün görevi **oyuncularını önemsemesiyle** başlar, inanıp yaklaşarak devam eder.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "“Antrenör”ün görevi ilk etapta oyuncularını önemsemesi ile başlar"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q003",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük kavramıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Yalnızca teknik beceri ezberletmektir",
+        "B": "Sadece teknik becerileri ezberletme ve oyun planı bulma olarak görülmemelidir",
+        "C": "Sporcunun sorumluluk almasıyla ilgisi yoktur",
+        "D": "Sadece mükemmel oyun planı bulmaktır",
+        "E": "Sadece taktik çizmektir"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörlük **sadece teknik beceri ve oyun planı** olarak görülmemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Antrenörlük kavramına sadece teknik becerileri ezberletme ve mükemmel oyun planları bulmak veya uygulatmak olarak bakılmamalıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q004",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün liderlik vasfına bakıldığında neyle yükümlü olduğu görülür?",
+      "options": {
+        "A": "Yalnızca bütçe hazırlamak",
+        "B": "Sadece transfer yapmak",
+        "C": "Sadece maç kazanmak",
+        "D": "Yalnızca hakemlerle görüşmek",
+        "E": "Sporcularının sorumluluk almalarını sağlamak, başarı ve deneyim sahibi olmalarına yardım etmek"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenör sporcularının **sorumluluk almasını** sağlamak ve başarı-deneyim kazanmalarına yardımla yükümlüdür.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "yetiştirdiği sporcularının sorumluluk almalarını sağlamak, başarı ve deneyim sahibi olmalarına yardımcı olmak ile yükümlü"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor yönetiminde amaçların ve planların gerçekleşmesinde en önemli etken olarak kabul edilen nedir?",
+      "options": {
+        "A": "Sponsorluk",
+        "B": "Liderlik",
+        "C": "Tesis",
+        "D": "Bütçe",
+        "E": "Medya"
+      },
+      "correct_answer": "B",
+      "explanation": "Amaç ve planların gerçekleşmesinde en önemli etken **liderliktir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Spor yönetiminde liderlik kavramı ise amaçların ve planların gerçekleşmesinde en önemli etken olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q006",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi bir lider örgüt üyeleri için ne yapmak zorundadır?",
+      "options": {
+        "A": "Kapasitelerini maksimum kullanmaları için ortam yaratmak ve motive etmek",
+        "B": "Sadece maaş vermek",
+        "C": "Görevlerini kendisi yapmak",
+        "D": "Kararlara katılımlarını engellemek",
+        "E": "Onları sürekli cezalandırmak"
+      },
+      "correct_answer": "A",
+      "explanation": "İyi lider üyelerin **kapasitelerini maksimum kullanmaları** için ortam yaratır ve motive eder.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "İyi bir lider, örgüt üyelerinin kapasitelerini maksimum kullanmaları için ortam yaratmak ve motive etmek zorundadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q007",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etkili bir lider olma özelliğine sahip bireyler takım sporlarında özellikle neyi yaratmada başarılıdır?",
+      "options": {
+        "A": "Takım kültürünü",
+        "B": "Reklam kampanyalarını",
+        "C": "Tesis projelerini",
+        "D": "Bilet sistemlerini",
+        "E": "Hukuki düzenlemeleri"
+      },
+      "correct_answer": "A",
+      "explanation": "Etkili liderler **takım kültürünü** yaratmada başarılıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Etkili bir lider olma özelliğine sahip olan bireyler, takım sporları ile ilişkili olarak takım kültürünü yaratmada çok başarılıdırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q008",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi liderlerin işlevlerindeki değişimi etkileyen faktörlerin başında sayılmaz?",
+      "options": {
+        "A": "Aktivite çeşitleri",
+        "B": "Cinsiyet",
+        "C": "Liderin doğum yeri",
+        "D": "Yaş grupları",
+        "E": "Grupların yapıları"
+      },
+      "correct_answer": "C",
+      "explanation": "Sayılan faktörler yaş, cinsiyet, aktivite, amaçlar, grup yapısı ve duruma bağlı niteliklerdir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Yaş grupları, cinsiyet, aktivite çeşitleri, amaçlar; grupların yapıları ve duruma bağlı nitelikler değişimi etkileyebilecek faktörlerin başında gelmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q009",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin liderlik başarılarını ölçmedeki önemli nokta nedir?",
+      "options": {
+        "A": "Hedeflerine ulaşma durumları",
+        "B": "Maaşları",
+        "C": "Sosyal medya takipçileri",
+        "D": "Yaşları",
+        "E": "Diploma sayıları"
+      },
+      "correct_answer": "A",
+      "explanation": "Liderlik başarısı **hedeflere ulaşma** durumuyla ölçülür.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "Antrenörlerin liderlik başarılarını ölçmedeki önemli bir nokta, hedeflerine ulaşma durumlarıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q010",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir antrenörün başarıya ulaşabilmesi için gerekli faktörlerin başında ne gelir?",
+      "options": {
+        "A": "Medya desteği",
+        "B": "Yalnızca şans",
+        "C": "Sadece yüksek bütçe",
+        "D": "Taraftar sayısı",
+        "E": "Kendisinin donanımlı olması ve ihtiyaç olan imkânların varlığı"
+      },
+      "correct_answer": "E",
+      "explanation": "Başarı için önce antrenörün **donanımlı olması** ve **imkânların varlığı** gerekir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "kendisinin donanımlı olması ve ihtiyaç olan imkânların varlığıdır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q011",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider antrenörler için sporcu ve kendilerinin başarıya ulaşmaları yönünden önemli konu nedir?",
+      "options": {
+        "A": "Sporcuları izole etmek",
+        "B": "Kendine güven ve yeteneğin açığa çıkarılması için uygun ortamı sağlayacak sporcu rehberliği",
+        "C": "Yalnızca maç analizi",
+        "D": "Sadece fiziksel antrenman",
+        "E": "Sporcuları sürekli eleştirmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Önemli konu **güven ve yeteneği açığa çıkaracak sporcu rehberliğidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 49,
+        "pdf_page": 57,
+        "quote": "kendine güven ve yeteneğin açığa çıkarılması için uygun ortamı sağlayacak sporcu rehberliğini yapabilmeleridir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q012",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör nasıl bir rol benimsemelidir?",
+      "options": {
+        "A": "Sabırsız",
+        "B": "Yalnızca iş sonucuna odaklı",
+        "C": "Yargılayıcı",
+        "D": "Rekabetçi değil eğitici",
+        "E": "Otoriter ve uzak"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenör **rekabetçi değil, eğitici** bir rol benimsemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Oysaki antrenör; rekabetçi değil, eğitici bir rol benimsemelidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q013",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör sporcularını hangi amaçla eleştirmeli ve gözlemelidir?",
+      "options": {
+        "A": "Yargılamak için",
+        "B": "Anlamak için",
+        "C": "Rakiplere bilgi vermek için",
+        "D": "Cezalandırmak için",
+        "E": "Takımdan çıkarmak için"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenör **yargılamak için değil anlamak için** eleştirmeli ve gözlemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Yargılamak için değil, her daim anlamak için eleştirmeli ve gözlemelidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q014",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Üst düzey yöneticilerin birçoğu hangi özelliklere sahip kişiler olarak tanımlanır?",
+      "options": {
+        "A": "Yargılayıcı, rekabetçi, sabırsız ve iş sonuçlarına odaklı",
+        "B": "Kararsız ve pasif",
+        "C": "Duygusal ve bağımsız",
+        "D": "Eğitici, sabırlı ve anlayışlı",
+        "E": "Uzlaştırıcı ve dostane"
+      },
+      "correct_answer": "A",
+      "explanation": "Üst düzey yöneticiler **yargılayıcı, rekabetçi, sabırsız ve sonuca odaklı** olarak tanımlanır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Üst düzey yöneticilerin birçoğu; yargılayıcı, rekabetçi, sabırsız ve iş sonuçlarına odaklanmış kişilerdir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q015",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Biçer (1994)'e göre başarı ve kazanma için teknik kapasitelerin yanı sıra ne gerekir?",
+      "options": {
+        "A": "Yalnızca fiziksel güç",
+        "B": "Sporcunun psikolojik ve zihinsel unsurlarının en üst seviyede olması",
+        "C": "Sadece yüksek bütçe",
+        "D": "Çok sayıda taraftar",
+        "E": "Yabancı antrenör"
+      },
+      "correct_answer": "B",
+      "explanation": "Başarı için **psikolojik ve zihinsel unsurların** da en üst seviyede olması gerekir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "teknik kapasitelerin kullanımının yanı sıra sporcunun psikolojik ve zihinsel unsurlarının da başarı için en üst seviyede olmasını gerekmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q016",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider bir antrenör başkasının davranışını değiştirirken neye hazır olmalıdır?",
+      "options": {
+        "A": "Sporcuyu cezalandırmaya",
+        "B": "Kendi davranışını da değiştirmeye",
+        "C": "Basına açıklama yapmaya",
+        "D": "Kuralları kaldırmaya",
+        "E": "Takımı bırakmaya"
+      },
+      "correct_answer": "B",
+      "explanation": "Lider antrenör **kendi davranışını da değiştirmeye** hazırdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Başka birisinin davranışını değiştirirken kendi davranışını da değiştirmeye hazırdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q017",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kulüplerin negatif durumlardan kurtulmak için lider antrenör tercihinde önemli olan faktör nedir?",
+      "options": {
+        "A": "Antrenörün yaşı",
+        "B": "Yalnızca maaş beklentisi",
+        "C": "Antrenörün boyu",
+        "D": "Antrenör ile takım arasındaki geçmişten gelen bağlılık ve maneviyat",
+        "E": "Antrenörün uyruğu"
+      },
+      "correct_answer": "D",
+      "explanation": "Önemli faktör **geçmişten gelen bağlılık ve maneviyattır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Bu konuda önemli olan faktör, antrenör ve gideceği takım arasındaki geçmişten gelen bağlılık ve maneviyatıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q018",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bozkurt (1998)'a göre başarısız sonuçların ardından takımın yeni bir kana ihtiyaç duyması durumunda lider antrenörün davranışı ne olabilir?",
+      "options": {
+        "A": "Yönetimi değiştirmesi",
+        "B": "Takımdan ayrılması",
+        "C": "Sporcuları suçlaması",
+        "D": "Basını suçlaması",
+        "E": "Kadroyu tamamen dağıtması"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörün **takımdan ayrılması** da lider antrenör davranışları arasındadır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "takımın yeni nefes ya da yeni bir kan değişikliğine ihtiyaç duyması durumunda antrenörün takımdan ayrılması da lider bir antrenörün davranışları arasında yer almaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q019",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor kulüpleri negatif durumlardan kurtulmak için nasıl antrenörlere ihtiyaç duyar?",
+      "options": {
+        "A": "Yalnızca yabancı antrenörlere",
+        "B": "Sadece genç antrenörlere",
+        "C": "Camia tarafından tanınan, camiayı bilen ve kulübe hizmeti geçmiş antrenörlere",
+        "D": "Yalnızca başka branştan antrenörlere",
+        "E": "Hiç tanınmayan antrenörlere"
+      },
+      "correct_answer": "C",
+      "explanation": "Kulüpler **camiayı bilen, kulübe hizmeti geçmiş** antrenörlere ihtiyaç duyar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "camia tarafından tanınan, camiayı bilen ve kulübe hizmeti geçmiş, inandıkları lider antrenörlere ihtiyaç duyarlar"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q020",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcu ile antrenör arasındaki karşılıklı etkileşimi geliştirmede en etkili yol nedir?",
+      "options": {
+        "A": "Başarılı iletişim becerilerine sahip olmak",
+        "B": "Ödülleri kaldırmak",
+        "C": "Sürekli ceza",
+        "D": "Yardımcı antrenörleri devre dışı bırakmak",
+        "E": "Sıkı disiplin"
+      },
+      "correct_answer": "A",
+      "explanation": "En etkili yol **başarılı iletişim becerileridir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "sporcu ile antrenör arasındaki karşılıklı etkileşimi geliştirmede en etkili yol başarılı iletişim becerilerine sahip olmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q021",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Cox (1990)'un önerilerine göre liderlik davranışları hakkında hangisi doğrudur?",
+      "options": {
+        "A": "Yalnızca yaşla gelir",
+        "B": "Sadece eğitimle kaybolur",
+        "C": "Tamamen doğuştandır",
+        "D": "Asla değişmez",
+        "E": "Sonradan öğrenilip geliştirilebilir"
+      },
+      "correct_answer": "E",
+      "explanation": "Liderlik davranışları **sonradan öğrenilip geliştirilebilir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Liderlik davranışları sonradan öğrenilip, geliştirilebilir bir kavramdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q022",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Liderlikte sporcuların içinde bulunulan durumlar ile hangi düzeyleri önemli rol oynar?",
+      "options": {
+        "A": "Kilo düzeyleri",
+        "B": "Takipçi sayıları",
+        "C": "Gelir düzeyleri",
+        "D": "Boy uzunlukları",
+        "E": "Olgunluk düzeyleri"
+      },
+      "correct_answer": "E",
+      "explanation": "Sporcuların **olgunluk düzeyleri** önemlidir; antrenör yaşlarla ilgili dikkatli olmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Bu nedenle antrenörler sporcuların olgunluk düzeyleri yaşları ile ilgili dikkatli davranmalıdırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q023",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Cox (1990)'a göre iyi planlanmış liderlik ve antrenman programlarının önemi nedeniyle antrenörler ne yapmalıdır?",
+      "options": {
+        "A": "Sadece maç izlemeli",
+        "B": "Konferans, kurs, panel, seminer ve eğitim çalışmalarına katılmalı",
+        "C": "Sadece kitap yazmalı",
+        "D": "Yalnızca yurt dışında çalışmalı",
+        "E": "Hiçbir eğitime katılmamalı"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenörler **konferans, kurs, panel, seminer** gibi çalışmalara katılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Bu nedenle antrenörler bu tür konferans, kurs, panel, seminer, eğitim ve öğretim çalışmalarına katılmalıdırlar (Cox, 1990)."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q024",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi lider antrenörlerle ilgili önerilere aykırıdır?",
+      "options": {
+        "A": "Bazı özellikleri taşımamak için kaygılanmamak",
+        "B": "Yardımcı antrenörlerle taktik ve teknik konuları tartışmaktan kaçınmak",
+        "C": "Sporcuların hedef belirlemesine yardımcı olmak",
+        "D": "Kendini, oyuncularını ve koşulları iyi tanımak",
+        "E": "Kurumda güven, saygı ve sevgi ortamı yerleştirmek"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenör yardımcılarıyla taktik-teknik konuları **tartışmaktan kaçınmamalıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Beraber çalıştıkları yardımcı antrenörleri ile her türlü bilgi alışverişine girmeli"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q025",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Başarılı liderlerin özellikleri ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Hepsinin özellikleri aynıdır",
+        "B": "Hiçbir ortak noktası yoktur",
+        "C": "Sadece fiziksel özellikleri önemlidir",
+        "D": "Birbirlerinden değişik ve ayrı özellikleri vardır",
+        "E": "Özellikleri doğuştan sabittir"
+      },
+      "correct_answer": "D",
+      "explanation": "Başarılı liderlerin **birbirinden farklı** özellikleri vardır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Bütün başarılı liderlerin birbirlerinden değişik ve ayrı özellikleri bulunmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q026",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporda liderliğin diğer yönetim alanlarına göre daha fazla öneme sahip olmasının sebebi nedir?",
+      "options": {
+        "A": "Tesislerin büyüklüğü",
+        "B": "Sporcuların yaşı",
+        "C": "Medyanın ilgisizliği",
+        "D": "Sporun ucuz olması",
+        "E": "Spor kulüplerinin yapısı"
+      },
+      "correct_answer": "E",
+      "explanation": "Bunun sebebi **spor kulüplerinin yapısıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Sporda liderlik konusu, diğer yönetim alanlarına göre daha fazla öneme sahip bir konudur. Sebebi ise spor kulüplerinin yapısı ile alakalıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q027",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Koruç (1995)'a göre takım içinde çok özel bir hava yaratan lider davranışı nedir?",
+      "options": {
+        "A": "Duygularını gizlemek",
+        "B": "Sporculardan uzak durmak",
+        "C": "Yalnızca başarıları paylaşmak",
+        "D": "Sadece cezaları duyurmak",
+        "E": "Başarı, hüzün, acı, sevinç ve ihtişamı sporcularla paylaşmak"
+      },
+      "correct_answer": "E",
+      "explanation": "Duyguların **sporcularla paylaşılması** özel bir hava yaratır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 50,
+        "pdf_page": 58,
+        "quote": "Liderler, başarı duygusunu, hüznü, acıyı, sevinci, ihtişamı, sporcuları ile her daim paylaşmalıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q028",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Grup üyelerini devamlı güdülemek için nasıl bir lider tarzı benimsenmelidir?",
+      "options": {
+        "A": "Ortama ayak uydurabilen etkili bir tarz",
+        "B": "Her durumda aynı katı tarz",
+        "C": "Yalnızca otokratik tarz",
+        "D": "Pasif tarz",
+        "E": "Tamamen serbest bırakıcı tarz"
+      },
+      "correct_answer": "A",
+      "explanation": "**Ortama ayak uydurabilen** etkili bir lider tarzı benimsenmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "grup üyelerini devamlı güdülemek içinde ortama ayak uydurabilen etkili bir lider tarzının benimsenmesi zorunludur"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q029",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yukl (1981)'e göre lider çeşitli gruplarla işbirliğini sağlayabilmek için ne yapmalıdır?",
+      "options": {
+        "A": "Gruplarla iletişimi kesmeli",
+        "B": "Yalnızca sporcularla görüşmeli",
+        "C": "Tek bir rolde kalmalı",
+        "D": "Farklı rolleri benimsemeli ve korumalı",
+        "E": "Rolleri sürekli bırakmalı"
+      },
+      "correct_answer": "D",
+      "explanation": "Lider **farklı rolleri benimsemeli ve korumalıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "lider çeşitli gruplarla işbirliğini sağlayabilmek amacıyla farklı rolleri benimsemeli ve her daim korumalıdır",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q030",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider antrenörün etkileşim içinde bulunduğu paydaşlar arasında hangisi yer alır?",
+      "options": {
+        "A": "Rakip takımın hakemi",
+        "B": "Sporcuların ailesi",
+        "C": "Spor muhabiri",
+        "D": "Bilet satıcıları",
+        "E": "Stat görevlisi"
+      },
+      "correct_answer": "B",
+      "explanation": "Paydaşlar okul yöneticileri, antrenörlük kursları, yöneticiler, yardımcı antrenör, menajer, fakülte ve öğrenciler, eski sporcular, taraftar, **sporcuların ailesi** ve sporculardır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Antrenör (Lider) ve Çevresi",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q031",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi lider antrenörün etkileşim içinde bulunduğu paydaşlar arasında sayılmaz?",
+      "options": {
+        "A": "Eski sporcular",
+        "B": "Ulusal ve uluslararası antrenörlük kursları",
+        "C": "Hakem",
+        "D": "Okul yöneticileri",
+        "E": "Menajer"
+      },
+      "correct_answer": "C",
+      "explanation": "**Hakem** paydaşlar arasında yer almaz.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Antrenör (Lider) ve Çevresi",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q032",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporda liderlik yaklaşımları hangi üç ana grupta incelenir?",
+      "options": {
+        "A": "Otokratik, demokratik ve serbest",
+        "B": "Özellikler, davranışsal ve durumsallık yaklaşımı",
+        "C": "Geleneksel, sınırsız ve çok yönlü",
+        "D": "Klasik, neoklasik ve modern yaklaşım",
+        "E": "Bilimsel, yönetim süreci ve beşerî ilişkiler"
+      },
+      "correct_answer": "B",
+      "explanation": "Üç ana grup **özellikler, davranışsal ve durumsallık** yaklaşımlarıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Yaklaşımları",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "“Özellikler Yaklaşımı”, “Davranışsal Yaklaşım” ve “Durumsallık Yaklaşımı” olmak üzere üç ana grupta incelenmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q033",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bazı insanların doğal lider olduğu ve onları diğerlerinden ayıran yetenek ve fiziksel özelliklere sahip oldukları düşüncesi hangi yaklaşıma aittir?",
+      "options": {
+        "A": "Bilimsel yönetim",
+        "B": "Durumsallık yaklaşımı",
+        "C": "Sistem yaklaşımı",
+        "D": "Özellikler yaklaşımı",
+        "E": "Davranışsal yaklaşım"
+      },
+      "correct_answer": "D",
+      "explanation": "Doğal liderlik düşüncesi **özellikler yaklaşımına** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "bazı insanların doğal liderler olduğu ve bu doğal liderleri başkalarından ayıran ve yeteneklere ve fiziksel özelliklere sahip oldukları düşüncesidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q034",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Özellikler yaklaşımına göre esas önemli olan nedir?",
+      "options": {
+        "A": "Antrenörün zengin olması",
+        "B": "Antrenörün boyunun uzun olması",
+        "C": "Sporcuların antrenörün bu beceri ve özelliklere sahip olduğuna gerçekten inanmaları",
+        "D": "Antrenörün yabancı olması",
+        "E": "Antrenörün yaşlı olması"
+      },
+      "correct_answer": "C",
+      "explanation": "Esas önemli olan **sporcuların gerçekten inanmasıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Ama esas önemli olan; antrenörü izleyen sporcuların antrenörün becerilere ve bu özellikle sahip olduğuna gerçekten inanmalarıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q035",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Özellikler yaklaşımına göre sporcular açısından başarılı kabul gören antrenör nitelikleri arasında hangisi sayılmaz?",
+      "options": {
+        "A": "Zenginlik",
+        "B": "Özgüven",
+        "C": "İleri görüşlülük",
+        "D": "Zekâ",
+        "E": "Dürüstlük"
+      },
+      "correct_answer": "A",
+      "explanation": "Sayılan nitelikler zekâ, ileri görüşlülük, karar verme, dürüstlük, özgüven, yaş, boy vb.dir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Zekâ, ileri görüşlü olabilme, karar verme ve dürüstlük özgüven, yaş, boy vb. nitelikleri olan antrenörler"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q036",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Konter (1996)'e göre sporda ideal antrenörlük tarzı ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sadece yaşla açıklanır",
+        "B": "Kişilik özellikleri kuramıyla tamamen açıklanır",
+        "C": "Kesin bir profili vardır",
+        "D": "Kişilik özellikleri kuramıyla açıklanamaz",
+        "E": "Yalnızca fiziksel özelliklerle açıklanır"
+      },
+      "correct_answer": "D",
+      "explanation": "İdeal antrenörlük tarzı **kişilik özellikleri kuramıyla açıklanamaz**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Sporda ideal olan antrenörlük tarzı kişilik özellikler kuramıyla maalesef açıklanamaz"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q037",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişilik olarak iddiacı bir antrenörün tüm durumlarda aynı şekilde davranması neyi gösterir?",
+      "options": {
+        "A": "Her durumda başarılı olacağını",
+        "B": "Yönetimle hiç sorun yaşamayacağını",
+        "C": "Durumlara kolay uyum sağlayacağını",
+        "D": "Sporcuların onu daha çok seveceğini",
+        "E": "Farklılaşan olaylara karşı strateji geliştirmede zorlanacağını"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu durum antrenörün **farklı olaylara strateji geliştirmede zorlanacağını** gösterir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Örneğin kişilik olarak iddiacı olan bir antrenör olaylar ve durumlara karşı bütün iddiacılık özellikleri gösterecektir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q038",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Başarılı antrenörlük niteliklerini tespit amacıyla hangi kuram kullanılmıştır?",
+      "options": {
+        "A": "Kişilik özellikleri kuramı",
+        "B": "Davranışsal kuram",
+        "C": "Durumsallık kuramı",
+        "D": "Sistem kuramı",
+        "E": "Bürokrasi kuramı"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu amaçla **kişilik özellikleri kuramı** kullanılmıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Özellikler Yaklaşımı",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "antrenörlerin zorlu, katı, taraftar, duygusal, otoriter bakımdan olgun, yönelimlerinde gerçekçi olma ve bunun yanı sıra fikirlerinde bağımsız olma gibi nitelikleri"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q039",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin davranış şekillerine istinaden betimlenebilecekleri esasına dayanan yaklaşım hangisidir?",
+      "options": {
+        "A": "Özellikler yaklaşımı",
+        "B": "Klasik yaklaşım",
+        "C": "Fiedler yaklaşımı",
+        "D": "Durumsallık yaklaşımı",
+        "E": "Davranışsal yaklaşım"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **davranışsal yaklaşımdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 51,
+        "pdf_page": 59,
+        "quote": "Davranışsal yaklaşım, antrenörlerin davranış şekillerine istinaden betimlenebilecekleri esasına dayanmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q040",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Davranışsal yaklaşım liderlik hakkında hangi fikir üzerine konumlanmıştır?",
+      "options": {
+        "A": "Liderlik yalnızca fiziksel özelliklere bağlıdır",
+        "B": "Liderlik değiştirilemez",
+        "C": "Liderlik yalnızca durumla açıklanır",
+        "D": "Liderlik tamamen doğuştandır",
+        "E": "Liderlik doğuştan kalıtımsal değildir, geliştirilebilir"
+      },
+      "correct_answer": "E",
+      "explanation": "Davranışsal yaklaşıma göre liderlik **doğuştan değil, geliştirilebilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "liderliğin doğuştan kalıtımsal olarak gelmediği ve geliştirilebilir bir nitelik olduğu fikri üzerine konumlanmıştır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q041",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Stodgill'e göre başarılı liderler neye odaklı olmalıdır?",
+      "options": {
+        "A": "Sadece kâra",
+        "B": "Sadece sonuca",
+        "C": "Yalnızca çalışanlara",
+        "D": "Hem çalışanlara hem göreve",
+        "E": "Yalnızca göreve"
+      },
+      "correct_answer": "D",
+      "explanation": "Stodgill'e göre lider **hem çalışanlara hem göreve** odaklı olmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Stodgill çalışmasında ise başarılı bir liderlerin çalışanların yeteneklerini artırarak onlara odaklı olması ve bunun yanı sıra göreve de odaklı olması gerektiğini ifade etmiştir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q042",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Davranışsal yaklaşımın odak noktası nedir?",
+      "options": {
+        "A": "Liderin sergilediği davranış biçimleri",
+        "B": "Liderin yaşı",
+        "C": "Grubun büyüklüğü",
+        "D": "Liderin fiziksel özellikleri",
+        "E": "Durumun özellikleri"
+      },
+      "correct_answer": "A",
+      "explanation": "Odak noktası **liderin sergilediği davranış biçimleridir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Liderlikte davranışsal yaklaşımın odak noktası, liderin sergilemiş olduğu davranış biçimleridir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q043",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Davranışsal yaklaşımda bazı antrenörler için sportif başarıdan daha öncelikli olan nedir?",
+      "options": {
+        "A": "Sporcunun ünlü olması",
+        "B": "Sporcunun ahlaklı ve sağlıklı bir birey olarak toplumda yer alması",
+        "C": "Sporcunun transfer geliri",
+        "D": "Antrenörün maaşı",
+        "E": "Takımın reklam geliri"
+      },
+      "correct_answer": "B",
+      "explanation": "Kimi antrenörler için **ahlaklı ve sağlıklı birey** yetiştirmek önceliklidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Kimi antrenörler için sporcunun ahlaklı ve sağlıklı bir birey olarak toplumda yer alması önceliklidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q044",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Başarılı bir antrenörün sahip olduğu yetenek hangisidir?",
+      "options": {
+        "A": "Hedefsiz çalışma",
+        "B": "Tek başına karar verip açıklamama",
+        "C": "Etkili iletişim kurma",
+        "D": "İletişimi kısıtlama",
+        "E": "Sporcuları dışlama"
+      },
+      "correct_answer": "C",
+      "explanation": "Başarılı antrenör **etkili iletişim** kurar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Başarılı bir antrenör etkili iletişim kurma yeteneğine sahiptir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q045",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Başarılı antrenörler hangi konularda etkili öğretimde bulunmalıdır?",
+      "options": {
+        "A": "Ne, neden, ne zaman, nasıl yapılacağı",
+        "B": "Yalnızca bilet fiyatı",
+        "C": "Sadece transfer",
+        "D": "Yalnızca kim oynayacağı",
+        "E": "Sadece maç skoru"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenörler **ne, neden, ne zaman, nasıl** yapılacağını öğretmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Davranışsal Yaklaşım",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Başarılı antrenörler ne, neden, ne zaman, nasıl yapılacakla ilgili olarak etkili öğretimde bulunmalıdırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q046",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Durumsallık yaklaşımına göre liderlik formülü (L = l x a x s) neyin fonksiyonudur?",
+      "options": {
+        "A": "Antrenörlük stili, sporcu ve durumun",
+        "B": "Hakem, seyirci ve medyanın",
+        "C": "Yaş, boy ve kilonun",
+        "D": "Zekâ, özgüven ve dürüstlüğün",
+        "E": "Bütçe, tesis ve sponsorun"
+      },
+      "correct_answer": "A",
+      "explanation": "Liderlik **antrenörlük stili (l), sporcu (a) ve durumun (s)** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Bu formüle göre liderlik (L), antrenörlük stili (l), sporcu (a) ve durumun (s) bir fonksiyonudur."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q047",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Leith (1990)'ın liderlik formülünde \"s\" harfi neyi ifade eder?",
+      "options": {
+        "A": "Durum",
+        "B": "Sporcu",
+        "C": "Sonuç",
+        "D": "Strateji",
+        "E": "Stil"
+      },
+      "correct_answer": "A",
+      "explanation": "Formülde **s durumu**, a sporcuyu, l antrenörlük stilini ifade eder.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "L = l x a x s"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q048",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fiedler yaklaşımına göre grup başarısını ve tatminini ne etkiler?",
+      "options": {
+        "A": "Sadece seyirci sayısı",
+        "B": "Sadece tesis kalitesi",
+        "C": "Yalnızca maaş",
+        "D": "Yalnızca liderin yaşı",
+        "E": "Durum ve grup üçlemesi ile liderlik stili arasındaki ilişki"
+      },
+      "correct_answer": "E",
+      "explanation": "Fiedler'e göre **durum-grup üçlemesi ile liderlik stili** arasındaki ilişki etkilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Fiedler yaklaşımına göre, durum ve grup üçlemesi ile liderlik stili arasındaki ilişkinin grup başarısını ve tatminine etkilediği söylemektedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q049",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişilik nitelikleri ve davranışsal yaklaşımların eleştirilen yönü nedir?",
+      "options": {
+        "A": "Yalnızca bütçeye odaklanmaları",
+        "B": "Formül kullanmaları",
+        "C": "Sporcuyu hiç dikkate almamaları",
+        "D": "İnsanlarla şartların etkileşimini göz önünde bulundurmadan kişisel etmenleri vurgulamaları",
+        "E": "Durumu çok önemsemeleri"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu yaklaşımlar **şartlarla etkileşimi göz ardı edip** kişisel etmenleri vurgular.",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Kişilik nitelikleri ve davranışsal yaklaşımlar insanlarla şartların etkileşimlerini göz önünde bulundurmadan bunlardan ziyade kişisel etmenlerin önemini vurgulamaktadırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q050",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporda başarılı bir lider olabilmek için gerekli etmenler nelerdir?",
+      "options": {
+        "A": "Sadece kulüp bütçesi",
+        "B": "Takım özellikleri, takımın içinde olduğu durum ve durumun gerektirdikleri",
+        "C": "Sadece hakem kararları",
+        "D": "Yalnızca taraftar desteği",
+        "E": "Yalnızca liderin boyu"
+      },
+      "correct_answer": "B",
+      "explanation": "Gerekli etmenler **takım özellikleri, durum ve durumun gerektirdikleridir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "takım özellikleri, takımın içinde olduğu durum ve bu durumun gerektirdikleridir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q051",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Durumsallık yaklaşımına göre iki yaklaşım tipi nedir?",
+      "options": {
+        "A": "Merkezcil ve merkezkaç",
+        "B": "Resmî ve gayriresmî",
+        "C": "Göreve ve insana yönelik liderlik tarzları",
+        "D": "Doğuştan ve sonradan",
+        "E": "Otokratik ve demokratik"
+      },
+      "correct_answer": "C",
+      "explanation": "İki tip **göreve ve insana yönelik** liderlik tarzlarıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Bunlar; göreve ve insana yönelik liderlik tarzlarıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q052",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Geleneksel spor antrenmanlarında vurgulanan otokratik davranışın etkisi nedir?",
+      "options": {
+        "A": "Sportif olgunlaşmaya ket vurur",
+        "B": "Sportif olgunlaşmayı hızlandırır",
+        "C": "Takım uyumunu artırır",
+        "D": "Hiçbir etkisi yoktur",
+        "E": "Sporcuların özgüvenini artırır"
+      },
+      "correct_answer": "A",
+      "explanation": "Otokratik davranış **sportif olgunlaşmaya ket vurur**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Geleneksel spor antrenmanları otokratik davranışı daha fazla vurgulamaktadır. Bu durum iddia edilenin aksine sportif olgunlaşmaya ket vurmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q053",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Nispeten genç sporcular nasıl bir antrenöre ihtiyaç duyar?",
+      "options": {
+        "A": "Otokratik",
+        "B": "Cezalandırıcı",
+        "C": "Görev oryantasyonlu",
+        "D": "İlişki oryantasyonlu",
+        "E": "İlgisiz"
+      },
+      "correct_answer": "D",
+      "explanation": "Genç sporcular **ilişki oryantasyonlu** antrenöre ihtiyaç duyar.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Özellikle nispeten daha genç olan sporcular üst düzey başarı, kişisel gelişim ve büyümeyle bağlantılı olarak ilişki oryantasyonlu antrenöre ihtiyaç duyarlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q054",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Teknik direktörlerin hızla hareket edip düşünceleri eyleme dökmesi gereken durumlarda hangi tarzın uygulanması zordur?",
+      "options": {
+        "A": "Kontrol odaklı tarz",
+        "B": "Otokratik tarz",
+        "C": "Demokratik tarz",
+        "D": "Direktif tarz",
+        "E": "Görev odaklı tarz"
+      },
+      "correct_answer": "C",
+      "explanation": "Hızlı karar gereken durumlarda **demokratik tarzın** uygulanması zordur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Bu tarz durumlarda demokratik tarzın uygulanması oldukça zordur. Pek çok karar çok hızlı alınmalı ve sorumluluklar yerine getirilmelidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q055",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kremen ve Sculy (1994)'ye göre yüksek düzeyde etkili liderlik için ne gerekir?",
+      "options": {
+        "A": "Durumların sürekli değişmesi",
+        "B": "Yalnızca otoriter kişilik",
+        "C": "Kişiliğin hiç değişmemesi",
+        "D": "Sadece yüksek bütçe",
+        "E": "Kişilikler ve durumların uyum içinde olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Etkili liderlik için **kişilik ve durum uyumu** gerekir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Yüksek düzeyde etkili liderlik için kişilikler ve durumlar uyum içerisinde olmalıdır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q056",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Durumsallık yaklaşımında liderlik özelliklerini geliştirmenin iki biçiminden hangisi antrenör istemedikçe oldukça zordur?",
+      "options": {
+        "A": "Tesisin değiştirilmesi",
+        "B": "Antrenörün kişiliğinde değişikliğe gidilmesi",
+        "C": "Bütçenin artırılması",
+        "D": "Durumun antrenörün kişiliğine uygun değiştirilmesi",
+        "E": "Sporcuların değiştirilmesi"
+      },
+      "correct_answer": "B",
+      "explanation": "**Antrenörün kişiliğini değiştirmek**, antrenör istemedikçe oldukça zordur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "İlki antrenörün kişiliğinde bazı değişikliklere gidilmesidir ki antrenör istemedikçe bu oldukça zordur."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q057",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Birbirinden farklı tarzlarda kazanan takımlar yaratıp çalışma şeklini zamanın şartlarına göre uyarlayan basketbol antrenörü kimdir?",
+      "options": {
+        "A": "Michael Jordan",
+        "B": "Bryant",
+        "C": "Pat Riley",
+        "D": "Larry Bird",
+        "E": "Perkins"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu antrenör **Pat Riley**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Örneğin bir basketbol antrenörü olan Pat Riley birbirinden oldukça farklı tarzlarda kazanan takımlar yarattı"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q058",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Durumsallık yaklaşımında başarılı bir antrenörün farklı takımda başarısız olabileceğine örnek gösterilen antrenör kimdir?",
+      "options": {
+        "A": "Pele",
+        "B": "Magic Johnson",
+        "C": "Perkins",
+        "D": "Pat Riley",
+        "E": "Stodgill"
+      },
+      "correct_answer": "C",
+      "explanation": "**Perkins** New York Knicks'te başarılıyken yeni takımında kötü bir dönem geçirmiştir.",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "bu takımın başına gelen yine başarılı bir antrenör olan Perkins ise yeni takımında çok kötü bir dönem geçirmiştir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q059",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fiedler'e göre durumsallık yaklaşımı için hangisi doğrudur?",
+      "options": {
+        "A": "Her durumda başarısızdır",
+        "B": "Bazı durumlarda başarılı, bazı durumlarda başarısız olabilir",
+        "C": "Yalnızca bireysel sporlarda geçerlidir",
+        "D": "Yalnızca gençlerde geçerlidir",
+        "E": "Her durumda başarılıdır"
+      },
+      "correct_answer": "B",
+      "explanation": "Fiedler'e göre bu yaklaşım **bazı durumlarda başarılı, bazılarında başarısız** olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Durumsallık Yaklaşımı",
+        "page": 52,
+        "pdf_page": 60,
+        "quote": "Fiedler’e göre bu yaklaşım bazı durumlarda başarılı olabileceği gibi bazı durumlarda da başarısız olabilir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q060",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Örgütlerin başarısında veya başarısızlığında çok önemli bir unsur olan nedir?",
+      "options": {
+        "A": "Logo tasarımı",
+        "B": "Forma rengi",
+        "C": "Liderlik fonksiyonları",
+        "D": "Bina yaşı",
+        "E": "Bilet fiyatı"
+      },
+      "correct_answer": "C",
+      "explanation": "Örgütlerin başarı/başarısızlığında **liderlik fonksiyonları** çok önemlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Örgütlerin başarılı veya başarısızlığında liderlik fonksiyonları çok önemli bir unsurdur"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q061",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uygulayıcı olarak liderin değişmeyen görevlerinden biri nedir?",
+      "options": {
+        "A": "Denetleme",
+        "B": "Reklam",
+        "C": "Bilet satışı",
+        "D": "Hakemlik",
+        "E": "Transfer"
+      },
+      "correct_answer": "A",
+      "explanation": "Liderin değişmeyen görevlerinden biri **denetlemedir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Liderin değişmeyen görevlerinden birisi denetlemedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q062",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uygulayıcı (takipçi) olarak liderin önemli rollerinin başında ne gelir?",
+      "options": {
+        "A": "Ceza vermek",
+        "B": "Sponsor bulmak",
+        "C": "Gruba ait faaliyetlerin koordine edilmesi",
+        "D": "Basına demeç vermek",
+        "E": "Tesis inşa etmek"
+      },
+      "correct_answer": "C",
+      "explanation": "Liderin önemli rollerinin başında **faaliyetlerin koordinasyonu** gelir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Liderin önemli rollerinin başında gruba ait faaliyetlerin koordine edilmesidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q063",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uygulayıcı lider fonksiyonunda işler üyelerin sorumluluğuna verilirken liderin zayıf kalması neye yol açabilir?",
+      "options": {
+        "A": "Liderin terfi etmesine",
+        "B": "Üyelerin daha çok katılmasına",
+        "C": "İşlerin yürütülmesine ve üyelerin sorumluluk duygularının gelişmesine engel olabilir",
+        "D": "Grubun daha başarılı olmasına",
+        "E": "Hiçbir etkisi olmaz"
+      },
+      "correct_answer": "C",
+      "explanation": "Liderin zayıf kalması **işlerin yürütülmesine ve sorumluluk duygusunun gelişmesine engel** olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Fakat bu uygulamada liderin zayıf kalmaması gerekir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q064",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Gerekli durumlarda sporcunun ailesinden bir fert, akraba ve psikolog olabilen antrenör hangi liderlik fonksiyonunu yerine getirir?",
+      "options": {
+        "A": "Kontrol fonksiyonu",
+        "B": "Grup temsilcisi fonksiyonu",
+        "C": "Planlama fonksiyonu",
+        "D": "Katalize etme fonksiyonu",
+        "E": "Sorun çözücü veya danışman olarak lider (arkadaş)"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **sorun çözücü veya danışman (arkadaş)** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Bir antrenör yeterince etkili ise gerekli durumlarda, sporcunun ailesinden bir fert, akraba ve bunların yanı sıra bir psikolog olabilmelidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q065",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Erdoğan (1994)'a göre sporcu kulüp yöneticilerinin baskısına maruz kaldığında antrenör ne yapabilir?",
+      "options": {
+        "A": "Yönetime katılır",
+        "B": "Sporcuyu takımdan çıkarır",
+        "C": "Sporcusunu korumak için onun suçunu üstlenebilir",
+        "D": "Hiçbir şey yapmaz",
+        "E": "Basına şikâyet eder"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör sporcusunu korumak için **suçunu üstlenebilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Antrenörler böyle durumlarda sporcusunu korumak için onun suçunu üstlenebilmektedirler."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q066",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sorunlarla karşılaşıldığında olumlu ve iyimser tavır takınarak izleyicilerinde güven duygusu uyandırma hangi fonksiyondur?",
+      "options": {
+        "A": "Özür yüklenme",
+        "B": "Kontrol",
+        "C": "Güven sağlama",
+        "D": "Planlama",
+        "E": "Ferdi sorumluluk"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **güven sağlama** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Sorunlar ile karşılaşıldığı zaman olumlu ve iyimser tavır takınmak ile bir lider izleyicileri üzerinden güven duygusu uyandırabilir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q067",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Teşkilattaki kişilerin kritik kararların sorumluluğunu lidere bırakması ve liderin bunu kabullenmesi hangi fonksiyondur?",
+      "options": {
+        "A": "Özür yüklenme",
+        "B": "Güven sağlama",
+        "C": "Koordinatörlük",
+        "D": "Ferdi sorumluluk",
+        "E": "Katalize etme"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **ferdi sorumluluk** fonksiyonudur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Lidere güvenerek teşkilattaki birçok kişi birçok kararları ve bunun yanında kritik kararların sorumluluğunu da liderlere bırakırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q068",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Liderin başarısızlık hâlinde sorumluluklar kadar maruz kalacağı hücumları karşılayabilmesi hangi fonksiyondur?",
+      "options": {
+        "A": "Örnek olma",
+        "B": "Özür yüklenme",
+        "C": "Kontrol",
+        "D": "Ferdi sorumluluk",
+        "E": "Dostluğu pekiştirici"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu **özür yüklenme** fonksiyonudur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Liderler başarısızlıkları hâlinde yüklenmiş oldukları sorumluluklar kadar maruz kalacakları hücumları karşılayabilmelidirler."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q069",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güven duygusu ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Liderle ilgisi yoktur",
+        "B": "Örgüt başarısında önemsizdir",
+        "C": "Liderin davranış ve tutumlarıyla değişebilir ve kolaylıkla sarsılabilir",
+        "D": "Bir kez oluşunca asla değişmez",
+        "E": "Yalnızca maaşla sağlanır"
+      },
+      "correct_answer": "C",
+      "explanation": "Güven duygusu **kolaylıkla sarsılabilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 53,
+        "pdf_page": 61,
+        "quote": "Güven duygusu liderin davranış ve tutumları sonucu değişebilir ve kolaylıkla sarsılabilir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q070",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Grup üyelerinin birbirine dostluk ve arkadaşlık duygularıyla yaklaşmasını sağlayacak tedbirler geliştirmek hangi fonksiyondur?",
+      "options": {
+        "A": "Grup temsilcisi",
+        "B": "Güven sağlama",
+        "C": "Örnek olma",
+        "D": "Dostluğu pekiştirici",
+        "E": "Katalize etme"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **dostluğu pekiştirici** fonksiyondur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Grup üyelerinin birbirlerine dostluk ve arkadaşlık duyguları ile yaklaşmalarını ve duygu yerleşmesini sağlayacak tedbirler geliştirmek"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q071",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Liderin sporcularda çalışma arzusu uyandırmak için katalizör olarak hareket etmesi hangi fonksiyondur?",
+      "options": {
+        "A": "Hedef belirleme",
+        "B": "Planlama",
+        "C": "Katalize etme",
+        "D": "Kontrol",
+        "E": "Koordinatörlük"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **katalize etme** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Bu güç, lider tarafından kendisine bağlı sporcularda çalışma arzusu uyandırabilmek için bir katalizör olarak hareket etmek yolu ile sağlanır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q072",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Grubun hedefi hangi kaynaklardan meydana gelebilir?",
+      "options": {
+        "A": "Sadece rakip takımlardan",
+        "B": "Yalnızca sponsorlardan",
+        "C": "Yukarıdan otorite, aşağıdan tüm üyelerin katılımı ve liderin kendisi",
+        "D": "Yalnızca medyadan",
+        "E": "Sadece taraftarlardan"
+      },
+      "correct_answer": "C",
+      "explanation": "Grubun hedefi **yukarıdan, aşağıdan ve liderin kendisinden** gelebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Grubun hedefi üç kaynaktan meydana gelebilir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q073",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hedef ortaklaşa belirlenmezse lider ne yapmalıdır?",
+      "options": {
+        "A": "Hedef belirlemekten vazgeçmeli",
+        "B": "Ekibi değiştirmeli",
+        "C": "Hedefleri gizlemeli",
+        "D": "Amaç ve hedefleri ekibine izah etmeli, öncü olmalı ve özümsenmelerine ortam hazırlamalı",
+        "E": "Yalnızca yönetime bildirmeli"
+      },
+      "correct_answer": "D",
+      "explanation": "Lider hedefleri **izah etmeli**, **öncü olmalı** ve **özümsenmelerine** ortam hazırlamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Eğer ortaklaşa bir şekilde hedef belirlenmez ise lider amaçlarını ve hedefleri ekibine izah etmeli"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q074",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların bir kısmı ayrı inanç ve ideallere sahip olsa bile ne yapmamalıdır?",
+      "options": {
+        "A": "Kaptan olmamalıdır",
+        "B": "Sorumluluk almamalıdır",
+        "C": "Antrenmana katılmamalıdır",
+        "D": "Takımın belirlenmiş hedeflerinden sapmamalıdır",
+        "E": "Görüş bildirmemelidir"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporcular **takım hedeflerinden sapmamalıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "takımın belirlenmiş hedeflerinden hiçbir zaman sapmamaları gerekir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q075",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Amaçların ve bu amaçlara ulaşacak olanakların, metotların tespiti, seçimi ve tayin işlemi nedir?",
+      "options": {
+        "A": "Planlama",
+        "B": "Katalize etme",
+        "C": "Temsil",
+        "D": "Kontrol",
+        "E": "Koordinasyon"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **planlamaya** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Planlama amaçların ve bu amaçlara ulaşacak olanakların, metotların tespiti, seçimi ve tayin işlemidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q076",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Lider için planlama yapmanın önemi nedir?",
+      "options": {
+        "A": "Belirsizlik ve riskleri en aza indirir",
+        "B": "Hiçbir önemi yoktur",
+        "C": "Riskleri artırır",
+        "D": "Karar vermeyi zorlaştırır",
+        "E": "Kontrolü kaybettirir"
+      },
+      "correct_answer": "A",
+      "explanation": "Planlama **belirsizlik ve riskleri en aza indirir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Bir lider için planlama yapmak belirsizlik ve riskleri en aza indirgemede önemli bir ayraçlık yapar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q077",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Planlamayı ihmal eden liderin karşılaşacağı sorun nedir?",
+      "options": {
+        "A": "İşlerin kontrolünü elinde tutamaz ve karar vermekte zorlanır",
+        "B": "Daha başarılı olur",
+        "C": "Daha hızlı karar verir",
+        "D": "Riskleri azaltır",
+        "E": "Takım uyumu artar"
+      },
+      "correct_answer": "A",
+      "explanation": "Planlamayı ihmal eden lider **kontrolü kaybeder ve karar vermekte zorlanır**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Planlamayı kullanmayan veya ihmal eden bir lider, işlerin kontrolünü elinde tutamayacağı gibi sağlıklı ve etkili bir şekilde karar vermekte zorlanabilir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q078",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Liderler hedeflerini belirledikten sonra hangi süreli planlar yapar?",
+      "options": {
+        "A": "Sadece yıllık",
+        "B": "Yalnızca günlük",
+        "C": "Süresiz",
+        "D": "Kısa, orta ve uzun süreli",
+        "E": "Yalnızca on yıllık"
+      },
+      "correct_answer": "D",
+      "explanation": "Liderler **kısa, orta ve uzun süreli** planlar yapar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "kısa, orta ve uzun süreli planlar yaparak"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q079",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ortak bir hedefe ulaşmak için insanların çabalarının art arda sıralanarak işbirliğinin sağlanması ne olarak tanımlanır?",
+      "options": {
+        "A": "Kontrol",
+        "B": "Örnek olma",
+        "C": "Katalize etme",
+        "D": "Koordinatörlük",
+        "E": "Temsil"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **koordinatörlük** tanımıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Koordinatörlük; ortak bir hedefe ulaşabilmek adına insanların çabalarının art arda sıralanarak işbirliğinin sağlanması, bütünleşmesi, uygun ortam, zaman ve oyuncuların bir araya getirilmesi olarak tanımlanabilmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q080",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider gerekli koordinasyonu sağlayamazsa ne olur?",
+      "options": {
+        "A": "Yalnızca bütçe artar",
+        "B": "Hiçbir etkisi olmaz",
+        "C": "Organizasyon kendiliğinden başarılı olur",
+        "D": "Planlar daha iyi işler",
+        "E": "Ne planlar ne de organizasyon istenen sonucu verir"
+      },
+      "correct_answer": "E",
+      "explanation": "Koordinasyon sağlanamazsa **planlar ve organizasyon istenen sonucu vermez**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Lider, gerekli koordinasyonu sağlayamazsa ne yapılan planların ne de oluşturulan organizasyonun istenen sonucu vermesi mümkün olacaktır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q081",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Grup yapısını en ince ayrıntısına kadar bilen liderin grup içindeki ilişkilerde kontrolör görevi üstlenmesi hangi fonksiyondur?",
+      "options": {
+        "A": "İç ilişkiler kontrolörlüğü",
+        "B": "Özür yüklenme",
+        "C": "Hakem ve arabulucu",
+        "D": "Grup temsilcisi",
+        "E": "Planlama"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **iç ilişkiler kontrolörlüğü** fonksiyonudur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Grup yapısını en ince ayrıntısına kadar herhangi bir grup üyesinden daha iyi bir şekilde bilen lider, grup içerisindeki ilişkilerde kontrolör görevi üstlenebilecek en uygun kişidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q082",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yönetim sürecinin son basamağını hangi fonksiyon temsil eder?",
+      "options": {
+        "A": "Planlama",
+        "B": "Hedef belirleme",
+        "C": "Katalize etme",
+        "D": "Koordinatörlük",
+        "E": "Kontrol"
+      },
+      "correct_answer": "E",
+      "explanation": "Son basamak **kontrol** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Yönetim sürecinin son basamağını, kontrol fonksiyonu temsil etmektedir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q083",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Verilen emre, kabul edilmiş plana veya prensiplere uygun yürütülüp yürütülmediğinin saptandığı süreç nedir?",
+      "options": {
+        "A": "Temsil",
+        "B": "Koordinasyon",
+        "C": "Hedef belirleme",
+        "D": "Planlama",
+        "E": "Kontrol"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu süreç **kontroldür**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 54,
+        "pdf_page": 62,
+        "quote": "Kontrol kavramı verilen emre, kabul edilmiş plana veya genişletilmiş prensiplere uygun bir şekilde yürütülüp yürütülmediğinin saptandığı bir süreçtir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q084",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kontrol fonksiyonu kapsamında antrenörlerin görevleri arasında hangisi yer alır?",
+      "options": {
+        "A": "Hedefleri sürekli değiştirmek",
+        "B": "Kontrolü sporculara bırakmak",
+        "C": "Takım hedeflerini gizlemek",
+        "D": "Sporculara tam serbestlik tanımak",
+        "E": "Sporcuları hedefler doğrultusunda kontrol altında bulundurmak ve gerektiğinde sınırlama getirmek"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenör sporcuları **kontrol altında tutar, sınırlama getirir, yönlendirir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Sporcuları bu hedefler doğrultusunda kontrol altında bulundurmak, gerektiği zamanlarda bazı sınırlamalar getirmek, yönlendirmek antrenörlerin görevleri arasında yer almaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q085",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ödüllendirme ve cezalandırma fonksiyonu sayesinde lider ne kazanır?",
+      "options": {
+        "A": "Daha yüksek maaş",
+        "B": "Sponsor desteği",
+        "C": "Medya ilgisi",
+        "D": "Daha fazla tatil",
+        "E": "Grup üzerinde kontrol imkânı"
+      },
+      "correct_answer": "E",
+      "explanation": "Lider ödül-ceza ile **grup üzerinde kontrol imkânı** kazanır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Liderler bu özellikleri sayesinde grup üzerinde kontrol imkânı kazanır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q086",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör ödül-ceza uygularken tüm sporculara eşit davranmazsa ne olur?",
+      "options": {
+        "A": "Güven zinciri kopar ve takımda büyük kargaşa olur",
+        "B": "Hiçbir şey değişmez",
+        "C": "Takım daha uyumlu olur",
+        "D": "Sporcular daha çok çalışır",
+        "E": "Performans artar"
+      },
+      "correct_answer": "A",
+      "explanation": "Eşit davranılmazsa **güven zinciri kopar**, büyük kargaşa olur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Bu durumun tersi olduğu bir durumda antrenör ile sporcu arasındaki güven zinciri kopar ve takım içerisinde büyük bir kargaşaya neden olur."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q087",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ödüllendirme ve cezalandırma fonksiyonu ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Sadece ödül ya da sadece ceza uygulamak doğru bir tutumdur",
+        "B": "Ödül ve ceza doğru zaman ve ortamda verilmelidir",
+        "C": "Antrenör tüm sporculara eşit davranmalıdır",
+        "D": "Lider grup normlarına uyana ödül, uymayana ceza verebilir",
+        "E": "Ödül-ceza dağıtımı adalet duygusuyla ilgilidir"
+      },
+      "correct_answer": "A",
+      "explanation": "Sadece ödül ya da ceza uygulamak **yanlış bir tutumdur**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Bu durumun yanı sıra sadece ödül ya da ceza uygulamak da yanlış bir tutumdur."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q088",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün saygı ve sevgiye dayanan otorite kurması, ödül ve ceza dağıtımında hangi duyguyla yakından ilgilidir?",
+      "options": {
+        "A": "Kıskançlık",
+        "B": "Adalet duygusu",
+        "C": "Korku duygusu",
+        "D": "Merak",
+        "E": "Rekabet duygusu"
+      },
+      "correct_answer": "B",
+      "explanation": "Ödül-ceza tutumu **adalet duygusuyla** yakından ilgilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "ceza ve ödül dağıtımındaki tutumu adalet duygusu ile yakından ilgilidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q089",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Liderin yönettiği grubun duygu ve düşüncelerini en iyi şekilde ifade eden sözcü ve temsilci olması hangi fonksiyondur?",
+      "options": {
+        "A": "Örnek olma",
+        "B": "Koordinatörlük",
+        "C": "Kontrol",
+        "D": "Hakem ve arabulucu",
+        "E": "Grup temsilcisi"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **grup temsilcisi** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Liderler karşısındaki grup veya kişiler kendi yönettiği grubun, duygularını düşüncelerini en iyi şekilde ifade edebilen sözcü ve temsilcisidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q090",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Müsabakaların ardından takımı temsilen basına beyanat veren antrenör hangi fonksiyonu yerine getirir?",
+      "options": {
+        "A": "Grup temsilcisi",
+        "B": "Planlama",
+        "C": "Katalize etme",
+        "D": "Kontrol",
+        "E": "Ödüllendirme"
+      },
+      "correct_answer": "A",
+      "explanation": "Basına beyanat **grup temsilcisi** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Müsabakaların ardından takımı temsil ederek basına beyanat verirler."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q091",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi liderler aynı zamanda nasıl kişilerdir?",
+      "options": {
+        "A": "İyi birer hakem",
+        "B": "İyi birer avukat",
+        "C": "İyi birer mimar",
+        "D": "İyi birer muhasebeci",
+        "E": "İyi birer iletişimci"
+      },
+      "correct_answer": "E",
+      "explanation": "İyi liderler **iyi birer iletişimcidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "İyi liderler aynı zamanda da iyi birer iletişimcidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q092",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Karaküçük (1997)'e göre grup içinden ve dışından içeri yönelen tüm ilişkilerde liderler ne olarak kullanılır?",
+      "options": {
+        "A": "Kanal",
+        "B": "Seyirci",
+        "C": "Hakem",
+        "D": "Engel",
+        "E": "Denetçi"
+      },
+      "correct_answer": "A",
+      "explanation": "Liderler bu ilişkilerde **kanal** olarak kullanılır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Grup içerisinden ve grup dışarısından içeri yönelen tüm ilişkilerde liderler kanal olarak kullanırlar"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q093",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Grup üyeleri ve lider arasındaki ilişkilerin bozulmasında liderin aracı rolünü üstlenmesi hangi fonksiyondur?",
+      "options": {
+        "A": "Kontrol",
+        "B": "Hakem ve arabulucu",
+        "C": "Katalize etme",
+        "D": "Örnek olma",
+        "E": "Grup temsilcisi"
+      },
+      "correct_answer": "B",
+      "explanation": "Aracı rolü **hakem ve arabulucu** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Antrenörün ödül ve ceza vermesi bir bakıma takım içi çatışmalarda hakem olması anlamına gelebilir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q094",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akal (1992)'a göre hakem ve arabulucu olarak antrenör nasıl bir tavır sergilemelidir?",
+      "options": {
+        "A": "Çatışmaları körükleyen",
+        "B": "Sadece savcı gibi takipçi",
+        "C": "İlgisiz",
+        "D": "Yalnızca tarafsız bir yargıç",
+        "E": "Bozulmuş ilişkileri düzelten ve çatışmaları kaldıran uzlaştırıcı"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenör **uzlaştırıcı** bir tavır sergilemelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "bunun yanı sıra takım içerisinde bozulmuş olan ilişkileri düzelten ve çatışmaları kaldıran uzlaştırıcı tavır sergilemelidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q095",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörün genel davranışının sporcuların neyi nasıl yapacakları konusunda örnek oluşturması hangi fonksiyondur?",
+      "options": {
+        "A": "Grup temsilcisi",
+        "B": "Planlama",
+        "C": "Kontrol",
+        "D": "Örnek olma",
+        "E": "Ferdi sorumluluk"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **örnek olma** fonksiyonudur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Antrenörün genel davranışı sporcuların neyi nasıl yapacakları konusunda örnek oluşturmaktadır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q096",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Örnek olma fonksiyonu nedeniyle liderler hangi konularda dikkatli davranmak zorundadır?",
+      "options": {
+        "A": "Yalnızca transfer",
+        "B": "Giyim kuşam, yeme içme alışkanlıkları, fikirler ve konuşma tarzı",
+        "C": "Sadece bütçe",
+        "D": "Sadece antrenman saatleri",
+        "E": "Yalnızca maç taktiği"
+      },
+      "correct_answer": "B",
+      "explanation": "Lider **giyim, yeme-içme, fikir ve konuşma tarzında** dikkatli olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Liderlik Fonksiyonları",
+        "page": 55,
+        "pdf_page": 63,
+        "quote": "Liderler bunu bildikleri için giyim kuşamlarında, yeme ve içme alışkanlıklarında fikirleri ile konuşma tarzlarındaki konularda dikkatli davranmak zorundadırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q097",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Takımdaki tüm oyuncuların tek bir hedef ve vizyon birliği içinde olması nasıl nitelendirilir?",
+      "options": {
+        "A": "Yalnızca bireysel sporlara özgü",
+        "B": "Başarının altın kuralı",
+        "C": "Antrenörün kişisel tercihi",
+        "D": "Başarısızlık nedeni",
+        "E": "Önemsiz bir detay"
+      },
+      "correct_answer": "B",
+      "explanation": "Vizyon birliği **başarının altın kuralıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Bu sebep ile tüm takımdaki oyuncuların tek bir hedef ve vizyon birliği içinde olmalarını başarının altın kuralı olarak söyleyebiliriz."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q098",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Oyuncuların farklı vizyonlara sahip olduğu bir takım için ne söylenir?",
+      "options": {
+        "A": "Daha az sakatlık yaşar",
+        "B": "Hiçbir etkisi olmaz",
+        "C": "Şampiyonluk kazanamaz",
+        "D": "Daha yaratıcı olur",
+        "E": "Kesinlikle şampiyon olur"
+      },
+      "correct_answer": "C",
+      "explanation": "Farklı vizyonlara sahip takım **şampiyonluk kazanamaz**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Oyuncuların farklı vizyonlara sahip olduğu bir takım maalesef şampiyonluk kazanamaz."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q099",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Şampiyonluğu hedefleyen takımdaki bazı oyuncuların transfer olabilecekleri takımları düşünmesi neye yol açar?",
+      "options": {
+        "A": "Takımı motive eder",
+        "B": "Hiçbir etkisi olmaz",
+        "C": "Vizyon birliğini güçlendirir",
+        "D": "Takımı şampiyonluk hedefinden uzaklaştırır",
+        "E": "Antrenörün işini kolaylaştırır"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu durum takımı **şampiyonluk hedefinden uzaklaştırır**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Şampiyonluğu hedefleyen bu şekilde yola çıkan takımdaki bazı oyuncuların transfer olabilecekleri başka takımları düşünmeleri, şampiyonluk hedefinden uzaklaştırır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q100",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör lig veya kupa organizasyonları için her oyun pozisyonunda en az kaç oyuncu bulundurmalıdır?",
+      "options": {
+        "A": "Bir",
+        "B": "İki",
+        "C": "Üç",
+        "D": "Beş",
+        "E": "Dört"
+      },
+      "correct_answer": "B",
+      "explanation": "Her pozisyonda **en az iki oyuncu** bulundurulmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "her oyun pozisyonunda en az iki oyuncu bulundurulmalıdır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q101",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Her pozisyonda yedek oyuncu bulundurma planlamasında neyin önceden hesap edilmesi gerekir?",
+      "options": {
+        "A": "Reklam gelirinin",
+        "B": "Bilet satışlarının",
+        "C": "Seyahat masraflarının",
+        "D": "Hava durumunun",
+        "E": "Ceza ve sakatlıkların"
+      },
+      "correct_answer": "E",
+      "explanation": "**Ceza ve sakatlıklar** önceden hesap edilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Ceza ve sakatlıkların önceden hesap edilmesi gereklidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q102",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir antrenörün başarısı neye bağlıdır?",
+      "options": {
+        "A": "Forma rengine",
+        "B": "Kulübün yaşına",
+        "C": "Sahip olduğu iyi oyunculardan aldığı verime",
+        "D": "Yalnızca kendi kariyerine",
+        "E": "Tesisin büyüklüğüne"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör başarısı **iyi oyunculardan aldığı verime** bağlıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Bir antrenörün başarısı, sahip olduğu iyi oyunculardan aldığı verime bağlıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q103",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Tüm basketbol takımının pivotlardan oluşmasının başarı getirmeyeceği örneği hangi başarı bileşenine aittir?",
+      "options": {
+        "A": "Düzen değişikliği",
+        "B": "Örnek model olma",
+        "C": "Lider oyuncu bulma",
+        "D": "Vizyon birliği",
+        "E": "Yeteneklerin farklılığı"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu örnek **yeteneklerin farklılığı** bileşenine aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Tüm basketbol takımının pivot olduğunu düşünmek ya da bir futbol takımının forvetlerden oluştuğunu uygulamak veya düşünmek başarıyı getirmez."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q104",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi lider antrenörün oyuncu potansiyelini artırmasındaki etkenlerden biri değildir?",
+      "options": {
+        "A": "Yetkilendirme",
+        "B": "Motivasyon",
+        "C": "Bazı oyunculara ayrıcalık tanıması",
+        "D": "Ödül-ceza sistemi",
+        "E": "Hak eden oyuncuya forma vermesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör oyunculara **eşit mesafede** yaklaşmalıdır; ayrıcalık tanımak etken değildir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Uygulayacağı yetkilendirme, motivasyon, yönlendirme, ödül-ceza sistemi ve takım içerisinde oyunculara eşit mesafede yaklaşması, hak eden oyuncuya formayı vermesi"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q105",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Lider oyuncular saha içinde hangi konumdadır?",
+      "options": {
+        "A": "Yönetimin temsilcisi",
+        "B": "Antrenörün sözcüsü",
+        "C": "Rakip takımın gözlemcisi",
+        "D": "Hakemin yardımcısı",
+        "E": "Taraftar lideri"
+      },
+      "correct_answer": "B",
+      "explanation": "Lider oyuncular saha içinde **antrenörün sözcüsüdür**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Bu tarz oyuncular saha içerisinde antrenörün sözcüsü konumundadırlar."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q106",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Brezilya için üç Dünya Kupası kazandırarak eşi benzeri olmayan başarıya imza atan lider oyuncu kimdir?",
+      "options": {
+        "A": "Michael Jordan",
+        "B": "Pat Riley",
+        "C": "Magic Johnson",
+        "D": "Pele",
+        "E": "Larry Bird"
+      },
+      "correct_answer": "D",
+      "explanation": "Brezilya'ya üç Dünya Kupası kazandıran **Pele**'dir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Pele, Brezilya için üç Dünya Kupası kazandırarak eşi benzeri olmayan bir başarıya imza atmıştır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q107",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi NBA'de liderlik vasıflarıyla takımlarının şampiyonluk kazanmasında rol oynayan oyunculardan biridir?",
+      "options": {
+        "A": "Pele",
+        "B": "Larry Bird",
+        "C": "Pat Riley",
+        "D": "Stodgill",
+        "E": "Perkins"
+      },
+      "correct_answer": "B",
+      "explanation": "NBA örnekleri **Magic Johnson, Michael Jordan ve Larry Bird**'dür; Pele futbolcu, Pat Riley ve Perkins antrenördür.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Magic Johnson, Michael Jordan ve Larry Bird NBA’de liderlik vasıfları ile takımlarının şampiyonluklar kazanmasında rol oynamışlardır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q108",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider oyuncunun antrenörün işini kolaylaştıran davranışı nedir?",
+      "options": {
+        "A": "Takımdan ayrılması",
+        "B": "Antrenörün kararlarını eleştirmesi",
+        "C": "Antrenörün direktiflerini karşılaşmada arkadaşlarına hatırlatması ve yönlendirmesi",
+        "D": "Yalnızca kendi oyununa odaklanması",
+        "E": "Basına açıklama yapması"
+      },
+      "correct_answer": "C",
+      "explanation": "Lider oyuncu **direktifleri hatırlatıp yönlendirerek** antrenörün işini kolaylaştırır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 56,
+        "pdf_page": 64,
+        "quote": "Lider oyuncunun antrenörün verdiği direktifleri karşılaşma sırasında arkadaşlarına hatırlatma, yönlendirme antrenörün işini kolaylaştıracaktır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q109",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Her spor branşında kullanılan iletişim modelinde gerçekleşen iletişim aşamaları hangileridir?",
+      "options": {
+        "A": "Sözlü ve dijital",
+        "B": "Yalnızca sözlü",
+        "C": "Sadece yazılı",
+        "D": "Yazılı, sözlü, görsel",
+        "E": "Yalnızca görsel"
+      },
+      "correct_answer": "D",
+      "explanation": "İletişimin tüm aşamaları **yazılı, sözlü, görsel** olarak gerçekleşir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "iletişimin tüm aşamaları (yazılı, sözlü, görsel) gerçekleşmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q110",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün müsabaka sonrasında da sporcularla doğru iletişime geçmesi neden gereklidir?",
+      "options": {
+        "A": "Hakem kararı gereği",
+        "B": "Basın istediği için",
+        "C": "Yönetim zorunlu kıldığı için",
+        "D": "Bir sonraki karşılaşmaya hazırlığın altyapısı bu iletişime bağlı olduğu için",
+        "E": "Sporcular maaş istediği için"
+      },
+      "correct_answer": "D",
+      "explanation": "Bir sonraki karşılaşmaya **hazırlığın altyapısı** bu iletişime bağlıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Bunun sebebi, bir sonraki karşılaşmada sporcuların hazırlıklı olmasının altyapısının bu esnada yapılan iletişime bağlı olmasıdır."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q111",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Çalışkan (2001)'a göre iletişim gruplarında grubun amaçları ancak nasıl bir ortamda gerçekleşir?",
+      "options": {
+        "A": "Güvenli, destek verici ve her üyenin kendini rahatça anlatabildiği",
+        "B": "Rekabetçi ve baskıcı",
+        "C": "Yalnızca antrenörün konuştuğu",
+        "D": "Sessiz ve kapalı",
+        "E": "Cezaların yoğun olduğu"
+      },
+      "correct_answer": "A",
+      "explanation": "Amaçlar **güvenli, destek verici, rahat** bir ortamda gerçekleşir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Bu amaçların gerçekleşmesi ancak güvenli destek verici ve her üyenin kendisini rahatça anlatabildiği bir ortamda olur"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q112",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İletişim yeteneğinden faydalanmak için iki tarafın da nasıl olması gerekir?",
+      "options": {
+        "A": "Sabırlı, anlayışlı ve karşılıklı güven duygusuna sahip",
+        "B": "Rekabetçi ve sabırsız",
+        "C": "Kayıtsız",
+        "D": "Yalnızca otoriter",
+        "E": "Sadece eleştirel"
+      },
+      "correct_answer": "A",
+      "explanation": "İki taraf da **sabırlı, anlayışlı ve karşılıklı güvene** sahip olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "iki tarafın da çok sabırlı, anlayışlı ve karşılıklı güven duygusuna sahip olması gerekmektedir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q113",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İletişim becerisinde en iyiyi yakalamaya çalışan antrenörler ne geliştirmelidir?",
+      "options": {
+        "A": "Sadece yazılı talimatları",
+        "B": "Yalnızca anlaşılır olmayı",
+        "C": "Mesajları doğru iletme ve gelen mesajları doğru anlayabilme kabiliyetlerini",
+        "D": "Sporculardan uzak durmayı",
+        "E": "Yalnızca yüksek sesle konuşmayı"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenör **mesajları doğru iletme ve anlama** kabiliyetini geliştirmelidir; sadece anlaşılır olmak yeterli değildir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Antrenörün sadece anlaşılır olma anlamında çaba göstermesi yeterli bir durum değildir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q114",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Atlıoğlu ve Şahin (2002)'e göre lider olmak için gereken özgüven nasıl oluşur?",
+      "options": {
+        "A": "Yalnızca başarıyla",
+        "B": "Tekrar tekrar yapmak, başarısızlık ve hatalardan ders çıkarmak, yeni bilgiler öğrenmekle",
+        "C": "Sadece yaşla",
+        "D": "Doğuştan gelir",
+        "E": "Sadece unvanla"
+      },
+      "correct_answer": "B",
+      "explanation": "Özgüven **tekrar, başarısızlık ve hatalardan ders, yeni bilgi** ile oluşur.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Lider olmak için gereken özgüven tekrar tekrar yapmaktan, başarısızlıktan, hatalarından ders çıkarmaktan, yeni bilgiler öğrenip ve tekrardan yaparak oluşur."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q115",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Örnek model olma bileşeninde liderin hareketleri ile sözleri arasında ne olmalıdır?",
+      "options": {
+        "A": "Rekabet",
+        "B": "Çelişki",
+        "C": "İlgisizlik",
+        "D": "Uyum",
+        "E": "Mesafe"
+      },
+      "correct_answer": "D",
+      "explanation": "Liderin **hareketleri ile sözleri uyumlu** olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Bunun yanında hareketler ile sözler uyumluluk göstermelidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q116",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir antrenörün farklı bir kursa ya da ülkeye gidip çalışması hangi bileşen açısından yaratıcılığını geliştirir?",
+      "options": {
+        "A": "Lider oyuncu bulma",
+        "B": "Vizyon birliği",
+        "C": "Yeteneklerin farklılığı",
+        "D": "Düzen değişikliği",
+        "E": "Oyuncu potansiyeli"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **düzen değişikliği** konusunda yaratıcılığı geliştirir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "Bir antrenörün farklı kursa ya da farklı bir ülkeye gidip orada çalışması düzen değişikliği konusunda yaratıcılığını her daim geliştirecek"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q117",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Düzen değişikliğinin sonucu nedir?",
+      "options": {
+        "A": "Hiçbir etkisi yoktur",
+        "B": "Oyuncuları olumsuz etkiler",
+        "C": "Yalnızca yönetime fayda sağlar",
+        "D": "Hem antrenörlere hem oyunculara olumlu dönüş sağlar",
+        "E": "Yalnızca antrenöre zarar verir"
+      },
+      "correct_answer": "D",
+      "explanation": "Düzen değişikliği **hem antrenörlere hem oyunculara olumlu** dönüş sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 57,
+        "pdf_page": 65,
+        "quote": "düzen değişikliği hem antrenörlere hem de oyunculara olumlu bir dönüş sağlamalarına sebep olmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q118",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Belirlenmiş hedeflere ulaşmak için resmî ya da gayriresmî yollardan grup üyelerini etki altına alma kabiliyetine ne denir?",
+      "options": {
+        "A": "Liderlik",
+        "B": "Koordinasyon",
+        "C": "Planlama",
+        "D": "Denetim",
+        "E": "Bürokrasi"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **liderliğe** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "Liderlik, resmî ya da gayriresmî yollardan çıkılarak belirlenmiş hedeflere ulaşmak için grup üyelerini etki altına alma kabiliyetidir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q119",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Lider nasıl tanımlanır?",
+      "options": {
+        "A": "Hakem",
+        "B": "Yalnızca emir veren kişi",
+        "C": "Bir grup insanı belirli amaçlar için etrafında toplayarak etkileyen ve yol gösteren kişi",
+        "D": "Sadece bütçeyi yöneten kişi",
+        "E": "Grubun en yaşlı üyesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Lider grubu **etrafında toplayıp etkileyen ve yol gösteren** kişidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "nereye ve nasıl gidileceğine dair takipçilerine her daim yol gösteren kişidir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q120",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lider olmanın gerekliliği yönetici pozisyonundan neyle ayrılır?",
+      "options": {
+        "A": "Unvanla",
+        "B": "Ceza yetkisiyle",
+        "C": "Daha yüksek maaşla",
+        "D": "Görev ve yetkilerin ötesinde eğitici olmak, inisiyatif almak, bilgi ve beceri aktarmak",
+        "E": "Daha fazla tatille"
+      },
+      "correct_answer": "D",
+      "explanation": "Lider **eğitici olmak, inisiyatif almak, bilgi-beceri aktarmakla** ayrılır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "eğitici olmak, inisiyatif almak, beceri ve bilgisini aktarmak olarak ayrılmaktadır"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q121",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörü diğer antrenörlerden ayıran özellikler arasında hangisi sayılır?",
+      "options": {
+        "A": "Sporcularını birbirine düşürmesi",
+        "B": "Bireyleri göz ardı etmesi",
+        "C": "Sporcularına aidiyet duygusunu aşılaması",
+        "D": "İletişimi kısıtlaması",
+        "E": "Dürüstlüğü ikinci plana atması"
+      },
+      "correct_answer": "C",
+      "explanation": "**Aidiyet duygusu aşılayan**, birlik-beraberlik ve dürüstlüğü koruyan antrenör ayrılır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Lider Antrenörün Başarı Bileşenleri",
+        "page": 58,
+        "pdf_page": 66,
+        "quote": "sporcularına aidiyet duygusunu aşılayan, birlik ve beraberlik ile dürüstlük ilkesini elden bırakmadan"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q122",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Lideri lider yapan vasıflarla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Yalnızca fiziksel vasıflar önemlidir",
+        "B": "Her liderde tüm vasıflar bulunur",
+        "C": "Vasıfların hiçbiri gerekli değildir",
+        "D": "Vasıflar sadece doğuştandır",
+        "E": "Bir liderde bütün vasıfların toplanması mümkün değildir"
+      },
+      "correct_answer": "E",
+      "explanation": "Bütün vasıfların bir liderde toplanması **mümkün değildir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Bir liderde bütün bu vasıfların toplanması ne yazık ki mümkün değildir."
+      }
+    },
+    {
+      "id": "SPY2-B3-Q123",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Liderdeki mevcut vasıfların ona ne kazandırması gerekir?",
+      "options": {
+        "A": "Sadece şöhret",
+        "B": "Yalnızca para",
+        "C": "Korku",
+        "D": "Ayrıcalık",
+        "E": "Saygı, direktif verme ve teşvik etme özelliği"
+      },
+      "correct_answer": "E",
+      "explanation": "Vasıflar lidere **saygı, direktif verme ve teşvik** özelliği kazandırmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Liderlik Fonksiyonları",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "mevcut vasıflarının liderde bir saygı, direktif verme ve teşvik etme özelliği kazandırması gerekir"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q124",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "I- Antrenörlük stili (l), II- Sporcu (a), III- Durum (s). Yukarıdaki ifadelerin hangisi durumsallık yaklaşımına göre antrenör bakımından liderlik formülünde yer alır?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "correct_answer": "E",
+      "explanation": "L = l x a x s formülünde **antrenörlük stili, sporcu ve durumun** üçü de yer alır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "Yukarıdaki ifadelerin hangisi durumsallık yaklaşımına göre antrenör bakımından liderlik formülünde yer alır?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q125",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"------- görevi ilk etapta oyuncularını önemsemesi ile başlar.\" Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru olarak tamamlar?",
+      "options": {
+        "A": "Oyuncu",
+        "B": "Kulüp yöneticisi",
+        "C": "Antrenör",
+        "D": "Müdür",
+        "E": "Menejer"
+      },
+      "correct_answer": "C",
+      "explanation": "**Antrenörün** görevi ilk etapta oyuncularını önemsemesi ile başlar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "“------- görevi ilk etapta oyuncularını önemsemesi ile başlar.”"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q126",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Lider antrenörlerin davranışları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Lider antrenörler bulundukları kurum içinde başarılı organizasyon, iletişim ve planlama için çalışırken arkadaşlık, yakınlık, güven, saygı ve sevgi ortamını da kurum içinde yerleştirmelidirler.",
+        "B": "Lider antrenörler sporcularının hedefler belirlemelerine ve belirledikleri hedefleri başarmaları için yollar göstermeye her daim yardımcı olmalıdırlar.",
+        "C": "Lider antrenörler beraber çalıştıkları yardımcı antrenörleri ile her türlü bilgi alışverişine girmeli ve takım ile ilgili taktik, teknik ve diğer konularda tartışmaktan kaçınmamalıdırlar.",
+        "D": "Lider antrenörleri ile diğer başarılı lider antrenörlerin birbirlerinden farklı özellikleri bulunmamaktadır.",
+        "E": "Antrenörler başarılı liderlerde gördükleri ve sahip olmak istedikleri özellikleri sonradan geliştirip öğrenebilirler."
+      },
+      "correct_answer": "D",
+      "explanation": "Bütün başarılı liderlerin **birbirinden değişik ve ayrı özellikleri** vardır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "Lider antrenörlerin davranışları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q127",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi lider antrenörün etkileşim içinde bulunduğu paydaşlarından biri değildir?",
+      "options": {
+        "A": "Spor muhabiri",
+        "B": "Sporcu",
+        "C": "Fakülte ve öğrenciler",
+        "D": "Eski sporcular",
+        "E": "Taraftar"
+      },
+      "correct_answer": "A",
+      "explanation": "**Spor muhabiri** antrenörün paydaşları arasında yer almaz.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "Aşağıdakilerden hangisi lider antrenörün etkileşim içerisinde bulunduğu paydaşlarından biri değildir?",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q128",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"İster lider tanımlanırken güç ve kontrol vurgulansın, isterse grup ön plana çıkarılsın, varılmak istenilen tek nokta; bazı insanların doğal liderler olduğu ve bu doğal liderleri başkalarından ayıran yeteneklere ve fiziksel özelliklere sahip oldukları düşüncesidir. Zekâ, ileri görüşlü olabilme, karar verme ve dürüstlük, özgüven, yaş, boy vb. nitelikleri olan antrenörler, sporcular açısından başarılı olarak kabul görmektedirler.\" şeklindeki ifade aşağıdaki yaklaşımlardan hangisini tanımlar?",
+      "options": {
+        "A": "Bilimsel yaklaşım",
+        "B": "Davranışsal yaklaşım",
+        "C": "Özellikler yaklaşım",
+        "D": "Durumsallık yaklaşım",
+        "E": "Yönetim süreci yaklaşımı"
+      },
+      "correct_answer": "C",
+      "explanation": "Doğal liderlik ve kişisel nitelikler **özellikler yaklaşımına** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "şeklindeki ifade aşağıdaki yaklaşımlardan hangisini tanımlar?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q129",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"Liderlikte bu yaklaşımın odak noktası, liderin sergilemiş olduğu davranış biçimleridir. Liderliğin kişiye özel bir husus olmasından ziyade, liderin grup/takım üyeleriyle ilişkilerinden kaynaklanan bir davranış tarzı olduğu düşünülmektedir.\" şeklindeki ifade aşağıdaki kavramlardan hangisini tanımlar?",
+      "options": {
+        "A": "Yönetim süreci yaklaşımı",
+        "B": "Durumsallık yaklaşım",
+        "C": "Özellikler yaklaşım",
+        "D": "Bilimsel yaklaşım",
+        "E": "Davranışsal yaklaşım"
+      },
+      "correct_answer": "E",
+      "explanation": "Odak noktası davranış biçimleri olan yaklaşım **davranışsal yaklaşımdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 59,
+        "pdf_page": 67,
+        "quote": "şeklindeki ifade aşağıdaki kavramlardan hangisini tanımlar?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q130",
+      "card_ids": [
+        "C016",
+        "C027"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi liderlik fonksiyonlarından biri değildir?",
+      "options": {
+        "A": "Kontrol fonksiyonu",
+        "B": "Grup temsilcisi fonksiyonu",
+        "C": "Vizyon birliği fonksiyonu",
+        "D": "Koordinatörlük fonksiyonu",
+        "E": "Örnek olma fonksiyonu"
+      },
+      "correct_answer": "C",
+      "explanation": "**Vizyon birliği** bir liderlik fonksiyonu değil, lider antrenörün başarı bileşenidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 60,
+        "pdf_page": 68,
+        "quote": "Aşağıdakilerden hangisi liderlik fonksiyonlarından biri değildir?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q131",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"Bir antrenör yeterince etkili ise gerekli durumlarda, sporcunun ailesinden bir fert, akraba ve bunların yanı sıra bir psikolog olabilmelidir. Antrenörün bu özellikleri belirli bir süreç içinde sporcuların istenen başarı motivasyon ve performanslara erişmelerine yardımcı olacaktır.\" şeklindeki ifade liderlik fonksiyonlarından hangisini tanımlar?",
+      "options": {
+        "A": "Güven sağlama fonksiyonu",
+        "B": "Sorun çözücü veya danışmanlık fonksiyonu",
+        "C": "Liderin ferdi sorumluluk fonksiyonu",
+        "D": "Liderin özür yüklenme fonksiyonu",
+        "E": "Liderin dostluğu pekiştirici fonksiyonu"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu ifade **sorun çözücü veya danışman (arkadaş)** fonksiyonunu tanımlar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 60,
+        "pdf_page": 68,
+        "quote": "şeklindeki ifade liderlik fonksiyonlarından hangisini tanımlar?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q132",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "\"Sorunlar ile karşılaşıldığı zaman olumlu ve iyimser tavır takınmak ile bir lider izleyicileri üzerinden güven duygusu uyandırabilir. Sağlam bir güven duygusu içinde olma örgütün, amaç ve başarıya ulaşmasında anahtar bir rol oynamaktadır.\" şeklindeki ifade liderlik fonksiyonlarından hangisini tanımlar?",
+      "options": {
+        "A": "Hedef belirleme fonksiyonu",
+        "B": "Planlama fonksiyonu",
+        "C": "Kontrol fonksiyonu",
+        "D": "Liderin güven sağlama fonksiyonu",
+        "E": "Grup temsilcisi fonksiyonu"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu ifade **güven sağlama** fonksiyonunu tanımlar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 60,
+        "pdf_page": 68,
+        "quote": "şeklindeki ifade liderlik fonksiyonlarından hangisini tanımlar?"
+      }
+    },
+    {
+      "id": "SPY2-B3-Q133",
+      "card_ids": [
+        "C027",
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi lider antrenörün başarı bileşenlerinden biri değildir?",
+      "options": {
+        "A": "Vizyon birliği",
+        "B": "Yeteneklerin farklılığı",
+        "C": "Lider oyuncu bulma",
+        "D": "Oyuncular ile iletişim",
+        "E": "Hakemlik fonksiyonu"
+      },
+      "correct_answer": "E",
+      "explanation": "**Hakemlik (hakem ve arabulucu)** bir liderlik fonksiyonudur, başarı bileşeni değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 60,
+        "pdf_page": 68,
+        "quote": "Aşağıdakilerden hangisi lider antrenörün başarı bileşenlerinden biri değildir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        49
+      ],
+      "card_ids": [
+        "C001",
+        "C002",
+        "C003"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q001",
+        "SPY2-B3-Q002",
+        "SPY2-B3-Q003",
+        "SPY2-B3-Q004",
+        "SPY2-B3-Q005",
+        "SPY2-B3-Q006",
+        "SPY2-B3-Q007",
+        "SPY2-B3-Q008",
+        "SPY2-B3-Q009",
+        "SPY2-B3-Q010",
+        "SPY2-B3-Q011"
+      ]
+    },
+    {
+      "section": "Sporda Liderlik Fonksiyonları",
+      "pages": [
+        50,
+        51,
+        58,
+        61
+      ],
+      "card_ids": [
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C032",
+        "C034"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q012",
+        "SPY2-B3-Q013",
+        "SPY2-B3-Q014",
+        "SPY2-B3-Q015",
+        "SPY2-B3-Q016",
+        "SPY2-B3-Q017",
+        "SPY2-B3-Q018",
+        "SPY2-B3-Q019",
+        "SPY2-B3-Q020",
+        "SPY2-B3-Q021",
+        "SPY2-B3-Q022",
+        "SPY2-B3-Q023",
+        "SPY2-B3-Q024",
+        "SPY2-B3-Q025",
+        "SPY2-B3-Q026",
+        "SPY2-B3-Q027",
+        "SPY2-B3-Q028",
+        "SPY2-B3-Q029",
+        "SPY2-B3-Q030",
+        "SPY2-B3-Q031",
+        "SPY2-B3-Q118",
+        "SPY2-B3-Q119",
+        "SPY2-B3-Q122",
+        "SPY2-B3-Q123"
+      ]
+    },
+    {
+      "section": "Özellikler Yaklaşımı",
+      "pages": [
+        51
+      ],
+      "card_ids": [
+        "C009",
+        "C010"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q033",
+        "SPY2-B3-Q034",
+        "SPY2-B3-Q035",
+        "SPY2-B3-Q036",
+        "SPY2-B3-Q037",
+        "SPY2-B3-Q038"
+      ]
+    },
+    {
+      "section": "Davranışsal Yaklaşım",
+      "pages": [
+        51,
+        52
+      ],
+      "card_ids": [
+        "C011",
+        "C012"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q039",
+        "SPY2-B3-Q040",
+        "SPY2-B3-Q041",
+        "SPY2-B3-Q042",
+        "SPY2-B3-Q043",
+        "SPY2-B3-Q044",
+        "SPY2-B3-Q045"
+      ]
+    },
+    {
+      "section": "Durumsallık Yaklaşımı",
+      "pages": [
+        52,
+        53
+      ],
+      "card_ids": [
+        "C013",
+        "C014",
+        "C015"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q046",
+        "SPY2-B3-Q047",
+        "SPY2-B3-Q048",
+        "SPY2-B3-Q049",
+        "SPY2-B3-Q050",
+        "SPY2-B3-Q051",
+        "SPY2-B3-Q052",
+        "SPY2-B3-Q053",
+        "SPY2-B3-Q054",
+        "SPY2-B3-Q055",
+        "SPY2-B3-Q056",
+        "SPY2-B3-Q057",
+        "SPY2-B3-Q058",
+        "SPY2-B3-Q059"
+      ]
+    },
+    {
+      "section": "Liderlik Fonksiyonları",
+      "pages": [
+        53,
+        54,
+        55
+      ],
+      "card_ids": [
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q060",
+        "SPY2-B3-Q061",
+        "SPY2-B3-Q062",
+        "SPY2-B3-Q063",
+        "SPY2-B3-Q064",
+        "SPY2-B3-Q065",
+        "SPY2-B3-Q066",
+        "SPY2-B3-Q067",
+        "SPY2-B3-Q068",
+        "SPY2-B3-Q069",
+        "SPY2-B3-Q070",
+        "SPY2-B3-Q071",
+        "SPY2-B3-Q072",
+        "SPY2-B3-Q073",
+        "SPY2-B3-Q074",
+        "SPY2-B3-Q075",
+        "SPY2-B3-Q076",
+        "SPY2-B3-Q077",
+        "SPY2-B3-Q078",
+        "SPY2-B3-Q079",
+        "SPY2-B3-Q080",
+        "SPY2-B3-Q081",
+        "SPY2-B3-Q082",
+        "SPY2-B3-Q083",
+        "SPY2-B3-Q084",
+        "SPY2-B3-Q085",
+        "SPY2-B3-Q086",
+        "SPY2-B3-Q087",
+        "SPY2-B3-Q088",
+        "SPY2-B3-Q089",
+        "SPY2-B3-Q090",
+        "SPY2-B3-Q091",
+        "SPY2-B3-Q092",
+        "SPY2-B3-Q093",
+        "SPY2-B3-Q094",
+        "SPY2-B3-Q095",
+        "SPY2-B3-Q096"
+      ]
+    },
+    {
+      "section": "Lider Antrenörün Başarı Bileşenleri",
+      "pages": [
+        56,
+        57,
+        58
+      ],
+      "card_ids": [
+        "C027",
+        "C028",
+        "C029",
+        "C030",
+        "C031",
+        "C033"
+      ],
+      "question_ids": [
+        "SPY2-B3-Q097",
+        "SPY2-B3-Q098",
+        "SPY2-B3-Q099",
+        "SPY2-B3-Q100",
+        "SPY2-B3-Q101",
+        "SPY2-B3-Q102",
+        "SPY2-B3-Q103",
+        "SPY2-B3-Q104",
+        "SPY2-B3-Q105",
+        "SPY2-B3-Q106",
+        "SPY2-B3-Q107",
+        "SPY2-B3-Q108",
+        "SPY2-B3-Q109",
+        "SPY2-B3-Q110",
+        "SPY2-B3-Q111",
+        "SPY2-B3-Q112",
+        "SPY2-B3-Q113",
+        "SPY2-B3-Q114",
+        "SPY2-B3-Q115",
+        "SPY2-B3-Q116",
+        "SPY2-B3-Q117",
+        "SPY2-B3-Q120",
+        "SPY2-B3-Q121"
+      ]
+    },
+    {
+      "section": "Sporda Liderlik Yaklaşımları",
+      "pages": [
+        51
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPY2-B3-Q032"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        59,
+        60
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPY2-B3-Q124",
+        "SPY2-B3-Q125",
+        "SPY2-B3-Q126",
+        "SPY2-B3-Q127",
+        "SPY2-B3-Q128",
+        "SPY2-B3-Q129",
+        "SPY2-B3-Q130",
+        "SPY2-B3-Q131",
+        "SPY2-B3-Q132",
+        "SPY2-B3-Q133"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 61,
+      "pdf_page": 69,
+      "note": "Yanıt anahtarı 1E 2C 3D 4A 5C 6E 7C 8B 9D 10E metinle uyumlu."
+    },
+    {
+      "page": 61,
+      "pdf_page": 69,
+      "note": "Araştır 2 yanıtındaki lider vasıfları C034 kartına alındı. Bölüm özetindeki lider/liderlik tanımları C032-C033 kartlarına alındı."
+    },
+    {
+      "page": 51,
+      "pdf_page": 59,
+      "note": "Şekil 3.1 (Antrenör (Lider) ve Çevresi, Yukl 1981) paydaşları C008 kartında listelendi."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

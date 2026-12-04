@@ -1,0 +1,4850 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SOO2",
+    "title": "Sporda Öğrenme ve Öğretme II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SOO2-B5",
+    "number": 5,
+    "title": "Ölçme ve Değerlendirme II",
+    "pages": [
+      104,
+      129
+    ],
+    "pdf_pages": [
+      112,
+      137
+    ],
+    "keywords": [
+      "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+      "Gözlem Araçları",
+      "Standardize Beceri Testleri"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Hata, Hata Kaynakları ve Türleri",
+        "text": "Hata kaynaklarını tanımlayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Hata, Hata Kaynakları ve Türleri",
+        "text": "Hata türlerini açıklayabilme"
+      },
+      {
+        "id": 3,
+        "title": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "text": "Ölçme aracının güvenirliğini açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "text": "Ölçme aracının geçerliğini açıklayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "text": "Ölçme aracının kullanışlılığını açıklayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "text": "Sporda gözleme dayalı ölçme araç ve yöntemlerini açıklayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "text": "Sporda gözleme dayalı ölçme araç ve yöntemlerini belirleyebilme"
+      },
+      {
+        "id": 8,
+        "title": "Branşa Özgü Standardize Beceri Testleri",
+        "text": "Branşa özgü standardize beceri testlerini açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Giriş: Üç Öğrenme Alanında Ölçme",
+      "content": "Antrenörler sporcuların yalnızca **psikomotor** alan davranışlarını değil, aynı zamanda **bilişsel ve duyuşsal** alan gelişimlerini de hedeflemelidir. Sporcuyu **bir bütün olarak** ele alan antrenörler, sporcunun her alandaki gelişimini takip edebilmek için bu özellikleri **belirli aralıklarla** ölçmelidir. Bölümde önce ölçme sonuçlarına karışan hata kavramı, sonra ölçme araçlarının sahip olması gereken nitelikler, ardından antrenörlerin motorsal becerileri ve duyuşsal alan davranışlarını ölçebilecekleri bazı ölçme araçlarını nasıl geliştirip uygulayacakları ve son olarak branşlara özgü **standardize beceri testleri** ele alınır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Giriş",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Antrenörler, sporcuların yalnızca psikomotor alan davranışlarını değil, aynı zamanda bilişsel ve duyuşsal alan gelişimlerini de hedeflemelidirler."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Ölçmede Hata",
+      "content": "Ölçülen özelliğin ölçüm sonuçları ile **gerçekteki değerinin** birbirinden farklı olma durumuna **ölçmede hata** denir. Tüm ölçme işlemlerinin **bir miktar hata** içerdiği varsayılır. Ölçmeyi yapan kişiler olarak antrenörler bu hataların miktarını **en aza indirme** çabasında olmalı ve bu doğrultudaki tedbirlerin farkında olmalıdır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçülen özelliğin ölçüm sonuçları ile gerçekteki değerinin birbirinden farklı olma durumuna ölçmede hata denir."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Hata Kaynakları",
+      "content": "Ölçme sonuçlarında hata **ölçmeyi yapan kişi** ya da gruptan, **ölçme yapılan ortamdan**, **ölçme aracından** veya **ölçülen özellikten** kaynaklanıyor olabilir. Ölçme yapan kişi (teknik direktör, antrenör, kondisyoner) yorgunluk, uykusuzluk, dikkatsizliği, **yanlı davranma** eğilimi gibi sebeplerle hata yapabilir. Ölçme yapılan ortamın **ısı, ışık, ses, zemin**, malzeme gibi koşulları açısından en iyi performansın ortaya konulamadığı durumlarda sonuçlara hata karışabilir. Ölçme aracı hatalı ölçüyor olabilir; ölçülen özelliğe uygun, geçerli ve güvenilir bir ölçme aracı kullanılmalıdır. Ölçülen özellikten (kişiden) kaynaklı hata da olabilir: kişinin ölçme günü ve saatinde yorgun, hasta, dikkatsiz, uykusuz, sakat olması sonuçların gerçeği yansıtmamasına neden olabilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçmede ortaya çıkan hatanın birkaç farklı kaynağı olabilir."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Hata Türleri",
+      "content": "Ölçme sonuçlarına farklı kaynaklardan karışabilecek hatalar **üç çeşittir**: sabit hata, sistematik hata ve tesadüfi hata.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçme sonuçlarına farklı kaynaklardan karışabilecek hatalar üç çeşittir."
+      },
+      "table": {
+        "columns": [
+          "Hata türü",
+          "Tanım",
+          "Örnek"
+        ],
+        "rows": [
+          [
+            "Sabit hata",
+            "Her ölçme sonucunu aynı düzeyde ve aynı yönde etkiler; hatanın yönü ve miktarı bellidir",
+            "Baskülün tüm sporcuları iki kg fazla tartması"
+          ],
+          [
+            "Sistematik hata",
+            "Ölçülen büyüklüğe ve ölçme koşullarına bağlı olarak sistematik biçimde değişkenlik gösterir; yalnızca belli durumlarda karışır",
+            "Baskülün 60 kg'a kadar doğru, 60 kg'dan fazlasını iki kg fazla tartması"
+          ],
+          [
+            "Tesadüfi hata",
+            "Yönü, miktarı ve kaynağı belli olmayan, sonuçlara rastgele karışan hata; tespit etmesi en güç hata",
+            "Uykusuz ve yorgun antrenörün bazı koşu sürelerini doğru, bazılarını az, bazılarını fazla ölçmesi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Sabit, Sistematik ve Tesadüfi Hatanın Ayırt Edici Yönleri",
+      "content": "Sabit hatada hatanın miktarı (iki kg) ve yönü (fazla tartma) **tüm ölçümler için aynıdır**. Sistematik hatada da hatanın miktarı ve yönü bellidir; ancak hata **yalnızca belli durumlarda** (örnekte **60 kg**'ın üzerindeki ağırlıklarda) ölçme sonuçlarına karışır. Tesadüfi hatada hatanın miktarı da yönü de belli değildir; bu nedenle **tespit etmesi en güç** hata tesadüfi hatadır denilebilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu nedenle tespit etmesi en güç hata tesadüfi hatadır denilebilir."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+      "content": "Bir sporcunun performansına dair hangi elementi ölçmek istersek isteyelim kullanacağımız ölçme aracının ölçmek istediğimiz özelliği **doğru ölçtüğüne** emin olmalıyız. Bir ölçme aracının ölçülmek istenen özelliği hatasız ya da **minimum hata** ile ölçebilmesi için sahip olması gereken bazı nitelikler vardır: **güvenirlik, geçerlik ve kullanışlılık**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu nitelikler; güvenirlik, geçerlik ve kullanışlılıktır."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Ölçmede Güvenirlik",
+      "content": "Bir ölçme aracının hatalardan arınık biçimde **tutarlı ölçümler** yapması o ölçme aracının güvenirlik düzeyini belirler. Ölçme aracı farklı zamanlarda aynı özelliği ölçtüğünde **aynı ya da çok benzer** sonuçlar veriyorsa güvenirliğinin yüksek olduğu söylenebilir. Örneğin aynı uzun atlama mesafesinin farklı zamanlarda **aynı metreyle** ölçülmesi ve aynı sonucun bulunması durumunda metrenin güvenirliğinin yüksek olduğu söylenebilir. Güvenirlik verilerin birbiriyle tutarlılığına ilişkin bir dereceleme olduğu için **bir düzey olarak** hesaplanabilir (yüksek, orta ya da düşük düzeyde). Güvenirliği sınamak için kullanılan yöntemlerden bazıları **test tekrar-test** yöntemi, paralel formlar yöntemi, **puanlayıcı güvenirliği** ve iç tutarlık sınamak için kullanılan yöntemlerdir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bir ölçme aracının, hatalardan arınık biçimde tutarlı ölçümler yapması, o ölçme aracının güvenirlik düzeyini belirler."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Ölçmede Geçerlik",
+      "content": "Geçerlik, bir ölçme aracının ölçmeyi amaçladığı özelliği **başka özelliklerle karıştırmadan** **tam ve doğru** olarak ölçebilmesidir. Bir atletin uzun atlama mesafesi metre ile ölçülürken metrenin ölçülmek istenen özellik olan **uzunluğu** başka özelliklerle karıştırmadan doğru biçimde ölçmesi geçerliğe örnektir. Güvenirlik gibi geçerlik de tamamen **var ya da yok** şeklinde ifade edilmez; yüksek, orta ya da düşük düzey gibi bir dereceleme şeklinde ifade edilir. Geçerliği belirlemenin farklı yolları vardır: **kapsam, ölçüt, yapı ve görünüş** geçerliği.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Geçerlik kavramı, bir ölçme aracının ölçmeyi amaçladığı özelliği, başka özelliklerle karıştırmadan tam ve doğru olarak ölçebilmesi anlamına gelir."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Hata Türlerinin Güvenirlik ve Geçerliğe Etkisi",
+      "content": "Sabit ve sistematik hatalar **geçerliği düşürürken** tesadüfi hatalar **hem geçerliği hem güvenirliği** düşürür. Bir ölçme aracı **tesadüfi hatalardan** ne kadar arınıksa o kadar güvenilirdir; **tüm hatalardan** ne kadar arınıksa da o kadar geçerlidir denilebilir. Bir ölçme aracı sabit ve sistematik hatalardan etkilenmiş ve **güvenirliği etkilenmemiş** olabilir; fakat bu durum geçerliğini düşürür.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Sabit ve sistematik hatalar geçerliği düşürürken tesadüfi hatalar hem geçerliği hem güvenirliği düşürürler."
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Ölçmede Kullanışlılık",
+      "content": "Bir ölçme aracının sahip olması gereken **üçüncü özellik** kullanışlılıktır. Kullanışlılık, bir ölçme aracının geliştirilmesi, uygulanması ve puanlanmasının **kolay ve ekonomik** olmasını ifade eder. Hazırlık aşaması ya da uygulama uzun sürüyorsa, hazırlama veya uygulama **özel bir uzmanlık** gerektiriyorsa ve bu becerilere sahip olmayanlar aracı kullanamıyorsa, uygulamak zorsa, puan/skor elde etmek zorsa ve puanların **yorumlanması zorsa** ölçme aracının kullanışlılığından bahsedilemez. Kısaca ölçme aracı **emek, zaman ve para** açısından ekonomik olması durumunda kullanışlıdır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Yani kısaca, ölçme aracı emek, zaman ve para açısından ekonomik olması durumunda kullanışlıdır."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Sporda Gözleme Dayalı Ölçmenin Önemi",
+      "content": "Sporcuların performanslarını ölçmede ilk akla gelen parametreler sürat, dayanıklılık, kuvvet, hareketlilik gibi **temel motorik özelliklerdir**. Ancak sporcuların branşın tekniklerine yönelik beceri düzeylerini ölçmek de çok önemlidir; çünkü performansı daha iyi bir noktaya taşıyabilmek için tekniğin **en mükemmel formuna** ulaşılması gerekir. Özellikle küçük yaşlardaki sporcularda tekniğin yapılışındaki eksik ya da hataların, **teknik tamamen yerleşmeden** düzeltilmesi önemlidir. Tekniğin hangi bölümlerinin doğru, hangilerinin hatalı yapıldığını ortaya koymak öğrenmeyi kolaylaştırır ve **öğrenme süresini kısaltır**; bu nedenle antrenörler tekniklerin **ilk öğretildiği yaşlarda** tekniği ölçmeye yönelik araçlar kullanmalı ve elde ettikleri bilgileri **sporcularla paylaşmalıdır**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Bu nedenle antrenörler özellikle tekniklerin ilk öğretildiği yaşlarda tekniği ölçmeye yönelik ölçme araçları kullanmalı ve bu araçlardan elde ettikleri bilgileri sporcularla paylaşmalıdırlar."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Bilişsel ve Duyuşsal Alan Davranışlarının Ölçülmesi",
+      "content": "Sporcuların temel motorik özellikler, beceri gibi psikomotor alan davranışlarının yanında bilişsel ve duyuşsal alan davranışlarının ölçülmesi de önemlidir. **Problem çözme, öz-düzenleme**, yaratıcı düşünce gibi bilişsel alan davranışlarının ve **işbirliği, sorumluluk, fair play** gibi duyuşsal alan davranışlarının kazandırılması **bütüncül bir sporcu kimliğinin** oluşturulmasında önemlidir. Bölümde verilen gözlem araçlarının **geçerlik ve güvenirlik çalışması yapılmamıştır**; örnek niteliğindeki bu araçlar antrenörler tarafından her branşa ait her teknik için rahatlıkla hazırlanabilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Çünkü sporcuya yalnızca belli bazı psikomotor becerileri öğretmenin dışında problem çözme, öz-düzenleme, yaratıcı düşünce gibi bilişsel alan davranışlarının ve işbirliği, sorumluluk, fair play gibi duyuşsal alan davranışlarının kazandırılması da bütüncül bir sporcu kimliğinin oluşturulmasında önemli yer teşkil eder."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Gözleme Dayalı Ölçme Araçları",
+      "content": "Gözleme dayalı ölçme araçları **kontrol listeleri ve rubriklerdir** (**dereceli puanlama anahtarları**). Rubrikler analitik rubrikler (**niceliksel analitik ve niteliksel analitik**) ve **bütüncül rubrikler** olarak ayrılır. Bu araçlarda yer alan maddeler sporcular için ilgili tekniğe ya da davranışa ait bileşenlerin **ideal formunu** tanımlar; sporcunun eksik ya da hatalı bölümleri ideal formun öğeleriyle karşılaştırılarak değerlendirilebilir. Antrenörler ölçmek istedikleri davranışın niteliği ve karmaşıklığı, sporcularının **yaş düzeyi, sporcu sayısı** gibi faktörleri göz önünde bulundurarak kullanacakları ölçme aracını belirlemelidir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Yukarıda verilen tüm bu ölçme araçlarında yer alan maddeler sporcular için ilgili tekniğe ya da davranışa ait bileşenlerin ideal formunu tanımlar."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Kontrol Listeleri",
+      "content": "Kontrol listeleri bir tekniğe ilişkin becerinin **evet-hayır**, var-yok, gözlendi-gözlenmedi, yapıldı-yapılmadı, doğru-yanlış biçiminde **ikili olarak** değerlendirildiği ölçme araçlarıdır. Ölçülmek istenen özelliğe **ne derece sahip olunduğuna** ilişkin bilgi vermez; yalnızca o özelliğe **sahip olunup olunmadığı** bilgisini verir. Antrenörler bir becerinin, bilişsel ya da duyuşsal alan davranışının **anahtar öğelerini** listeler; sporcularını gözlemleyerek bu öğelerden hangilerini yapıp hangilerini yapmadıklarını işaretler.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Ölçülmek istenen özelliğe ne derece sahip olunduğuna ilişkin bilgi vermez; yalnızca o özelliğe sahip olunup olunmadığı bilgisini verir."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Kontrol Listesi Örneği: Engelli Koşu Engel Geçme",
+      "content": "Küçük yaş grupları için atletizmde engel geçme tekniğine yönelik örnek kontrol listesi koşu sırasında engelleri geçme davranışını değerlendirir. Sporcunun gösterdiği davranışlar için **EVET**, göstermediği davranışlar için **HAYIR** sütunu işaretlenir ve **toplam evet sayısına** göre değerlendirme yapılır: **0-2 evet** geliştirmeye ihtiyacı var, **3-5 evet** beceri düzeyi iyi.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "0-2 Evet: Geliştirmeye ihtiyacı var",
+        "figure_or_table": "Şekil 5.1"
+      },
+      "list": [
+        "Engele geldiğinde sıçrama ayağının tersi ayağı yana büktü mü?",
+        "Engelin üzerinde sıçrama ayağını öne uzattı mı?",
+        "Engelden geçerken sıçrama ayağının tersi kolu ile öne doğru uzandı mı?",
+        "Engele çarpmadan üzerinden geçti mi?",
+        "Dengesini kaybetmeden koşu pozisyonuna döndü mü?"
+      ]
+    },
+    {
+      "id": "C016",
+      "title": "Rubrikler (Dereceli Puanlama Anahtarları)",
+      "content": "Rubrikler, diğer ismiyle **dereceli puanlama anahtarları** da ölçülmek istenen özelliğe ilişkin anahtar öğelerin sıralanmasını içerir. Ancak **kontrol listelerinden farklı** olarak her bir anahtar öğeye **ne derece sahip** olunduğuyla ilgili bir derecelendirme yapma imkânı sağlar. Sporcunun her bir anahtar öğeye ne düzeyde sahip olduğuna ilişkin puanlama hem sayılar hem de her sayıya atfedilen bir **sözel ifade** ile yapılır. Rubrikler ölçülmek istenen özelliğin öğelerinin bir arada **bütüncül** olarak ya da her bir öğenin ayrı ayrı puanlanmasına göre **analitik** olmak üzere ikiye ayrılır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Ancak kontrol listelerinden farklı olarak, her bir anahtar öğeye ne derece sahip olunduğuyla ilgili bir derecelendirme yapma imkanı sağlar."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Analitik ve Niceliksel Analitik Rubrikler",
+      "content": "Analitik rubrikler ölçülmek istenen özelliğin her bir öğesinin **ayrı ayrı tanımlandığı**, antrenöre ve sporcuya becerinin öğelerini yapma düzeyiyle ilgili bilgi sağlayan ölçme araçlarıdır; öğelerin yapılma düzeyini betimleme biçimlerine göre **niceliksel ve niteliksel** olmak üzere iki çeşittir. Niceliksel analitik rubriklerde özelliğin her bir öğesinin **en ideal formu** maddeler hâlinde yazılır ve sporcunun bu öğelere sahip olma derecesi puanlanır. Sayısal değerin aralığı ölçmeyi ne kadar hassas yapmak istendiğine bağlıdır: kabaca puanlama için **3'lü**, daha detaylı puanlama için **5'li, 7'li** ya da daha fazla puanlama sistemi hazırlanabilir. Öğeler ne kadar çok madde ile betimlenirse ölçme **o kadar hassaslaşır**. Antrenör bu kararları sporcuların beceri seviyesi ve yaşına göre alır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Kabaca bir puanlama yapılmak isteniyorsa örneğin 3’lü puanlama yapılabilirken daha detaylı bir puanlama yapılması gereken durumlarda 5’li, 7’li ya da daha fazla puanlama sistemi hazırlanabilir."
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Niceliksel Analitik Rubrik Örneği: Voleybolda Manşet Pas",
+      "content": "Voleybolda manşet pas vuruşu yapan kişinin ölçütlere göre belirlenen davranışları yapma düzeyini ölçen dereceleme ölçeğinde puanlama **çok iyi (4)**, iyi (3), orta (2), zayıf (1) ve **gözlenmedi (0)** şeklindedir. Davranışlar **hazırlık, uygulama ve bitiriş** evreleri altında **15 maddede** toplanmıştır. Değerlendirme: 0-10 çok eksiği var, 11-20 fena değil, 21-30 orta, 31-40 iyi, 41-50 çok iyi, **51-60 mükemmel**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Çok iyi (4): Hareketi istenilen şekilde gösterdi",
+        "figure_or_table": "Şekil 5.2"
+      },
+      "table": {
+        "columns": [
+          "Evre",
+          "Örnek davranışlar"
+        ],
+        "rows": [
+          [
+            "A. Hazırlık evresi",
+            "Ayakları omuz genişliğinde açma, dizleri bükme, kolları dirseklerden bükmeme, el bileklerini bitiştirerek aynı hizaya getirme, belden öne doğru bükülme"
+          ],
+          [
+            "B. Uygulama evresi",
+            "Topun geliş yönüne adımlama ve topun altına girme, kalçayı toptan alçakta tutma, topu el bilekleri ile dirsekler arasına temas ettirme, kolları dirseklerden bükmeden topun gidiş yönüne hareket ettirme"
+          ],
+          [
+            "C. Bitiriş evresi",
+            "El bileklerinin bitişik pozisyonunu bozmama, vücudu topun gidiş yönüne hareket ettirme, topun gidiş yönüne gözlerle takip etme"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Niteliksel Analitik Rubrikler",
+      "content": "Niteliksel analitik rubriklerde ölçülmek istenen özelliğin her bir öğesi için **yalnızca en ideal form yazılmaz**; bunun yanında her bir öğe için olası daha **eksik ya da hatalı** yapılan formlar da tanımlanır. Böylece sporcunun her bir öğe için yapabileceği **olası tüm hatalar** da betimlenmiş olur. Örnek olarak **pilates topu** yardımı ile yarım mekik hareketi niteliksel analitik rubriğinde altı öğe **2, 1 ve 0** puan düzeylerinde betimlenir (örneğin 2: kalkarken kolları öne uzatma, 1: kalkarken kolları yerde tutma, 0: kalkarken kollardan destek alma). Değerlendirme: 0-3 düşük düzey, 4-7 orta düzey, **8-12 iyi düzey**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Böylece sporcunun her bir öğe için yapabileceği olası tüm hatalar da betimlenmiş olur.",
+        "figure_or_table": "Şekil 5.3"
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Bütüncül Rubrikler",
+      "content": "Bütüncül rubrikler ölçülmek istenen özelliğe ilişkin **tüm ölçütlerin bir arada** verildiği ve antrenörün ölçülecek tüm kriterleri **aynı anda değerlendirmesine** imkân veren rubriklerdir. Yarım mekik becerisine ilişkin analitik rubrik aynı beceri için bütüncül bir rubriğe **dönüştürülebilir**; bütüncül rubrikte **iyi düzey, orta düzey ve düşük düzey** sütunlarında ilgili tüm davranışlar bir arada tanımlanır (örneğin iyi düzey: dizler **90 derece** bükük ayaklarla topu tutma, topu kaydırmadan doğrulma, kolları öne uzatma, gözleri tavandaki noktaya sabitleme, kalkarken nefes verme).",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Bütüncül rubrikler ölçülmek istenen özelliğe ilişkin tüm ölçütlerin bir arada verildiği ve antrenörün ölçülecek tüm kriterleri aynı anda değerlendirmesine imkan veren rubriklerdir.",
+        "figure_or_table": "Şekil 5.4"
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Ölçme Araçlarını Uygulama Yöntemleri",
+      "content": "Antrenörler sporcularının bilişsel, duyuşsal ve psikomotor davranışlarından hangisini ya da hangilerini ölçeceklerine karar verdikten sonra **hangi ölçme aracı ile ve hangi yöntem** ile ölçeceklerine karar vermelidir. Ölçme aracının hangi yöntemle uygulanacağına karar verirken sporcuda geliştirmek istenen özellikler, **süre, sporcu yaşı ve sayısı** gibi faktörler göz önünde bulundurulmalıdır. Yöntemler **akran değerlendirme, öz-değerlendirme ve grup değerlendirme**dir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Antrenör, şimdiye kadar açıklanan ölçme araçlarının hangi yöntemle sporcuya uygulanacağına karar verirken sporcuda geliştirmek istediği özellikler, süre, sporcu yaşı ve sayısı gibi faktörleri göz önünde bulundurmalıdır."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Öz-Değerlendirme",
+      "content": "Öz-değerlendirme sporcunun **kendi performansını** kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir. Sporcunun antrenöre ihtiyaç duymadan kendi becerilerine, bilişsel ya da duyuşsal alan davranışlarına yönelik ölçme yapabilmesi hem antrenöre **zaman kazandırır** hem de sporcunun kendi performansının **sorumluluğunu almasını** sağlar. Sporcu kendi becerilerini değerlendirirken hangi öğelerin eksik ya da hatalı olduğunu **kendisi tespit edebilir**; bu da sporcunun **bilişsel gelişimine** katkı sağlar. Örnek öz-değerlendirme formu maç sırasında karşılaşılan **taktiksel problemlere** çözüm üretme becerisini 0 (bana hiç uygun değil) ile 4 (bana tamamen uygun) arasında dört madde ile değerlendirir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporcunun kendi performansını, kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir.",
+        "figure_or_table": "Şekil 5.5"
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Akran Değerlendirme",
+      "content": "Akran değerlendirme sporcunun **başka bir sporcunun** performansını kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir. Öz-değerlendirme gibi antrenöre ve sporcuya bazı avantajlar sağlar. Antrenöre ihtiyaç duymadan sporcuların birbirlerinin becerilerine, bilişsel ya da duyuşsal alan davranışlarına yönelik ölçme yapabilmesi, antrenörden geri bildirim almak için beklemelerine gerek kalmadan **akranlarından geri bildirim** almalarını sağlar; bu da **öğrenme sürecini hızlandırır**. Sporcunun bir arkadaşını **önceden belirlenmiş ölçütlere** bakarak değerlendirmesi bilişsel gelişimine katkı sağlar. Ayrıca sporcular arasında iş birliği ile çalışma imkânı yarattığı için **takım birlikteliğine** katkı sağlar.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporcunun başka bir sporcunun performansını, kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Akran Değerlendirme Örneği: Hentbolde Temel Pas",
+      "content": "**Hentbolde temel pas** akran değerlendirme formunda sporcu arkadaşının performansını **1 (çok az yaptı)**, 2 (az yaptı), 3 (orta düzey yaptı), 4 (fazla yaptı) ve 5 (çok fazla yaptı) şeklinde **altı madde** üzerinden puanlar. Maddeler: topu tutan eli başının üst arkasında; topu tutan elinin kolu omuz hizasından yukarıda; **fırlatma kolunun tersi ayakla** adım aldı; ayakları ve üst gövdesi topun gideceği hedefi gösterdi; kolu top ile birlikte omuzdan başlayarak ileri doğru hareket etti; bilek ve parmaklarıyla topa hız vererek topu fırlattı. Değerlendirme: 6-10 daha çok çalışmalı, 11-15 fena değil, 16-20 orta düzeyde, 21-25 iyi, **26-30 çok iyi**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Aşağıdaki maddeleri okuyarak, arkadaşınızın hentbol temel pas performansına ilişkin her bir maddenin karşısındaki puanı işaretleyiniz",
+        "figure_or_table": "Şekil 5.6"
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Grup Değerlendirme",
+      "content": "Grup değerlendirmede sporcular önceden antrenör tarafından belirlenmiş ölçütlere göre kendi performanslarını, akranlarının performanslarını ve her bir bireyin **takıma katkısını** değerlendirebilir. Örnek olarak **duyuşsal alan** davranışına yönelik **takım birlikteliği** grup değerlendirme formunda beş sporcu, beş madde için **her zaman (2 puan)**, bazen (1 puan) ve **hiç (0 puan)** şeklinde puanlanır. Maddeler: maç başlamadan önce bir araya gelip birbirimize cesaretlendirici sözler söyledik; maç boyunca kötü giden anlarda birbirimize moral verdik; molalarda kendi aramızda taktik konuştuk; sayı kaybettiğimiz zamanlarda da birbirimizi cesaretlendirdik; maç sonunda hatalarımızı takımca değerlendirdik. Değerlendirme: 0-3 takım ilişkileri zayıf, 4-7 orta düzey, **8-10 iyi**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Sporcular, önceden antrenör tarafından belirlenmiş ölçütlere göre kendi performanslarını, akranlarının performanslarını ve her bir bireyin takıma katkısını değerlendirebilirler.",
+        "figure_or_table": "Şekil 5.7"
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Gözlem Araçlarında Madde Yazarken Dikkat Edilecek Noktalar",
+      "content": "Antrenörler ölçme araçlarının tümünde maddeleri yazarken **yaş düzeyi arttıkça**, profesyonelleşmeye paralel olarak **madde sayısını artırmalı** ve maddelerdeki beceri tariflerini **detaylandırmalıdır**. Madde yazarken dikkat edilmesi gereken noktalar şunlardır:",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Antrenörler bu ölçme araçlarının tümünde maddeleri yazarken yaş düzeyi arttıkça, profesyonelleşmeye paralel olarak madde sayısını artırmalı ve maddelerdeki beceri tariflerini detaylandırmalıdırlar."
+      },
+      "list": [
+        "Maddelerde yer alan ifadeler antrenör ve sporcu tarafından anlaşılır olmalı.",
+        "Her bir maddede tek bir ölçüt yazılmalı; bir maddeye iki ölçüt yazılmamalı ya da aynı ölçüt iki ayrı maddede tekrarlanmamalı.",
+        "Gözlem yapan kişi (antrenör ya da sporcu) tarafından çaba harcamadan, rahatlıkla gözlemlenebilir olmalı.",
+        "Becerinin detayları tanımlanmalı; \"doğru biçimde\", \"uygun şekilde\", \"yeteri kadar\" gibi herkes tarafından farklı algılanabilecek ifadeler yerine kastedilen davranışın formu sayılar ve/veya detaylı açıklamalarla tanımlanmalı."
+      ]
+    },
+    {
+      "id": "C027",
+      "title": "Değerlendirme Sistemi Oluşturma Adımları",
+      "content": "Gözleme dayalı ölçme araçlarında sayısal değerin ne anlama geldiğini belirlemek için değerlendirme sistemi şu adımlarla oluşturulabilir: 1) Sporcunun alabileceği **en az ve en çok puan** hesaplanır (10 maddelik beşli puanlamada en düşük 10, en yüksek 50). 2) Değerlendirmenin **kaç kategorili** olacağına karar verilir (yeterli-yetersiz gibi ikili ya da iyi-orta-düşük gibi üçlü, dörtlü, beşli). 3) En yüksek ve en düşük puan arasındaki fark hesaplanır (**50 - 10 = 40**). 4) Puan aralığı miktarı için puan farkı kategori sayısına bölünür (**40 / 3 = 13,33**; küsurat yuvarlanarak 13 alınabilir). 5) En az puandan başlanarak her kategorideki puan aralığı eklenerek kategoriler belirlenir: **10-23 düşük düzey**, 24-37 orta düzey, **38-50 iyi düzey**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Örneğin üç kategorili “iyi”, “orta”, “düşük” düzey değerlendirme yapılmasına karar verildiğini varsayarsak 40 / 3 = 13,33 şeklinde her kategorideki puan aralığı miktarı hesaplanabilir."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Kategori Oluştururken Dikkat Edilecekler",
+      "content": "Kategoriler oluşturulurken her kategorideki en az ve en yüksek puan aralığı arasındaki farkların **birbirine eşit** olmasına ya da **en fazla bir puan** fark olmasına dikkat edilmelidir. Örneğin 10-23 düşük ve 24-37 orta düzey kategorilerindeki puan aralığı 13 iken 38-50 iyi düzey kategorisindeki puan aralığı **12'dir**; ölçme aracından elde edilebilecek en yüksek puan 50 olduğu için bu kategorinin en yüksek puanı da 50 ile sınırlandırılmış, puan aralığını 13 yapabilmek için **51 yapılmamıştır**. Bir kategorinin başladığı puan bir önceki kategorinin bittiği puandan **bir fazla** olmalıdır; 10-23 düşük düzey iken bir sonraki orta düzey **24'ten** başlamalıdır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Bu kategoriler oluşturulurken her kategorideki en az ve en yüksek puan aralığı arasındaki farkların birbirine eşit olmasına ya da en fazla bir puan fark olmasına dikkat edilmelidir."
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Branşa Özgü Standardize Beceri Testleri",
+      "content": "Farklı spor branşlarına özgü olarak geliştirilmiş beceri testleri bulunur. Bu testler sporcuların o branşa özgü motor becerilerini **objektif** bir biçimde ölçmeye yarayan **test bataryalarıdır**. **Geçerlik ve güvenirliği sınanmış** olan bu testler o branşın tekniklerini, o branşın **oyun ortamına en yakın** şekilde ölçer; sporcuların motorik becerilerini o branşın tekniklerine uyumlu biçimde test eder. Bu nedenle antrenörlerin kendi branşlarına yönelik oluşturulmuş, geçerli ve güvenilir beceri testlerini araştırmaları ve kullanmaları önerilir. Standardize beceri testleri çoğunlukla **dört farklı kategoride** ölçümler barındırır: **isabete dayalı** testler, tekrarlı performans testleri, tüm vücudun hareketine dayalı testler ve mesafe ya da güç performansı ölçen testler.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Bu testler sporcuların o branşa özgü motor becerilerini objektif bir biçimde ölçmeye yarayan test bataryalarıdır."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Standardize Beceri Testi Kategorileri",
+      "content": "Branşa özgü standardize beceri testlerinin **dört kategorisi** ve örnekleri aşağıdadır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Standardize beceri testleri, bünyelerinde çoğunlukla dört farklı kategoride ölçümler barındırılar."
+      },
+      "table": {
+        "columns": [
+          "Kategori",
+          "Özellik",
+          "Örnek / sınırlılık"
+        ],
+        "rows": [
+          [
+            "İsabete dayalı testler",
+            "Bir obje atma, fırlatma, topa vurma gibi becerileri içerir",
+            "Tenis forehand testi: 10 atış; file önü alana 1, file gerisi alana 2, fileye takılma veya saha dışına 0 puan"
+          ],
+          [
+            "Tekrarlı performans testleri",
+            "Sınırlandırılmış zaman diliminde tekrarlı olarak bir aktivitenin devamlılığı",
+            "Voleybol: duvardan 3 m geride, duvardaki 1x1 m kareye bir dakika manşet; oyun formuna benzemeyebilir, tekniğin bozulmuş formu sergilenebilir"
+          ],
+          [
+            "Tüm vücudun hareketine dayalı testler",
+            "Sınırlandırılmış alanda tüm vücutla görevin tamamlandığı süre ölçülür",
+            "Slalom çubukları arasında top sürme; süratli ama beceri seviyesi düşük sporcular daha iyi skor alabilir, performans/süre oranıyla önlenebilir"
+          ],
+          [
+            "Mesafe ya da güç performansı ölçen testler",
+            "Maksimum yer değiştirme veya kuvvet için nesneyi fırlatma yeteneği",
+            "Voleybol servis çizgisinden basketbol topu fırlatma; sporcu kuvvet için teknik doğruluktan ödün verebilir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Örnek Standardize Testler ve NCSU Voleybol Beceri Testi",
+      "content": "Örnek olarak Kuzey Carolina Eyalet Üniversitesi (North Carolina State University; **NCSU**) tarafından oluşturulmuş voleybol beceri testi ve Amerikan Sağlık, Beden Eğitimi, Rekreasyon ve Dans Birliği (**AAHPERD**) tarafından oluşturulmuş basketbol beceri testi verilmiştir. Voleybol becerileri test bataryası **servis, manşet pas ve parmak pas** şeklinde üç temel voleybol becerisini objektif bir şekilde ölçmek ve değerlendirmek için tasarlanmıştır. Test öğelerinde herhangi bir voleybol antrenmanının değişen ihtiyaçlarını ve hedeflerini karşılamak için değişiklikler yapılabilir; bu modifikasyonlar **file yüksekliği, ip yüksekliği** ve saha pozisyonlarındaki değişiklikleri içerebilir. Test bataryası servis testi, manşet pas testi ve parmak pas testi olmak üzere **üç testten** oluşur.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Voleybol becerileri test bataryası; servis, manşet pas ve parmak pas şeklinde üç temel voleybol becerisini objektif bir şekilde ölçmek ve değerlendirmek için tasarlanmıştır."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Voleybol Servis Testi",
+      "content": "Amaç: Servis atışlarındaki **tutarlılığı ve doğruluğu** ölçmek. Malzeme: hedef alanları işaretlemek için bant, standart voleybol topları, file (**2.41 metre** yüksekliğinde) ve voleybol sahası. Uygulama: Sporcu servis alanından **on kez** baş üstü ya da alttan servis atışı yapar (**40 olası** noktaya); bant çizgileri sahayı iki ile dört puan arasındaki değerlerle ayırır. Puanlama: Puan sistemi servis karşılamada **W şekli** göz önünde bulundurularak geliştirilmiştir. W şekli alanına yönlendirilen servisler için **en az puan (iki puan)** verilir; W şeklinin önündeki ve arkasındaki alanlara yüksek puanlar (dört puan, üç puan) verilir. Çizgilerin üstüne düşen toplara daha yüksek puan verilebilir. Fileye, antene veya sahanın dışına düşen toplara puan verilmez.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Puan sistemi, servis karşılamada W şekli göz önünde bulundurularak geliştirilmiştir.",
+        "figure_or_table": "Şekil 5.8"
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Voleybol Manşet Pas Testi",
+      "content": "Amaç: Manşet paslarının **doğruluk, yükseklik ve tutarlılığını** ölçmek. Malzemede iki direk (**8 metre** yüksekliğinde) ve tel (9.14 m) de vardır. Uygulama: Sporcu beş deneme sağ arka ve beş deneme sol arka konumdan (kenar çizgisinden 3.04 m, dip çizgiden 1.52 m) yapar; nihai puan **on denemenin** toplamıdır. Sporcu atıcıdan gelen topu filenin üzerinden (hücum çizgisinin üstünde **2.43 metre**) bir ile beş puanlık hedef alana manşetle atar. Puanlama: Çoğu hücum sisteminde pasör sahanın **sağ merkezine** hareket ettiği için buraya atılan paslar daha yüksek puan (beş, dört) getirir. Kural dışı temas, filenin altına giren toplar ve fileye temas eden veya filenin üzerinden karşı sahaya geçen toplar **sıfır puandır**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Çoğu hücum sisteminde, pasör sahanın sağ merkezine hareket eder.",
+        "figure_or_table": "Şekil 5.9"
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Voleybol Parmak Pas Testi",
+      "content": "Amaç: Yüksek parmak pas **tutarlılığı, yüksekliği ve doğruluğunu** ölçmek. Malzemede ip (**3.35 metre** uzunluğunda) kullanılır. Uygulama: Sporcunun on deneme hakkı vardır, puanlar toplanır. Sporcu orta sahadaki atıcının attığı on alttan servisi karşılar ve topu (**3.04 metre** yüksekliğindeki ip üzerinden) bir ile beş puanlık hedef alana parmak pasla atar. Puanlama yeni başlayanlar için en yaygın parmak pas biçimi olan **yüksek pas** becerisine göre oluşturulmuştur; **kenar çizgisine** uygun yükseklik ve yakınlığa sahip toplar daha yüksek puan (beş, dört), fileye veya sahanın merkezine en yakın toplar en az puan alır. Kural dışı temas (**çift dokunuşlar** dahil), ipin altına giren, dize veya fileye temas eden ve merkez çizgiyi geçen toplar sıfır puandır.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Puan sistemi, öğrencinin yeni başlayanlar için en yaygın parmak pas verme biçimi olan yüksek pas verme becerisine göre oluşturulmuştur.",
+        "figure_or_table": "Şekil 5.10"
+      }
+    },
+    {
+      "id": "C035",
+      "title": "AAHPERD Basketbol Beceri Testi",
+      "content": "Bu test bataryasının amacı seçilen basketbol becerilerinde sporcunun performansını **objektif** bir biçimde ölçmektir. AAHPERD basketbol beceri testi **10 ile 22 yaş** arasındaki katılımcılar için uygundur. Test bataryası hızlı nokta atış testi, pas testi, **kontrollü top sürme** testi ve **savunma beceri** testi olmak üzere **dört öğeden** oluşur. Yüksek puanlar basketbol becerilerinde üstün performansı ifade eder. Test alanı spor salonudur; gerekli malzeme basketbol topu, **kronometre ve konilerdir**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "AAHPERD basketbol beceri testi, 10 ile 22 yaş arasındaki katılımcılar için uygundur."
+      }
+    },
+    {
+      "id": "C036",
+      "title": "AAHPERD Hızlı Nokta Atışı Testi",
+      "content": "Her oyuncu hızlı nokta atış becerileri testinin **iki denemesini** yapar. Spor salonu merkezinden ve pota ortasından **457 cm** mesafe uzaklıkta **beş nokta** işaretlenir. Her bir oyuncudan **60 saniyelik** bir süre boyunca en az bir kez beş noktadan herhangi birinden atış yapması istenir; oyuncu kendi topunu alır ve sonraki bir noktaya topu sürer. Yapılan her atış için **iki puan**, kenardan vuran veya arkalıktan sıçrayan her başarısız atış için bir puan verilir. Nihai puan iki denemeden alınan toplam puanlardır. Hava topları veya top sürme hataları (örneğin **çift top sürme**) için puan verilmez.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Spor salonu merkezinden ve pota ortasından 457 cm mesafe uzaklıkta beş nokta işaretlenir.",
+        "figure_or_table": "Şekil 5.11"
+      }
+    },
+    {
+      "id": "C037",
+      "title": "AAHPERD Basketbol Pas Testi",
+      "content": "Sporculardan bu test için bir **göğüs atışı** atmaları istenir. Duvara her biri 0.6 metre uzaklıktaki **altı kare** (A-F) işaretlenir. **A, C ve E** hedeflerinin tabanları yerden 1.52 metre, B, D ve F'nin tabanları yerden 0.9 metre yüksekliktedir. Sporcular A hedefine yüzleri dönük olarak duvardan 2.43 metre uzakta bir çizginin arkasında durur; A'dan başlayarak F'ye kadar sırayla göğüs pası atar. Hedefi vuran veya hedef çizgileri dahilindeki her göğüs pası **iki puan**, hedefler arasında vurulan her pas **bir puandır**. Ayak çizginin üstündeyken veya göğüs pası dışında bir pas kullanıldığında puan verilmez. Üç tane 30 saniyelik deneme yapılır ve **son iki deneme** puanlama için kaydedilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Üç tane 30 saniyelik deneme yapılır ve son iki deneme puanlama için kaydedilir.",
+        "figure_or_table": "Şekil 5.12"
+      }
+    },
+    {
+      "id": "C038",
+      "title": "AAHPERD Kontrollü Top Sürme ve Savunma Beceri Testleri",
+      "content": "Top sürme testinde oyuncu birincisi deneme olmak üzere üç uygulama yapar ve **son iki uygulama** için puan alır. Serbest atış çizgisine **altı koni**nin işaretlediği bir engelli koşu parkuru oluşturulur; oyuncular her iki ayağı bitiş çizgisini geçinceye kadar **parmak uçlarını** kullanarak altı koni etrafında top sürer. Puanlar her deneme için saniyenin en yakın **0.10'una** kaydedilir ve toplam puan **iki denemede geçen toplam süre**dir. Savunma beceri testinde şerit çizgileri işaretlenir; A-F noktaları bantla işaretlenir. Sporcu A noktasında başlar, potadan uzağa bakıp **ayaklarını sola doğru kaydırarak** B'ye, oradan C, D, E ve F'ye ilerler. Her oyuncu iki deneme yapar; sonuç puanı iki denemede geçen toplam süredir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Puanlar, her deneme için saniyenin en yakın 0.10’una kaydedilir ve toplam puan, iki denemede geçen toplam süre olarak kaydedilir.",
+        "figure_or_table": "Şekil 5.13"
+      }
+    },
+    {
+      "id": "C039",
+      "title": "Araştırma: Basketbolda Pas Becerisi - Test mi Gözlem mi?",
+      "content": "**Sachanidi** vd. (2013) basketbolda pas becerisinin standardize bir beceri testi ile ölçülmesi ve antrenör gözlemi ile ölçülmesini karşılaştırmış ve genel performansla ilişkisini incelemiştir. **14-15 yaş** arası 33 sporcunun oluşturduğu üç basketbol takımı araştırmaya dahil edilmiş; pas becerisi **AAHPERD (1984)** pas testi ile ölçülmüş, üç maç videoya alınıp üç antrenörce analiz edilmiştir. Genel performans bir formülle hesaplanmıştır. Sonuçlar pas beceri testindeki performansın antrenörlerin gözlemlediği pas etkinliği ve genel performans ile **ilişkili olmadığını**, ancak pas etkinliğinin maçlardaki genel performans ile **önemli ölçüde ilişkili** olduğunu göstermiştir. Beceri ölçümü test uygulamasıyla birlikte oyun gözlemi ile de **çeşitlendirilmelidir**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "Araştırmadan elde edilen sonuçlar, pas beceri testindeki performansın, antrenörlerin gözlemlediği pas etkinliği ve formüle göre hesaplanan genel performans ile ilişkili olmadığını göstermiştir."
+      }
+    },
+    {
+      "id": "C040",
+      "title": "Geçerlik ve Güvenirlik İlişkisi",
+      "content": "Bir ölçme aracı **geçerli ise** güvenirlik gerekliliklerini de yerine getirmiş demektir. Ancak güvenilirse **mutlaka geçerlidir denilemez**. Yani yüksek düzeyde geçerliğe sahip bir ölçme aracı yüksek düzeyde güvenirliğe de sahiptir, ancak **tersi söylenemez**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Bir ölçme aracı, geçerli ise güvenirlik gerekliliklerini de yerine getirmiş demektir. Ancak güvenilirse mutlaka geçerlidir denilemez."
+      }
+    },
+    {
+      "id": "C041",
+      "title": "Hataları Azaltmak İçin Tedbirler (Araştır Yanıtı)",
+      "content": "Hataların ortadan kalkması için antrenör ölçmeyi **tek günde**, çevresel koşullar değişmeden yapıp bitirmelidir. Ölçüm **birden fazla antrenör** tarafından gözlenip beraber yapılabilir. Ölçme yapılan ortamın ısı, ışık, ses, zemin, malzeme gibi koşullar açısından uygun olmadığı durumlarda ortam uygun şekilde düzenlenemiyorsa ölçüm işlemi **ertelenebilir**. Ölçülen özelliğe uygun, **geçerli ve güvenilir** bir ölçme aracının kullanılması hataları en aza indirir. Sporcunun ölçme günü ve saatinde yorgun, hasta, dikkatsiz, uykusuz, sakat olmadığına **emin olduktan sonra** ölçüm yapılması sonuçların gerçeği yansıtmasını sağlayabilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Bu hataların ortadan kalkması için antrenör ölçmeyi tek günde, çevresel koşullar değişmeden yapıp bitirmelidir."
+      }
+    },
+    {
+      "id": "C042",
+      "title": "Hata Türleri ile Güvenirlik-Geçerlik (Araştır Yanıtı)",
+      "content": "Sabit ve sistematik hataların yönü belli olduğu için ölçme aracının **kararlılığını etkilemez**; yani güvenirlik varsayımlarını sağlar ama geçerliği düşürür. Bir testin güvenirliği sabit ve sistematik hatalardan etkilenmezken **sadece tesadüfi hatalardan** etkilenir. Tesadüfi hataların kaynağı, yönü ve miktarı bilinmez; bu nedenle tesadüfi hatalar **güvenirliği de geçerliği de** düşürür. Yani bir ölçme aracı sabit ya da sistematik hata içeriyorsa **güvenilirdir ama geçerli değildir**; tesadüfi hata içeriyorsa geçerli de değildir, güvenilir de değildir denebilir.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Yani bir ölçme aracı sabit ya da sistematik hata içeriyorsa güvenilirdir ama geçerli değildir, tesadüfi hata içeriyorsa geçerli de değildir güvenilir de değildir denebilir."
+      }
+    },
+    {
+      "id": "C043",
+      "title": "Ölçüt Örnekleri ve Futbol Standardize Testleri (Araştır Yanıtları)",
+      "content": "Cimnastikte **öne takla** becerisi ölçütleri örneğin şöyle oluşturulabilir: elleri omuz genişliğinde açık biçimde, avuçlar mindere dönük yerleştirme; elleri minderden kaldırmadan minderin önünde diz çökme; **başı öne eğme**; elleri kaldırmadan dizleri açarak kalçayı kaldırma; başın arka bölümü ve boyun mindere değecek biçimde vücudu mindere doğru itme; bacaklar bükülü, karına çekili biçimde öne yuvarlanma; ayakları yere basarak ayağa kalkma. Futbol branşı için hazırlanmış bazı standardize beceri testleri: **McDonald** Futbol Testi, Mor Christian Genel Futbol Yetenek Testi, **Yeagley** Futbol Testi ve **Johnson Futbol Testi**.",
+      "category": "Ölçme ve Değerlendirme II",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 129,
+        "pdf_page": 137,
+        "quote": "Örneğin futbol branşı için hazırlanmış bazı standardize beceri testleri şunlardır"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SOO2-B5-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörler psikomotor alanın yanında sporcuların hangi alan gelişimlerini de hedeflemelidir?",
+      "options": {
+        "A": "Bilişsel ve duyuşsal alan",
+        "B": "Sadece beslenme alanı",
+        "C": "Sadece fizyolojik alan",
+        "D": "Yalnızca hukuki alan",
+        "E": "Yalnızca ekonomik alan"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenörler **bilişsel ve duyuşsal** alan gelişimlerini de hedeflemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Giriş",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Antrenörler, sporcuların yalnızca psikomotor alan davranışlarını değil, aynı zamanda bilişsel ve duyuşsal alan gelişimlerini de hedeflemelidirler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuyu bir bütün olarak ele alan antrenörler sporcunun özelliklerini nasıl ölçmelidir?",
+      "options": {
+        "A": "Yalnızca bir kez",
+        "B": "Yalnızca sakatlık sonrasında",
+        "C": "Hiç ölçmemelidir",
+        "D": "Sadece sezon sonunda",
+        "E": "Belirli aralıklarla"
+      },
+      "correct_answer": "E",
+      "explanation": "Özellikler **belirli aralıklarla** ölçülmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Giriş",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Sporcuyu bir bütün olarak ele alan antrenörler, sporcunun her alandaki gelişimini takip edebilmek için bu özellikleri belirli aralıklarla ölçmelidirler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçülen özelliğin ölçüm sonuçları ile gerçekteki değerinin birbirinden farklı olma durumuna ne denir?",
+      "options": {
+        "A": "Geçerlik",
+        "B": "Kullanışlılık",
+        "C": "Standardizasyon",
+        "D": "Ölçmede hata",
+        "E": "Güvenirlik"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu durum **ölçmede hata**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçülen özelliğin ölçüm sonuçları ile gerçekteki değerinin birbirinden farklı olma durumuna ölçmede hata denir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçme işlemleri ile ilgili hangi varsayım yapılır?",
+      "options": {
+        "A": "Yalnızca elektronik ölçmelerin hatalı olduğu",
+        "B": "Tüm ölçme işlemlerinin bir miktar hata içerdiği",
+        "C": "Hiçbir ölçmenin hata içermediği",
+        "D": "Hatanın her zaman ölçülebildiği",
+        "E": "Hatanın yalnızca sporcudan kaynaklandığı"
+      },
+      "correct_answer": "B",
+      "explanation": "Tüm ölçme işlemlerinin **bir miktar hata** içerdiği varsayılır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Tüm ölçme işlemlerinin bir miktar hata içerdiği varsayılır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q005",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi ölçme sonuçlarındaki hata kaynaklarından biri değildir?",
+      "options": {
+        "A": "Ölçme sonuçlarının raporlandığı dil",
+        "B": "Ölçme aracı",
+        "C": "Ölçmeyi yapan kişi ya da grup",
+        "D": "Ölçülen özellik",
+        "E": "Ölçme yapılan ortam"
+      },
+      "correct_answer": "A",
+      "explanation": "Dört kaynak ölçmeyi yapan kişi, ortam, **ölçme aracından** kaynaklanan ve ölçülen özelliktir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçme sonuçlarında hata; 1. Ölçmeyi yapan kişi ya da gruptan kaynaklanıyor olabilir, 2. Ölçme yapılan ortamdan kaynaklanıyor olabilir, 3. Ölçme aracından kaynaklanıyor olabilir, 4. Ölçülen özellikten kaynaklanıyor olabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q006",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçme yapılan ortamın ısı, ışık, ses ve zemin koşullarının uygun olmaması hangi hata kaynağına örnektir?",
+      "options": {
+        "A": "Ölçmeyi yapan kişi",
+        "B": "Ölçme aracı",
+        "C": "Puanlayıcı",
+        "D": "Ölçülen özellik",
+        "E": "Ölçme yapılan ortam"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu koşullar **ölçme yapılan ortamdan** kaynaklanan hatadır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Ölçme yapılan ortamın ısı, ışık, ses, zemin, malzeme vb koşullar açısından en iyi performansın ortaya konulamadığı durumlarda ölçme sonuçlarına hata karışabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q007",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün ölçme günü yorgun ya da uykusuz olması, dikkatsizliği veya yanlı davranma eğilimi hangi hata kaynağına örnektir?",
+      "options": {
+        "A": "Ölçülen özellik",
+        "B": "Test bataryası",
+        "C": "Ölçme aracı",
+        "D": "Ölçme yapılan ortam",
+        "E": "Ölçmeyi yapan kişi"
+      },
+      "correct_answer": "E",
+      "explanation": "Bunlar **ölçmeyi yapan kişi**den kaynaklanan hatalardır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Antrenör, ölçme yaptığı gün yorgun ya da uykusu olması, dikkatsizliği, yanlı davranma eğilimi vb. sebeplerden dolayı ölçme ya da değerlendirme sırasında hata yapabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q008",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ölçülen sporcunun ölçme günü yorgun, hasta veya sakat olması hangi hata kaynağına örnektir?",
+      "options": {
+        "A": "Ölçme yapılan ortam",
+        "B": "Ölçme aracı",
+        "C": "Ölçülen özellik",
+        "D": "Ölçmeyi yapan kişi",
+        "E": "Değerlendirme tablosu"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu durum **ölçülen özellik**ten kaynaklanan hatadır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Örneğin ölçülen kişinin, ölçme yapılan gün ve saatte yorgun, hasta, dikkatsiz, uykusuz, sakat vb olması, ölçülen özellik açısından ölçme sonuçlarının gerçeği yansıtmamasını sağlayabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q009",
+      "card_ids": [
+        "C004",
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Her ölçme sonucunu aynı düzeyde ve aynı yönde etkileyen hata türü hangisidir?",
+      "options": {
+        "A": "Puanlayıcı hatası",
+        "B": "Örnekleme hatası",
+        "C": "Tesadüfi hata",
+        "D": "Sabit hata",
+        "E": "Sistematik hata"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu tanım **sabit hata**ya aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Sabit hata: Her ölçme sonucunu aynı düzeyde ve aynı yönde etkileyen hatadır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q010",
+      "card_ids": [
+        "C004",
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçülen büyüklüğe ve ölçme koşullarına bağlı olarak sistematik biçimde değişkenlik gösteren hata türü hangisidir?",
+      "options": {
+        "A": "Tesadüfi hata",
+        "B": "Sistematik hata",
+        "C": "Kasıtlı hata",
+        "D": "Yanlılık hatası",
+        "E": "Sabit hata"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **sistematik hata**ya aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Sistematik hata: Ölçülen büyüklüğe ve ölçme koşullarına bağlı olarak sistematik bir biçimde değişkenlik gösteren hatadır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q011",
+      "card_ids": [
+        "C004",
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yönü, miktarı ve kaynağı belli olmayan hata türü hangisidir?",
+      "options": {
+        "A": "Ölçüt hatası",
+        "B": "Tesadüfi hata",
+        "C": "Kapsam hatası",
+        "D": "Sabit hata",
+        "E": "Sistematik hata"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **tesadüfi hata**ya aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Tesadüfi hata: Yönü, miktarı ve kaynağı belli olmayan hatadır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q012",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Tespit etmesi en güç hata türü hangisidir?",
+      "options": {
+        "A": "Tesadüfi hata",
+        "B": "Sabit hata",
+        "C": "Puanlama hatası",
+        "D": "Yazım hatası",
+        "E": "Sistematik hata"
+      },
+      "correct_answer": "A",
+      "explanation": "Tespit etmesi en güç hata **tesadüfi hata**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu nedenle tespit etmesi en güç hata tesadüfi hatadır denilebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q013",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir baskülün tüm sporcuları iki kg fazla tartması hangi hata türüne örnektir?",
+      "options": {
+        "A": "Sabit hata",
+        "B": "Geçerlik hatası",
+        "C": "Kullanışlılık hatası",
+        "D": "Sistematik hata",
+        "E": "Tesadüfi hata"
+      },
+      "correct_answer": "A",
+      "explanation": "Tüm ölçümleri aynı miktar ve yönde etkilediği için **sabit hata**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Örneğin sporcuların vücut ağırlıklarını ölçmek için kullanacağınız bir baskülün iki kg fazla tarttığını düşünecek olursak baskül, tüm sporcuların vücut ağırlığını iki kg fazla tartacaktır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q014",
+      "card_ids": [
+        "C004",
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir baskülün 60 kg'a kadar doğru, 60 kg'dan fazla ağırlıkları iki kg fazla tartması hangi hata türüne örnektir?",
+      "options": {
+        "A": "Kapsam hatası",
+        "B": "Sistematik hata",
+        "C": "Sabit hata",
+        "D": "Tesadüfi hata",
+        "E": "Puanlayıcı hatası"
+      },
+      "correct_answer": "B",
+      "explanation": "Hata yalnızca belli durumlarda karıştığı için **sistematik hata**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 105,
+        "pdf_page": 113,
+        "quote": "Örneğin sporcuların vücut ağırlıklarını ölçmek için kullanacağınız bir baskülün 60 kg’a kadar doğru tarttığını ancak 60 kg’dan fazla ağırlıkları iki kg fazla tarttığını düşünelim."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q015",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uykusuz ve yorgun bir antrenörün bazı koşu sürelerini doğru, bazılarını az, bazılarını fazla ölçmesi hangi hata türüne örnektir?",
+      "options": {
+        "A": "Görünüş hatası",
+        "B": "Kapsam hatası",
+        "C": "Sistematik hata",
+        "D": "Sabit hata",
+        "E": "Tesadüfi hata"
+      },
+      "correct_answer": "E",
+      "explanation": "Miktarı ve yönü belli olmadığı için **tesadüfi hata**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Örneğin bir antrenörün, sporcuların sürat performanslarını ölçeceği gün uykusuz ve yorgun olduğunu düşünelim."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q016",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracında bulunması gereken nitelikler hangileridir?",
+      "options": {
+        "A": "Analitik, bütüncül ve niceliksel",
+        "B": "Güvenirlik, geçerlik ve kullanışlılık",
+        "C": "Kapsam, ölçüt ve yapı",
+        "D": "Sabit, sistematik ve tesadüfi",
+        "E": "Hız, maliyet ve renk"
+      },
+      "correct_answer": "B",
+      "explanation": "Nitelikler **güvenirlik, geçerlik ve kullanışlılık**tır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bu nitelikler; güvenirlik, geçerlik ve kullanışlılıktır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q017",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracının hatalardan arınık biçimde tutarlı ölçümler yapması hangi niteliğini belirler?",
+      "options": {
+        "A": "Geçerlik",
+        "B": "Güvenirlik",
+        "C": "Objektiflik",
+        "D": "Kullanışlılık",
+        "E": "Ekonomiklik"
+      },
+      "correct_answer": "B",
+      "explanation": "Tutarlı ölçüm **güvenirlik** düzeyini belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bir ölçme aracının, hatalardan arınık biçimde tutarlı ölçümler yapması, o ölçme aracının güvenirlik düzeyini belirler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q018",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracı farklı zamanlarda aynı özelliği ölçtüğünde aynı ya da çok benzer sonuçlar veriyorsa ne söylenebilir?",
+      "options": {
+        "A": "Güvenirliğinin yüksek olduğu",
+        "B": "Kullanışsız olduğu",
+        "C": "Kapsamının dar olduğu",
+        "D": "Geçerliğinin düşük olduğu",
+        "E": "Tesadüfi hata içerdiği"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu durumda **güvenirliğin yüksek** olduğu söylenir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Yani, ölçme aracı farklı zamanlarda aynı özelliği ölçtüğünde aynı ya da çok benzer sonuçlar veriyorsa o ölçme aracının güvenirliğinin yüksek olduğu söylenebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q019",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi ölçme araçlarının güvenirliğini sınamak için kullanılan yöntemlerden biri değildir?",
+      "options": {
+        "A": "Puanlayıcı güvenirliği",
+        "B": "İç tutarlık",
+        "C": "Görünüş geçerliği",
+        "D": "Test tekrar-test yöntemi",
+        "E": "Paralel formlar yöntemi"
+      },
+      "correct_answer": "C",
+      "explanation": "**Görünüş geçerliği** bir geçerlik türüdür.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Bunlardan bazıları; test tekrar-test yöntemi, paralel formlar yöntemi, puanlayıcı güvenirliği ve iç tutarlık sınamak için kullanılan yöntemlerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q020",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güvenirlik neden bir düzey olarak hesaplanabilir?",
+      "options": {
+        "A": "Yalnızca var ya da yok olduğu için",
+        "B": "Verilerin birbiriyle tutarlılığına ilişkin bir dereceleme olduğu için",
+        "C": "Sadece maliyetle ilgili olduğu için",
+        "D": "Yalnızca antrenörün görüşü olduğu için",
+        "E": "Tesadüfi hatalardan etkilenmediği için"
+      },
+      "correct_answer": "B",
+      "explanation": "Güvenirlik bir dereceleme olduğu için **bir düzey olarak** hesaplanır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 106,
+        "pdf_page": 114,
+        "quote": "Güvenirlik, bir ölçme aracıyla toplanan verilerin birbiriyle tutarlılığına ilişkin bir dereceleme olduğu için ölçme aracının güvenirliğinin bir düzey olarak hesaplaması yapılabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q021",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracının ölçmeyi amaçladığı özelliği başka özelliklerle karıştırmadan tam ve doğru olarak ölçebilmesine ne denir?",
+      "options": {
+        "A": "Güvenirlik",
+        "B": "Kullanışlılık",
+        "C": "Geçerlik",
+        "D": "Standardizasyon",
+        "E": "Tutarlılık"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tanım **geçerlik**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Geçerlik kavramı, bir ölçme aracının ölçmeyi amaçladığı özelliği, başka özelliklerle karıştırmadan tam ve doğru olarak ölçebilmesi anlamına gelir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q022",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi geçerliği belirleme yollarından biri değildir?",
+      "options": {
+        "A": "Yapı geçerliği",
+        "B": "Test tekrar-test geçerliği",
+        "C": "Kapsam geçerliği",
+        "D": "Görünüş geçerliği",
+        "E": "Ölçüt geçerliği"
+      },
+      "correct_answer": "B",
+      "explanation": "Geçerlik yolları **kapsam, ölçüt, yapı ve görünüş**tür; test tekrar-test güvenirlik yöntemidir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Bunlardan bazıları; kapsam, ölçüt, yapı ve görünüş geçerliğidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q023",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir ölçme aracının geçerliği nasıl ifade edilir?",
+      "options": {
+        "A": "Yalnızca puan cinsinden",
+        "B": "Sadece yüzde olarak",
+        "C": "Yüksek, orta ya da düşük düzey gibi bir dereceleme şeklinde",
+        "D": "Yalnızca var ya da yok şeklinde",
+        "E": "Hiç ifade edilemez"
+      },
+      "correct_answer": "C",
+      "explanation": "Geçerlik **var ya da yok** şeklinde değil, dereceleme ile ifade edilir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Güvenirlik kavramına benzer şekilde, bir ölçme aracının geçerliği de tamamen var ya da yok şeklinde ifade edilmez; yüksek, orta ya da düşük düzey gibi bir dereceleme şeklinde ifade edilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q024",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Tesadüfi hatalar ölçme aracının hangi niteliklerini düşürür?",
+      "options": {
+        "A": "Hiçbirini",
+        "B": "Yalnızca geçerliği",
+        "C": "Yalnızca ekonomikliği",
+        "D": "Hem geçerliği hem güvenirliği",
+        "E": "Yalnızca kullanışlılığı"
+      },
+      "correct_answer": "D",
+      "explanation": "Tesadüfi hatalar **hem geçerliği hem güvenirliği** düşürür.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Sabit ve sistematik hatalar geçerliği düşürürken tesadüfi hatalar hem geçerliği hem güvenirliği düşürürler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q025",
+      "card_ids": [
+        "C009",
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sabit ve sistematik hatalar ölçme aracının hangi niteliğini düşürür?",
+      "options": {
+        "A": "Kullanışlılığını",
+        "B": "Kapsamlılığını",
+        "C": "Geçerliğini",
+        "D": "Güvenirliğini",
+        "E": "Ekonomikliğini"
+      },
+      "correct_answer": "C",
+      "explanation": "Sabit ve sistematik hatalar **geçerliği düşürür**, güvenirliği etkilemez.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Sabit ve sistematik hatalar geçerliği düşürürken tesadüfi hatalar hem geçerliği hem güvenirliği düşürürler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q026",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir ölçme aracı tüm hatalardan ne kadar arınıksa ne söylenebilir?",
+      "options": {
+        "A": "O kadar karmaşıktır",
+        "B": "O kadar pahalıdır",
+        "C": "O kadar geçerlidir",
+        "D": "O kadar güvenilmezdir",
+        "E": "O kadar kullanışsızdır"
+      },
+      "correct_answer": "C",
+      "explanation": "**Tüm hatalardan** arınık araç o kadar geçerlidir; tesadüfi hatalardan arınık olan o kadar güvenilirdir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Bir ölçme aracı tesadüfi hatalardan ne kadar arınıksa o kadar güvenilirdir; tüm hatalardan ne kadar arınıksa da o kadar geçerlidir denilebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q027",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracının geliştirilmesi, uygulanması ve puanlanmasının kolay ve ekonomik olması hangi niteliği ifade eder?",
+      "options": {
+        "A": "Tutarlılık",
+        "B": "Güvenirlik",
+        "C": "Geçerlik",
+        "D": "Kullanışlılık",
+        "E": "Objektiflik"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu, **kullanışlılık**tır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Kullanışlılık kavramı, bir ölçme aracının geliştirilmesi, uygulanması ve puanlanmasının kolay ve ekonomik olmasını ifade eder."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q028",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir ölçme aracı hangi açılardan ekonomik olduğunda kullanışlıdır?",
+      "options": {
+        "A": "Emek, zaman ve para",
+        "B": "Yaş, cinsiyet ve boy",
+        "C": "Kapsam, ölçüt ve yapı",
+        "D": "Hız, kuvvet ve dayanıklılık",
+        "E": "Isı, ışık ve ses"
+      },
+      "correct_answer": "A",
+      "explanation": "Kullanışlılık **emek, zaman ve para** açısından ekonomikliktir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "Yani kısaca, ölçme aracı emek, zaman ve para açısından ekonomik olması durumunda kullanışlıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q029",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi bir ölçme aracının kullanışlılığını azaltan durumlardan biridir?",
+      "options": {
+        "A": "Kolay puanlanması",
+        "B": "Kısa sürede uygulanması",
+        "C": "Ekonomik olması",
+        "D": "Sonuçların kolay yorumlanması",
+        "E": "Uygulamasının özel bir uzmanlık gerektirmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "**Özel bir uzmanlık** gerektirmesi kullanışlılığı azaltır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 107,
+        "pdf_page": 115,
+        "quote": "ölçme aracını hazırlaması ya da uygulaması özel bir uzmanlık gerektiriyorsa ve o özel becerilere sahip olmayan kişiler o ölçme aracını kullanamıyorsa"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q030",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların performanslarını ölçmede ilk akla gelen parametreler hangileridir?",
+      "options": {
+        "A": "Problem çözme ve yaratıcılık",
+        "B": "Boy ve kilo",
+        "C": "Sürat, dayanıklılık, kuvvet, hareketlilik gibi temel motorik özellikler",
+        "D": "Ekonomik durum",
+        "E": "Fair play ve sorumluluk"
+      },
+      "correct_answer": "C",
+      "explanation": "İlk akla gelenler **temel motorik özelliklerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Sporcuların performanslarını ölçmede ilk akla gelen parametreler sürat, dayanıklılık, kuvvet, hareketlilik gibi temel motorik özelliklerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q031",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Küçük yaşlardaki sporcularda tekniğin yapılışındaki eksik ya da hatalar ne zaman düzeltilmelidir?",
+      "options": {
+        "A": "Hiç düzeltilmemelidir",
+        "B": "Teknik tamamen yerleştikten sonra",
+        "C": "Yalnızca yetişkinlikte",
+        "D": "Teknik tamamen yerleşmeden",
+        "E": "Sadece yarışma döneminde"
+      },
+      "correct_answer": "D",
+      "explanation": "Hatalar **teknik tamamen yerleşmeden** düzeltilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Özellikle tekniklerin yeni öğrenilmeye başlandığı küçük yaşlardaki sporcularda tekniğin yapılışındaki eksik ya da hataların, teknik tamamen yerleşmeden düzeltilmesi önemlidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q032",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tekniğin hangi bölümlerinin doğru ya da hatalı yapıldığını ortaya koymanın öğrenmeye etkisi nedir?",
+      "options": {
+        "A": "Öğrenmeyi zorlaştırır",
+        "B": "Hiçbir etkisi yoktur",
+        "C": "Sporcunun motivasyonunu yok eder",
+        "D": "Öğrenmeyi kolaylaştırır ve öğrenme süresini kısaltır",
+        "E": "Öğrenme süresini uzatır"
+      },
+      "correct_answer": "D",
+      "explanation": "Öğrenmeyi kolaylaştırır ve **öğrenme süresini kısaltır**.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Sporculara tekniklerin öğretilmesi sırasında tekniğin hangi bölümlerinin ne kadarını doğru yaptıklarını, hangi bölümlerini hatalı yaptıklarını ortaya koyabilmek, öğrenmeyi kolaylaştıracağı gibi öğrenme süresini de kısaltır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q033",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İşbirliği, sorumluluk ve fair play hangi alan davranışlarına örnektir?",
+      "options": {
+        "A": "Bilişsel alan",
+        "B": "Psikomotor alan",
+        "C": "Fizyolojik alan",
+        "D": "Duyuşsal alan",
+        "E": "Biyomekanik alan"
+      },
+      "correct_answer": "D",
+      "explanation": "Bunlar **duyuşsal alan** davranışlarıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "işbirliği, sorumluluk, fair play gibi duyuşsal alan davranışlarının"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q034",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Problem çözme, öz-düzenleme ve yaratıcı düşünce hangi alan davranışlarına örnektir?",
+      "options": {
+        "A": "Psikomotor alan",
+        "B": "Bilişsel alan",
+        "C": "Motorik alan",
+        "D": "Duyuşsal alan",
+        "E": "Sosyal alan"
+      },
+      "correct_answer": "B",
+      "explanation": "Bunlar **bilişsel alan** davranışlarıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "problem çözme, öz-düzenleme, yaratıcı düşünce gibi bilişsel alan davranışlarının"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q035",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bölümde verilen örnek gözlem araçları için hangisi doğrudur?",
+      "options": {
+        "A": "Uluslararası standardize testlerdir",
+        "B": "Değiştirilemez",
+        "C": "Yalnızca bir branşa özgüdür",
+        "D": "Yalnızca yetişkinler için geçerlidir",
+        "E": "Geçerlik ve güvenirlik çalışması yapılmamıştır"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnek araçların **geçerlik ve güvenirlik çalışması yapılmamıştır**.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Her bir gözlem aracına örnek verilmiştir, ancak bu araçların geçerlik ve güvenirlik çalışması yapılmamıştır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q036",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörler kullanacakları gözlem aracını belirlerken hangi faktörleri göz önünde bulundurmalıdır?",
+      "options": {
+        "A": "Davranışın niteliği ve karmaşıklığı, sporcuların yaş düzeyi ve sporcu sayısı",
+        "B": "Yalnızca kulübün bütçesi",
+        "C": "Yalnızca aracın rengi",
+        "D": "Sadece sporcuların boyu",
+        "E": "Sadece hava durumu"
+      },
+      "correct_answer": "A",
+      "explanation": "Belirleyiciler davranışın niteliği, **yaş düzeyi, sporcu sayısı** gibi faktörlerdir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Antrenörler, ölçmek istedikleri davranışın niteliği ve karmaşıklığı, sporcularının yaş düzeyi, sporcu sayısı gibi faktörleri göz önünde bulundurarak kullanacakları ölçme aracını belirlemelidirler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q037",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gözleme dayalı ölçme araçlarındaki maddeler neyi tanımlar?",
+      "options": {
+        "A": "Antrenörün kişisel görüşünü",
+        "B": "Sporcunun ekonomik durumunu",
+        "C": "İlgili tekniğe ya da davranışa ait bileşenlerin ideal formunu",
+        "D": "Yalnızca hataları",
+        "E": "Takımın maç sonucunu"
+      },
+      "correct_answer": "C",
+      "explanation": "Maddeler bileşenlerin **ideal formunu** tanımlar.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Yukarıda verilen tüm bu ölçme araçlarında yer alan maddeler sporcular için ilgili tekniğe ya da davranışa ait bileşenlerin ideal formunu tanımlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q038",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Rubriklerin diğer adı nedir?",
+      "options": {
+        "A": "Paralel formlar",
+        "B": "Test bataryaları",
+        "C": "Kontrol listeleri",
+        "D": "Standardize testler",
+        "E": "Dereceli puanlama anahtarları"
+      },
+      "correct_answer": "E",
+      "explanation": "Rubrikler **dereceli puanlama anahtarları**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Rubrikler (Dereceli puanlama anahtarları)"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q039",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir tekniğe ilişkin becerinin evet-hayır, var-yok, gözlendi-gözlenmedi biçiminde ikili olarak değerlendirildiği ölçme aracı hangisidir?",
+      "options": {
+        "A": "Niteliksel analitik rubrik",
+        "B": "Niceliksel analitik rubrik",
+        "C": "Standardize beceri testi",
+        "D": "Kontrol listesi",
+        "E": "Bütüncül rubrik"
+      },
+      "correct_answer": "D",
+      "explanation": "İkili değerlendirme **kontrol listesi** ile yapılır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Kontrol listeleri bir tekniğe ilişkin becerinin evet-hayır, var-yok, gözlendi-gözlenmedi, yapıldı-yapılmadı, doğru-yanlış biçiminde ikili olarak değerlendirildiği ölçme araçlarıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q040",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kontrol listeleri hangi bilgiyi verir?",
+      "options": {
+        "A": "Yalnızca özelliğe sahip olunup olunmadığını",
+        "B": "Sporcunun ileriki performansını",
+        "C": "Branşa göre yüzdelik dilimleri",
+        "D": "Her öğe için olası tüm hataları",
+        "E": "Özelliğe ne derece sahip olunduğunu"
+      },
+      "correct_answer": "A",
+      "explanation": "Kontrol listeleri yalnızca **sahip olunup olunmadığı** bilgisini verir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 108,
+        "pdf_page": 116,
+        "quote": "Ölçülmek istenen özelliğe ne derece sahip olunduğuna ilişkin bilgi vermez; yalnızca o özelliğe sahip olunup olunmadığı bilgisini verir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q041",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Engelli koşu engel geçme kontrol listesinde 3-5 evet alan sporcu nasıl değerlendirilir?",
+      "options": {
+        "A": "Beceri düzeyi iyi",
+        "B": "Mükemmel",
+        "C": "Geliştirmeye ihtiyacı var",
+        "D": "Çok eksiği var",
+        "E": "Daha çok çalışmalı"
+      },
+      "correct_answer": "A",
+      "explanation": "0-2 evet geliştirmeye ihtiyacı var, **3-5 evet** beceri düzeyi iyi.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "0-2 Evet: Geliştirmeye ihtiyacı var",
+        "figure_or_table": "Şekil 5.1"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q042",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Engelli koşu engel geçme kontrol listesinde aşağıdakilerden hangisi gözlenecek davranışlardan biridir?",
+      "options": {
+        "A": "Dengesini kaybetmeden koşu pozisyonuna döndü mü?",
+        "B": "Bilek ve parmaklarıyla topa hız verdi mi?",
+        "C": "Topu el bilekleri ile dirsekler arasına temas ettirdi mi?",
+        "D": "Kalkarken nefes verdi mi?",
+        "E": "Topun gidiş yönüne gözlerle takip etti mi?"
+      },
+      "correct_answer": "A",
+      "explanation": "Listedeki maddelerden biri **dengesini kaybetmeden** koşu pozisyonuna dönmektir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Engele çarpmadan üzerinden geçti mi?",
+        "figure_or_table": "Şekil 5.1"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q043",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Rubrikleri kontrol listelerinden ayıran özellik nedir?",
+      "options": {
+        "A": "Anahtar öğeleri hiç içermemesi",
+        "B": "Yalnızca evet-hayır değerlendirmesi yapması",
+        "C": "Geçerlik çalışması gerektirmemesi",
+        "D": "Sadece bilişsel alanı ölçmesi",
+        "E": "Her bir anahtar öğeye ne derece sahip olunduğuyla ilgili derecelendirme imkânı sağlaması"
+      },
+      "correct_answer": "E",
+      "explanation": "Rubrikler **ne derece sahip** olunduğunu derecelendirir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Ancak kontrol listelerinden farklı olarak, her bir anahtar öğeye ne derece sahip olunduğuyla ilgili bir derecelendirme yapma imkanı sağlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q044",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Rubriklerde puanlama nasıl yapılır?",
+      "options": {
+        "A": "Yalnızca evet-hayır ile",
+        "B": "Hem sayılar hem de her sayıya atfedilen bir sözel ifade ile",
+        "C": "Sadece sıralama ile",
+        "D": "Sadece süre ölçülerek",
+        "E": "Yalnızca renklerle"
+      },
+      "correct_answer": "B",
+      "explanation": "Puanlama sayılar ve **sözel ifade** ile yapılır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Sporcunun rubrikte yazılı olan her bir anahtar öğeye ne düzeyde sahip olduğuna ilişkin puanlama hem sayılar hem de her sayıya atfedilen bir sözel ifade ile yapılır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q045",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Rubrikler hangi iki gruba ayrılır?",
+      "options": {
+        "A": "Bütüncül ve analitik",
+        "B": "Kapsam ve ölçüt",
+        "C": "Akran ve grup",
+        "D": "İsabete dayalı ve tekrarlı",
+        "E": "Sabit ve sistematik"
+      },
+      "correct_answer": "A",
+      "explanation": "Rubrikler **bütüncül** ve **analitik** olarak ikiye ayrılır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Rubrikler, ölçülmek istenen özelliğin öğelerinin bir arada bütüncül olarak ya da her bir öğenin ayrı ayrı puanlanmasına göre analitik olmak üzere ikiye ayrılır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q046",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçülmek istenen özelliğin her bir öğesinin ayrı ayrı tanımlandığı rubrik türü hangisidir?",
+      "options": {
+        "A": "Standardize test",
+        "B": "Analitik rubrik",
+        "C": "Kontrol listesi",
+        "D": "Bütüncül rubrik",
+        "E": "Öz-değerlendirme formu"
+      },
+      "correct_answer": "B",
+      "explanation": "Öğelerin **ayrı ayrı tanımlandığı** rubrik analitik rubriktir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Analitik rubrikler, ölçülmek istenen özelliğin her bir öğesinin ayrı ayrı tanımlandığı, antrenöre ve sporcuya becerinin öğelerini yapma düzeyiyle ilgili bilgi sağlayan ölçme araçlarıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q047",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Analitik rubrikler hangi iki çeşide ayrılır?",
+      "options": {
+        "A": "Basit ve karmaşık",
+        "B": "Niceliksel ve niteliksel",
+        "C": "Bireysel ve grup",
+        "D": "Bütüncül ve analitik",
+        "E": "Sabit ve değişken"
+      },
+      "correct_answer": "B",
+      "explanation": "Analitik rubrikler **niceliksel ve niteliksel** olarak ikiye ayrılır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Becerinin öğelerinin yapılma düzeyini betimleme biçimlerine göre niceliksel ve niteliksel olmak üzere iki çeşit analitik rubrik bulunmaktadır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q048",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Niceliksel analitik rubrikte kabaca bir puanlama yapılmak isteniyorsa hangi puanlama yapılabilir?",
+      "options": {
+        "A": "Yalnızca evet-hayır",
+        "B": "Puanlama yapılmaz",
+        "C": "7'li puanlama",
+        "D": "3'lü puanlama",
+        "E": "10'lu puanlama"
+      },
+      "correct_answer": "D",
+      "explanation": "Kabaca puanlama **3'lü**, detaylı puanlama 5'li, 7'li ya da daha fazladır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Kabaca bir puanlama yapılmak isteniyorsa örneğin 3’lü puanlama yapılabilirken daha detaylı bir puanlama yapılması gereken durumlarda 5’li, 7’li ya da daha fazla puanlama sistemi hazırlanabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q049",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ölçülmek istenen özelliğin öğeleri ne kadar çok madde ile betimlenirse ne olur?",
+      "options": {
+        "A": "Puanlama imkânsızlaşır",
+        "B": "Ölçme aracı kontrol listesine dönüşür",
+        "C": "Ölçme işlemi o kadar hassaslaşır",
+        "D": "Ölçme işlemi o kadar az hassas olur",
+        "E": "Geçerlik kesin olarak düşer"
+      },
+      "correct_answer": "C",
+      "explanation": "Madde sayısı arttıkça ölçme **o kadar hassaslaşır**.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 109,
+        "pdf_page": 117,
+        "quote": "Benzer şekilde, ölçülmek istenen özelliğin öğeleri ne kadar detaylı ifade edilirse yani ne kadar çok madde ile betimlenirse ölçme işlemi o kadar hassaslaşacak"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q050",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Voleybol manşet pas niceliksel analitik rubriğinde \"hareketi istenilen şekilde gösterdi\" kaç puandır?",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "5",
+        "E": "2"
+      },
+      "correct_answer": "A",
+      "explanation": "Çok iyi **(4)**: hareketi istenilen şekilde gösterdi.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Çok iyi (4): Hareketi istenilen şekilde gösterdi",
+        "figure_or_table": "Şekil 5.2"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q051",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Voleybol manşet pas rubriğinde davranışlar hangi evreler altında toplanmıştır?",
+      "options": {
+        "A": "Kodlama, çözümleme ve kontrol",
+        "B": "Geçiş, uygulama ve yaşam boyu",
+        "C": "Isınma, ana bölüm ve soğuma",
+        "D": "Hazırlık, uygulama ve bitiriş",
+        "E": "Başlangıç, ilk evre ve olgunluk"
+      },
+      "correct_answer": "D",
+      "explanation": "Evreler **hazırlık, uygulama ve bitiriş** evreleridir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "C. Bitiriş Evresi",
+        "figure_or_table": "Şekil 5.2"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q052",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Voleybol manşet pas rubriğinde 51-60 puan nasıl değerlendirilir?",
+      "options": {
+        "A": "Fena değil",
+        "B": "Mükemmel",
+        "C": "İyi",
+        "D": "Çok iyi",
+        "E": "Orta"
+      },
+      "correct_answer": "B",
+      "explanation": "**51-60 mükemmel**dir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "51 – 60: Mükemmel",
+        "figure_or_table": "Şekil 5.2"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q053",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Her bir öğe için ideal formun yanında olası eksik ya da hatalı yapılan formların da tanımlandığı rubrik hangisidir?",
+      "options": {
+        "A": "Niceliksel analitik rubrik",
+        "B": "Standardize beceri testi",
+        "C": "Bütüncül rubrik",
+        "D": "Kontrol listesi",
+        "E": "Niteliksel analitik rubrik"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu, **niteliksel analitik rubrik**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 110,
+        "pdf_page": 118,
+        "quote": "Niteliksel analitik rubriklerde ölçülmek istenen özelliğin her bir öğesi için yalnızca en ideal form yazılmaz, bunun yanında her bir öğe için olası daha eksik ya da hatalı yapılan formları da tanımlanır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q054",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yarım mekik niteliksel analitik rubriğinde 8-12 puan nasıl değerlendirilir?",
+      "options": {
+        "A": "İyi düzey",
+        "B": "Orta düzey",
+        "C": "Geliştirmeye ihtiyacı var",
+        "D": "Mükemmel",
+        "E": "Düşük düzey"
+      },
+      "correct_answer": "A",
+      "explanation": "**8-12 iyi düzey**dir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Değerlendirme: 0 - 3: Düşük düzey 4 - 7: Orta düzey 8 - 12: İyi düzey",
+        "figure_or_table": "Şekil 5.3"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q055",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yarım mekik niteliksel analitik rubriğinde \"kalkarken kollardan destek alma\" kaç puanlık düzeydedir?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "correct_answer": "A",
+      "explanation": "0 puan: kalkarken kollardan destek alma; 2 puan: **kalkarken kolları öne uzatma**.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Kalkarken kollardan destek alma",
+        "figure_or_table": "Şekil 5.3"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q056",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ölçülmek istenen özelliğe ilişkin tüm ölçütlerin bir arada verildiği rubrik türü hangisidir?",
+      "options": {
+        "A": "Niteliksel analitik rubrik",
+        "B": "Bütüncül rubrik",
+        "C": "Akran değerlendirme formu",
+        "D": "Kontrol listesi",
+        "E": "Niceliksel analitik rubrik"
+      },
+      "correct_answer": "B",
+      "explanation": "Tüm ölçütlerin bir arada verildiği rubrik **bütüncül rubrik**tir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Bütüncül rubrikler ölçülmek istenen özelliğe ilişkin tüm ölçütlerin bir arada verildiği ve antrenörün ölçülecek tüm kriterleri aynı anda değerlendirmesine imkan veren rubriklerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q057",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir analitik rubrik ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Puan içermez",
+        "B": "Sadece bilişsel alanda kullanılır",
+        "C": "Aynı beceri için bütüncül bir rubriğe dönüştürülebilir",
+        "D": "Yalnızca kontrol listesine dönüştürülebilir",
+        "E": "Hiçbir zaman bütüncül rubriğe dönüştürülemez"
+      },
+      "correct_answer": "C",
+      "explanation": "Analitik rubrik aynı beceri için **bütüncül** rubriğe **dönüştürülebilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Şekil 5.3’te verilen yarım mekik becerisine ilişkin analitik rubrik, Şekil 5.4’te aynı beceri için bütüncül bir rubriğe dönüştürülmüştür."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q058",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Gözleme dayalı ölçme araçlarının sporcuya uygulanma yöntemleri hangileridir?",
+      "options": {
+        "A": "Sabit, sistematik ve tesadüfi",
+        "B": "Akran değerlendirme, öz-değerlendirme ve grup değerlendirme",
+        "C": "Kapsam, ölçüt ve yapı",
+        "D": "Test tekrar-test, paralel formlar ve iç tutarlık",
+        "E": "İsabet, tekrar ve mesafe"
+      },
+      "correct_answer": "B",
+      "explanation": "Yöntemler **akran değerlendirme, öz-değerlendirme ve grup değerlendirme**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "Akran değerlendirme • Öz-değerlendirme • Grup değerlendirme"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q059",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenör ölçme aracının hangi yöntemle uygulanacağına karar verirken hangi faktörleri göz önünde bulundurmalıdır?",
+      "options": {
+        "A": "Sadece rakip takımın durumu",
+        "B": "Yalnızca sporcuların boyu",
+        "C": "Geliştirmek istediği özellikler, süre, sporcu yaşı ve sayısı",
+        "D": "Sadece kulüp bütçesi",
+        "E": "Yalnızca hava durumu"
+      },
+      "correct_answer": "C",
+      "explanation": "Faktörler: geliştirilmek istenen özellikler, **süre, sporcu yaşı ve sayısı**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 111,
+        "pdf_page": 119,
+        "quote": "karar verirken sporcuda geliştirmek istediği özellikler, süre, sporcu yaşı ve sayısı gibi faktörleri göz önünde bulundurmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q060",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun kendi performansını kontrol listesi ya da rubrikler aracılığı ile değerlendirmesine ne denir?",
+      "options": {
+        "A": "Öz-değerlendirme",
+        "B": "Akran değerlendirme",
+        "C": "Standardize test",
+        "D": "Grup değerlendirme",
+        "E": "Bütüncül rubrik"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu, **öz-değerlendirme**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporcunun kendi performansını, kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q061",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Öz-değerlendirmenin antrenöre ve sporcuya sağladığı yarar nedir?",
+      "options": {
+        "A": "Takım birlikteliğini bozar",
+        "B": "Sporcunun motivasyonunu düşürür",
+        "C": "Antrenörün iş yükünü artırır",
+        "D": "Geçerliği kesin olarak düşürür",
+        "E": "Antrenöre zaman kazandırır ve sporcunun kendi performansının sorumluluğunu almasını sağlar"
+      },
+      "correct_answer": "E",
+      "explanation": "Öz-değerlendirme **zaman kazandırır** ve sorumluluk aldırır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "hem antrenöre zaman kazandırır hem de sporcunun kendi performansının sorumluluğunu almasını sağlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q062",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcunun kendi becerilerinde hangi öğelerin eksik ya da hatalı olduğunu kendisinin tespit etmesi neye katkı sağlar?",
+      "options": {
+        "A": "Sadece dayanıklılığına",
+        "B": "Yalnızca kuvvetine",
+        "C": "Bilişsel gelişimine",
+        "D": "Boyunun uzamasına",
+        "E": "Ekonomik durumuna"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tespit sporcunun **bilişsel gelişimine** katkı sağlar.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Bu da sporcunun bilişsel gelişimine katkı sağlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q063",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun başka bir sporcunun performansını kontrol listesi ya da rubrikler aracılığı ile değerlendirmesine ne denir?",
+      "options": {
+        "A": "Standardize değerlendirme",
+        "B": "Bütüncül değerlendirme",
+        "C": "Öz-değerlendirme",
+        "D": "Grup değerlendirme",
+        "E": "Akran değerlendirme"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu, **akran değerlendirme**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Sporcunun başka bir sporcunun performansını, kontrol listesi ya da rubrikler aracılığı ile değerlendirmesidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q064",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akran değerlendirme sporcular arasında iş birliği ile çalışma imkânı yarattığı için neye katkı sağlar?",
+      "options": {
+        "A": "Takım birlikteliğine",
+        "B": "Sakatlık riskine",
+        "C": "Bireysel rekabete",
+        "D": "Ölçme hatasına",
+        "E": "Antrenörün iş yüküne"
+      },
+      "correct_answer": "A",
+      "explanation": "Akran değerlendirme **takım birlikteliğine** katkı sağlar.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "Bunlara ek olarak sporcular arasında iş birliği ile çalışma imkanı yarattığı için takım birlikteliğine katkı sağlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q065",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akran değerlendirmenin öğrenme sürecine etkisi nedir?",
+      "options": {
+        "A": "Öğrenme süreci yavaşlar",
+        "B": "Hiçbir etkisi yoktur",
+        "C": "Akranlardan geri bildirim alınmasıyla öğrenme süreci hızlanır",
+        "D": "Geri bildirim tamamen ortadan kalkar",
+        "E": "Yalnızca antrenör geri bildirim verebilir"
+      },
+      "correct_answer": "C",
+      "explanation": "Akran geri bildirimi **öğrenme sürecini hızlandırır**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 112,
+        "pdf_page": 120,
+        "quote": "antrenörden geri bildirim almak için beklemelerine gerek kalmadan, akranlarından geri bildirim almalarını sağlar. Bu da öğrenme sürecini hızlandırır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q066",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hentbolde temel pas akran değerlendirme formunda 26-30 puan nasıl değerlendirilir?",
+      "options": {
+        "A": "İyi",
+        "B": "Fena değil",
+        "C": "Çok iyi",
+        "D": "Orta düzeyde",
+        "E": "Daha çok çalışmalı"
+      },
+      "correct_answer": "C",
+      "explanation": "**26-30 çok iyi**dir.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Aşağıdaki maddeleri okuyarak, arkadaşınızın hentbol temel pas performansına ilişkin her bir maddenin karşısındaki puanı işaretleyiniz",
+        "figure_or_table": "Şekil 5.6"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q067",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların önceden belirlenmiş ölçütlere göre kendi ve akranlarının performanslarını ve her bireyin takıma katkısını değerlendirdiği yöntem hangisidir?",
+      "options": {
+        "A": "Öz-değerlendirme",
+        "B": "Akran değerlendirme",
+        "C": "Kontrol listesi",
+        "D": "Grup değerlendirme",
+        "E": "Standardize test"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu, **grup değerlendirme**dir; her bireyin **takıma katkısını** da kapsar.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 113,
+        "pdf_page": 121,
+        "quote": "Sporcular, önceden antrenör tarafından belirlenmiş ölçütlere göre kendi performanslarını, akranlarının performanslarını ve her bir bireyin takıma katkısını değerlendirebilirler."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q068",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Takım birlikteliği grup değerlendirme formunda \"bazen\" kaç puandır?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "0",
+        "E": "1"
+      },
+      "correct_answer": "E",
+      "explanation": "Her zaman 2, **bazen 1**, hiç 0 puandır.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Puanlama: Her zaman: 2 puan Bazen: 1 puan Hiç: 0 puan",
+        "figure_or_table": "Şekil 5.7"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q069",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Takım birlikteliği grup değerlendirme formunda 8-10 puan nasıl değerlendirilir?",
+      "options": {
+        "A": "Mükemmel",
+        "B": "Takım ilişkileri iyi",
+        "C": "Takım ilişkileri orta düzey",
+        "D": "Çok eksiği var",
+        "E": "Takım ilişkileri zayıf"
+      },
+      "correct_answer": "B",
+      "explanation": "**8-10 iyi**, 4-7 orta düzey, 0-3 zayıf.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "8 - 10 puan: Takım ilişkileri iyi",
+        "figure_or_table": "Şekil 5.7"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q070",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Gözlem araçlarında madde yazarken her bir maddede kaç ölçüt yazılmalıdır?",
+      "options": {
+        "A": "Tek bir ölçüt",
+        "B": "Tüm ölçütler bir maddede",
+        "C": "En az üç ölçüt",
+        "D": "Ölçüt yazılmamalı",
+        "E": "İki ölçüt"
+      },
+      "correct_answer": "A",
+      "explanation": "Her maddede **tek bir ölçüt** yazılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Her bir maddede tek bir ölçüt yazılmalı; bir maddeye iki ölçüt yazılmamalı ya da aynı ölçüt iki ayrı maddede tekrarlanmamalı,"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q071",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Madde yazarken \"doğru biçimde\", \"uygun şekilde\", \"yeteri kadar\" gibi ifadeler neden kullanılmamalıdır?",
+      "options": {
+        "A": "Çok kısa oldukları için",
+        "B": "Puanlamayı kolaylaştırdıkları için",
+        "C": "Herkes tarafından farklı algılanabilecekleri için",
+        "D": "Sayı içerdikleri için",
+        "E": "Yabancı kelime oldukları için"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu ifadeler **farklı algılanabilecek** ifadelerdir; davranış sayılar ve detaylı açıklamalarla tanımlanmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Becerinin detayları tanımlanmalı; “doğru biçimde”, “uygun şekilde”, “yeteri kadar” gibi herkes tarafından farklı algılanabilecek ifadeler yerine"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q072",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuların yaş düzeyi arttıkça antrenörler gözlem araçlarındaki maddelerde ne yapmalıdır?",
+      "options": {
+        "A": "Ölçme yapmaktan vazgeçmeli",
+        "B": "Madde sayısını artırmalı ve beceri tariflerini detaylandırmalı",
+        "C": "Madde sayısını azaltmalı",
+        "D": "Maddeleri genel ifadelerle yazmalı",
+        "E": "Yalnızca kontrol listesi kullanmalı"
+      },
+      "correct_answer": "B",
+      "explanation": "Yaş arttıkça **madde sayısını artırmalı** ve tarifleri detaylandırmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Antrenörler bu ölçme araçlarının tümünde maddeleri yazarken yaş düzeyi arttıkça, profesyonelleşmeye paralel olarak madde sayısını artırmalı ve maddelerdeki beceri tariflerini detaylandırmalıdırlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q073",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi gözlem aracı maddeleri yazarken dikkat edilecek noktalardan biri değildir?",
+      "options": {
+        "A": "Aynı ölçüt iki ayrı maddede tekrarlanmalı",
+        "B": "Her maddede tek bir ölçüt yazılmalı",
+        "C": "Maddeler rahatlıkla gözlemlenebilir olmalı",
+        "D": "Becerinin detayları tanımlanmalı",
+        "E": "İfadeler antrenör ve sporcu tarafından anlaşılır olmalı"
+      },
+      "correct_answer": "A",
+      "explanation": "Aynı ölçüt iki ayrı maddede **tekrarlanmamalı**dır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 114,
+        "pdf_page": 122,
+        "quote": "Gözlem yapan kişi (antrenör ya da sporcu) tarafından çaba harcamadan, rahatlıkla gözlemlenebilir olmalı,"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q074",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Beşli puanlama sistemine sahip 10 maddelik bir ölçme aracında en düşük ve en yüksek toplam puan nedir?",
+      "options": {
+        "A": "5 ve 50",
+        "B": "1 ve 10",
+        "C": "10 ve 100",
+        "D": "10 ve 50",
+        "E": "0 ve 50"
+      },
+      "correct_answer": "D",
+      "explanation": "En düşük **10**, en yüksek **50**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Örneğin 10 maddelik bir ölçme aracında puanlama sisteminin beşli olduğunu varsayarsak sporcu her maddeden en yüksek puan olan 5 puan alırsa toplam 50 puan alır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q075",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Değerlendirme sisteminde her kategorideki puan aralığı miktarı nasıl hesaplanır?",
+      "options": {
+        "A": "Puan farkı kategori sayısına bölünerek",
+        "B": "Puan farkı madde sayısıyla çarpılarak",
+        "C": "Madde sayısı kategori sayısıyla toplanarak",
+        "D": "En düşük puan ikiye bölünerek",
+        "E": "En yüksek puan madde sayısıyla çarpılarak"
+      },
+      "correct_answer": "A",
+      "explanation": "Puan aralığı için **puan farkı kategori sayısına bölünür** (40 / 3 = 13,33).",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Örneğin üç kategorili “iyi”, “orta”, “düşük” düzey değerlendirme yapılmasına karar verildiğini varsayarsak 40 / 3 = 13,33 şeklinde her kategorideki puan aralığı miktarı hesaplanabilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q076",
+      "card_ids": [
+        "C027",
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "En düşük puanı 10, en yüksek puanı 50 olan ölçme aracında üç kategorili değerlendirmede orta düzey hangi puan aralığıdır?",
+      "options": {
+        "A": "23-37",
+        "B": "10-23",
+        "C": "24-37",
+        "D": "38-50",
+        "E": "24-36"
+      },
+      "correct_answer": "C",
+      "explanation": "Kategoriler: 10-23 düşük, **24-37 orta**, 38-50 iyi.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "10 + 13 = 23, 10 - 23: düşük düzey, 24 + 13 = 37, 24 – 37: orta düzey, 38 + 13 = 51, 38 – 50: iyi düzey"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q077",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Değerlendirme kategorileri oluşturulurken bir kategorinin başladığı puan nasıl olmalıdır?",
+      "options": {
+        "A": "Bir önceki kategorinin bittiği puanla aynı",
+        "B": "Bir önceki kategorinin başladığı puanla aynı",
+        "C": "Bir önceki kategorinin bittiği puandan bir fazla",
+        "D": "Bir önceki kategorinin bittiği puandan iki eksik",
+        "E": "Rastgele"
+      },
+      "correct_answer": "C",
+      "explanation": "Yeni kategori önceki kategorinin bittiği puandan **bir fazla** başlamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Buna ek olarak dikkat edilmesi gereken diğer bir nokta ise bir kategorinin başladığı puan, bir önceki kategorinin bittiği puandan bir fazla olmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q078",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Örnekte iyi düzey kategorisinin en yüksek puanı neden 51 değil 50 olarak alınmıştır?",
+      "options": {
+        "A": "51 tek sayı olduğu için",
+        "B": "Küsurat yuvarlandığı için",
+        "C": "Kategoriler eşit olmak zorunda olmadığı için",
+        "D": "Ölçme aracından elde edilebilecek en yüksek puan 50 olduğu için",
+        "E": "Düşük düzeyin 51 ile başlaması gerektiği için"
+      },
+      "correct_answer": "D",
+      "explanation": "En yüksek puan 50 olduğu için kategori 50 ile sınırlandırılmış, **51 yapılmamıştır**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+        "page": 115,
+        "pdf_page": 123,
+        "quote": "Ölçme aracından elde edilebilecek en yüksek puan 50 olarak belirlendiği için, bu kategorinin en yüksek puanı da 50 ile sınırlandırılmış, puan aralığını 13 yapabilmek için 51 yapılmamıştır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q079",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Branşa özgü standardize beceri testleri nedir?",
+      "options": {
+        "A": "Yalnızca bilişsel becerileri ölçen anketler",
+        "B": "Yalnızca dayanıklılığı ölçen testler",
+        "C": "Geçerlik çalışması yapılmamış kontrol listeleri",
+        "D": "Sporcuların o branşa özgü motor becerilerini objektif biçimde ölçen test bataryaları",
+        "E": "Sporcuların kendi doldurduğu öz-değerlendirme formları"
+      },
+      "correct_answer": "D",
+      "explanation": "Standardize testler motor becerileri **objektif** ölçen **test bataryalarıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Bu testler sporcuların o branşa özgü motor becerilerini objektif bir biçimde ölçmeye yarayan test bataryalarıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q080",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Standardize beceri testleri branşın tekniklerini nasıl ölçer?",
+      "options": {
+        "A": "Sadece video izleyerek",
+        "B": "Yalnızca anketle",
+        "C": "Rastgele koşullarda",
+        "D": "Laboratuvar ortamında, oyundan bağımsız",
+        "E": "O branşın oyun ortamına en yakın şekilde"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu testler tekniği **oyun ortamına en yakın** şekilde ölçer.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Geçerlik ve güvenirliği sınanmış olan bu testler; o branşın tekniklerini, o branşın oyun ortamına en yakın şekilde ölçen testlerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q081",
+      "card_ids": [
+        "C029",
+        "C030"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi standardize beceri testlerinin kategorilerinden biri değildir?",
+      "options": {
+        "A": "Tekrarlı performans testleri",
+        "B": "Mesafe ya da güç performansı ölçen testler",
+        "C": "Tüm vücudun hareketine dayalı testler",
+        "D": "İsabete dayalı testler",
+        "E": "Sakatlık belirleme testleri"
+      },
+      "correct_answer": "E",
+      "explanation": "Dört kategori isabete dayalı, tekrarlı performans, tüm vücut ve mesafe/güç testleridir; **sakatlık belirleme** yoktur.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Branşa özgü olarak geliştirilen bu beceri testleri; isabete dayalı testler, tekrarlı performans testleri, tüm vücudun hareketine dayalı testler ve mesafe ya da güç performansı ölçen testleri barındırırlar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q082",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir obje atma, fırlatma, topa vurma gibi becerileri içeren standardize test kategorisi hangisidir?",
+      "options": {
+        "A": "Mesafe ya da güç performansı ölçen testler",
+        "B": "Kontrol listeleri",
+        "C": "Tekrarlı performans testleri",
+        "D": "Tüm vücudun hareketine dayalı testler",
+        "E": "İsabete dayalı testler"
+      },
+      "correct_answer": "E",
+      "explanation": "Bunlar **isabete dayalı testlerdir**; ör. tenis forehand testi.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "İsabete dayalı testler bir obje atma, fırlatma, topa vurma gibi becerileri içerir.",
+        "figure_or_table": "Standardize test kategorileri"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q083",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Duvardaki 1x1 metrelik kareye bir dakika boyunca devamlı manşet vuruşu yapılan voleybol testi hangi kategoridedir?",
+      "options": {
+        "A": "Bütüncül rubrikler",
+        "B": "Mesafe ya da güç performansı ölçen testler",
+        "C": "Tekrarlı performans testleri",
+        "D": "Tüm vücudun hareketine dayalı testler",
+        "E": "İsabete dayalı testler"
+      },
+      "correct_answer": "C",
+      "explanation": "Sınırlı sürede tekrarlı aktivite **tekrarlı performans** testidir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Tekrarlı performans testleri, sınırlandırılmış bir zaman dilimi içerisinde tekrarlı olarak bir aktivitenin devamlılığının sağlanmasını içerir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q084",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tüm vücudun hareketine dayalı testlerin sınırlılığı nedir?",
+      "options": {
+        "A": "Yalnızca yetişkinlere uygulanabilmeleri",
+        "B": "Tekniğin hiç ölçülmemesi",
+        "C": "Puan verilememesi",
+        "D": "Çok pahalı olmaları",
+        "E": "Süratli ama beceri seviyesi düşük sporcuların daha iyi skor elde edebilmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Sınırlılık: **süratli ama beceri seviyesi düşük** sporcuların daha iyi skor alabilmesidir; performans süreye bölünerek önlenebilir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Bu testlerdeki bir sınırlılık, süratli ama beceri seviyesi daha düşük sporcuların, daha yavaş ama o beceride daha üst düzeydeki sporculara kıyasla daha iyi skorlar elde edebilmesidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q085",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Mesafe ya da güç performansı ölçen testlerde hangi sorun ortaya çıkabilir?",
+      "options": {
+        "A": "Mesafe ölçülemez",
+        "B": "Sporcu maksimum kuvveti sergilemek için teknik doğruluktan ödün verebilir",
+        "C": "Sadece isabet ölçülür",
+        "D": "Sporcu hiç kuvvet kullanmaz",
+        "E": "Test çok uzun sürer"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcu kuvvet için **doğruluktan ödün** verebilir; antrenör ölçütler koyarak tedbir alabilir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Bu testlerle ilgili bir soru, becerinin doğruluğunun dikkate alınıp alınmayacağıdır. Sporcu maksimum kuvveti sergileyebilmek için tekniğe ilişkin doğruluktan ödün verebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q086",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tekrarlı performans testlerinde antrenör neye emin olmalıdır?",
+      "options": {
+        "A": "Sporcunun en hızlı koştuğuna",
+        "B": "Testin oyun formuna tamamen benzediğine",
+        "C": "Sporcunun hiç hata yapmadığına",
+        "D": "Sporcunun tekniğin en doğru formunu sergilediğine",
+        "E": "Sporcunun en fazla kuvveti kullandığına"
+      },
+      "correct_answer": "D",
+      "explanation": "Yüksek puan için tekniğin bozulmuş formu sergilenebileceğinden **en doğru formu** sergilediğine emin olunmalıdır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 116,
+        "pdf_page": 124,
+        "quote": "Tekrarlı performans testleri ... İlgili branşa ait oyun formuna benzemeyen testleri de içerebildiği için sporcunun test sırasında testte uyguladığı o branşa ait tekniklerin en doğru formunu sergilediğine emin olunmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q087",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "NCSU voleybol beceri testi hangi üç temel beceriyi ölçer?",
+      "options": {
+        "A": "Parmak pas, smaç ve blok",
+        "B": "Servis, blok ve plonjon",
+        "C": "Servis, manşet pas ve parmak pas",
+        "D": "Manşet, smaç ve savunma",
+        "E": "Smaç, blok ve servis"
+      },
+      "correct_answer": "C",
+      "explanation": "Test **servis, manşet pas ve parmak pas** becerilerini ölçer.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Voleybol becerileri test bataryası; servis, manşet pas ve parmak pas şeklinde üç temel voleybol becerisini objektif bir şekilde ölçmek ve değerlendirmek için tasarlanmıştır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q088",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "NCSU voleybol testi öğelerinde yapılabilecek modifikasyonlar neleri içerebilir?",
+      "options": {
+        "A": "Hakem sayısı ve maç süresi",
+        "B": "File yüksekliği, ip yüksekliği ve saha pozisyonları",
+        "C": "Oyuncu yaşı ve cinsiyeti",
+        "D": "Puanlama sisteminin kaldırılması",
+        "E": "Top sayısı ve forma rengi"
+      },
+      "correct_answer": "B",
+      "explanation": "Modifikasyonlar **file yüksekliği, ip yüksekliği** ve saha pozisyonlarını içerir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Bu modifikasyonlar, file yüksekliği, ip yüksekliği ve saha pozisyonlarındaki değişiklikleri içerebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q089",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bölümde örnek verilen basketbol beceri testini hangi kuruluş oluşturmuştur?",
+      "options": {
+        "A": "NCSU",
+        "B": "NBA",
+        "C": "FIBA",
+        "D": "Türkiye Basketbol Federasyonu",
+        "E": "AAHPERD"
+      },
+      "correct_answer": "E",
+      "explanation": "Basketbol beceri testi **AAHPERD** tarafından oluşturulmuştur.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Amerikan Sağlık, Beden Eğitimi, Rekreasyon ve Dans Birliği tarafından oluşturulmuş (American Alliance for Health, Physical Education, Recreation and Dance; AAHPERD) basketbol beceri testi"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q090",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "NCSU voleybol servis testinin amacı nedir?",
+      "options": {
+        "A": "Servis atışlarındaki tutarlılığı ve doğruluğu ölçmek",
+        "B": "Servis hızını ölçmek",
+        "C": "Sıçrama yüksekliğini ölçmek",
+        "D": "Smaç gücünü ölçmek",
+        "E": "Manşet yüksekliğini ölçmek"
+      },
+      "correct_answer": "A",
+      "explanation": "Amaç **tutarlılığı ve doğruluğu** ölçmektir.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Amaç: Servis atışlarındaki tutarlılığı ve doğruluğu ölçmek."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q091",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Servis testinde W şekli alanına yönlendirilen servisler kaç puan alır?",
+      "options": {
+        "A": "Dört puan",
+        "B": "Sıfır puan",
+        "C": "Beş puan",
+        "D": "Üç puan",
+        "E": "İki puan (en az)"
+      },
+      "correct_answer": "E",
+      "explanation": "W şekli alanına **en az puan (iki puan)** verilir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "W şekli alanına yönlendirilen servisler için en az puan (iki puan) verilmiştir.",
+        "figure_or_table": "Şekil 5.8"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q092",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Servis testinde sporcu kaç servis atışı yapar?",
+      "options": {
+        "A": "On beş",
+        "B": "On",
+        "C": "Üç",
+        "D": "Yirmi",
+        "E": "Beş"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcu **on kez** servis atışı yapar (40 olası noktaya).",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Uygulama: Sporcu servis alanından on kez baş üstü ya da alttan servis atışı yapar (40 olası noktaya)."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q093",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Servis testinde hangi toplara puan verilmez?",
+      "options": {
+        "A": "W şekli alanına düşen toplar",
+        "B": "W şeklinin arkasına düşen toplar",
+        "C": "W şeklinin önüne düşen toplar",
+        "D": "Çizgilerin üstüne düşen toplar",
+        "E": "Fileye, antene veya sahanın dışına düşen toplar"
+      },
+      "correct_answer": "E",
+      "explanation": "**Fileye, antene veya saha dışına** düşen toplara puan verilmez.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Fileye, antene veya sahanın dışına düşen toplara puan verilmez."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q094",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Manşet pas testinin amacı nedir?",
+      "options": {
+        "A": "Reaksiyon zamanını ölçmek",
+        "B": "Parmak pasın gücünü ölçmek",
+        "C": "Servislerin hızını ölçmek",
+        "D": "Manşet paslarının doğruluk, yükseklik ve tutarlılığını ölçmek",
+        "E": "Sıçrama yüksekliğini ölçmek"
+      },
+      "correct_answer": "D",
+      "explanation": "Amaç **doğruluk, yükseklik ve tutarlılığı** ölçmektir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Amaç: Manşet paslarının doğruluk, yükseklik ve tutarlılığını ölçmektir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q095",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Manşet pas testinde pasörün hareket ettiği alana yakın paslar neden daha yüksek puan getirir?",
+      "options": {
+        "A": "Bu alan servis bölgesi olduğu için",
+        "B": "Çoğu hücum sisteminde pasör sahanın sağ merkezine hareket ettiği için",
+        "C": "Kurallar gereği rastgele seçildiği için",
+        "D": "Bu alana pas atmak kolay olduğu için",
+        "E": "Bu alan file dışında olduğu için"
+      },
+      "correct_answer": "B",
+      "explanation": "Pasör **sağ merkezine** hareket ettiği için buradaki paslar yüksek puan alır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Çoğu hücum sisteminde, pasör sahanın sağ merkezine hareket eder. Bu nedenle pasöre iyi bir pas verebileceği alanlara atılan manşet paslar daha yüksek puan (beş puan, dört puan) getirir.",
+        "figure_or_table": "Şekil 5.9"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q096",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Manşet pas testinde aşağıdakilerden hangisi sıfır puanla sonuçlanır?",
+      "options": {
+        "A": "Kötü atışların tekrarı",
+        "B": "Fileye temas eden veya filenin üzerinden karşı sahaya geçen toplar",
+        "C": "Hedef alanların arasındaki çizgiye çarpan toplar",
+        "D": "Sağ merkeze düşen toplar",
+        "E": "Beş puanlık alana düşen toplar"
+      },
+      "correct_answer": "B",
+      "explanation": "Fileye temas eden veya **filenin üzerinden** karşıya geçen toplar sıfır puandır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Kural dışı temas, • Filenin altına giren toplar, • Fileye temas eden veya filenin üzerinden karşı sahaya geçen toplar."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q097",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Parmak pas testinin amacı nedir?",
+      "options": {
+        "A": "Servis hızını ölçmek",
+        "B": "Blok yüksekliğini ölçmek",
+        "C": "Yüksek parmak pas tutarlılığı, yüksekliği ve doğruluğunu ölçmek",
+        "D": "Smaç doğruluğunu ölçmek",
+        "E": "Manşet gücünü ölçmek"
+      },
+      "correct_answer": "C",
+      "explanation": "Amaç yüksek parmak pasın **tutarlılığı, yüksekliği ve doğruluğunu** ölçmektir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Amaç: Yüksek parmak pas tutarlılığı, yüksekliği ve doğruluğunu ölçmek."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q098",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Parmak pas testinin puan sistemi hangi beceriye göre oluşturulmuştur?",
+      "options": {
+        "A": "Yeni başlayanlar için en yaygın parmak pas biçimi olan yüksek pas",
+        "B": "Sıçrayarak pas",
+        "C": "Smaç pası",
+        "D": "Arkaya pas",
+        "E": "Hızlı kısa pas"
+      },
+      "correct_answer": "A",
+      "explanation": "Puan sistemi **yüksek pas** becerisine göre oluşturulmuştur.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Puan sistemi, öğrencinin yeni başlayanlar için en yaygın parmak pas verme biçimi olan yüksek pas verme becerisine göre oluşturulmuştur."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q099",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Parmak pas testinde aşağıdakilerden hangisi sıfır puanla sonuçlanmaz?",
+      "options": {
+        "A": "Çift dokunuşlar",
+        "B": "Dize temas eden toplar",
+        "C": "İpin altına giren toplar",
+        "D": "Merkez çizginin ilerisine geçen toplar",
+        "E": "Kenar çizgisine uygun yükseklik ve yakınlığa sahip toplar"
+      },
+      "correct_answer": "E",
+      "explanation": "**Kenar çizgisine** uygun yükseklik ve yakınlıktaki toplar en yüksek puanı (beş, dört) alır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Çift dokunuşlar da kural dışıdır,"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q100",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD basketbol beceri testi hangi yaş aralığındaki katılımcılar için uygundur?",
+      "options": {
+        "A": "18 ile 30 yaş",
+        "B": "6 ile 12 yaş",
+        "C": "8 ile 16 yaş",
+        "D": "14 ile 15 yaş",
+        "E": "10 ile 22 yaş"
+      },
+      "correct_answer": "E",
+      "explanation": "Test **10 ile 22 yaş** arası için uygundur.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "AAHPERD basketbol beceri testi, 10 ile 22 yaş arasındaki katılımcılar için uygundur."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q101",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi AAHPERD basketbol beceri testi öğelerinden biri değildir?",
+      "options": {
+        "A": "Pas testi",
+        "B": "Kontrollü top sürme testi",
+        "C": "Serbest atış testi",
+        "D": "Hızlı nokta atış testi",
+        "E": "Savunma beceri testi"
+      },
+      "correct_answer": "C",
+      "explanation": "Dört öğe hızlı nokta atış, pas, **kontrollü top sürme** ve savunma beceri testleridir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Test bataryası; hızlı nokta atış testi, pas testi, kontrollü top sürme testi ve savunma beceri testi olmak üzere dört öğeden oluşmaktadır."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q102",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD basketbol beceri testi için gerekli malzemeler hangileridir?",
+      "options": {
+        "A": "Basketbol topu, kronometre ve koniler",
+        "B": "Sağlık topu ve metre",
+        "C": "Raket ve tenis topu",
+        "D": "Bant ve ip",
+        "E": "Voleybol topu ve file"
+      },
+      "correct_answer": "A",
+      "explanation": "Malzemeler basketbol topu, **kronometre ve koniler**dir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Gerekli malzeme; basketbol topu, kronometre ve konilerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q103",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD hızlı nokta atışı testinde beş nokta potadan ne kadar uzaklıkta işaretlenir?",
+      "options": {
+        "A": "300 cm",
+        "B": "241 cm",
+        "C": "457 cm",
+        "D": "600 cm",
+        "E": "152 cm"
+      },
+      "correct_answer": "C",
+      "explanation": "Noktalar **457 cm** uzaklıkta işaretlenir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Spor salonu merkezinden ve pota ortasından 457 cm mesafe uzaklıkta beş nokta işaretlenir.",
+        "figure_or_table": "Şekil 5.11"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q104",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hızlı nokta atışı testinde kenardan vuran veya arkalıktan sıçrayan başarısız atış kaç puan alır?",
+      "options": {
+        "A": "İki puan",
+        "B": "Bir puan",
+        "C": "Yarım puan",
+        "D": "Üç puan",
+        "E": "Sıfır puan"
+      },
+      "correct_answer": "B",
+      "explanation": "Başarılı atış iki, kenardan/arkalıktan dönen başarısız atış **bir puan**dır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Yapılan her atış için iki puan verilir ve kenardan vuran veya arkalıktan sıçrayan her başarısız atış için bir puan verilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q105",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hızlı nokta atışı testinin süresi ne kadardır?",
+      "options": {
+        "A": "90 saniye",
+        "B": "30 saniye",
+        "C": "2 dakika",
+        "D": "60 saniye",
+        "E": "45 saniye"
+      },
+      "correct_answer": "D",
+      "explanation": "Test **60 saniyelik** süre boyunca yapılır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Her bir oyuncudan, 60 saniyelik bir süre boyunca en az bir kez beş noktadan herhangi birinden atış yapması istenir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q106",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD basketbol pas testinde hangi pas türü kullanılır?",
+      "options": {
+        "A": "Yerden pas",
+        "B": "Baş üstü pas",
+        "C": "Tek el pas",
+        "D": "Göğüs pası",
+        "E": "Bileği pas"
+      },
+      "correct_answer": "D",
+      "explanation": "Testte **göğüs atışı** (göğüs pası) kullanılır.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Sporculardan bu test için bir göğüs atışı atmaları istenir.",
+        "figure_or_table": "Şekil 5.12"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q107",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Basketbol pas testinde hedefler arasına vurulan pas kaç puan alır?",
+      "options": {
+        "A": "İki puan",
+        "B": "Sıfır puan",
+        "C": "Dört puan",
+        "D": "Bir puan",
+        "E": "Üç puan"
+      },
+      "correct_answer": "D",
+      "explanation": "Hedefi vuran iki puan, **hedefler arasında** vurulan pas bir puandır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Hedefi vuran veya hedef çizgileri dahilindeki her göğüs pası için iki puan verilir. Hedefler arasında vurulan her pas için bir puan verilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q108",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Basketbol pas testinde kaç deneme yapılır ve hangileri puanlanır?",
+      "options": {
+        "A": "Bir deneme yapılır",
+        "B": "İki deneme yapılır, ikisi de puanlanır",
+        "C": "Üç deneme yapılır, ilki puanlanır",
+        "D": "Üç deneme yapılır, son ikisi puanlanır",
+        "E": "Beş deneme yapılır, en iyisi puanlanır"
+      },
+      "correct_answer": "D",
+      "explanation": "Üç 30 saniyelik deneme yapılır, **son iki deneme** puanlanır.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Üç tane 30 saniyelik deneme yapılır ve son iki deneme puanlama için kaydedilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q109",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD kontrollü top sürme testinde toplam puan nasıl kaydedilir?",
+      "options": {
+        "A": "İki denemede geçen toplam süre olarak",
+        "B": "Başarılı atış sayısı olarak",
+        "C": "En iyi denemenin süresi olarak",
+        "D": "Hedefe isabet sayısı olarak",
+        "E": "Koni sayısı olarak"
+      },
+      "correct_answer": "A",
+      "explanation": "Toplam puan **iki denemede geçen toplam süre**dir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Puanlar, her deneme için saniyenin en yakın 0.10’una kaydedilir ve toplam puan, iki denemede geçen toplam süre olarak kaydedilir.",
+        "figure_or_table": "Şekil 5.13"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q110",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kontrollü top sürme testinde parkur kaç koni ile oluşturulur?",
+      "options": {
+        "A": "Altı",
+        "B": "Beş",
+        "C": "Dört",
+        "D": "Sekiz",
+        "E": "On"
+      },
+      "correct_answer": "A",
+      "explanation": "Parkur **altı koni** ile oluşturulur.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Serbest atış çizgisine altı koninin işaretlediği bir engelli koşu parkuru oluşturulur"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q111",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "AAHPERD savunma beceri testinde sporcu hareket ederken ne yapar?",
+      "options": {
+        "A": "Servis atar",
+        "B": "Beş noktadan şut atar",
+        "C": "Potadan uzağa bakıp ayaklarını kaydırarak noktalar arasında ilerler",
+        "D": "Duvara göğüs pası atar",
+        "E": "Top sürerek koniler arasında koşar"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcu potadan uzağa bakıp **ayaklarını sola doğru kaydırarak** ilerler.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Sporcu A noktasında başlar ve potadan uzağa bakıp ayaklarını sola doğru kaydırarak B noktasına, oradan da C, D, E ve F noktasına ilerler.",
+        "figure_or_table": "Şekil 5.14"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q112",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sachanidi vd. (2013) çalışmasına göre pas beceri testindeki performans ile antrenörlerin gözlemlediği pas etkinliği ve genel performans arasında nasıl bir ilişki bulunmuştur?",
+      "options": {
+        "A": "Çok güçlü ilişkili bulunmuştur",
+        "B": "İlişkili olmadığı bulunmuştur",
+        "C": "Araştırma ilişkiyi incelememiştir",
+        "D": "Yalnızca genel performansla ilişkili bulunmuştur",
+        "E": "Ters yönde güçlü ilişki bulunmuştur"
+      },
+      "correct_answer": "B",
+      "explanation": "Test performansının bunlarla **ilişkili olmadığı** görülmüştür.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "Araştırmadan elde edilen sonuçlar, pas beceri testindeki performansın, antrenörlerin gözlemlediği pas etkinliği ve formüle göre hesaplanan genel performans ile ilişkili olmadığını göstermiştir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q113",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sachanidi vd. (2013) çalışmasına göre hangisi sporcunun genel performansının tahmin edicisi niteliğindedir?",
+      "options": {
+        "A": "Sporcunun yaşı",
+        "B": "Pas beceri testi skoru",
+        "C": "Sporcunun boyu",
+        "D": "Maçlarda gözlenen pas etkinliği",
+        "E": "Takımın kazanma oranı"
+      },
+      "correct_answer": "D",
+      "explanation": "Maçlardaki pas etkinliği genel performansla **önemli ölçüde ilişkili** bulunmuştur.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "Ancak, pas etkinliği, maçlardaki genel performans ile önemli ölçüde ilişkili bulunmuştur ve sporcunun genel performansının tahmin edicisi niteliğindedir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q114",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sachanidi vd. (2013) beceri ölçümü konusunda ne önermiştir?",
+      "options": {
+        "A": "Ölçmenin yapılmamasını",
+        "B": "Yalnızca istatistik kullanılmasını",
+        "C": "Yalnızca test uygulanmasını",
+        "D": "Test uygulamasının yanında oyun gözlemi ile ölçümün çeşitlendirilmesini",
+        "E": "Gözlemin tamamen bırakılmasını"
+      },
+      "correct_answer": "D",
+      "explanation": "Beceri ölçümü test ve oyun gözlemi ile **çeşitlendirilmelidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "basketbolcuların pas becerisindeki performansının sadece test uygulamasıyla değil, aynı zamanda oyunların gözlemlenmesi ile de değerlendirilerek beceri ölçümünün çeşitlendirilmesi gerektiğini belirtmişlerdir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q115",
+      "card_ids": [
+        "C040"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Geçerlik ve güvenirlik ilişkisi için hangisi doğrudur?",
+      "options": {
+        "A": "Geçerlik ile güvenirlik arasında ilişki yoktur",
+        "B": "Güvenilir her araç geçerlidir",
+        "C": "Güvenilir araç her zaman geçersizdir",
+        "D": "Geçerli bir ölçme aracı güvenilirdir, ancak güvenilir bir araç mutlaka geçerli değildir",
+        "E": "Geçerli araç güvenilir olamaz"
+      },
+      "correct_answer": "D",
+      "explanation": "Geçerli araç güvenilirdir; ancak güvenilirse **mutlaka geçerlidir denilemez**.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Bir ölçme aracı, geçerli ise güvenirlik gerekliliklerini de yerine getirmiş demektir. Ancak güvenilirse mutlaka geçerlidir denilemez."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q116",
+      "card_ids": [
+        "C041"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hata kaynaklarının ortadan kalkması için antrenör ölçmeyi nasıl yapmalıdır?",
+      "options": {
+        "A": "Tek günde, çevresel koşullar değişmeden yapıp bitirmeli",
+        "B": "Sporcular yorgunken yapmalı",
+        "C": "Birkaç haftaya yaymalı",
+        "D": "Hiç tekrarlamamalı",
+        "E": "Farklı ortamlarda yapmalı"
+      },
+      "correct_answer": "A",
+      "explanation": "Ölçme **tek günde**, koşullar değişmeden bitirilmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Bu hataların ortadan kalkması için antrenör ölçmeyi tek günde, çevresel koşullar değişmeden yapıp bitirmelidir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q117",
+      "card_ids": [
+        "C041"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ölçme ortamı uygun değilse ve düzenlenemiyorsa ne yapılabilir?",
+      "options": {
+        "A": "Ölçme aracı değiştirilmez",
+        "B": "Ölçüm yine de yapılmalıdır",
+        "C": "Sonuçlara puan eklenir",
+        "D": "Sporcular cezalandırılır",
+        "E": "Ölçüm işlemi ertelenebilir"
+      },
+      "correct_answer": "E",
+      "explanation": "Ortam düzenlenemiyorsa ölçüm **ertelenebilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Hata, Hata Kaynakları ve Türleri",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Ölçme yapılan ortamın ısı, ışık, ses, zemin, malzeme vb koşullar açısından uygun olmadığı durumlarda ölçme sonuçlarına hata karışacağı için ortam uygun şekilde düzenlenemiyorsa ölçüm işlemi ertelenebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q118",
+      "card_ids": [
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sabit ya da sistematik hata içeren bir ölçme aracı için ne denebilir?",
+      "options": {
+        "A": "Geçerlidir ama güvenilir değildir",
+        "B": "Ne geçerli ne güvenilirdir",
+        "C": "Hem geçerli hem güvenilirdir",
+        "D": "Güvenilirdir ama geçerli değildir",
+        "E": "Kullanışsızdır"
+      },
+      "correct_answer": "D",
+      "explanation": "Sabit/sistematik hata içeren araç **güvenilirdir ama geçerli değildir**.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Yani bir ölçme aracı sabit ya da sistematik hata içeriyorsa güvenilirdir ama geçerli değildir"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q119",
+      "card_ids": [
+        "C042"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tesadüfi hata içeren bir ölçme aracı için ne denebilir?",
+      "options": {
+        "A": "Hem geçerli hem güvenilirdir",
+        "B": "Güvenilir ama geçerli değildir",
+        "C": "Ne geçerli ne güvenilirdir",
+        "D": "Geçerli ama güvenilir değildir",
+        "E": "Yalnızca kullanışsızdır"
+      },
+      "correct_answer": "C",
+      "explanation": "Tesadüfi hata **güvenirliği de geçerliği de** düşürür.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "tesadüfi hata içeriyorsa geçerli de değildir güvenilir de değildir denebilir."
+      }
+    },
+    {
+      "id": "SOO2-B5-Q120",
+      "card_ids": [
+        "C043"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi futbol branşı için hazırlanmış standardize beceri testlerinden biri değildir?",
+      "options": {
+        "A": "McDonald Futbol Testi",
+        "B": "Mor Christian Genel Futbol Yetenek Testi",
+        "C": "Johnson Futbol Testi",
+        "D": "Yeagley Futbol Testi",
+        "E": "AAHPERD Hızlı Nokta Atış Testi"
+      },
+      "correct_answer": "E",
+      "explanation": "AAHPERD hızlı nokta atış testi **basketbol** testidir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 129,
+        "pdf_page": 137,
+        "quote": "Örneğin futbol branşı için hazırlanmış bazı standardize beceri testleri şunlardır"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q121",
+      "card_ids": [
+        "C043"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Cimnastikte öne takla becerisi ölçütlerinde ilk adım hangisidir?",
+      "options": {
+        "A": "Ayakları yere basarak ayağa kalkma",
+        "B": "Başı öne eğme",
+        "C": "Kalçayı kaldırma",
+        "D": "Bacaklar bükülü öne yuvarlanma",
+        "E": "Elleri omuz genişliğinde açık, avuçlar mindere dönük yerleştirme"
+      },
+      "correct_answer": "E",
+      "explanation": "İlk ölçüt **elleri omuz genişliğinde** açık yerleştirmektir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Branşa Özgü Standardize Beceri Testleri",
+        "page": 129,
+        "pdf_page": 137,
+        "quote": "Başı öne eğme"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q122",
+      "card_ids": [
+        "C004",
+        "C003"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisinde hata türü ve örneği yanlış eşleştirilmiştir?",
+      "options": {
+        "A": "Tesadüfi hata – antrenörün maçın kadrosunu belirlerken velisini tanıdığı sporculara öncelik tanıması",
+        "B": "Sabit hata – antrenörün sporcuların beceri düzeylerini ölçen bir rubrik kullanırken sporculara üç puan fazla vermesi",
+        "C": "Tesadüfi hata – antrenörün sporculara sürat testi uygularken dikkatsiz davranması",
+        "D": "Sabit hata – antrenörün sporcuların sürat testinde bozuk kronometre ile koşu sürelerini iki sn az ölçmesi",
+        "E": "Sistematik hata – antrenörün sporcuların beceri düzeylerini ölçen bir rubrik kullanırken yaşı küçük sporculara fazla puan vermesi"
+      },
+      "correct_answer": "A",
+      "explanation": "Tanıdık sporculara öncelik tanımak **yanlı davranma**dır; yönü belli olduğu için tesadüfi hata değildir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Aşağıdakilerden hangisinde hata türü ve örneği yanlış eşleştirilmiştir?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q123",
+      "card_ids": [
+        "C004",
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "GPS ile spor salonunda yapılan koşu mesafesi ölçümünde GPS yeterince iyi çalışmamış ve bazı veri kayıpları yaşanmıştır. Bu durumun farkında olmayan ve bu sonuçlara göre maç kadrosunu belirleyen antrenörün yaptığı hata aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sistematik hata",
+        "B": "Yanlılık hatası",
+        "C": "Kasıtlı hata",
+        "D": "Tesadüfi hata",
+        "E": "Sabit hata"
+      },
+      "correct_answer": "D",
+      "explanation": "Veri kayıplarının **yönü, miktarı ve kaynağı** antrenörce bilinmediği için tesadüfi hatadır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Bu durumun farkında olmayan ve bu ölçüm sonuçlarına göre maç kadrosunu belirleyen antrenörün yaptığı hata aşağıdakilerden hangisidir?"
+      },
+      "flags": [
+        "Metinde GPS örneği yok; anahtar (D) tesadüfi hata tanımından (yönü, miktarı ve kaynağı belli olmayan) yorumlanmıştır."
+      ]
+    },
+    {
+      "id": "SOO2-B5-Q124",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir antrenör sporcularına altı motorik beceri testi uygulamış ancak iki becerinin hiçbir sporcu tarafından doğru uygulanmadığını görerek bu iki testi puanlamaya dahil etmemiştir. Bu durum ölçümün geçerliğini nasıl etkiler?",
+      "options": {
+        "A": "Test kolaylaştığı için geçerlik artar.",
+        "B": "Yapılamayan testler puanlanmadığından geçerlik etkilenmez.",
+        "C": "Test kapsamı daraldığı için geçerlik düşer.",
+        "D": "Puanlama güvenirliği arttığı için geçerlik yükselir.",
+        "E": "Geçerlik etkilenmez."
+      },
+      "correct_answer": "C",
+      "explanation": "Geçerliği belirleme yollarından biri **kapsam** geçerliğidir; ölçülen kapsam daralınca geçerlik düşer.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Bu durum ölçümün geçerliğini nasıl etkiler?"
+      },
+      "flags": [
+        "Kapsam geçerliği metinde yalnızca adıyla geçiyor, açıklanmıyor; anahtar C korunmuştur."
+      ]
+    },
+    {
+      "id": "SOO2-B5-Q125",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcuların uzan-eriş esneklik testinden aldığı puanların mm olarak hassas sonuçlar vermesi ve bir hafta ara ile aldıkları iki sonucun benzer olması uzan-eriş testinin hangi niteliği ile ilgilidir?",
+      "options": {
+        "A": "Uyumlu",
+        "B": "Ekonomik",
+        "C": "Güvenilir",
+        "D": "Kullanışlı",
+        "E": "Geçerli"
+      },
+      "correct_answer": "C",
+      "explanation": "Farklı zamanlarda **aynı ya da çok benzer** sonuç veren araç güvenilirdir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Aşağıdaki özellikler uzan-eriş esneklik testinin hangi niteliği ile ilgilidir?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q126",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir sıçrama testinin sporcuların kuvvetini de ölçüyor olması durumunda ölçme aracının niteliklerinden hangisi azalır?",
+      "options": {
+        "A": "Güvenirlik",
+        "B": "Geçerlik",
+        "C": "Kullanışlılık",
+        "D": "Tutarlılık",
+        "E": "Kapsamlılık"
+      },
+      "correct_answer": "B",
+      "explanation": "Amaçlanan özelliği **başka özelliklerle karıştırmadan** ölçememek geçerliği düşürür.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Bir sıçrama testinin, sporcuların kuvvetini de ölçüyor olması durumunda ölçme aracının niteliklerinden hangisi azalır?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q127",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcularının tüm yüzme tekniklerine ilişkin beceri düzeylerini birlikte değerlendirmek isteyen bir yüzme antrenörünün aşağıdaki ölçme araçlarından hangisini kullanması daha uygun olur?",
+      "options": {
+        "A": "Gözlem",
+        "B": "Kontrol listesi",
+        "C": "Niceliksel analitik rubrik",
+        "D": "Niteliksel analitik rubrik",
+        "E": "Bütüncül rubrik"
+      },
+      "correct_answer": "E",
+      "explanation": "Bütüncül rubrik **tüm kriterleri aynı anda** değerlendirmeye imkân verir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Sporcularının tüm yüzme tekniklerine ilişkin beceri düzeylerini birlikte değerlendirmek isteyen bir yüzme antrenörünün aşağıdaki ölçme araçlarından hangisini kullanması daha uygun olur?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q128",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Hedef becerilerden kaç tanesinin yapıldığını gösteren, en belirgin gözlenebilecek davranışları içeren, performansın düzeyi hakkında bilgi vermese de davranışların gerçekleştirilip gerçekleştirilmediğini gösteren ölçme aracı hangisidir?",
+      "options": {
+        "A": "Kontrol listesi",
+        "B": "Öz-değerlendirme",
+        "C": "Grup değerlendirmesi",
+        "D": "Dereceli puanlama anahtarı",
+        "E": "Akran değerlendirme"
+      },
+      "correct_answer": "A",
+      "explanation": "Kontrol listesi yalnızca özelliğe **sahip olunup olunmadığı** bilgisini verir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Yukarıda özellikleri verilen ölçme aracı aşağıdakilerden hangisidir?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q129",
+      "card_ids": [
+        "C025",
+        "C017",
+        "C019",
+        "C014",
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Gözleme dayalı ölçme yöntemleri ile ilgili aşağıdaki eşleşmelerden hangisi doğrudur?",
+      "options": {
+        "A": "İstenen özelliğin her bir öğesinin en ideal formu yazılır ve sporcunun bu öğelere sahip olma derecesi puanlanır - niteliksel analitik rubrik",
+        "B": "Antrenör tarafından belirlenmiş ölçütlere göre kendi performanslarını, akranlarının performanslarını ve her bir bireyin takıma katkısını değerlendirebilirler – grup değerlendirme",
+        "C": "Bir tekniğe ilişkin becerinin evet-hayır, var-yok, gözlendi-gözlenmedi, yapıldı-yapılmadı, doğru-yanlış biçimindeki ikili değerlendirmeler yapılabilir - akran değerlendirme",
+        "D": "Bir becerinin her bir anahtar öğeye ne düzeyde sahip olunduğu hakkında bilgi verir – bütüncül rubrik",
+        "E": "Ölçülmek istenen özelliğin hem en ideal formu hem de her bir öğe için olası daha eksik ya da hatalı yapılan formları da tanımlanır – niceliksel analitik rubrik"
+      },
+      "correct_answer": "B",
+      "explanation": "Kendi, akran ve **takıma katkı** değerlendirmesi grup değerlendirmedir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Gözleme dayalı ölçme yöntemleri ile ilgili aşağıdaki eşleşmelerden hangisi doğrudur?"
+      }
+    },
+    {
+      "id": "SOO2-B5-Q130",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir antrenör sporcularının motorik becerilerini ölçmek ve aynı zamanda işbirlikçi bir antrenman ortamı yaratmak istemektedir. Bu amaçla antrenörün hangi ölçme aracını kullanması en ideal olur?",
+      "options": {
+        "A": "Dereceli puanlama anahtarı",
+        "B": "Kontrol listesi",
+        "C": "Öz-değerlendirme",
+        "D": "Akran değerlendirme",
+        "E": "Grup değerlendirme"
+      },
+      "correct_answer": "D",
+      "explanation": "Akran değerlendirme sporcular arasında **iş birliği ile çalışma** imkânı yaratır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Bu amaçla antrenörün hangi ölçme aracını kullanması en ideal olur?"
+      },
+      "flags": [
+        "Grup değerlendirme (E) de takım birlikteliğine yönelik örnekle verilmiştir; anahtar D, metinde akran değerlendirmenin iş birliği imkânı yarattığı ifadesine dayanır."
+      ]
+    },
+    {
+      "id": "SOO2-B5-Q131",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir koordinasyon parkurunda sporcular beceriyi sınırlandırılmış bir zaman içinde doğru bir teknik ile yaptıkları ve süratli oldukları zaman bu parkurdan yüksek puan alabilmektedirler. Bu test aşağıdaki standardize beceri testlerinden hangisidir?",
+      "options": {
+        "A": "Doğruluğa dayalı testler",
+        "B": "Mesafe ya da güç performansı ölçen testler",
+        "C": "Sakatlık belirleme testleri",
+        "D": "Tüm vücudun hareketine dayalı testler",
+        "E": "Tekrarlı performans testleri"
+      },
+      "correct_answer": "E",
+      "explanation": "Tekrarlı performans testleri **sınırlandırılmış bir zaman dilimi** içinde aktivitenin devamlılığını ve tekniğin doğru formunu gerektirir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Bir koordinasyon parkurunda sporcular, beceriyi sınırlandırılmış bir zaman içinde doğru bir teknik ile yaptıkları ve süratli olduklarında bu parkurdan yüksek puan alabilmektedirler. Bu test aşağıdaki standardize beceri testlerinden hangisidir?"
+      },
+      "flags": [
+        "Metne göre parkurda süre ölçülen testler 'tüm vücudun hareketine dayalı testler' (D) olarak tanımlanır; kitabın anahtarı E (tekrarlı performans) korunmuştur, iki şık da savunulabilir."
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        105
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SOO2-B5-Q001",
+        "SOO2-B5-Q002"
+      ]
+    },
+    {
+      "section": "Hata, Hata Kaynakları ve Türleri",
+      "pages": [
+        105,
+        106,
+        128
+      ],
+      "card_ids": [
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C041"
+      ],
+      "question_ids": [
+        "SOO2-B5-Q003",
+        "SOO2-B5-Q004",
+        "SOO2-B5-Q005",
+        "SOO2-B5-Q006",
+        "SOO2-B5-Q007",
+        "SOO2-B5-Q008",
+        "SOO2-B5-Q009",
+        "SOO2-B5-Q010",
+        "SOO2-B5-Q011",
+        "SOO2-B5-Q012",
+        "SOO2-B5-Q013",
+        "SOO2-B5-Q014",
+        "SOO2-B5-Q015",
+        "SOO2-B5-Q116",
+        "SOO2-B5-Q117"
+      ]
+    },
+    {
+      "section": "Ölçme Araçlarında Bulunması Gereken Nitelikler",
+      "pages": [
+        106,
+        107,
+        123,
+        128
+      ],
+      "card_ids": [
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C040",
+        "C042"
+      ],
+      "question_ids": [
+        "SOO2-B5-Q016",
+        "SOO2-B5-Q017",
+        "SOO2-B5-Q018",
+        "SOO2-B5-Q019",
+        "SOO2-B5-Q020",
+        "SOO2-B5-Q021",
+        "SOO2-B5-Q022",
+        "SOO2-B5-Q023",
+        "SOO2-B5-Q024",
+        "SOO2-B5-Q025",
+        "SOO2-B5-Q026",
+        "SOO2-B5-Q027",
+        "SOO2-B5-Q028",
+        "SOO2-B5-Q029",
+        "SOO2-B5-Q115",
+        "SOO2-B5-Q118",
+        "SOO2-B5-Q119"
+      ]
+    },
+    {
+      "section": "Sporda Gözleme Dayalı Ölçme Araç ve Yöntemleri",
+      "pages": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "card_ids": [
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C026",
+        "C027",
+        "C028"
+      ],
+      "question_ids": [
+        "SOO2-B5-Q030",
+        "SOO2-B5-Q031",
+        "SOO2-B5-Q032",
+        "SOO2-B5-Q033",
+        "SOO2-B5-Q034",
+        "SOO2-B5-Q035",
+        "SOO2-B5-Q036",
+        "SOO2-B5-Q037",
+        "SOO2-B5-Q038",
+        "SOO2-B5-Q039",
+        "SOO2-B5-Q040",
+        "SOO2-B5-Q041",
+        "SOO2-B5-Q042",
+        "SOO2-B5-Q043",
+        "SOO2-B5-Q044",
+        "SOO2-B5-Q045",
+        "SOO2-B5-Q046",
+        "SOO2-B5-Q047",
+        "SOO2-B5-Q048",
+        "SOO2-B5-Q049",
+        "SOO2-B5-Q050",
+        "SOO2-B5-Q051",
+        "SOO2-B5-Q052",
+        "SOO2-B5-Q053",
+        "SOO2-B5-Q054",
+        "SOO2-B5-Q055",
+        "SOO2-B5-Q056",
+        "SOO2-B5-Q057",
+        "SOO2-B5-Q058",
+        "SOO2-B5-Q059",
+        "SOO2-B5-Q060",
+        "SOO2-B5-Q061",
+        "SOO2-B5-Q062",
+        "SOO2-B5-Q063",
+        "SOO2-B5-Q064",
+        "SOO2-B5-Q065",
+        "SOO2-B5-Q066",
+        "SOO2-B5-Q067",
+        "SOO2-B5-Q068",
+        "SOO2-B5-Q069",
+        "SOO2-B5-Q070",
+        "SOO2-B5-Q071",
+        "SOO2-B5-Q072",
+        "SOO2-B5-Q073",
+        "SOO2-B5-Q074",
+        "SOO2-B5-Q075",
+        "SOO2-B5-Q076",
+        "SOO2-B5-Q077",
+        "SOO2-B5-Q078"
+      ]
+    },
+    {
+      "section": "Branşa Özgü Standardize Beceri Testleri",
+      "pages": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        129
+      ],
+      "card_ids": [
+        "C029",
+        "C030",
+        "C031",
+        "C032",
+        "C033",
+        "C034",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C039",
+        "C043"
+      ],
+      "question_ids": [
+        "SOO2-B5-Q079",
+        "SOO2-B5-Q080",
+        "SOO2-B5-Q081",
+        "SOO2-B5-Q082",
+        "SOO2-B5-Q083",
+        "SOO2-B5-Q084",
+        "SOO2-B5-Q085",
+        "SOO2-B5-Q086",
+        "SOO2-B5-Q087",
+        "SOO2-B5-Q088",
+        "SOO2-B5-Q089",
+        "SOO2-B5-Q090",
+        "SOO2-B5-Q091",
+        "SOO2-B5-Q092",
+        "SOO2-B5-Q093",
+        "SOO2-B5-Q094",
+        "SOO2-B5-Q095",
+        "SOO2-B5-Q096",
+        "SOO2-B5-Q097",
+        "SOO2-B5-Q098",
+        "SOO2-B5-Q099",
+        "SOO2-B5-Q100",
+        "SOO2-B5-Q101",
+        "SOO2-B5-Q102",
+        "SOO2-B5-Q103",
+        "SOO2-B5-Q104",
+        "SOO2-B5-Q105",
+        "SOO2-B5-Q106",
+        "SOO2-B5-Q107",
+        "SOO2-B5-Q108",
+        "SOO2-B5-Q109",
+        "SOO2-B5-Q110",
+        "SOO2-B5-Q111",
+        "SOO2-B5-Q112",
+        "SOO2-B5-Q113",
+        "SOO2-B5-Q114",
+        "SOO2-B5-Q120",
+        "SOO2-B5-Q121"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        126,
+        127
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SOO2-B5-Q122",
+        "SOO2-B5-Q123",
+        "SOO2-B5-Q124",
+        "SOO2-B5-Q125",
+        "SOO2-B5-Q126",
+        "SOO2-B5-Q127",
+        "SOO2-B5-Q128",
+        "SOO2-B5-Q129",
+        "SOO2-B5-Q130",
+        "SOO2-B5-Q131"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 128,
+      "pdf_page": 136,
+      "note": "Yanıt anahtarı 1A 2D 3C 4C 5B 6E 7A 8B 9D 10E. NÖ2 (GPS), NÖ3 (kapsam geçerliği), NÖ9 (akran/grup) ve NÖ10 (tekrarlı/tüm vücut) yorum gerektiriyor; flag eklendi."
+    },
+    {
+      "page": 116,
+      "pdf_page": 124,
+      "note": "Standardize test kategorileri metinden C030 tablosuna aktarıldı; saha ölçüleri şekillerden yalnızca metinde geçenler alındı."
+    },
+    {
+      "page": 128,
+      "pdf_page": 136,
+      "note": "Araştır yanıt anahtarları C041-C043 kartlarında."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

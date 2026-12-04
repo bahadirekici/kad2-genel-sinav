@@ -1,0 +1,75 @@
+@page "/gecmis"
+@inject StatsStore Stats
+
+<PageTitle>Sınav geçmişi</PageTitle>
+
+<div class="page">
+    <h1>Sınav geçmişi</h1>
+
+    @if (!_loaded)
+    {
+        <div class="card center muted">Yükleniyor…</div>
+    }
+    else if (Stats.Exams.Count == 0)
+    {
+        <div class="card">
+            <p class="muted">Henüz sınav yok.</p>
+            <a class="btn btn-primary" href="">Girişe dön</a>
+        </div>
+    }
+    else
+    {
+        <p class="faint">Satıra dokununca o sınavın ders bazında özeti açılır.</p>
+
+        @foreach (var exam in Stats.Exams)
+        {
+            <details class="history-item @(exam.Passed ? "pass" : "fail")">
+                <summary>
+                    <span class="line1">
+                        <span>@TrFormat.DateTime(exam.Date)</span>
+                        <span class="badge @(exam.Passed ? "pass" : "fail")" style="margin-left:auto">
+                            @(exam.Passed ? "GEÇTİ" : "KALDI")
+                        </span>
+                    </span>
+                    <span class="line2">
+                        @exam.Correct/@exam.Total · %@exam.Percent.ToString("0") · @Scoring.FormatDuration(exam.Duration)
+                        @if (exam.Mode == ExamMode.Answered)
+                        {
+                            <span> · Cevaplı</span>
+                        }
+                    </span>
+                </summary>
+
+                <div class="history-detail">
+                    @foreach (var book in exam.Books)
+                    {
+                        var required = Scoring.RequiredCorrect(book.Total);
+                        var passed = book.Correct >= required;
+
+                        <div class="chapter-row @BookStyles.ClassFor(book.BookId)">
+                            <span class="badge">@book.BookId</span>
+                            <span class="name">@book.Title</span>
+                            <span class="num">@book.Correct/@book.Total</span>
+                            <span class="badge @(passed ? "pass" : "fail")">@(passed ? "✓" : "✗")</span>
+                        </div>
+                    }
+                    <div class="chapter-row">
+                        <span class="name faint">
+                            @exam.Correct doğru · @exam.Wrong yanlış · @exam.Blank boş · baraj: her dersten %60
+                        </span>
+                    </div>
+                </div>
+            </details>
+        }
+    }
+</div>
+
+@code {
+    private bool _loaded;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Stats.EnsureLoadedAsync();
+        _loaded = true;
+    }
+}

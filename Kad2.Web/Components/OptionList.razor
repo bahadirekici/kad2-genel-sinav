@@ -1,0 +1,58 @@
+@* Şıklar. Reveal true ise doğru yeşil, yanlış seçim kırmızı gösterilir. *@
+
+<div class="options">
+    @foreach (var option in Presented.Options)
+    {
+        var isSelected = string.Equals(option.OriginalKey, Selected, StringComparison.Ordinal);
+        var isCorrect = string.Equals(option.OriginalKey, Presented.Question.CorrectKey, StringComparison.Ordinal);
+
+        var css = "option";
+        if (Reveal)
+        {
+            if (isCorrect)
+            {
+                css += " correct";
+            }
+            else if (isSelected)
+            {
+                css += " wrong";
+            }
+        }
+        else if (isSelected)
+        {
+            // Sınav sırasında doğru/yanlış gösterilmez; seçim yeşil işaretlenir.
+            css += " picked";
+        }
+
+        <button type="button" class="@css" disabled="@(Reveal || !OnSelect.HasDelegate)"
+                @onclick="() => Select(option.OriginalKey)">
+            <span class="key">@option.DisplayKey</span>
+            <span class="text">@option.Text</span>
+        </button>
+    }
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public PresentedQuestion Presented { get; set; } = default!;
+
+    [Parameter]
+    public string? Selected { get; set; }
+
+    /// <summary>Doğru/yanlış gösterilsin mi? Sınav sırasında (normal mod) false.</summary>
+    [Parameter]
+    public bool Reveal { get; set; }
+
+    [Parameter]
+    public EventCallback<string> OnSelect { get; set; }
+
+    private async Task Select(string originalKey)
+    {
+        if (Reveal || !OnSelect.HasDelegate)
+        {
+            return;
+        }
+
+        await OnSelect.InvokeAsync(originalKey);
+    }
+}

@@ -1,0 +1,1120 @@
+{
+  "baslik": "Kas Agonist–Antagonist Listesi ve Hareket Terimleri Sözlüğü",
+  "kas_agonist_antagonist": {
+    "aciklama": "Agonist ve antagonist harekete göre belirlenir; agonist listesinde ilk sıradaki kas ana kastır (prime mover).",
+    "bolgeler": [
+      {
+        "bolge": "Çene (Temporomandibular eklem)",
+        "hareketler": [
+          {
+            "hareket": "Ağız kapama (elevasyon)",
+            "agonist": [
+              "M. masseter",
+              "M. temporalis",
+              "M. pterygoideus medialis"
+            ],
+            "antagonist": [
+              "M. pterygoideus lateralis",
+              "M. digastricus",
+              "Suprahyoid kaslar"
+            ]
+          },
+          {
+            "hareket": "Ağız açma (depresyon)",
+            "agonist": [
+              "M. pterygoideus lateralis",
+              "M. digastricus",
+              "M. mylohyoideus",
+              "M. geniohyoideus"
+            ],
+            "antagonist": [
+              "M. masseter",
+              "M. temporalis",
+              "M. pterygoideus medialis"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Boyun kasları",
+        "hareketler": [
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "M. sternocleidomastoideus (iki taraf)",
+              "Mm. scaleni",
+              "M. longus colli / capitis"
+            ],
+            "antagonist": [
+              "M. splenius capitis / cervicis",
+              "M. semispinalis capitis",
+              "M. trapezius (pars descendens)",
+              "M. erector spinae (servikal)"
+            ]
+          },
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. splenius capitis / cervicis",
+              "M. semispinalis capitis",
+              "M. trapezius (üst)",
+              "M. levator scapulae"
+            ],
+            "antagonist": [
+              "M. sternocleidomastoideus",
+              "Mm. scaleni",
+              "M. longus colli"
+            ]
+          },
+          {
+            "hareket": "Lateral fleksiyon",
+            "agonist": [
+              "Aynı taraf: M. sternocleidomastoideus",
+              "Mm. scaleni",
+              "M. trapezius (üst)",
+              "M. splenius"
+            ],
+            "antagonist": [
+              "Karşı taraftaki aynı kaslar"
+            ]
+          },
+          {
+            "hareket": "Rotasyon",
+            "agonist": [
+              "Karşı taraf M. sternocleidomastoideus",
+              "Aynı taraf M. splenius capitis"
+            ],
+            "antagonist": [
+              "Ters yöndeki eşleri"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Omuz kuşağı (Skapula)",
+        "hareketler": [
+          {
+            "hareket": "Elevasyon",
+            "agonist": [
+              "M. trapezius (pars descendens)",
+              "M. levator scapulae",
+              "Mm. rhomboidei"
+            ],
+            "antagonist": [
+              "M. trapezius (pars ascendens)",
+              "M. pectoralis minor",
+              "M. serratus anterior (alt lifler)"
+            ]
+          },
+          {
+            "hareket": "Depresyon",
+            "agonist": [
+              "M. trapezius (pars ascendens)",
+              "M. pectoralis minor"
+            ],
+            "antagonist": [
+              "M. trapezius (üst)",
+              "M. levator scapulae"
+            ]
+          },
+          {
+            "hareket": "Protraksiyon (abdüksiyon)",
+            "agonist": [
+              "M. serratus anterior",
+              "M. pectoralis minor"
+            ],
+            "antagonist": [
+              "M. rhomboideus major / minor",
+              "M. trapezius (pars transversa)"
+            ]
+          },
+          {
+            "hareket": "Retraksiyon (addüksiyon)",
+            "agonist": [
+              "M. rhomboideus major / minor",
+              "M. trapezius (orta)"
+            ],
+            "antagonist": [
+              "M. serratus anterior",
+              "M. pectoralis minor"
+            ]
+          },
+          {
+            "hareket": "Yukarı rotasyon",
+            "agonist": [
+              "M. trapezius (üst + alt)",
+              "M. serratus anterior"
+            ],
+            "antagonist": [
+              "Mm. rhomboidei",
+              "M. levator scapulae",
+              "M. pectoralis minor"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Omuz eklemi (Glenohumeral)",
+        "hareketler": [
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "M. deltoideus (pars clavicularis)",
+              "M. pectoralis major (pars clavicularis)",
+              "M. coracobrachialis",
+              "M. biceps brachii (yardımcı)"
+            ],
+            "antagonist": [
+              "M. latissimus dorsi",
+              "M. teres major",
+              "M. deltoideus (posterior)",
+              "M. triceps brachii (caput longum)"
+            ]
+          },
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. latissimus dorsi",
+              "M. teres major",
+              "M. deltoideus (pars spinalis)",
+              "M. triceps brachii (caput longum)"
+            ],
+            "antagonist": [
+              "M. deltoideus (anterior)",
+              "M. pectoralis major (klaviküler)",
+              "M. coracobrachialis"
+            ]
+          },
+          {
+            "hareket": "Abdüksiyon",
+            "agonist": [
+              "M. deltoideus (pars acromialis)",
+              "M. supraspinatus"
+            ],
+            "antagonist": [
+              "M. pectoralis major",
+              "M. latissimus dorsi",
+              "M. teres major"
+            ]
+          },
+          {
+            "hareket": "Addüksiyon",
+            "agonist": [
+              "M. pectoralis major",
+              "M. latissimus dorsi",
+              "M. teres major",
+              "M. coracobrachialis"
+            ],
+            "antagonist": [
+              "M. deltoideus (orta)",
+              "M. supraspinatus"
+            ]
+          },
+          {
+            "hareket": "Yatay fleksiyon (horizontal addüksiyon)",
+            "agonist": [
+              "M. pectoralis major",
+              "M. deltoideus (anterior)"
+            ],
+            "antagonist": [
+              "M. deltoideus (posterior)",
+              "M. infraspinatus",
+              "M. teres minor"
+            ]
+          },
+          {
+            "hareket": "Yatay ekstansiyon (horizontal abdüksiyon)",
+            "agonist": [
+              "M. deltoideus (posterior)",
+              "M. infraspinatus",
+              "M. teres minor"
+            ],
+            "antagonist": [
+              "M. pectoralis major",
+              "M. deltoideus (anterior)"
+            ]
+          },
+          {
+            "hareket": "İç rotasyon",
+            "agonist": [
+              "M. subscapularis",
+              "M. pectoralis major",
+              "M. latissimus dorsi",
+              "M. teres major",
+              "M. deltoideus (anterior)"
+            ],
+            "antagonist": [
+              "M. infraspinatus",
+              "M. teres minor",
+              "M. deltoideus (posterior)"
+            ]
+          },
+          {
+            "hareket": "Dış rotasyon",
+            "agonist": [
+              "M. infraspinatus",
+              "M. teres minor"
+            ],
+            "antagonist": [
+              "M. subscapularis",
+              "M. pectoralis major",
+              "M. latissimus dorsi",
+              "M. teres major"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Dirsek ve önkol",
+        "hareketler": [
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "M. brachialis",
+              "M. biceps brachii",
+              "M. brachioradialis"
+            ],
+            "antagonist": [
+              "M. triceps brachii",
+              "M. anconeus"
+            ]
+          },
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. triceps brachii",
+              "M. anconeus"
+            ],
+            "antagonist": [
+              "M. biceps brachii",
+              "M. brachialis",
+              "M. brachioradialis"
+            ]
+          },
+          {
+            "hareket": "Supinasyon",
+            "agonist": [
+              "M. supinator",
+              "M. biceps brachii"
+            ],
+            "antagonist": [
+              "M. pronator teres",
+              "M. pronator quadratus"
+            ]
+          },
+          {
+            "hareket": "Pronasyon",
+            "agonist": [
+              "M. pronator quadratus",
+              "M. pronator teres"
+            ],
+            "antagonist": [
+              "M. supinator",
+              "M. biceps brachii"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "El bileği ve el",
+        "hareketler": [
+          {
+            "hareket": "El bileği fleksiyonu",
+            "agonist": [
+              "M. flexor carpi radialis",
+              "M. flexor carpi ulnaris",
+              "M. palmaris longus"
+            ],
+            "antagonist": [
+              "M. extensor carpi radialis longus / brevis",
+              "M. extensor carpi ulnaris"
+            ]
+          },
+          {
+            "hareket": "El bileği ekstansiyonu",
+            "agonist": [
+              "M. extensor carpi radialis longus / brevis",
+              "M. extensor carpi ulnaris"
+            ],
+            "antagonist": [
+              "M. flexor carpi radialis / ulnaris",
+              "M. palmaris longus"
+            ]
+          },
+          {
+            "hareket": "Radial deviasyon",
+            "agonist": [
+              "M. flexor carpi radialis",
+              "M. extensor carpi radialis longus / brevis"
+            ],
+            "antagonist": [
+              "M. flexor carpi ulnaris",
+              "M. extensor carpi ulnaris"
+            ]
+          },
+          {
+            "hareket": "Ulnar deviasyon",
+            "agonist": [
+              "M. flexor carpi ulnaris",
+              "M. extensor carpi ulnaris"
+            ],
+            "antagonist": [
+              "M. flexor carpi radialis",
+              "M. extensor carpi radialis"
+            ]
+          },
+          {
+            "hareket": "Parmak fleksiyonu",
+            "agonist": [
+              "M. flexor digitorum superficialis / profundus",
+              "Mm. lumbricales (MKF eklemi)"
+            ],
+            "antagonist": [
+              "M. extensor digitorum",
+              "M. extensor indicis",
+              "M. extensor digiti minimi"
+            ]
+          },
+          {
+            "hareket": "Parmak abdüksiyonu",
+            "agonist": [
+              "Mm. interossei dorsales",
+              "M. abductor digiti minimi"
+            ],
+            "antagonist": [
+              "Mm. interossei palmares"
+            ]
+          },
+          {
+            "hareket": "Başparmak fleksiyonu / ekstansiyonu",
+            "agonist": [
+              "M. flexor pollicis longus / brevis"
+            ],
+            "antagonist": [
+              "M. extensor pollicis longus / brevis"
+            ]
+          },
+          {
+            "hareket": "Başparmak abdüksiyonu / addüksiyonu",
+            "agonist": [
+              "M. abductor pollicis longus / brevis"
+            ],
+            "antagonist": [
+              "M. adductor pollicis"
+            ]
+          },
+          {
+            "hareket": "Opozisyon",
+            "agonist": [
+              "M. opponens pollicis"
+            ],
+            "antagonist": [
+              "M. extensor pollicis longus",
+              "M. abductor pollicis longus"
+            ],
+            "not": "Antagonistler repozisyonu yapar"
+          }
+        ]
+      },
+      {
+        "bolge": "Gövde (Omurga ve karın)",
+        "hareketler": [
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "M. rectus abdominis",
+              "M. obliquus externus / internus abdominis (iki taraf)"
+            ],
+            "antagonist": [
+              "M. erector spinae (iliocostalis, longissimus, spinalis)",
+              "M. multifidus"
+            ]
+          },
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. erector spinae",
+              "M. multifidus",
+              "M. quadratus lumborum (iki taraf)"
+            ],
+            "antagonist": [
+              "M. rectus abdominis",
+              "Mm. obliqui"
+            ]
+          },
+          {
+            "hareket": "Lateral fleksiyon",
+            "agonist": [
+              "Aynı taraf: Mm. obliqui",
+              "M. quadratus lumborum",
+              "M. erector spinae"
+            ],
+            "antagonist": [
+              "Karşı taraftaki aynı kaslar"
+            ]
+          },
+          {
+            "hareket": "Rotasyon",
+            "agonist": [
+              "Karşı taraf M. obliquus externus",
+              "Aynı taraf M. obliquus internus",
+              "Mm. rotatores"
+            ],
+            "antagonist": [
+              "Ters yön kombinasyonu"
+            ]
+          }
+        ],
+        "not": "M. transversus abdominis stabilizatördür (karın içi basıncı artırır); klasik antagonisti yoktur."
+      },
+      {
+        "bolge": "Solunum",
+        "hareketler": [
+          {
+            "hareket": "İnspirasyon",
+            "agonist": [
+              "Diaphragma",
+              "Mm. intercostales externi",
+              "Zorlu solukta: M. sternocleidomastoideus, Mm. scaleni"
+            ],
+            "antagonist": [
+              "Mm. intercostales interni",
+              "Karın kasları"
+            ]
+          },
+          {
+            "hareket": "Zorlu ekspirasyon",
+            "agonist": [
+              "Mm. intercostales interni",
+              "M. rectus abdominis",
+              "Mm. obliqui",
+              "M. transversus abdominis"
+            ],
+            "antagonist": [
+              "Diaphragma",
+              "Mm. intercostales externi"
+            ]
+          }
+        ],
+        "not": "Sakin ekspirasyon pasiftir, kas kasılması gerektirmez."
+      },
+      {
+        "bolge": "Kalça",
+        "hareketler": [
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "M. iliopsoas (M. iliacus + M. psoas major)",
+              "M. rectus femoris",
+              "M. sartorius",
+              "M. tensor fasciae latae",
+              "M. pectineus"
+            ],
+            "antagonist": [
+              "M. gluteus maximus",
+              "Hamstringler"
+            ]
+          },
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. gluteus maximus",
+              "Hamstringler (M. biceps femoris caput longum, M. semitendinosus, M. semimembranosus)",
+              "M. adductor magnus (arka lifler)"
+            ],
+            "antagonist": [
+              "M. iliopsoas",
+              "M. rectus femoris"
+            ]
+          },
+          {
+            "hareket": "Abdüksiyon",
+            "agonist": [
+              "M. gluteus medius",
+              "M. gluteus minimus",
+              "M. tensor fasciae latae"
+            ],
+            "antagonist": [
+              "M. adductor longus / brevis / magnus",
+              "M. gracilis",
+              "M. pectineus"
+            ]
+          },
+          {
+            "hareket": "Addüksiyon",
+            "agonist": [
+              "M. adductor longus / brevis / magnus",
+              "M. gracilis",
+              "M. pectineus"
+            ],
+            "antagonist": [
+              "M. gluteus medius / minimus",
+              "M. tensor fasciae latae"
+            ]
+          },
+          {
+            "hareket": "Dış rotasyon",
+            "agonist": [
+              "M. piriformis",
+              "Mm. gemelli",
+              "M. obturatorius internus / externus",
+              "M. quadratus femoris",
+              "M. gluteus maximus",
+              "M. sartorius"
+            ],
+            "antagonist": [
+              "M. gluteus medius / minimus (ön lifler)",
+              "M. tensor fasciae latae"
+            ]
+          },
+          {
+            "hareket": "İç rotasyon",
+            "agonist": [
+              "M. gluteus medius / minimus (ön lifler)",
+              "M. tensor fasciae latae"
+            ],
+            "antagonist": [
+              "Derin dış rotatorlar",
+              "M. gluteus maximus"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Diz",
+        "hareketler": [
+          {
+            "hareket": "Ekstansiyon",
+            "agonist": [
+              "M. quadriceps femoris (M. rectus femoris, M. vastus lateralis / medialis / intermedius)"
+            ],
+            "antagonist": [
+              "Hamstringler",
+              "M. gastrocnemius"
+            ]
+          },
+          {
+            "hareket": "Fleksiyon",
+            "agonist": [
+              "Hamstringler",
+              "M. gastrocnemius",
+              "M. gracilis",
+              "M. sartorius",
+              "M. popliteus"
+            ],
+            "antagonist": [
+              "M. quadriceps femoris"
+            ]
+          },
+          {
+            "hareket": "İç rotasyon (fleksiyonda)",
+            "agonist": [
+              "M. semitendinosus",
+              "M. semimembranosus",
+              "M. popliteus",
+              "M. gracilis",
+              "M. sartorius"
+            ],
+            "antagonist": [
+              "M. biceps femoris"
+            ]
+          },
+          {
+            "hareket": "Dış rotasyon (fleksiyonda)",
+            "agonist": [
+              "M. biceps femoris"
+            ],
+            "antagonist": [
+              "M. semitendinosus",
+              "M. semimembranosus",
+              "M. popliteus"
+            ]
+          }
+        ]
+      },
+      {
+        "bolge": "Ayak bileği ve ayak",
+        "hareketler": [
+          {
+            "hareket": "Dorsifleksiyon",
+            "agonist": [
+              "M. tibialis anterior",
+              "M. extensor digitorum longus",
+              "M. extensor hallucis longus",
+              "M. fibularis tertius"
+            ],
+            "antagonist": [
+              "M. gastrocnemius",
+              "M. soleus (M. triceps surae)"
+            ]
+          },
+          {
+            "hareket": "Plantar fleksiyon",
+            "agonist": [
+              "M. gastrocnemius",
+              "M. soleus",
+              "M. tibialis posterior",
+              "M. fibularis longus / brevis",
+              "M. flexor digitorum longus",
+              "M. flexor hallucis longus",
+              "M. plantaris"
+            ],
+            "antagonist": [
+              "M. tibialis anterior",
+              "M. extensor digitorum longus",
+              "M. extensor hallucis longus"
+            ]
+          },
+          {
+            "hareket": "İnversiyon",
+            "agonist": [
+              "M. tibialis posterior",
+              "M. tibialis anterior"
+            ],
+            "antagonist": [
+              "M. fibularis (peroneus) longus / brevis / tertius"
+            ]
+          },
+          {
+            "hareket": "Eversiyon",
+            "agonist": [
+              "M. fibularis longus / brevis / tertius"
+            ],
+            "antagonist": [
+              "M. tibialis posterior",
+              "M. tibialis anterior"
+            ]
+          },
+          {
+            "hareket": "Ayak parmağı fleksiyonu",
+            "agonist": [
+              "M. flexor digitorum longus / brevis",
+              "M. flexor hallucis longus"
+            ],
+            "antagonist": [
+              "M. extensor digitorum longus / brevis",
+              "M. extensor hallucis longus"
+            ]
+          }
+        ]
+      }
+    ],
+    "klasik_ciftler": [
+      {
+        "kas_1": "M. biceps brachii",
+        "kas_2": "M. triceps brachii"
+      },
+      {
+        "kas_1": "M. quadriceps femoris",
+        "kas_2": "Hamstringler"
+      },
+      {
+        "kas_1": "M. iliopsoas",
+        "kas_2": "M. gluteus maximus"
+      },
+      {
+        "kas_1": "M. gluteus medius",
+        "kas_2": "Addüktörler"
+      },
+      {
+        "kas_1": "M. rectus abdominis",
+        "kas_2": "M. erector spinae"
+      },
+      {
+        "kas_1": "M. deltoideus",
+        "kas_2": "M. latissimus dorsi"
+      },
+      {
+        "kas_1": "M. pectoralis major",
+        "kas_2": "M. rhomboidei / M. trapezius (orta)",
+        "not": "Yatay düzlemde"
+      },
+      {
+        "kas_1": "M. tibialis anterior",
+        "kas_2": "M. gastrocnemius / M. soleus"
+      },
+      {
+        "kas_1": "M. sternocleidomastoideus",
+        "kas_2": "M. splenius capitis"
+      },
+      {
+        "kas_1": "El bileği fleksörleri",
+        "kas_2": "El bileği ekstansörleri"
+      }
+    ]
+  },
+  "sozluk": [
+    {
+      "kategori": "Kasların hareketteki görevleri",
+      "terimler": [
+        {
+          "terim": "Agonist (Prime mover)",
+          "anlam": "Hareketi asıl yapan, ana kuvveti üreten kas"
+        },
+        {
+          "terim": "Antagonist",
+          "anlam": "Agonistin tersi yönde çalışan kas; hareket sırasında gevşeyip uzar, hareketi kontrol eder ve frenler"
+        },
+        {
+          "terim": "Sinerjist",
+          "anlam": "Agoniste yardım eden ya da istenmeyen yan hareketleri engelleyen kas"
+        },
+        {
+          "terim": "Stabilizatör / Fiksatör",
+          "anlam": "Hareket eden kemiğin bağlı olduğu bölümü sabit tutan kas",
+          "ornek": "Kol hareketinde skapulayı sabitleyen kaslar"
+        },
+        {
+          "terim": "Resiprokal inhibisyon",
+          "anlam": "Agonist kasılırken sinir sisteminin antagonisti otomatik olarak gevşetmesi"
+        }
+      ]
+    },
+    {
+      "kategori": "Kasılma tipleri",
+      "terimler": [
+        {
+          "terim": "Konsantrik",
+          "anlam": "Kas kasılırken kısalır",
+          "ornek": "Bicepste ağırlığı kaldırma"
+        },
+        {
+          "terim": "Eksantrik",
+          "anlam": "Kas gerim altındayken uzar",
+          "ornek": "Ağırlığı kontrollü indirme"
+        },
+        {
+          "terim": "İzometrik",
+          "anlam": "Kas kuvvet üretir ama boyu değişmez, eklem hareket etmez",
+          "ornek": "Plank"
+        },
+        {
+          "terim": "İzotonik",
+          "anlam": "Kas sabit bir yüke karşı boyunu değiştirerek çalışır; konsantrik ve eksantrik kasılmaların ikisini de kapsar"
+        },
+        {
+          "terim": "İzokinetik",
+          "anlam": "Hareket sabit hızda yapılır; özel cihaz gerektirir"
+        }
+      ]
+    },
+    {
+      "kategori": "Temel hareketler (Sagital düzlem)",
+      "terimler": [
+        {
+          "terim": "Fleksiyon",
+          "anlam": "Bükme; eklemdeki açı küçülür, iki kemik birbirine yaklaşır",
+          "ornek": "Dirseği bükmek"
+        },
+        {
+          "terim": "Ekstansiyon",
+          "anlam": "Germe; eklemdeki açı büyür, bükülmüş eklem düzelir",
+          "ornek": "Dirseği düzeltmek"
+        },
+        {
+          "terim": "Hiperekstansiyon",
+          "anlam": "Ekstansiyonun anatomik nötr pozisyonun ötesine geçmesi",
+          "ornek": "Beli geriye bükmek"
+        },
+        {
+          "terim": "Dorsifleksiyon",
+          "anlam": "Ayak sırtının kaval kemiğine yaklaşması, ayak ucunun yukarı kalkması",
+          "ornek": "Topukla yürümek"
+        },
+        {
+          "terim": "Plantar fleksiyon",
+          "anlam": "Ayak tabanının aşağı itilmesi, parmak ucuna kalkma",
+          "ornek": "Calf raise"
+        }
+      ]
+    },
+    {
+      "kategori": "Yana açılma ve kapanma (Frontal düzlem)",
+      "terimler": [
+        {
+          "terim": "Abdüksiyon",
+          "anlam": "Uzvun vücudun orta hattından uzaklaşması",
+          "ornek": "Kolu yana açmak"
+        },
+        {
+          "terim": "Addüksiyon",
+          "anlam": "Uzvun vücudun orta hattına yaklaşması",
+          "ornek": "Açık kolu yana indirmek"
+        },
+        {
+          "terim": "Lateral fleksiyon",
+          "anlam": "Gövdenin ya da boynun yana eğilmesi",
+          "ornek": "Kulağı omza yaklaştırmak"
+        },
+        {
+          "terim": "Radial deviasyon",
+          "anlam": "El bileğinin başparmak tarafına bükülmesi"
+        },
+        {
+          "terim": "Ulnar deviasyon",
+          "anlam": "El bileğinin serçe parmak tarafına bükülmesi"
+        },
+        {
+          "terim": "İnversiyon",
+          "anlam": "Ayak tabanının içe, yani diğer ayağa doğru dönmesi",
+          "ornek": "Ayağın dış kenarına basmak (burkulma yönü)"
+        },
+        {
+          "terim": "Eversiyon",
+          "anlam": "Ayak tabanının dışa doğru dönmesi",
+          "ornek": "Ayağın iç kenarına basmak"
+        },
+        {
+          "terim": "Elevasyon",
+          "anlam": "Bir yapının yukarı kalkması",
+          "ornek": "Omuz silkme"
+        },
+        {
+          "terim": "Depresyon",
+          "anlam": "Bir yapının aşağı inmesi",
+          "ornek": "Omuzları aşağı bastırmak"
+        }
+      ]
+    },
+    {
+      "kategori": "Dönme hareketleri (Transvers düzlem)",
+      "terimler": [
+        {
+          "terim": "İç rotasyon (Medial)",
+          "anlam": "Uzvun ön yüzünün vücudun orta hattına doğru dönmesi",
+          "ornek": "Kolu içe çevirmek"
+        },
+        {
+          "terim": "Dış rotasyon (Lateral)",
+          "anlam": "Uzvun ön yüzünün dışa doğru dönmesi"
+        },
+        {
+          "terim": "Supinasyon",
+          "anlam": "Önkolun avuç yukarı bakacak şekilde dönmesi",
+          "ornek": "Çorba kâsesi tutmak"
+        },
+        {
+          "terim": "Pronasyon",
+          "anlam": "Önkolun avuç aşağı bakacak şekilde dönmesi",
+          "ornek": "Klavyede yazmak"
+        },
+        {
+          "terim": "Yatay fleksiyon (Horizontal addüksiyon)",
+          "anlam": "Omuz hizasındaki kolun öne ve içe getirilmesi",
+          "ornek": "Dumbbell fly'ın kapanış fazı"
+        },
+        {
+          "terim": "Yatay ekstansiyon (Horizontal abdüksiyon)",
+          "anlam": "Omuz hizasındaki kolun arkaya açılması",
+          "ornek": "Reverse fly"
+        }
+      ]
+    },
+    {
+      "kategori": "Skapula ve özel hareketler",
+      "terimler": [
+        {
+          "terim": "Protraksiyon",
+          "anlam": "Skapulanın öne ve yana kayması, kürek kemiklerinin birbirinden uzaklaşması",
+          "ornek": "Yumruk atma"
+        },
+        {
+          "terim": "Retraksiyon",
+          "anlam": "Kürek kemiklerinin omurgaya doğru birbirine yaklaşması",
+          "ornek": "Göğüs açma"
+        },
+        {
+          "terim": "Yukarı rotasyon (Skapula)",
+          "anlam": "Skapulanın alt ucunun dışa ve yukarı dönmesi; kol başın üstüne kalkarken olur"
+        },
+        {
+          "terim": "Aşağı rotasyon (Skapula)",
+          "anlam": "Skapulanın alt ucunun omurgaya doğru dönmesi"
+        },
+        {
+          "terim": "Opozisyon",
+          "anlam": "Başparmak ucunun diğer parmak uçlarına değdirilmesi"
+        },
+        {
+          "terim": "Repozisyon",
+          "anlam": "Başparmağın opozisyondan başlangıç pozisyonuna dönmesi"
+        },
+        {
+          "terim": "Sirkümdüksiyon",
+          "anlam": "Fleksiyon, abdüksiyon, ekstansiyon ve addüksiyonun birleşiminden oluşan dairesel hareket",
+          "ornek": "Kol çevirme"
+        }
+      ]
+    },
+    {
+      "kategori": "Solunum",
+      "terimler": [
+        {
+          "terim": "İnspirasyon",
+          "anlam": "Nefes alma"
+        },
+        {
+          "terim": "Ekspirasyon",
+          "anlam": "Nefes verme"
+        }
+      ]
+    },
+    {
+      "kategori": "Hareket düzlemleri",
+      "terimler": [
+        {
+          "terim": "Sagital düzlem",
+          "anlam": "Vücudu sağ ve sol olarak ikiye ayırır; fleksiyon ve ekstansiyon bu düzlemde olur"
+        },
+        {
+          "terim": "Frontal (Koronal) düzlem",
+          "anlam": "Vücudu ön ve arka olarak ikiye ayırır; abdüksiyon, addüksiyon ve lateral fleksiyon bu düzlemde olur"
+        },
+        {
+          "terim": "Transvers (Horizontal) düzlem",
+          "anlam": "Vücudu üst ve alt olarak ikiye ayırır; rotasyonlar bu düzlemde olur"
+        }
+      ]
+    },
+    {
+      "kategori": "Yön ve konum terimleri",
+      "terimler": [
+        {
+          "terim": "Anterior / Ventral",
+          "anlam": "Ön"
+        },
+        {
+          "terim": "Posterior / Dorsal",
+          "anlam": "Arka"
+        },
+        {
+          "terim": "Süperior / Kranial",
+          "anlam": "Üst, başa doğru"
+        },
+        {
+          "terim": "İnferior / Kaudal",
+          "anlam": "Alt, ayağa doğru"
+        },
+        {
+          "terim": "Medial",
+          "anlam": "Orta hatta yakın"
+        },
+        {
+          "terim": "Lateral",
+          "anlam": "Orta hattan uzak, yan"
+        },
+        {
+          "terim": "Proksimal",
+          "anlam": "Gövdeye ya da uzvun başlangıcına yakın"
+        },
+        {
+          "terim": "Distal",
+          "anlam": "Gövdeden uzak"
+        },
+        {
+          "terim": "Süperfisyal",
+          "anlam": "Yüzeysel, deriye yakın"
+        },
+        {
+          "terim": "Derin (Profundus)",
+          "anlam": "İçte, deriden uzak"
+        },
+        {
+          "terim": "Palmar",
+          "anlam": "Avuç içi tarafı"
+        },
+        {
+          "terim": "Plantar",
+          "anlam": "Ayak tabanı tarafı"
+        },
+        {
+          "terim": "İpsilateral",
+          "anlam": "Aynı taraf"
+        },
+        {
+          "terim": "Kontralateral",
+          "anlam": "Karşı taraf"
+        },
+        {
+          "terim": "Bilateral",
+          "anlam": "İki taraf"
+        },
+        {
+          "terim": "Origo",
+          "anlam": "Kasın sabit kalan başlangıç noktası, genellikle proksimal"
+        },
+        {
+          "terim": "İnsersiyo",
+          "anlam": "Kasın hareket eden kemiğe yapıştığı nokta, genellikle distal"
+        }
+      ]
+    },
+    {
+      "kategori": "Kas isimlerindeki Latince kelimeler",
+      "terimler": [
+        {
+          "terim": "M. / Mm.",
+          "anlam": "Musculus (kas) / Musculi (kaslar)"
+        },
+        {
+          "terim": "Caput",
+          "anlam": "Baş",
+          "ornek": "Biceps = iki başlı, triceps = üç başlı, quadriceps = dört başlı"
+        },
+        {
+          "terim": "Pars",
+          "anlam": "Bölüm, kısım",
+          "ornek": "Pars clavicularis = köprücük kemiği bölümü"
+        },
+        {
+          "terim": "Major / Minor",
+          "anlam": "Büyük / Küçük"
+        },
+        {
+          "terim": "Maximus / Medius / Minimus",
+          "anlam": "En büyük / Orta / En küçük"
+        },
+        {
+          "terim": "Longus / Brevis",
+          "anlam": "Uzun / Kısa"
+        },
+        {
+          "terim": "Superficialis / Profundus",
+          "anlam": "Yüzeysel / Derin"
+        },
+        {
+          "terim": "Externus / Internus",
+          "anlam": "Dış / İç"
+        },
+        {
+          "terim": "Rectus",
+          "anlam": "Düz"
+        },
+        {
+          "terim": "Obliquus",
+          "anlam": "Eğik"
+        },
+        {
+          "terim": "Transversus",
+          "anlam": "Enine"
+        },
+        {
+          "terim": "Flexor / Extensor",
+          "anlam": "Bükücü / Germe yapan kas"
+        },
+        {
+          "terim": "Abductor / Adductor",
+          "anlam": "Uzaklaştırıcı / Yaklaştırıcı kas"
+        },
+        {
+          "terim": "Carpi / Digitorum / Pollicis / Hallucis",
+          "anlam": "El bileği / Parmaklar / Başparmak / Ayak başparmağı"
+        },
+        {
+          "terim": "Brachii / Femoris",
+          "anlam": "Kola ait / Uyluğa ait"
+        }
+      ]
+    }
+  ]
+}

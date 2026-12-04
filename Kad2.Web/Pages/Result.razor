@@ -1,0 +1,127 @@
+@page "/sonuc"
+@inject ExamRunner Runner
+@inject NavigationManager Nav
+
+<PageTitle>Sonuç</PageTitle>
+
+<div class="page">
+    @if (Runner.LastScore is not { } score || Runner.LastRecord is not { } record)
+    {
+        <div class="card">
+            <h1>Sonuç yok</h1>
+            <p class="muted">Sayfa yenilendiği için sonuç ekranı boş. Geçmişten son sınavı açabilirsin.</p>
+            <div class="row">
+                <a class="btn btn-primary" href="gecmis">Geçmiş</a>
+                <a class="btn" href="">Giriş</a>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="verdict @(score.Passed ? "pass" : "fail")">
+            @(score.Passed ? "GEÇTİN" : "GEÇEMEDİN")
+            <small>Her dersten en az %60 gerekir</small>
+        </div>
+
+        @if (!score.Passed && score.FailedBooks.Count > 0)
+        {
+            <div class="card lock">
+                <strong>Barajı geçemediğin dersler</strong>
+                @foreach (var book in score.FailedBooks)
+                {
+                    <div class="chapter-row">
+                        <span class="name">@book.Book.Title</span>
+                        <span class="num">@book.Correct/@book.Total · en az @book.RequiredCorrect</span>
+                    </div>
+                }
+            </div>
+        }
+
+        <div class="card score">
+            <div class="big">@score.Correct<span class="muted">/@score.Total</span></div>
+            <div class="percent">%@score.Percent.ToString("0.#")</div>
+            <div class="faint">@Scoring.FormatDuration(score.Duration) · @(record.Mode == ExamMode.Answered ? "Cevaplı" : "Normal")</div>
+
+            <div class="counts">
+                <div class="ok"><strong>@score.Correct</strong><span class="small">doğru</span></div>
+                <div class="no"><strong>@score.Wrong</strong><span class="small">yanlış</span></div>
+                <div><strong>@score.Blank</strong><span class="small">boş</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-head"><h2>Dersler</h2></div>
+            @foreach (var book in score.Books)
+            {
+                <div class="@BookStyles.CssClass(book.Book)" style="padding:.35rem 0">
+                    <div class="row between">
+                        <span class="badge">@book.Book.Id</span>
+                        <span class="name" style="flex:1">@book.Book.Title</span>
+                        <span class="num">@book.Correct/@book.Total</span>
+                        <span class="badge @(book.Passed ? "pass" : "fail")">@(book.Passed ? "✓" : "✗")</span>
+                    </div>
+                    <div class="bar" style="margin:.3rem 0 .2rem"><span style="width:@(book.Percent.ToString("0"))%"></span></div>
+                    <details class="chapters">
+                        <summary>Bölüm bazında</summary>
+                        @foreach (var chapter in book.Chapters)
+                        {
+                            <div class="chapter-row">
+                                <span class="name">@chapter.ChapterNumber. @chapter.ChapterTitle</span>
+                                <span class="num">@chapter.Correct/@chapter.Total</span>
+                            </div>
+                        }
+                    </details>
+                </div>
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-head"><h2>İnceleme</h2></div>
+            <div class="tabs">
+                <button class="@(_tab == Tab.Wrong ? "active" : null)" @onclick="() => _tab = Tab.Wrong">
+                    Yanlışlar (@score.Wrong)
+                </button>
+                <button class="@(_tab == Tab.Blank ? "active" : null)" @onclick="() => _tab = Tab.Blank">
+                    Boşlar (@score.Blank)
+                </button>
+                <button class="@(_tab == Tab.All ? "active" : null)" @onclick="() => _tab = Tab.All">
+                    Tümü (@score.Total)
+                </button>
+            </div>
+
+            <p class="faint">Şıklar kitaptaki orijinal sırada ve orijinal harfle gösterilir.</p>
+        </div>
+
+        @foreach (var item in Filtered())
+        {
+            <ReviewCardView Question="item.Question" SelectedOriginalKey="item.SelectedOriginalKey" />
+        }
+
+        <div class="card">
+            <div class="stack">
+                <button class="btn-primary btn-block" @onclick="NewExamAsync">Yeni sınav</button>
+                <a class="btn btn-ghost btn-block" href="">Girişe dön</a>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private enum Tab { Wrong, Blank, All }
+
+    private Tab _tab = Tab.Wrong;
+
+    private IEnumerable<AnsweredQuestion> Filtered() => _tab switch
+    {
+        Tab.Wrong => Runner.LastAnswered.Where(a => a.IsWrong),
+        Tab.Blank => Runner.LastAnswered.Where(a => a.IsBlank),
+        _ => Runner.LastAnswered,
+    };
+
+    private async Task NewExamAsync()
+    {
+        var mode = Runner.LastMode;
+        await Runner.StartAsync(mode);
+        Nav.NavigateTo(mode == ExamMode.Answered ? "sinav/cevapli" : "sinav");
+    }
+}

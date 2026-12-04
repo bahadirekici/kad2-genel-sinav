@@ -1,0 +1,27 @@
+@* Soru metni. negative sorularda olumsuz ifade kalın, kırmızı ve altı çizili. *@
+
+<div class="question-text">
+    @if (Question.Type == QuestionType.Negative)
+    {
+        @foreach (var segment in NegativeEmphasis.Split(Question.Text))
+        {
+            if (segment.Emphasised)
+            {
+                <span class="neg">@segment.Text</span>
+            }
+            else
+            {
+                @segment.Text
+            }
+        }
+    }
+    else
+    {
+        @Question.Text
+    }
+</div>
+
+@code {
+    [Parameter, EditorRequired]
+    public Question Question { get; set; } = default!;
+}

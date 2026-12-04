@@ -1,0 +1,169 @@
+@page "/istatistik"
+@inject QuestionRepository Repository
+@inject StatsStore Store
+@inject IJSRuntime Js
+
+<PageTitle>İstatistik</PageTitle>
+
+<div class="page">
+    <h1>İstatistik</h1>
+
+    @if (_library is null)
+    {
+        <div class="card center muted">Yükleniyor…</div>
+    }
+    else
+    {
+        <div class="card">
+            <div class="card-head"><h2>Kitap bazında</h2></div>
+            @foreach (var book in _library.Books)
+            {
+                var row = _bookAccuracy.FirstOrDefault(r => r.Id == book.Book.Id);
+                var seen = ProgressStats.SeenCount(book.Questions, Store.Questions);
+
+                <div class="@BookStyles.CssClass(book.Book)" style="padding:.4rem 0">
+                    <div class="row between">
+                        <span class="badge">@book.Book.Id</span>
+                        <span class="name" style="flex:1">@book.Book.Title</span>
+                        <span class="num small">
+                            @(row is null || row.Answered == 0 ? "–" : $"%{row.Percent:0}")
+                        </span>
+                    </div>
+                    <div class="faint">@seen/@book.QuestionCount soru görüldü · @(row?.Answered ?? 0) cevap</div>
+                    <div class="bar" style="margin:.3rem 0">
+                        <span style="width:@((row?.Percent ?? 0).ToString("0"))%"></span>
+                    </div>
+                    <details class="chapters">
+                        <summary>Bölüm bazında</summary>
+                        @foreach (var chapter in ProgressStats.ChapterAccuracy(book, Store.Questions))
+                        {
+                            <div class="chapter-row">
+                                <span class="name">@chapter.Title</span>
+                                <span class="num">@(chapter.Answered == 0 ? "–" : $"%{chapter.Percent:0} ({chapter.Correct}/{chapter.Answered})")</span>
+                            </div>
+                        }
+                    </details>
+                </div>
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-head">
+                <h2>Yanlışlarım</h2>
+                <span class="spacer badge fail">@_mistakes.Count</span>
+            </div>
+            <p class="faint">Son cevabı yanlış olan sorular. Doğru bilince listeden düşer.</p>
+
+            @foreach (var group in _mistakes.GroupBy(m => m.Question.BookId))
+            {
+                <details class="chapters @BookStyles.ClassFor(group.Key)">
+                    <summary>
+                        @(BookCatalog.FindById(group.Key)?.Title ?? group.Key) · @group.Count()
+                    </summary>
+                    @foreach (var item in group.OrderBy(m => m.Question.ChapterNumber))
+                    {
+                        <div class="chapter-row">
+                            <span class="name small">
+                                @item.Question.ChapterNumber. bölüm · @Shorten(item.Question.Text)
+                            </span>
+                            <span class="num faint">@item.Stat.CorrectCount✓ @item.Stat.WrongCount✗</span>
+                        </div>
+                    }
+                </details>
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-head"><h2>Yedekleme</h2></div>
+            <p class="faint">İstatistikleri ve geçmişi telefon ile bilgisayar arasında taşımak için.</p>
+            <div class="stack">
+                <button class="btn-block" @onclick="ExportAsync">JSON olarak indir</button>
+                <InputFile OnChange="ImportAsync" accept="application/json" />
+                @if (_message is not null)
+                {
+                    <p class="small">@_message</p>
+                }
+            </div>
+        </div>
+
+        <div class="card lock">
+            <div class="card-head"><h2>Sıfırla</h2></div>
+            <p class="small">Bütün soru istatistikleri ve sınav geçmişi silinir. Geri alınamaz.</p>
+            <button class="btn-danger btn-block" @onclick="ResetAsync">İstatistikleri sıfırla</button>
+        </div>
+    }
+</div>
+
+@code {
+    private sealed record MistakeRow(Question Question, QuestionStat Stat);
+
+    private QuestionLibrary? _library;
+    private IReadOnlyList<AccuracyRow> _bookAccuracy = Array.Empty<AccuracyRow>();
+    private List<MistakeRow> _mistakes = new();
+    private string? _message;
+
+    protected override async Task OnInitializedAsync()
+    {
+        _library = await Repository.GetLibraryAsync();
+        await Store.EnsureLoadedAsync();
+        Refresh();
+    }
+
+    private void Refresh()
+    {
+        if (_library is null)
+        {
+            return;
+        }
+
+        _bookAccuracy = ProgressStats.BookAccuracy(_library, Store.Questions);
+        _mistakes = QuestionStats.CurrentMistakes(Store.Questions)
+            .Select(stat => new { stat, question = _library.FindQuestion(stat.QuestionId) })
+            .Where(x => x.question is not null)
+            .Select(x => new MistakeRow(x.question!, x.stat))
+            .ToList();
+    }
+
+    private async Task ExportAsync()
+    {
+        var json = Store.ExportJson();
+        var name = $"genel-sinav-{DateTime.Now:yyyyMMdd-HHmm}.json";
+        await Js.InvokeVoidAsync("kad2.download", name, json);
+        _message = "Yedek indirildi.";
+    }
+
+    private async Task ImportAsync(InputFileChangeEventArgs args)
+    {
+        var file = args.File;
+        if (file is null)
+        {
+            return;
+        }
+
+        using var stream = file.OpenReadStream(8 * 1024 * 1024);
+        using var reader = new StreamReader(stream);
+        var json = await reader.ReadToEndAsync();
+
+        _message = await Store.ImportJsonAsync(json);
+        Refresh();
+    }
+
+    private async Task ResetAsync()
+    {
+        var ok = await Js.InvokeAsync<bool>(
+            "kad2.confirm",
+            "Bütün istatistikler ve sınav geçmişi silinecek. Emin misin?");
+
+        if (!ok)
+        {
+            return;
+        }
+
+        await Store.ResetAsync();
+        Refresh();
+        _message = "Sıfırlandı.";
+    }
+
+    private static string Shorten(string text)
+        => text.Length <= 70 ? text : text[..70] + "…";
+}

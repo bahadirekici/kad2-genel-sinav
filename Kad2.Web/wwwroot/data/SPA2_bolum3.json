@@ -1,0 +1,4085 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SPA2",
+    "title": "Sporda Psikososyal Alanlar II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SPA2-B3",
+    "number": 3,
+    "title": "Spor Psikolojisi II",
+    "pages": [
+      66,
+      88
+    ],
+    "pdf_pages": [
+      74,
+      96
+    ],
+    "keywords": [
+      "Kişilik",
+      "Karakter",
+      "Mizaç",
+      "Güdülenme",
+      "Duygular",
+      "Stres",
+      "Kaygı",
+      "Uyarılmışlık"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Sporda Kişilik",
+        "text": "Kişilik, karakter, mizaç ve yetenek kavramını tanımlayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Sporda Kişilik",
+        "text": "Kişilik kuramları ve sporcuları tanıma tekniklerini ifade edebilme"
+      },
+      {
+        "id": 3,
+        "title": "Sporda Kişilik",
+        "text": "Sporda bireysel farklılıkları açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Sporda Güdülenme",
+        "text": "Güdülenme kavramını ve güdülenme ile ilişkili kavramları tanımlayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Sporda Güdülenme",
+        "text": "Sporda güdülenme türlerini açıklayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Sporda Güdülenme",
+        "text": "Sporda güdülenmeyi arttırma yöntemlerini açıklayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Sporda Stres, Kaygı, Uyarılmışlık ve Duygular",
+        "text": "Sporda stres, kaygı ve uyarılmışlık kavramlarını tanımlayabilme"
+      },
+      {
+        "id": 8,
+        "title": "Sporda Stres, Kaygı, Uyarılmışlık ve Duygular",
+        "text": "Sporcunun duygularının, uyarılmışlık düzeyinin spor performansına etkisini açıklayabilme"
+      },
+      {
+        "id": 9,
+        "title": "Sporda Stres, Kaygı, Uyarılmışlık ve Duygular",
+        "text": "Duygu ve uyarılmışlık düzenleme stratejileri açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Kişilik Tanımları",
+      "content": "Kişilik ve kişilikle ilgili konular geçmişten günümüze araştırılmaktadır; kişilik özellikleri bireylerin duygu durumlarını, ikili ilişkilerini, takım ve toplum ile olan ilişkilerini etkiler. Kişilik sporda **öngörücü bir faydaya** da sahiptir: antrenörlerin kişilikle ilgili edindiği bilgiler sorunlarda, performans geliştirmede ve sporcu-antrenör ilişkilerinde uygulamalı müdahalelere katkıda bulunabilir. **Köknel (1984)** kişiliği kişiyi başkalarından ayıran ruhsal, zihinsel ve özelliklerinin tamamı olarak tanımlar. **Cüceloğlu (2000)** ise kişiliği 'bireyin iç ve dış çevresiyle kurduğu, diğer bireylerden **ayırt edici, tutarlı ve yapılaşmış** bir ilişki biçimi' olarak tanımlamıştır. Kişilik, bireyin **doğuştan gelen** birtakım özelliklerinin yanı sıra **çevre ile etkileşim** sonucu edindiği özelliklerinin bütünüdür.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Cüceloğlu (2000) ise kişiliği “bireyin iç ve dış çevresiyle kurduğu, diğer bireylerden ayırt edici, tutarlı ve yapılaşmış bir ilişki biçimi olarak” tanımlamıştır."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Ayırt Edici ve Tutarlı-Yapılaşmış Özellik",
+      "content": "**Ayırt edici özellik**, kişinin diğer insanlardan ayrıştığı, **kendine has** bir takım özellikleri bünyesinde barındırmasıdır. **Tutarlı ve yapılaşmış özellik** ise bireyin zaman içinde hal ve hareketlerinin **benzer durumlarda benzer tepkiler** göstermesi ve kişiliğinin sahip olduğu özelliklerin birbiriyle uyum içinde olması durumudur. Kişi her koşulda kendine özgü özellikler çerçevesinde davranışlarını sergiler; örneğin yumuşak başlı kişilik özelliğine sahip bir birey hem sosyal hem de spor ortamında nazik, ince, saygılı, merhametli ve hoşgörülüdür.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Ayırt edici özellik; kişinin diğer insanlardan ayrıştığı, kendine has bir takım özellikleri bünyesinde barındırmasıdır."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Karakter ve Mizaç",
+      "content": "Karakter, kişilik özelliklerinin **ahlaki değerler ile özdeşleşmesidir**; belli bir davranış ahlaki değerler ile ölçüldüğünde kişilik özellikleri karaktere dönüşmüştür (Sardoğan ve Karahan, 2015). Karakter bireyin **ahlaki değerleri** ile ilgilidir. Farklı bireylerin bir durum karşısında gösterdikleri **farklı davranış biçimleri** karakterlerini ortaya koyar; örneğin faul yapan bir sporcu ihtarı kabul edip hakeme itiraz etmezken diğeri hakeme karşı çıkar. Mizaç ise bireylerin **kalıtımsal** olarak sahip oldukları en belirgin **duygusal özellikleridir**; kişinin asık suratlı, neşeli ya da öfkeli olması o kişinin mizacı olarak bilinir (Doğan, 2004).",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Mizaç, bireylerin kalıtımsal olarak sahip oldukları en belirgin duygusal özellikleridir."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Psikanalitik Kuram: İd, Ego, Süperego",
+      "content": "Kişiliği anlamak için oluşturulan yaklaşımların hemen hemen hepsi bir kuramla başlar. Psikanalitik kurama göre düşüncenin yapıları olan **id, ego ve süperego** kuramın temelini oluşturur. **Freud** insanların doğdukları zaman tek bir kişilik yapısının, id'in (alt-benlik) var olduğunu söylemiştir. İd fiziksel ve toplumsal kalıpları göz ardı edip sadece **kişisel haz** sağlayacak şeylerle ilgilenir. Ego id'in ısrarlı isteklerinin tam aksine **mantıklı istekleri** temsil eder. Süperego eylemlerin doğru mu yanlış mı olduğunu yargılayan, toplumun değerlerinin ve ahlaki yargılarının içselleştirilmiş hali olan **vicdandır**. Rakibin canını acıtma isteği id'e, çok ileri gitmeme isteği egoya, bunun yanlış olduğu düşüncesi süperegoya örnektir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Freud, insanların doğdukları zaman tek bir kişilik yapısının, id'in (alt-benlik) var olduğunu söylemiştir."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Sosyal Öğrenme Kuramı (Bandura)",
+      "content": "Sosyal öğrenme kuramına göre kişinin davranışlarını **çevre belirler**. Bu kuramın araştırmacılarından **Bandura** insanların öğrenme durumunun sosyal bir ortamda gerçekleştiğini ve çocukların en iyi öğrenme yaşantılarının başkalarının davranışlarını **gözlemlemeleri** sonucu oluştuğunu savunur (Cüceloğlu, 2000). İnsanlar ne şekilde davranacaklarına karar vermede hislerinden ve belli işaretlerden faydalanırlar; bir problemle karşılaştıklarında sonuçları ihtimaller çerçevesinde düşünür, belli amaçlar belirler ve bu amaçlara ulaşmak için **stratejiler geliştirirler** (Smith ve ark., 2012).",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bir başka kuram olan sosyal öğrenme kuramına göre, kişinin davranışlarını çevre belirler."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Özellikler Kuramı ve Varsayımları",
+      "content": "Özellikler kuramı **kişiliğin yapısını** ve kişilik özelliklerini inceler; özellik kuramcılarına göre kişilik bireyin özelliğidir (Cüceloğlu, 2000). Bu kuram bireyin belirli bir kişilik özelliğini ne derece gösterdiğine göre kişiyi **sınıflandırır**. Kuramın psikologları **iki varsayım** belirlemiştir: Birincisi kişilik özelliklerinin **zaman içinde değişmez** olduğu düşüncesidir (bugün iyi sosyalleşme gösteren sporcunun ileride de aynı şekilde devam edeceği). İkincisi insanların kişilik özelliklerinin **durumlara göre tutarlı** olmasıdır (saldırgan sporcuların spor ortamında ve takım içi ilişkilerde saldırganlık gösterme durumlarının aynı seviyede olduğu). Bu kurama göre **beş büyük** kişilik özelliği belirlenmiştir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Özellikler kuramı, bireyin belirli bir kişilik özelliğini ne derece gösterdiğine göre kişiyi sınıflandırır."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Beş Büyük Kişilik Özelliği",
+      "content": "Özellikler kuramına göre beş büyük kişilik özelliği belirlenmiştir. **Dışa dönük** bireyler girişken, enerjik ve baskın karakterlidir; içe dönükler sessiz, çekingen, uyuşuktur. Yumuşak başlı insanlar **iş birliğini rekabete** tercih eder; uyumsuz insanlar ise çıkarları ve inançları uğruna kavga eğilimlidir. **Öz-denetim** özelliği programlı, çalışkan, disiplinli, sorumlu gibi özellikler barındırır. Duygusal tutarsız (**nevrotik**) bireyler kaygılı, depresif, sinirli ve güvensizdir. **Gelişime açıklıkta** yüksek düzeydeki bireyler değişikliğe açık, yaratıcı, yenilikçidir; düşük düzeydekiler dar görüşlü, tekdüze, önyargılıdır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bu kurama göre beş büyük kişilik özelliği belirlenmiştir."
+      },
+      "table": {
+        "columns": [
+          "Boyut",
+          "Olumlu uç",
+          "Olumsuz uç"
+        ],
+        "rows": [
+          [
+            "Dışa dönüklük - içe dönüklük",
+            "Heyecanlı, hayat dolu, sosyal, neşeli, konuşkan; girişken, enerjik, baskın",
+            "Sessiz, çekingen, uyuşuk, başkalarının izinde olmayı tercih eden"
+          ],
+          [
+            "Yumuşak başlılık - hırçınlık",
+            "Nazik, ince, saygılı, güvenli, esnek, açık kalpli, merhametli; iş birliğine yatkın, affedici, hoşgörülü",
+            "Uyumsuz; çıkarları ve inançları uğruna kavga eğilimli"
+          ],
+          [
+            "Öz-denetim/sorumluluk - yönsüzlük/dağınıklık",
+            "Programlı, çalışkan, iradeli, disiplinli, kontrollü, düzenli, hırslı, sorumlu, azimli, dikkatli, tedbirli",
+            "Sorumsuz, amaçsız, programsız, tembel, disiplinsiz"
+          ],
+          [
+            "Duygusal tutarsızlık/nörotizm - duygusal tutarlılık",
+            "Sakin, endişesiz, huzurlu, iyimser, kalender",
+            "Endişeli, gergin, telaşlı, kaygılı, kıskanç, huzursuz; kaygılı, depresif, sinirli, üzgün, güvensiz"
+          ],
+          [
+            "Gelişime açıklık - gelişmemişlik",
+            "Değişikliğe açık, yaratıcı, yenilikçi, modern, bilinçli, araştırıcı",
+            "Dar görüşlü, bilinçsiz, ilgi alanı dar, tekdüze, bağımlı, önyargılı"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Sporcuları Tanıma Teknikleri",
+      "content": "Sporcuların kişilik özelliklerini belirlemek için birkaç yöntem kullanılabilir. İlki **gözlem yöntemidir**: hayat dolu, sosyal, neşeli ve konuşkan bir sporcu dışa dönük kişiliğe; endişeli, gergin, telaşlı, kaygılı sporcu nevrotik (duygusal tutarsız) kişiliğe sahiptir. Diğer yöntem **derecelendirme ölçekleridir**; bu ölçekler **her kişiye aynı soruyu** sorar. Bir başka yöntem projektif testlerdir: **Rorschach** testinde karışık mürekkep lekeleriyle yapılmış **10 kart** (bazıları renkli, bazıları siyah) gösterilir ve kişilerin bunları yorumlamaları istenir; böylece kişinin kendi düşüncelerinin ortaya çıkacağı kabul edilir. Tematik Algı testinde ise kişilere **20 resim** gösterilir ve resimle ilgili hikâyelerini anlatmaları istenir; kişilerin kendi kişilik özelliklerini hikâyede ortaya koyacakları kabul edilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu testlerden Rorschach testinde, karışık mürekkep lekeleriyle yapılmış 10 kart kişilere gösterilir."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Derecelendirme Ölçekleri",
+      "content": "Sporcularda kişiliği tanımlamak için birtakım **derecelendirme ölçekleri** geliştirilmiştir; bunlar her kişiye **aynı soruyu** sorar.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Kişiliği değerlendirmede kullanılan bu ölçekler her kişiye aynı soruyu sorar."
+      },
+      "table": {
+        "columns": [
+          "Ölçek",
+          "Ölçtüğü özellikler"
+        ],
+        "rows": [
+          [
+            "Minnesota Çok Yönlü Kişilik Ölçeği (MMPI)",
+            "Depresyon, psikotik sapma ve sosyal içe dönük gibi toplam 10 özellik"
+          ],
+          [
+            "Eysenck Kişilik Ölçeği",
+            "Duygusal tutarsızlık/nörotizm - duygusal tutarlılık, dışa dönüklük - içe dönüklük ve psikotisizm"
+          ],
+          [
+            "16PF Kişilik Ölçeği",
+            "Grupta olma isteği, problem çözme, baskınlık, kuralları sorgulama ve sosyal girişken gibi toplam 16 özellik"
+          ],
+          [
+            "Beş Faktörlü Kişilik Özellikleri Ölçeği",
+            "Nörotiklik, dışadönüklük, gelişime açıklık, uyumluluk ve özdisiplin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Morgan: Zihinsel Sağlık Modeli ve Buz Dağı Profili",
+      "content": "**1930-1960** yılları arasında spor psikolojisinde sıklıkla kişilik çalışmaları yapılmıştır. **Morgan** tarafından geliştirilen **Zihinsel Sağlık Modeli** ve **Buz Dağı Profili**'nde başarılı ve başarısız sporcuların kişilik özellikleri incelenmiştir. Morgan Zihinsel Sağlık Modeli'nde olumlu zihinsel sağlığın sportif başarı ve yüksek performans ile doğrudan ilişkili olduğunu ortaya koymuştur; kişilik özelliklerini Duygu Durum Profili (**POMS**) ile ölçmüştür. Başarılı sporcuların nevrotizm, depresyon, tükenmişlik, karmaşa ve öfke puanları **ortalamanın altındadır**. Buz Dağı Profili'nde başarılı sporcuların duygu durumları buzdağını andırır; daha dayanıklı ve enerjiktirler, gerginlik, depresyon, kızgınlık, yorgunluk ve karmaşada ortalamanın altındadırlar.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Morgan, Zihinsel Sağlık Modeli'nde olumlu zihinsel sağlığın, sportif başarı ve yüksek performans ile doğrudan ilişkili olduğunu ortaya koymuştur."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Spor Türü ve Kişilik Farklılıkları",
+      "content": "Yapılan çalışmalar **spor türünün** sporcunun kişiliğini etkilediğini göstermiştir. Bireysel sporcular üstün olma özelliğine sahip, maceracı, duyarlı, **içe dönük** ve sorumluluk sahibi iken **takım sporcuları dışa dönük**, geleneksel yapıya, ayrıntılı düşünme yeteneğine sahip ve uyumludur. Yüksek düzeyde fiziksel risk içeren branşlardaki sporcular **gelişime açık, dışadönük ve nevrotik**; daha düşük risk içeren branşlardakiler özgüvenli, iddialı, rekabetçi, dayanıklı, hırslı ve beceriklidir. Sporcular **sporcu olmayanlara göre** daha dışadönük, uyumlu, sorumluluk sahibi, uysal, kararlı ve duygusal dengelidir. **Elit sporcular** elit olmayanlara göre dışadönük ve duygusal olarak tutarlıdır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Morgan'ın çalışmalarına ek olarak, yapılan farklı çalışmalara bakıldığında spor türünün sporcunun kişiliğini etkilediği görülmüştür."
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Güdü ve Güdülenme Kavramı",
+      "content": "Güdünün İngilizce karşılığı 'motive' kelimesi hareket etmek anlamındaki Latince '**movere**' sözcüğünden gelir; dolayısıyla güdü bireyi **harekete geçirici güç** olarak düşünülebilir. Güdü insan davranışına yön veren, davranışların altında yatan **temel faktördür**; güdülenme ise bireyin **bu temel faktöre yönelmesidir**. Güdülenme, bazı hedefleri başarmak için davranışı harekete geçiren, ona güç ve yön veren kuvvetlerle ilgili bir süreçtir (**Baron, 1983**). Organizmanın dürtü ya da ihtiyaçların etkisiyle harekete hazır hale gelerek amaca yönelik davranışta bulunmasına ve amaca ulaştıktan sonra **rahatlamasına, haz duymasına** güdülenme denir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Güdünün İngilizce karşılığı olan “motive” kelimesi, hareket etmek anlamındaki Latince “movere” sözcüğünden gelmektedir."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Güdüsel Döngü",
+      "content": "Güdülenmenin **üç ayrı yönü** 'kişiyi belirli bir hedefe iten **güdü**leyici durum, hedefe ulaşmak için yapılan davranış ve hedefe ulaşmak' şeklinde ifade edilir ve bu üç yön bir döngü içerisinde oluşur (**Morgan, 1993**). Güdüleyici durum davranışa, davranış hedefe öncülük eder ve hedefe ulaşıldığında güdü **geçici olarak giderilir**. Döngünün birinci evresi için kullanılan genel terim 'güdü'dür; bu kısım için dürtü, gereksinim, istek, hırs, dilek, hedef, susuzluk, açlık, amaç gibi birçok sözcük kullanılır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Güdülenmenin üç ayrı yönü, “kişiyi belirli bir hedefe iten güdüleyici durum, hedefe ulaşmak için yapılan davranış ve hedefe ulaşmak” şeklinde ifade edilmektedir.",
+        "figure_or_table": "Şekil 3.1"
+      },
+      "list": [
+        "Güdü",
+        "Araçsal davranış",
+        "Hedef"
+      ]
+    },
+    {
+      "id": "C014",
+      "title": "Güdülenme Tanımları (Carron, Baumeister, Sage...)",
+      "content": "**Carron** güdülenmeyi davranıştaki seçiciliği, yoğunluğu ve ısrarlılığı açıklamak için kullanılan bir terim olarak tanımlarken, **Baumeister** bireyin kendisinde veya çevresinde istediği bazı değişikliklere yönelik istek şeklinde ifade etmiştir. **Sage'e göre** güdülenme kişinin çabasının **yönünü ve yoğunluğunu** anlatır: çabanın yönü bir duruma **yaklaşmayı veya durumdan kaçınmayı**, çabanın yoğunluğu ise bir durumda **ne kadar çaba harcandığını** ifade eder. Örneğin bir takıma seçilmek istemek çabanın yönü, bunun için haftada dört gün antrenman yapmak çabanın yoğunluğudur.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Sage'e göre güdülenme; kişinin çabasının yönünü ve yoğunluğunu anlatır."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Spora Katılımda Etkili Faktörler",
+      "content": "Birey sadece organik varlığını değil sosyal varlığını da sürdürmek zorunda olduğundan güdülenmeyi etkileyen pek çok faktör vardır. Spora yönelmede **oyun, sağlık, statü veya performans** gibi kavramlar önemli olabilir; spora yönelme kadar sürekliliği ve başarı grafiğinde de güdülenme önemlidir. Weinberg ve Gould'a (1995) göre katılımcı güdülenmesi kişisel faktörler ile durumsal faktörlerin etkileşiminden (**kişi-durum etkileşimi**) oluşur. Özetle güdülenme kişiyi belirli bir eyleme yönlendiren **içsel ve dışsal etkilenme** durumudur ve sporcuların başarısının **anahtar elementi** olarak görülür. Güdülenme spor psikolojisinin son yıllarda en çok ilgilendiği konular arasındadır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Özet olarak güdülenme, kişiyi belirli bir eyleme doğru yönlendiren içsel ve dışsal etkilenme durumudur.",
+        "figure_or_table": "Şekil 3.2"
+      },
+      "table": {
+        "columns": [
+          "Kişisel faktörler",
+          "Durumsal faktörler"
+        ],
+        "rows": [
+          [
+            "İhtiyaçlar",
+            "Liderlik stili"
+          ],
+          [
+            "İlgiler",
+            "Tesislerin çekiciliği"
+          ],
+          [
+            "Hedefler",
+            "Kazanma"
+          ],
+          [
+            "Kişilik",
+            "Kaybetme oranı"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Güdülenme Araştırmalarının Amaçları ve Kuramların Değişimi",
+      "content": "Spor ve egzersizde güdülenme ile ilgili çalışmalar genel olarak **iki amaç** altında toplanabilir: İlki, insanların bazılarının spor ve egzersiz yapmak için ilgili olmaları ve spor yapmalarının, bazılarının ise hiç ilgi duymamalarının sebeplerini anlamaktır. İkinci amaç ise **başarı güdülenmesinin** ne olduğu, spora etkisi ve güdülenme stratejileridir. Güdülenme kuramlarında geleneksel kuramlardan çağdaş kuramlara doğru bir değişim vardır: geleneksel kuramlara göre **pasif** olan insanoğlu psikolojik güdüler tarafından yönlendirilirken, çağdaş kuramlarda insanlar **aktif ve başarı için hareketi başlatan** varlıklar olarak görülür.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Geleneksel kuramlara göre, pasif olan insanoğlu psikolojik güdüler tarafından yönlendirilirken, çağdaş kuramlarda insanlar aktif ve başarı için hareketi başlatan varlıklar olarak görülmektedir."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Güdülenme Yaklaşımları: Katılımcı, Durum ve Etkileşimsel Görüş",
+      "content": "Bilim insanları spor ortamındaki güdülenmeyi üç görüşten biriyle açıklar. **Katılımcı merkezli görüş** güdülenmiş davranışların öncelikle **bireysel özelliklerin** (başarı gereksinimi, hedef yönelimi, kendine-güven, yeterlik, pozitif beklentiler) fonksiyonu olduğunu ileri sürer; sporcunun ya da antrenörün kişiliği, gereksinimleri ve hedefleri öncelikli belirleyicidir. **Durumsal görüş** kişisel tutumların yetersiz olduğunu ve güdülenme düzeyinin öncelikle **ortam tarafından** belirlendiğini savunur; örneğin bir kişi egzersiz programında kolay güdülenebilir ama rekabetin olduğu ortamda bu mümkün olmayabilir. **Etkileşimsel görüş** ise kişisel özellikler ile durumların **kombinasyonunu** esas alır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bu görüşler katılımcı merkezli görüş (participant centered view), durum merkezli görüş (situation centered view) ve etkileşimsel görüştür (interactional view)",
+        "figure_or_table": "Şekil 3.3"
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Güdülenme Kuramları ve Hür İrade Kuramı",
+      "content": "Spor psikolojisinde son zamanlarda sıklıkla kullanılan güdülenme kuramları arasında **Hür İrade Kuramı**, Öz Yeterlilik Kuramı, Başarı Güdülenmesi Kuramı, Başarı Gereksinimi Kuramı ve Yükleme Kuramı yer alır. Bireylerin doğuştan kişisel yeterlik ve hür irade (self determination) duygusuna gereksinim duyduklarını ileri süren Hür İrade Kuramı (Self-Determination Theory) **Deci ve Ryan** tarafından geliştirilmiştir. Bu kurama göre her birey belirli nedenlerle sportif aktiviteye katılmakta ve devam ettirmektedir; bu nedenler **içsel ya da dışsal** olabilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bireylerin doğuştan kişisel yeterlik ve hür irade (self determination) duygusuna gereksinim duyduklarını ileri süren Hür İrade Kuramı (Self-Determination Theory) Deci ve Ryan tarafından geliştirilmiştir."
+      },
+      "list": [
+        "Hür İrade Kuramı",
+        "Öz Yeterlilik Kuramı",
+        "Başarı Güdülenmesi Kuramı",
+        "Başarı Gereksinimi Kuramı",
+        "Yükleme Kuramı"
+      ]
+    },
+    {
+      "id": "C019",
+      "title": "İçsel Güdülenme, Dışsal Güdülenme ve Güdülenmeme",
+      "content": "Bir kişinin **sevdiği için** futbol oynaması içsel güdülenmeye örnektir. Birey aktiviteye **hür iradesi** olmaksızın ödül gibi dışsal nedenlerden dolayı katılıyorsa dışsal olarak güdülenmiştir. Bireyin sırf **ailesi istiyor diye** voleybol oynaması dışsal güdülenmeye örnektir. **Güdülenmeme** ise bireylerin ne içsel ne de dışsal olarak güdülenmeleri, yetersizlik duyumu ve kontrol eksikliğidir; birey davranışları ile sonuçları arasındaki **bağı algılayamaz**. Birey kendi hür iradesi ile aktiviteye katılıyorsa içsel olarak güdülendiği varsayılır. Dışsal ödüller maddi (madalya, kupa, para) ya da **maddi olmayan** (saygınlık kazanma, takdir görme, övülme) olabilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Güdülenmeme ise bireylerin ne içsel ne de dışsal olarak güdülenmeleri, yetersizlik duyumu ve kontrol eksikliği olarak tanımlanmaktadır.",
+        "figure_or_table": "Şekil 3.4"
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Dışsal Güdülenmenin Tanımı",
+      "content": "Dışsal güdülenme, diğer bireyler tarafından gelmekte olan **pozitif veya negatif** etkilerde bulunabilen, hareketin **tekrarlanma olasılığını** artırıp azaltabilen, maddi ya da manevi olarak değerler barındırabilen, **güçlendirme veya pekiştirmelerin** tümüdür. Bizleri başkaları tarafından etki altına alan ve üzerimizde olumlu ya da olumsuz sonuçlar doğuran etmenlere dışsal güdüler; kendi içimizden doğan, davranışlarımıza şekil verecek psikolojik faktörlere ise **içsel güdüler** denir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Dışsal güdülenme, diğer bireyler tarafından gelmekte olan pozitif veya negatif etkilerde bulunabilen, hareketin tekrarlanma olasılığını artırıp azaltabilen, maddi ya da manevi olarak değerler barındırabilen, güçlendirme veya pekiştirmelerin tümüdür."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Dışsal Düzenleme, İçeatım ve Özdeşimle Düzenleme",
+      "content": "Hür irade kuramında dışsal güdülenme biçimleri **dışsal düzenleme, içeatım ve özdeşimle düzenlemedir**. Dışsal düzenleme bireyin davranışlarının dışsal kaynaklar tarafından kontrol edildiğini; kişi dışsal ödüller elde etmek ya da **cezalardan kaçınmak** için katılır. İçeatım içsel baskı, **utanç duygusundan** dolayı katılan bireyleri yansıtır; **kısmen içselleştirilmiş** davranışları kapsar. Özdeşimle düzenlemede birey davranışı önemli olarak değerlendirdiği ve kişisel gelişimine katkıda bulunduğuna inandığı için katılır; **göreli olarak hür iradeli** düzenleme biçimidir (fiziksel uygunluğunu geliştirmek isteyen kişi). İçsel güdülenmede ise kişi bilmek, öğrenmek, başarmak ya da yaptığı aktiviteden **doyum almak** için katılır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "hard",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Hür irade kuramında dışsal güdülenme biçimlerinin farklı biçimde ele alındığı görülmektedir. Bunlar; dışsal düzenleme, içeatım ve özdeşimle düzenlemedir."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Sporcuyu Tanımak ve Katılım Güdüleri",
+      "content": "Sporcuların güdülenmesinde hem **durumsal hem de kişisel** faktörler göz önünde bulundurulmalıdır. Bir sporcuyu güdülemek istiyorsak mutlaka onu **iyi tanımalıyız**. Örneğin sosyo-ekonomik düzeyi yüksek bir sporcuyu **para ödülü** güdülemeyebilir ama olumlu geribildirim, takdir, prestij daha kolay güdüleyebilir. **Gill ve Williams** çocukların spora katılım güdülerinin beceri gelişimi, yeteneklerini gösterme isteği, **mücadele, heyecan** ve eğlence olduğunu tespit etmiştir. Yetişkinlerde kilo vermek, fiziksel uygunluğu artırmak veya psikolojik zindeliği sağlamak güdüleyicidir. Kadınlar spor seçiminde daha çok **sosyal edinim ve beceri gelişimini** tercih ederken, erkekler daha çok mücadele, heyecan gibi durumlar için katılım gösterir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Gill ve Williams çalışmaları sonucunda çocukların spora katılım güdülerinin beceri gelişimi, yeteneklerini gösterme isteği, mücadele, heyecan ve eğlence olduğunu tespit etmişlerdir."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "İçsel Güdülenmeyi Yüksek Tutma",
+      "content": "Yapılan çalışmalar **içsel güdülenmenin başarılı performansta daha etkili** olduğu yönündedir; bu nedenle sporcuların mümkün olduğu kadar içsel güdülenme düzeylerinin yüksek tutulması önerilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Yapılan çalışmalar içsel güdülenmenin başarılı performansta daha etkili olduğu yönündedir."
+      },
+      "table": {
+        "columns": [
+          "Eylem",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "Her oyuncuyu tanımak",
+            "Kişilik, ihtiyaçlar, istekler"
+          ],
+          [
+            "Başarılı deneyimler sağlamak",
+            "Başarı beraberinde daha fazla istek ve çaba getirebilir"
+          ],
+          [
+            "Sözel ve sözel olmayan olumlu mesajlar kullanmak",
+            "Değerli olduğunu hissettirmek daha fazla güdülendirir"
+          ],
+          [
+            "Drillerin sırasını ve içeriğini çeşitlendirmek, sporcuları karar verme sürecine dahil etmek",
+            "Antrenmanları monotonluktan çıkarıp ilgi çekici hale getirmek"
+          ],
+          [
+            "Sporcular arasında liderlik becerilerini geliştirmek",
+            "Yapabilecekleri görev ve sorumluluk vererek gözlemlemek"
+          ],
+          [
+            "Görev merkezli hedeflere odaklanmak",
+            "Sonuçtan çok sürece odaklı, performans temelli çalışmalar yapmak"
+          ],
+          [
+            "Sporcuların spordan keyif almalarını sağlamak",
+            "Farklı antrenman teknikleri kullanmak"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Dışsal Ödüllerin Doğru Kullanımı",
+      "content": "Dışsal güdülenme sporcunun performansını olumlu da olumsuz da etkileyebilir. Dışsal güdülenmede ödüller bireylerin **yeterliliklerine ilişkin bilgi** sağlamak amacıyla yapıldığında daha etkili olabilir; örneğin **en çok çaba harcayan**, en iyi gelişim gösteren, en iyi takım oyuncusu gibi ödüller sunulabilir. Dikkat edilmesi gereken noktalardan biri zaten içsel olarak güdülenen bireyleri **dışsal ödüle bağlamamaktır**: birey dışsal ödüle bağlanırsa severek yaptığı şeyi ödül için yapmaya başlar ve **ödül kesildiğinde** davranışı sergileme olasılığı azalır. Güdülenme bireysel farklılıklar gösterir; bireylerin güdülenme düzeylerini kendileri (istek, çaba), dışsal etmenler (antrenör, ebeveyn, arkadaş, ödül) ve **durumsal faktörler** (müsabaka durumu, hava koşulları, rakip) değiştirebilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Ancak dışsal güdülenmede dikkat edilmesi gereken noktalardan bir tanesi de zaten içsel olarak güdülenen bireyleri dışsal ödüle bağlamamaktır."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Uyarılmışlık Güdülenme Değildir",
+      "content": "Güdülenme spor ortamında genelde **yanlış anlaşılmaktadır**; bunun kanıtı spor ortamında çoğunlukla yarışma baskısından kaynaklanan uyarılmışlığın (arousal) güdülenme olarak ele alınışıdır. Düşük ya da yüksek uyarılmışlık düşük ya da yüksek güdülenme ile **eş anlamlı değildir**. Koçun ya da antrenörün yarışma öncesi ateşleyici konuşmaları **uyarılmışlığı artırabilir ama güdülenmeyi artırmaz**.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 76,
+        "pdf_page": 84,
+        "quote": "Koçun ya da antrenörün yarışma öncesi ateşleyici konuşmaları uyarılmışlığı artırabilir ama güdülenmeyi artırmaz."
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Duygu Kavramı",
+      "content": "Duygularımız bazen çevremizdeki olaylar, bazen **hormonal değişiklikler** gibi içsel nedenlerle değişebilir. Duygular bir yaşantıya, hisse, davranışlara karşılık olarak verdiğimiz belirli bir **yönü ve şiddeti** olan tepkilerdir; duygu **bilişsel, davranışsal ve fizyolojik** deneyimlerle verdiğimiz tepkilerdir. Zor bir rakiple karşılaşacak sporcu kaygı, korku tepkileri ve buna bağlı odaklanamama, vücut ısısının yükselmesi, ellerin titremesi gibi tepkiler gösterebilir. Genellikle bir duygu ne kadar şiddetli ise o işi yapmaya karşı **motivasyon da o derece artar**; hedefe ulaşmada başarısız olunduğunda hayal kırıklığı, öfke gibi davranışlar da o derece şiddetli olabilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Duygular bir yaşantıya, hisse, davranışlara karşılık olarak verdiğimiz belirli bir yönü ve şiddeti olan tepkilerdir."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Birincil ve İkincil Duygular; Ekman ve Plutchik",
+      "content": "Sevinç gibi tüm kültürlerde ortak olan duygulara evrensel duygular, **birincil duygular** denir. Suçluluk, pişmanlık gibi aile, arkadaşlık ve kültürün etkisiyle öğrenilmiş duygular **ikincil duygular**dır. **Paul Ekman** tüm insanlarda ortak olan **altı temel duygu** (korku, iğrenme, mutluluk, üzüntü, öfke, şaşkınlık) tanımlamış ve bunların farklı kültürlerde de aynı yüz ifadelerini ortaya çıkardığını keşfetmiştir. **Robert Plutchik** insan ve hayvan davranışlarını inceleyerek temel duyguları **sekiz kategoride** sınıflandırmıştır: korku, öfke, üzüntü, tiksinti, sevinç, umut, hayret ve kabul edilme. Evrimsel psikoloji açısından bu duygular hayatta kalma ve türün devamı için gereklidir; korku kaçma tepkisini ortaya çıkarabilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Bu konuda Paul Ekman tüm insanlarda ortak olan altı temel duygu (korku, iğrenme, mutluluk, üzüntü, öfke, şaşkınlık) tanımlamıştır."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Plutchik Duygu Çemberi ve Bireysel Farklılık",
+      "content": "Plutchik duygu çemberinde temel sekiz duygunun **daha yoğun ya da daha hafif** halleri ve kombinasyonları tanımlanmıştır. Korkunun daha yoğun hali **dehşet**, daha hafif hali **kaygıdır**. Öfke ve tiksinme gibi farklı duyguların karışımının **küçümsemeye** neden olması gibi duygular aralarında birleşerek yeni duygular da üretebilir. Çemberde **yan yana** olan duyguların daha benzer özelliklere sahip olduğu kabul edilir. Duyguların yoğunluğu bireyden bireye farklılık gösterir; aynı olaya farklı bireyler farklı düzeylerde tepki gösterir. Bu farklılıklara bireysel farklılık denir ve bunlarda doğuştan getirdiğimiz **kalıtımsal özelliklerimiz ve çevrenin** etkisiyle öğrendiğimiz davranışlarımız etkilidir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Korkunun daha yoğun hali dehşet, daha hafif hali kaygıdır.",
+        "figure_or_table": "Şekil 3.5"
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Uyarılmışlık",
+      "content": "**Martens** ve meslektaşlarının tanımlamasına göre uyarılmışlık bireyin **derin uyku halinden yoğun heyecana** doğru genel psikolojik ve fizyolojik aktivasyonundaki değişimdir; davranışın **yoğunluk boyutunu** ifade eder. Uyarılmışlık geniş bir şemsiye gibidir; **bir duygu değildir** ancak duygularla yakından ilişkilidir. İlgimizi çeken ya da tehlike içeren olaylar; kaygı, korku, öfke, sevinç gibi duygular uyarılmışlığı tetikleyebilir. Araba kazası, zorlu bir rakiple müsabakanın kritik anı gibi yoğun duygu durumu içeren aktivitelerde uyarılmışlık artar. Uyarılmışlık bireyin psikolojik ve fizyolojik olarak bir duruma karşı verdiği **ani ve şiddetli tepkidir**; bu anda bireyin dikkati, motivasyonu kontrolsüz ve hızlı bir şekilde artar.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Martens ve meslektaşlarının tanımlamasına göre, uyarılmışlık bireyin, derin uyku halinden yoğun heyecana doğru genel psikolojik ve fizyolojik aktivasyonundaki değişimdir; davranışın yoğunluk boyutunu ifade eder."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Stres",
+      "content": "Bireylerin aktivite sırasında kendisinden beklenen talepler ve kendi beklentileri vardır; bu talepleri bireyin **karşılayamama** durumunda verdiği tepkilere stres denir. Stres, talepler ve başarılabilecekler arasında yaşanan **dengesizlik durumudur**. **Bir miktar stres** yaşamı devam ettirmek için gereklidir; ancak birey tolere edebileceğinden fazla stres altında kaldığında **kaygı gibi problemler** ortaya çıkabilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Stres, talepler ve başarılabilecekler arasında yaşanan dengesizlik durumudur."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Kaygı Türleri",
+      "content": "**Spielberger** kaygıyı tatsızlık, üzüntü, rahatsızlık ve endişe gibi memnun olunmayan duygularla karakterize edilen negatif duygusal durum veya tepki olarak tanımlamıştır. **Sürekli kaygı**, kişilik özelliklerimiz ve çevrenin etkisiyle öğrendiklerimizin kişiliğin bir parçası olmasıyla sürekli hale gelmiş kaygı türüdür. **Durumluk kaygı** durumun getirdiklerine, ana göre değişebilen duygu durumudur (müsabakaya çıkmak üzere olan sporcunun kaygısının yükselmesi). Durumluk ve sürekli kaygının bilişsel ve bedensel boyutları vardır: **Bilişsel kaygı** endişe, korku gibi hislerle tetiklenen, dikkati toplayamama gibi belirtilerle ortaya çıkar; **bedensel (somatik) kaygı** kalp atım hızında artış, sinirlilik gibi belirtilerle gözlenebilen fiziksel olarak hissedilen kaygıdır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Spielberger kaygıyı, tatsızlık, üzüntü, rahatsızlık ve endişe gibi memnun olunmayan duygularla karakterize edilen negatif duygusal durum veya tepki olarak tanımlamıştır."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Stres ve Kaygı Belirtileri",
+      "content": "Müsabaka kaygı ve stresinin belirtileri **fizyolojik, bilişsel ve davranışsal** olmak üzere üç boyutta değerlendirilebilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Müsabaka kaygı ve stresinin belirtilerini fizyolojik, bilişsel ve davranışsal olmak üzere üç boyutta değerlendirilebilir.",
+        "figure_or_table": "Tablo 3.2"
+      },
+      "table": {
+        "columns": [
+          "Fizyolojik belirtiler",
+          "Bilişsel belirtiler",
+          "Davranışsal belirtiler"
+        ],
+        "rows": [
+          [
+            "Kalp atışında hızlanma",
+            "Dikkat dağınıklığı",
+            "Sinirlilik"
+          ],
+          [
+            "Ağız ve boğaz kuruluğu",
+            "Zihni toparlayamama",
+            "Negatif konuşmalar"
+          ],
+          [
+            "Terleme",
+            "Odaklanma güçlüğü",
+            "Hastalık belirtileri"
+          ],
+          [
+            "Kaslarda gerginlik",
+            "Kendini kontrol edememe",
+            "Yüzde gerginlik ifadeleri"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C033",
+      "title": "McGrath'ın Stres Modeli ve Stres Nedenleri",
+      "content": "Stres sporcudan çevresel talepler, sporcunun kendi beklentileri ve sporcunun bunları yerine getirebilme kapasitesi arasındaki dengesizlik durumudur. **McGrath**'ın modeline göre stres **dört aşamada** değerlendirilir: ilk aşamada önemli bir müsabakayı kazanmak gibi çevresel talepler vardır; ikinci aşamada bu talebin birey tarafından **nasıl algılandığı** (kazanabileceğine inancı, sürekli ya da durumluk kaygı düzeyi) önemlidir; üçüncü aşamada talep ile yapabilirlikler arasında **dengesizlik algılanıyorsa** kaygı ve stres yükselir; dördüncü aşamada stres ve kaygı artışına bağlı olarak **performansta bozulmalar** gibi sonuçlar ortaya çıkabilir. Stres ve kaygı nedenleri çevrenin etkisi, görevin nitelikleri ve bireysel nitelikler olmak üzere üç grupta toplanır ve bunların kesişiminde performans yer alır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "McGrath'ın önerdiği modele göre stres dört aşamada değerlendirilebilir.",
+        "figure_or_table": "Şekil 3.6"
+      },
+      "table": {
+        "columns": [
+          "Neden grubu",
+          "Örnekler"
+        ],
+        "rows": [
+          [
+            "Çevrenin etkisi",
+            "Belirsizlik, olayın önemi, performans odaklı yaklaşım, seyircinin etkisi, medyanın etkisi, aile, arkadaş, antrenörün (lider) davranışları"
+          ],
+          [
+            "Görevin nitelikleri",
+            "Görevin zorluğu, görevin karmaşımlığı, görevin önemi"
+          ],
+          [
+            "Bireysel nitelikler",
+            "Düşük benlik saygısı, düşük kendine güven, kendini olumsuz değerlendirme, sürekli kaygı, aşırı mükemmeliyetçilik, performans odaklı kişilik, deneyim"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Kaygı ve Uyarılmışlığın Ölçülmesi",
+      "content": "Sporcunun bir probleminin olup olmadığını belirlemek ve yüksek ya da düşük kaygı düzeyine göre doğru çözümler üretebilmek için durumunu doğru değerlendirmek önemlidir. Spor psikologları kaygı ve uyarılmışlığı ölçmede **psikolojik ve fizyolojik** ölçüm araçları kullanır. Fizyolojik ölçümlerde **polar saat** gibi araçlarla kalp atışı hızı, **voltajmetreyle deri iletkenliği** ve biyokimya ölçümleriyle **katekolamin** gibi maddelerin değişimi incelenir; ancak bu ölçümlerin bazıları zahmetli, pahalı ve zaman alıcıdır. Psikolojik ölçümlerde **gözlem ve görüşme** teknikleri ile sporcunun kendi durumunu puanladığı ölçekler ve testler kullanılır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Spor psikologları kaygı ve uyarılmışlığı ölçmede psikolojik ve fizyolojik bazı ölçüm araçları kullanırlar."
+      }
+    },
+    {
+      "id": "C035",
+      "title": "Uyarılmışlık-Performans Teorileri ve Ters U Denencesi",
+      "content": "Uyarılmışlığın performans üzerindeki etkisine dair yaklaşık **60 yıllık** sürede birçok teori geliştirilmiştir; ancak hiçbiri **tek başına** bu ilişkiyi açıklamak için yeterli değildir: dürtü teorisi, ters U denencesi, bireysel optimal fonksiyon alanı (IZOF), çok boyutlu kaygı teorisi, katastrof olgusu ve ters teori. Ters U denencesi uyarılmışlık-performans ilişkisini açıklamada **en fazla kabul gören** teoridir; ters çevrilmiş U harfiyle sembolize edilir. **1908'de Yerkes ve Dodson** tarafından ortaya konduğu için Yerkes-Dodson kanunu olarak da bilinir. Uyarılmışlık düşük ve yüksek olduğunda performans düşük, **optimal (orta)** düzeyde olduğunda performans yüksek olur.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Denence 1908'de Yerkes ve Dodson tarafından ortaya konulduğu için Yerkes-Dodson kanunu olarak da bilinmektedir.",
+        "figure_or_table": "Şekil 3.7"
+      },
+      "list": [
+        "Dürtü teorisi",
+        "Ters U denencesi",
+        "Bireysel optimal fonksiyon alanı (IZOF)",
+        "Çok boyutlu kaygı teorisi",
+        "Katastrof olgusu",
+        "Ters teori"
+      ]
+    },
+    {
+      "id": "C036",
+      "title": "Bireysel Optimal Fonksiyon Alanı (IZOF)",
+      "content": "**Yuri Hanin** uyarılmışlık-performans ilişkisini açıklamada Bireysel Optimal Fonksiyon Alanı (IZOF) teorisini ortaya koymuştur. Hanin'e göre ters U denencesi işler; ancak bazı eksiklikleri vardır. İlki optimal düzeydeki kaygı **sporcudan sporcuya değişebilir**; bazı sporcular için düşük, bazıları için yüksek olabilir, bu nedenle her sporcunun optimal kaygı düzeyi farklıdır. İkincisi optimal düzeydeki kaygı ters U'daki gibi **tek bir nokta değil geniş bir bant** gibidir. Son yıllarda Hanin kuramını **kaygı haricindeki duygular** için de genişletmiştir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Hanin'e göre ters U denencesi işlemektedir; ancak bazı eksiklikler vardır.",
+        "figure_or_table": "Şekil 3.8"
+      }
+    },
+    {
+      "id": "C037",
+      "title": "Kerr'in Zıtlık Kuramı ve Uyarılmışlığın Yorumlanması",
+      "content": "Optimal uyarılmışlık seviyesi sporcuların var olan durumu **yorumlamaları** gibi faktörlerden de etkilenir. **Kerr'in zıtlık kuramına** göre sporcunun görevin niteliklerini yorumlaması kaygı duyup duymamasını da etkileyebilir. Sporcu uyarılmasını **olumlu olarak algılıyor**sa bunu avantaj olarak kullanabilir; olumsuz algılıyorsa performansta düşüşe neden olabilir. Görevin zorluğu, önemi ya da karmaşıklığına göre aynı sporcu başka bir yarışmada **ters yönde** bir algı geliştirebilir.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Kerr'in zıtlık kuramına göre de sporcunun görevin niteliklerini yorumlaması kaygı duyup duymamasını da etkileyebilir."
+      }
+    },
+    {
+      "id": "C038",
+      "title": "Duygu ve Uyarılmışlık Düzenlemenin İlkeleri",
+      "content": "Pozitif ya da negatif duygular **her zaman sporcu için faydalı ya da zararlı değildir**; bunların etkilerini iyi tanımlayıp avantaja dönüştürmek önemlidir. Duygu durumu gözlem, görüşme, ölçekler ile belirlendikten sonra stratejiler devreye sokulmalıdır. Bu stratejilerde her zaman sporcuyu **gevşetmeye çalışmak** fayda sağlamayabilir; uyarılmışlık zaten düşük ya da optimalse daha da aşağı çekmek zarar getirir, bazen **hiç müdahale etmemek** performansa daha çok katkı sağlar. Teknikler fiziksel antrenmandaki gibi **düzenli periyotlarla** uygulanmalı; öğrenilmesi ve sonuç alınması **aylar sürer**; eğitim almamış kişilerce öğretilmemeli, spor psikologları gibi **profesyonellerden** destek alınmalıdır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Ancak unutulmamalıdır ki bu stratejilerde her zaman sporcuyu gevşetmeye çalışmak fayda sağlamayabilir."
+      }
+    },
+    {
+      "id": "C039",
+      "title": "Duygu ve Uyarılmışlık Düzenleme Teknikleri",
+      "content": "Uyarılmışlık ya da duyguları düzenlemede seçilmiş bazı teknikler şunlardır: duyguları değerlendirme (günlük metodu), kendilik konuşmaları, antrenör motivasyon konuşmaları, nefes egzersizleri, imgeleme antrenmanları ve derinleşen kas gevşemesi antrenmanları. Antrenör motivasyon konuşmaları salt performans odaklı değil **süreç odaklı**, kaybetmeye rağmen devam etmeye, mücadeleyi bırakmamaya odaklı olmalıdır; tecrübeli antrenör duruma göre **yatıştırıcı** konuşmalar da yapabilmelidir. Derinleşen kas gevşemesi müsabakadan **hemen önce pek önerilmez**, **birkaç gün önce** uygulanabilir; sporcu sırt üstü yatar, baştan başlayarak boyun, göğüs, karın, kollar, kalça, bacaklar ve ayaklarını teker teker **5-10 saniye** sıkıp bırakır, sonunda bütün vücudunu gerip bırakır.",
+      "category": "Spor Psikolojisi",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 82,
+        "pdf_page": 90,
+        "quote": "Sporcu sırt üstü yatar; sırasıyla baştan başlayarak, boyun, göğüs, karın, kollar, kalça, bacaklar ve ayaklarını teker teker 5-10 saniye sıkıp bırakması istenilir."
+      },
+      "table": {
+        "columns": [
+          "Teknik",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "Duyguları değerlendirme (günlük metodu)",
+            "Sporcu antrenman/yarışma öncesi, sırasında ve sonrasında ne hissettiğini günlüğe yazar; nasıl bir duygu durumunda olduğunu fark eder"
+          ],
+          [
+            "Kendilik konuşmaları",
+            "Pozitif (başarabilirim) ya da negatif (yine beceremedim) iç konuşmalar; pozitif olanları arttırmak güveni ve başarabileceği inancını geliştirir"
+          ],
+          [
+            "Antrenör motivasyon konuşmaları",
+            "Çoğunlukla müsabaka öncesi; uyarıcı/coşkulu ya da duruma göre yatıştırıcı; süreç odaklı olmalı"
+          ],
+          [
+            "Nefes egzersizleri",
+            "Stres altında solunum yüzeysel, düzensiz ve hızlıdır; dikkati nefese yönlendirmek ve solunumu düzenlemek; pozitif imgeleme ile derin nefes gevşemeye katkı"
+          ],
+          [
+            "İmgeleme antrenmanları",
+            "Geçmiş müsabaka anı, hissedilen duygular hayal edilir; pozitif yönde hayal kurmak motive olmayı kolaylaştırır"
+          ],
+          [
+            "Derinleşen kas gevşemesi",
+            "Bedendeki gerginliği azaltmak; kasların gerginlik-gevşeme arasında nerede olduğunu algılamak"
+          ]
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SPA2-B3-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişilik, bireyin doğuştan gelen özelliklerinin yanı sıra hangi özelliklerinin bütünüdür?",
+      "options": {
+        "A": "Yalnızca ahlaki değerlerinin",
+        "B": "Yalnızca kalıtımsal duygusal özelliklerinin",
+        "C": "Yalnızca sportif becerilerinin",
+        "D": "Çevre ile etkileşim sonucu edindiği özelliklerinin",
+        "E": "Yalnızca fiziksel özelliklerinin"
+      },
+      "correct_answer": "D",
+      "explanation": "Kişilik doğuştan gelen özelliklerin yanı sıra **çevre ile etkileşim** sonucu edinilen özelliklerin bütünüdür.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Kişilik, bireyin doğuştan gelen birtakım özelliklerinin yanı sıra çevre ile etkileşim sonucu edindiği özelliklerinin bütünüdür."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişiliği 'bireyin iç ve dış çevresiyle kurduğu, diğer bireylerden ayırt edici, tutarlı ve yapılaşmış bir ilişki biçimi' olarak tanımlayan kimdir?",
+      "options": {
+        "A": "Cüceloğlu (2000)",
+        "B": "Burger (2006)",
+        "C": "Doğan (2004)",
+        "D": "Freud",
+        "E": "Köknel (1984)"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu tanım **Cüceloğlu (2000)**'ya aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Cüceloğlu (2000) ise kişiliği “bireyin iç ve dış çevresiyle kurduğu, diğer bireylerden ayırt edici, tutarlı ve yapılaşmış bir ilişki biçimi olarak” tanımlamıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bireyin zaman içinde hal ve hareketlerinin benzer durumlarda benzer tepkiler göstermesi kişiliğin hangi özelliğidir?",
+      "options": {
+        "A": "Yetenek",
+        "B": "Tutarlı ve yapılaşmış özellik",
+        "C": "Mizaç",
+        "D": "Karakter",
+        "E": "Ayırt edici özellik"
+      },
+      "correct_answer": "B",
+      "explanation": "Benzer durumlarda benzer tepkiler göstermek **tutarlı ve yapılaşmış** özelliktir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Tutarlı ve yapılaşmış özellik, bireyin zaman içinde hal ve hareketlerinin benzer durumlarda benzer tepkiler göstermesi"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q004",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişilik özelliklerinin ahlaki değerler ile özdeşleşmesine ne denir?",
+      "options": {
+        "A": "Karakter",
+        "B": "Mizaç",
+        "C": "Güdü",
+        "D": "Kaygı",
+        "E": "Yetenek"
+      },
+      "correct_answer": "A",
+      "explanation": "Kişilik özelliklerinin ahlaki değerlerle özdeşleşmesi **karakterdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Karakter, kişilik özelliklerinin ahlaki değerler ile özdeşleşmesidir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q005",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireylerin kalıtımsal olarak sahip oldukları en belirgin duygusal özelliklerine ne denir?",
+      "options": {
+        "A": "Mizaç",
+        "B": "Karakter",
+        "C": "Güdülenme",
+        "D": "Kişilik",
+        "E": "Yetenek"
+      },
+      "correct_answer": "A",
+      "explanation": "Kalıtımsal en belirgin duygusal özellikler **mizaçtır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Mizaç, bireylerin kalıtımsal olarak sahip oldukları en belirgin duygusal özellikleridir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q006",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Faul yapan iki sporcudan birinin ihtarı kabul edip hakeme itiraz etmemesi, diğerinin hakeme karşı çıkması neyi ortaya koyar?",
+      "options": {
+        "A": "Karakterlerini",
+        "B": "Dışsal güdülerini",
+        "C": "Uyarılmışlık düzeylerini",
+        "D": "Yeteneklerini",
+        "E": "Mizaçlarını"
+      },
+      "correct_answer": "A",
+      "explanation": "Bir durum karşısında gösterilen farklı davranış biçimleri bireylerin **karakterlerini** ortaya koyar.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Belli kişilik özelliklerine sahip farklı bireylerin, bir durum karşısında gösterdikleri farklı davranış biçimleri bireylerin karakterlerini ortaya koymaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q007",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Freud'a göre insanlar doğdukları zaman hangi kişilik yapısına sahiptir?",
+      "options": {
+        "A": "Süperego",
+        "B": "Benlik",
+        "C": "Vicdan",
+        "D": "İd (alt-benlik)",
+        "E": "Ego"
+      },
+      "correct_answer": "D",
+      "explanation": "Freud'a göre insanlar doğduklarında tek bir kişilik yapısı olan **id**'e sahiptir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Freud, insanların doğdukları zaman tek bir kişilik yapısının, id'in (alt-benlik) var olduğunu söylemiştir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q008",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Psikanalitik kurama göre eylemlerin doğru mu yanlış mı olduğunu yargılayan, toplumun değerlerinin içselleştirilmiş hali olan yapı hangisidir?",
+      "options": {
+        "A": "Ego",
+        "B": "İd",
+        "C": "Süperego",
+        "D": "Mizaç",
+        "E": "Habitus"
+      },
+      "correct_answer": "C",
+      "explanation": "Eylemleri yargılayan ve kişinin vicdanı olan yapı **süperegodur**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Eylemlerin doğru mu yoksa yanlış mı olduğunu yargılayan kişiliğin üçüncü bölümü süperegodur."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q009",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir müsabakada rakip oyuncunun canını acıtma isteği psikanalitik kuramda hangi yapıya örnektir?",
+      "options": {
+        "A": "İd",
+        "B": "Süperego",
+        "C": "Ego",
+        "D": "Mizaç",
+        "E": "Karakter"
+      },
+      "correct_answer": "A",
+      "explanation": "Rakibin canını acıtma isteği **id**'e örnektir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bir müsabakada rakip takımın oyuncusunun canını acıtma isteği, id'e örnek olarak verilebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q010",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Psikanalitik kurama göre id'in ısrarlı isteklerinin tam aksine mantıklı istekleri temsil eden yapı hangisidir?",
+      "options": {
+        "A": "İd",
+        "B": "Ego",
+        "C": "Vicdan",
+        "D": "Alt-benlik",
+        "E": "Süperego"
+      },
+      "correct_answer": "B",
+      "explanation": "Mantıklı istekleri temsil eden yapı **egodur**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Ego id'in ısrarlı isteklerinin tam aksine mantıklı istekleri temsil eder"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q011",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişinin davranışlarını çevrenin belirlediğini savunan kuram hangisidir?",
+      "options": {
+        "A": "Sosyal öğrenme kuramı",
+        "B": "Özellikler kuramı",
+        "C": "Ters-U kuramı",
+        "D": "Psikanalitik kuram",
+        "E": "Dürtü kuramı"
+      },
+      "correct_answer": "A",
+      "explanation": "**Sosyal öğrenme kuramına** göre kişinin davranışlarını çevre belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bir başka kuram olan sosyal öğrenme kuramına göre, kişinin davranışlarını çevre belirler."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q012",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Çocukların en iyi öğrenme yaşantılarının başkalarının davranışlarını gözlemlemeleri sonucu oluştuğunu savunan sosyal öğrenme kuramı araştırmacısı kimdir?",
+      "options": {
+        "A": "Bandura",
+        "B": "Morgan",
+        "C": "Freud",
+        "D": "Hanin",
+        "E": "Maslow"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu görüş **Bandura**'ya aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bu kuramın araştırmacılarından Bandura; insanların öğrenme durumunun sosyal bir ortamda gerçekleştiğini ve çocukların en iyi öğrenme yaşantılarının, başkalarının davranışlarını gözlemlemeleri sonucu oluştuğunu savunur"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q013",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Özellikler kuramının psikologlarının belirlediği iki varsayım hangileridir?",
+      "options": {
+        "A": "Kişiliğin tamamen çevreyle belirlenmesi ve sürekli değişmesi",
+        "B": "Kişilik özelliklerinin zaman içinde değişmez ve durumlara göre tutarlı olması",
+        "C": "Dürtü ve alışkanlık",
+        "D": "İd, ego ve süperegonun dengesi",
+        "E": "Gözlem ve taklit"
+      },
+      "correct_answer": "B",
+      "explanation": "Varsayımlar: kişilik özelliklerinin **zaman içinde değişmez** olması ve **durumlara göre tutarlı** olmasıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Bu kuramın psikologları iki varsayım belirlemişlerdir. Birincisi, kişilik özelliklerinin zaman içinde değişmez olduğu düşüncesidir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q014",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Beş büyük kişilik özelliğinden hangisinde yüksek düzeyde olan bireyler değişikliğe açık, yaratıcı, yenilikçi olarak tanımlanır?",
+      "options": {
+        "A": "Dışa dönüklük",
+        "B": "Duygusal tutarlılık",
+        "C": "Yumuşak başlılık",
+        "D": "Gelişime açıklık",
+        "E": "Öz-denetim"
+      },
+      "correct_answer": "D",
+      "explanation": "Değişikliğe açık, yaratıcı, yenilikçi bireyler **gelişime açıklık** boyutunda yüksektir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Gelişime açıklık boyutunda yüksek düzeyde bulunan bireyler; değişikliğe açık, yaratıcı, yenilikçi, modern, bilinçli, araştırıcı, gibi özelliklerle tanımlanırlar."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q015",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yumuşak başlı insanlar iş birliği ile rekabet arasında hangisini tercih eder?",
+      "options": {
+        "A": "Rekabeti",
+        "B": "İkisini de reddeder",
+        "C": "Yalnızlığı",
+        "D": "Duruma göre kavgayı",
+        "E": "İş birliğini"
+      },
+      "correct_answer": "E",
+      "explanation": "Yumuşak başlı insanlar **iş birliğini rekabete** tercih eder.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Yumuşak başlı insanlar, iş birliğini rekabete tercih eder."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q016",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kaygılı, depresif, sinirli, duygusal, üzgün ve güvensiz bireyler beş büyük kişilik özelliğinden hangisiyle tanımlanır?",
+      "options": {
+        "A": "Gelişmemişlik",
+        "B": "Hırçınlık",
+        "C": "Dağınıklık",
+        "D": "İçe dönüklük",
+        "E": "Duygusal tutarsızlık (nörotizm)"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu özellikler **duygusal tutarsız (nevrotik)** bireyleri tanımlar.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "duygusal tutarsız olan bireyler; kaygılı, depresif, sinirli, duygusal, üzgün ve güvensizdirler"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q017",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Programlı, çalışkan, iradeli, disiplinli, kontrollü, düzenli özellikleri hangi kişilik özelliğine aittir?",
+      "options": {
+        "A": "Öz-denetim/sorumluluk",
+        "B": "Gelişime açıklık",
+        "C": "Yumuşak başlılık",
+        "D": "Duygusal tutarlılık",
+        "E": "Dışa dönüklük"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu özellikler **öz-denetim** kişilik özelliğine aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kişilik Kuramları",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Öz-denetim kişilik özelliği; programlı, çalışkan, iradeli, disiplinli, kontrollü, düzenli, hırslı, sorumlu, azimli, dikkatli, tedbirli gibi özellikler barındırırken"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q018",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Rorschach testinde kişilere kaç kart gösterilir?",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "16",
+        "D": "5",
+        "E": "12"
+      },
+      "correct_answer": "A",
+      "explanation": "Rorschach testinde karışık mürekkep lekeleriyle yapılmış **10 kart** gösterilir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu testlerden Rorschach testinde, karışık mürekkep lekeleriyle yapılmış 10 kart kişilere gösterilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q019",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişilere 20 resim gösterilip bu resimlerle ilgili hikâyelerini anlatmalarının istendiği test hangisidir?",
+      "options": {
+        "A": "Rorschach testi",
+        "B": "POMS",
+        "C": "16PF",
+        "D": "Tematik Algı testi",
+        "E": "MMPI"
+      },
+      "correct_answer": "D",
+      "explanation": "Kişilere 20 resim gösterilen yöntem **Tematik Algı testidir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Tematik Algı testi de kişiliği belirlemede kullanılan yöntemlerden biridir. Bu test ile testin uygulanacağı kişilere 20 resim gösterilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q020",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Rorschach ve Tematik Algı testleri sporcuları tanıma tekniklerinden hangisine örnektir?",
+      "options": {
+        "A": "Görüşme",
+        "B": "Gözlem yöntemi",
+        "C": "Projektif testler",
+        "D": "Biyolojik ölçümler",
+        "E": "Derecelendirme ölçekleri"
+      },
+      "correct_answer": "C",
+      "explanation": "Rorschach ve Tematik Algı **projektif testlerdir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bir başka yöntem olarak; projektif testler kullanılır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q021",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Hayat dolu, sosyal, neşeli ve konuşkan bir sporcuyu gözlem yöntemiyle hangi kişilik özelliğine sahip olarak değerlendirirsiniz?",
+      "options": {
+        "A": "İçe dönük",
+        "B": "Nevrotik",
+        "C": "Hırçın",
+        "D": "Gelişmemiş",
+        "E": "Dışa dönük"
+      },
+      "correct_answer": "E",
+      "explanation": "Hayat dolu, sosyal, neşeli ve konuşkan sporcu **dışa dönük** kişiliğe sahiptir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "hayat dolu, sosyal, neşeli ve konuşkan bir sporcu dışa dönük kişiliğe sahip iken"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q022",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Grupta olma isteği, problem çözme, baskınlık, kuralları sorgulama ve sosyal girişken gibi toplam 16 özelliği barındıran ölçek hangisidir?",
+      "options": {
+        "A": "Beş Faktörlü Kişilik Özellikleri Ölçeği",
+        "B": "16PF Kişilik Ölçeği",
+        "C": "Eysenck Kişilik Ölçeği",
+        "D": "MMPI",
+        "E": "POMS"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu ölçek **16PF Kişilik Ölçeği**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "16PF Kişilik Ölçeği: Grupta olma isteği, problem çözme, baskınlık, kuralları sorgulama, ve sosyal girişken gibi toplam 16 özelliği barındırır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q023",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Depresyon, psikotik sapma ve sosyal içe dönük gibi toplam 10 özelliği içeren ölçek hangisidir?",
+      "options": {
+        "A": "Minnesota Çok Yönlü Kişilik Ölçeği (MMPI)",
+        "B": "Eysenck Kişilik Ölçeği",
+        "C": "16PF",
+        "D": "Tematik Algı Testi",
+        "E": "Beş Faktörlü Kişilik Ölçeği"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu ölçek **MMPI**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcuları Tanıma Teknikleri",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Minnesota Çok Yönlü Kişilik Ölçeği (MMPI): Bu ölçek, depresyon, psikotik sapma ve sosyal içe dönük gibi toplam 10 özelliği içermektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q024",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Morgan sporcuların kişilik özelliklerini hangi araçla ölçmüştür?",
+      "options": {
+        "A": "Rorschach testi",
+        "B": "16PF",
+        "C": "MMPI",
+        "D": "Eysenck Kişilik Ölçeği",
+        "E": "Duygu Durum Profili (POMS)"
+      },
+      "correct_answer": "E",
+      "explanation": "Morgan kişilik özelliklerini **Duygu Durum Profili (POMS)** ile ölçmüştür.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Sporcuların kişilik özelliklerini Duygu Durum Profilini (POMS) kullanarak ölçmüştür."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q025",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Morgan'ın Buz Dağı Profili'ne göre başarılı sporcular gerginlik, depresyon, kızgınlık, yorgunluk ve karmaşada nasıldır?",
+      "options": {
+        "A": "Başarısızlarla aynıdır",
+        "B": "Ortalamanın altındadırlar",
+        "C": "Değişkendirler",
+        "D": "Ortalamanın üstündedirler",
+        "E": "Çok yüksektirler"
+      },
+      "correct_answer": "B",
+      "explanation": "Başarılı sporcular olumsuz özelliklerde **ortalamanın altındadır**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Başarılı sporcular, olumsuz özelliklerde ise örneğin; gerginlik, depresyon, kızgınlık, yorgunluk ve karmaşada ortalamanın altındadırlar"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q026",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Morgan'ın Zihinsel Sağlık Modeli'ne göre olumlu zihinsel sağlık ile ne doğrudan ilişkilidir?",
+      "options": {
+        "A": "Yalnızca yaş",
+        "B": "Ekonomik durum",
+        "C": "Sportif başarı ve yüksek performans",
+        "D": "Takım büyüklüğü",
+        "E": "Yalnızca antrenman süresi"
+      },
+      "correct_answer": "C",
+      "explanation": "Morgan olumlu zihinsel sağlığın **sportif başarı ve yüksek performans** ile doğrudan ilişkili olduğunu göstermiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Morgan, Zihinsel Sağlık Modeli'nde olumlu zihinsel sağlığın, sportif başarı ve yüksek performans ile doğrudan ilişkili olduğunu ortaya koymuştur."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q027",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bireysel sporcuların kişilik özellikleri takım sporcularına göre nasıl tanımlanır?",
+      "options": {
+        "A": "Üstün olma özelliğine sahip, maceracı, duyarlı, içe dönük ve sorumluluk sahibi",
+        "B": "Nevrotik ve dağınık",
+        "C": "Uyumlu ve ayrıntılı düşünen",
+        "D": "Dışa dönük ve geleneksel yapıya sahip",
+        "E": "Rekabetten kaçan"
+      },
+      "correct_answer": "A",
+      "explanation": "Bireysel sporcular **içe dönük**, maceracı, duyarlı ve sorumluluk sahibidir; takım sporcuları dışa dönüktür.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "bireysel sporcular; üstün olma özelliğine sahip, maceracı, duyarlı, içe dönük ve sorumluluk sahibi iken takım sporcuları dışa dönük, geleneksel yapıya, ayrıntılı düşünme yeteneğine sahip ve uyumludurlar."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q028",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Elit sporcular elit olmayan sporculara göre nasıl bireylerdir?",
+      "options": {
+        "A": "Gelişime kapalı",
+        "B": "İçe dönük ve nevrotik",
+        "C": "Dışadönük ve duygusal olarak tutarlı",
+        "D": "Duygusal olarak tutarsız",
+        "E": "Uyumsuz ve hırçın"
+      },
+      "correct_answer": "C",
+      "explanation": "Elit sporcular elit olmayanlara göre **dışadönük ve duygusal olarak tutarlıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "elit sporcuların elit olmayan sporculara göre dışadönük ve duygusal olarak tutarlı bireyler oldukları saptanmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q029",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yüksek düzeyde fiziksel risk içeren spor branşlarındaki sporcuların kişilik özellikleri nasıldır?",
+      "options": {
+        "A": "Geleneksel ve uyumlu",
+        "B": "Özgüvenli, iddialı ve rekabetçi",
+        "C": "Uysal ve kararlı",
+        "D": "İçe dönük ve sorumlu",
+        "E": "Gelişime açık, dışadönük ve nevrotik"
+      },
+      "correct_answer": "E",
+      "explanation": "Yüksek fiziksel riskli branşlardaki sporcular **gelişime açık, dışadönük ve nevrotiktir**.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Bireysel Farklılıklar",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "yüksek düzeyde fiziksel risk içeren spor branşlarında yer alan sporcular gelişime açık, dışadönük ve nevrotik"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q030",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güdünün İngilizce karşılığı olan 'motive' kelimesi hangi sözcükten gelmektedir?",
+      "options": {
+        "A": "Latince 'motivus'",
+        "B": "Latince 'emovere'",
+        "C": "Latince 'movere'",
+        "D": "Fransızca 'mouvoir'",
+        "E": "Yunanca 'motus'"
+      },
+      "correct_answer": "C",
+      "explanation": "'Motive' kelimesi hareket etmek anlamındaki Latince **'movere'** sözcüğünden gelir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Güdünün İngilizce karşılığı olan “motive” kelimesi, hareket etmek anlamındaki Latince “movere” sözcüğünden gelmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q031",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnsan davranışına yön veren, davranışların altında yatan temel faktöre ne denir?",
+      "options": {
+        "A": "Kaygı",
+        "B": "Stres",
+        "C": "Güdülenme",
+        "D": "Güdü",
+        "E": "Uyarılmışlık"
+      },
+      "correct_answer": "D",
+      "explanation": "Davranışların altında yatan temel faktör **güdüdür**; güdülenme bu faktöre yönelmedir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "güdü, insan davranışına yön veren, davranışların altında yatan temel faktördür."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q032",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güdülenmeyi 'bazı hedefleri başarmak için davranışı harekete geçiren, ona güç ve yön veren kuvvetlerle ilgili bir süreç' olarak tanımlayan kimdir?",
+      "options": {
+        "A": "Baumeister",
+        "B": "Sage",
+        "C": "Carron",
+        "D": "Morgan (1993)",
+        "E": "Baron (1983)"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **Baron (1983)**'a aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Güdülenme, bazı hedefleri başarmak için davranışı harekete geçiren, ona güç ve yön veren kuvvetlerle ilgili bir süreçtir (Baron, 1983)."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q033",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güdüsel döngünün evreleri sırasıyla hangisidir?",
+      "options": {
+        "A": "Uyarılmışlık → Kaygı → Stres",
+        "B": "Hedef → Güdü → Davranış",
+        "C": "Güdü → Hedef → Davranış",
+        "D": "Güdü → Araçsal davranış → Hedef",
+        "E": "Davranış → Güdü → Hedef"
+      },
+      "correct_answer": "D",
+      "explanation": "Güdüsel döngü **güdü, araçsal davranış ve hedef** evrelerinden oluşur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Güdüleyici durum davranışa, davranış hedefe öncülük etmekte ve hedefe ulaşıldığında güdü geçici olarak giderilmektedir.",
+        "figure_or_table": "Şekil 3.1"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q034",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güdüsel döngüde hedefe ulaşıldığında güdüye ne olur?",
+      "options": {
+        "A": "Kalıcı olarak yok olur",
+        "B": "Dışsal güdüye dönüşür",
+        "C": "Geçici olarak giderilir",
+        "D": "Kaygıya dönüşür",
+        "E": "Artar"
+      },
+      "correct_answer": "C",
+      "explanation": "Hedefe ulaşıldığında güdü **geçici olarak giderilir**.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "hedefe ulaşıldığında güdü geçici olarak giderilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q035",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sage'e göre güdülenme neyi anlatır?",
+      "options": {
+        "A": "Çevrede istenen değişiklikleri",
+        "B": "Kişiliğin yapısını",
+        "C": "Kişinin çabasının yönünü ve yoğunluğunu",
+        "D": "Davranıştaki seçiciliği ve ısrarlılığı",
+        "E": "Kaygı düzeyini"
+      },
+      "correct_answer": "C",
+      "explanation": "Sage'e göre güdülenme çabanın **yönünü ve yoğunluğunu** anlatır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Sage'e göre güdülenme; kişinin çabasının yönünü ve yoğunluğunu anlatır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q036",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ali ile Mehmet'in 'X' futbol takımına seçilmek istemesi Sage'in tanımına göre neyi ifade eder?",
+      "options": {
+        "A": "Dışsal düzenlemeyi",
+        "B": "Uyarılmışlığı",
+        "C": "Güdülenmemeyi",
+        "D": "Çabanın yönünü",
+        "E": "Çabanın yoğunluğunu"
+      },
+      "correct_answer": "D",
+      "explanation": "Takıma seçilmek istemek **çabanın yönüdür**; haftada dört gün antrenman ise çabanın yoğunluğudur.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Örneğin, Ali ile Mehmet, “X” futbol takımına seçilmek istemektedirler (çabanın yönü)."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q037",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Güdülenmeyi davranıştaki seçiciliği, yoğunluğu ve ısrarlılığı açıklamak için kullanılan bir terim olarak tanımlayan kimdir?",
+      "options": {
+        "A": "Baumeister",
+        "B": "Carron",
+        "C": "Sage",
+        "D": "Baron",
+        "E": "Hagger ve Chatzisarantis"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **Carron**'a aittir.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Carron, güdülenmeyi; davranıştaki seçiciliği, yoğunluğu ve ısrarlılığı açıklamak için kullanılan bir terim olarak tanımlarken"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q038",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Weinberg ve Gould'a göre aşağıdakilerden hangisi spora katılımda etkili durumsal faktörlerden biridir?",
+      "options": {
+        "A": "İlgiler",
+        "B": "Kişilik",
+        "C": "İhtiyaçlar",
+        "D": "Liderlik stili",
+        "E": "Hedefler"
+      },
+      "correct_answer": "D",
+      "explanation": "**Liderlik stili** durumsal faktördür; ihtiyaçlar, ilgiler, hedefler ve kişilik kişisel faktörlerdir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Durumsal Faktörler Liderlik Stili Tesislerin Çekiciliği Kazanma Kaybetme Oranı",
+        "figure_or_table": "Şekil 3.2"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q039",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Güdülenme özet olarak nasıl tanımlanır?",
+      "options": {
+        "A": "Ahlaki değerlerle özdeşleşme",
+        "B": "Kişiyi belirli bir eyleme doğru yönlendiren içsel ve dışsal etkilenme durumu",
+        "C": "Kalıtımsal duygusal özellik",
+        "D": "Yarışma baskısından kaynaklanan uyarılmışlık",
+        "E": "Yalnızca dışsal ödüllerin etkisi"
+      },
+      "correct_answer": "B",
+      "explanation": "Güdülenme kişiyi belirli bir eyleme yönlendiren **içsel ve dışsal etkilenme** durumudur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Özet olarak güdülenme, kişiyi belirli bir eyleme doğru yönlendiren içsel ve dışsal etkilenme durumudur."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q040",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Çağdaş güdülenme kuramlarında insanlar nasıl görülür?",
+      "options": {
+        "A": "Yalnızca dışsal ödüllere tepki veren varlıklar",
+        "B": "Psikolojik güdülerce yönlendirilen pasif varlıklar",
+        "C": "İçgüdüleriyle hareket eden varlıklar",
+        "D": "Aktif ve başarı için hareketi başlatan varlıklar",
+        "E": "Çevreden etkilenmeyen varlıklar"
+      },
+      "correct_answer": "D",
+      "explanation": "Çağdaş kuramlarda insanlar **aktif** ve başarı için hareketi başlatan varlıklardır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "çağdaş kuramlarda insanlar aktif ve başarı için hareketi başlatan varlıklar olarak görülmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q041",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Güdülenme düzeyinin öncelikli olarak ortam tarafından belirlendiğini savunan görüş hangisidir?",
+      "options": {
+        "A": "Durumsal (durum merkezli) görüş",
+        "B": "Etkileşimsel görüş",
+        "C": "Katılımcı merkezli görüş",
+        "D": "Psikanalitik kuram",
+        "E": "Özellikler kuramı"
+      },
+      "correct_answer": "A",
+      "explanation": "**Durumsal görüş** güdülenme düzeyinin öncelikle ortam tarafından belirlendiğini savunur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Durumsal görüş, kişisel tutumların güdülenmeyi belirlemede yetersiz olduğunu ve güdülenme düzeyinin, öncelikli olarak ortam tarafından belirlendiğini ileri sürmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q042",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Güdülenmiş davranışların öncelikle bireysel özelliklerin fonksiyonu olduğunu ileri süren görüş hangisidir?",
+      "options": {
+        "A": "Durumsal görüş",
+        "B": "Etkileşimsel görüş",
+        "C": "Sosyal öğrenme kuramı",
+        "D": "Hür irade kuramı",
+        "E": "Katılımcı merkezli görüş"
+      },
+      "correct_answer": "E",
+      "explanation": "**Katılımcı merkezli görüş** güdülenmiş davranışların öncelikle bireysel özelliklerin fonksiyonu olduğunu savunur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Katılımcı merkezli görüş, güdülenmiş davranışların öncelikle bireysel özelliklerin bir fonksiyonu olduğunu ileri sürmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q043",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Güdülenmeyi anlamanın en iyi yolunun kişisel ve durumsal görüşün etkileşimini bilmek olduğunu ileri süren görüş hangisidir?",
+      "options": {
+        "A": "Durumsal görüş",
+        "B": "Geleneksel görüş",
+        "C": "Psikanalitik görüş",
+        "D": "Katılımcı merkezli görüş",
+        "E": "Etkileşimsel görüş"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu görüş **etkileşimsel görüştür**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bazı araştırmacılar ise güdülenmeyi anlamanın en iyi yolunun, katılımcı merkezli ve durumsal merkezli görüşün etkileşiminin bilinmesi olduğunu ifade etmişler ve “etkileşimsel görüşü” ileri sürmüşlerdir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q044",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hür İrade Kuramı (Self-Determination Theory) kimler tarafından geliştirilmiştir?",
+      "options": {
+        "A": "Hagger ve Chatzisarantis",
+        "B": "Yerkes ve Dodson",
+        "C": "Weinberg ve Gould",
+        "D": "Deci ve Ryan",
+        "E": "Gill ve Williams"
+      },
+      "correct_answer": "D",
+      "explanation": "Hür İrade Kuramı **Deci ve Ryan** tarafından geliştirilmiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Hür İrade Kuramı (Self-Determination Theory) Deci ve Ryan tarafından geliştirilmiştir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q045",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireyin sırf ailesi istiyor diye voleybol oynaması hangi güdülenme türüne örnektir?",
+      "options": {
+        "A": "Güdülenmeme",
+        "B": "İçsel güdülenme",
+        "C": "Uyarılmışlık",
+        "D": "Dışsal güdülenme",
+        "E": "Özdeşimle düzenleme"
+      },
+      "correct_answer": "D",
+      "explanation": "Sırf ailesi istiyor diye oynamak **dışsal güdülenmeye** örnektir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bireyin sırf ailesi istiyor diye voleybol oynaması dışsal güdülenmeye bir örnektir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q046",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireylerin ne içsel ne de dışsal olarak güdülenmeleri, yetersizlik duyumu ve kontrol eksikliği olarak tanımlanan durum hangisidir?",
+      "options": {
+        "A": "Dışsal düzenleme",
+        "B": "İçeatım",
+        "C": "Güdülenmeme",
+        "D": "Tükenmişlik",
+        "E": "Kaygı"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tanım **güdülenmemeye** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "güdülenmeme ise bireylerin ne içsel ne de dışsal olarak güdülenmeleri, yetersizlik duyumu ve kontrol eksikliği olarak tanımlanmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q047",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi maddi olmayan dışsal ödüle örnektir?",
+      "options": {
+        "A": "Madalya",
+        "B": "Takdir görme",
+        "C": "Hediye çeki",
+        "D": "Para",
+        "E": "Kupa"
+      },
+      "correct_answer": "B",
+      "explanation": "Saygınlık kazanma, **takdir görme**, övülme maddi olmayan dışsal ödüllerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Dışsal ödüller (madalya, kupa, para vb.) maddi araçlar olduğu gibi, maddi olmayan (saygınlık kazanma, takdir görme, övülme vb.) kaynaklar tarafından da gelebilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q048",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kendi içimizden doğan, davranışlarımıza şekil verecek psikolojik faktörlere ne denir?",
+      "options": {
+        "A": "İçsel güdüler",
+        "B": "Stresörler",
+        "C": "Pekiştireçler",
+        "D": "Dışsal güdüler",
+        "E": "Uyarıcılar"
+      },
+      "correct_answer": "A",
+      "explanation": "Kendi içimizden doğan psikolojik faktörlere **içsel güdüler** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "bizim kendi içimizden doğan davranışlarımıza şekil verecek olan psikolojik faktörlere ise içsel güdüler denir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q049",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hür irade kuramında içsel baskı ve utanç duygusundan dolayı aktiviteye katılan bireyleri yansıtan dışsal güdülenme biçimi hangisidir?",
+      "options": {
+        "A": "Güdülenmeme",
+        "B": "İçeatım",
+        "C": "Dışsal düzenleme",
+        "D": "Özdeşimle düzenleme",
+        "E": "İçsel güdülenme"
+      },
+      "correct_answer": "B",
+      "explanation": "İçsel baskı ve utanç duygusundan dolayı katılım **içeatımdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "İçeatım, içsel baskı, utanç duygusundan dolayı aktiviteye katılan bireyleri yansıtır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q050",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Fiziksel uygunluğunu geliştirmek isteyen bir kişinin sportif aktiviteye katılması hangi düzenleme biçimine örnektir?",
+      "options": {
+        "A": "İçeatım",
+        "B": "Güdülenmeme",
+        "C": "Dışsal düzenleme",
+        "D": "Durumsal görüş",
+        "E": "Özdeşimle düzenleme"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu örnek **özdeşimle düzenlemeye** aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Fiziksel uygunluğunu geliştirmek isteyen bir kişinin sportif aktiviteye katılması, özdeşimle düzenleme biçimine örnek olarak verilebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q051",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişinin dışsal ödüller elde etmek ya da cezalardan kaçınmak için aktiviteye katıldığı dışsal güdülenme biçimi hangisidir?",
+      "options": {
+        "A": "Hür irade",
+        "B": "Özdeşimle düzenleme",
+        "C": "Dışsal düzenleme",
+        "D": "İçsel güdülenme",
+        "E": "İçeatım"
+      },
+      "correct_answer": "C",
+      "explanation": "Ödül elde etmek ya da cezadan kaçınmak için katılım **dışsal düzenlemedir**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenme Türleri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Bir başka ifadeyle, kişi, dışsal ödüller elde etmek ya da cezalardan kaçınmak için aktiviteye katılır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q052",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gill ve Williams'a göre aşağıdakilerden hangisi çocukların spora katılım güdüleri arasında yer almaz?",
+      "options": {
+        "A": "Kilo vermek",
+        "B": "Beceri gelişimi",
+        "C": "Eğlence",
+        "D": "Yeteneklerini gösterme isteği",
+        "E": "Heyecan"
+      },
+      "correct_answer": "A",
+      "explanation": "Çocukların katılım güdüleri beceri gelişimi, yetenek gösterme, mücadele, heyecan ve eğlencedir; **kilo vermek** yetişkinler için örnek verilmiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Gill ve Williams çalışmaları sonucunda çocukların spora katılım güdülerinin beceri gelişimi, yeteneklerini gösterme isteği, mücadele, heyecan ve eğlence olduğunu tespit etmişlerdir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q053",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Çalışmalara göre kadınlar spor ya da aktivite seçiminde daha çok neyi tercih eder?",
+      "options": {
+        "A": "Rekor kırmayı",
+        "B": "Sosyal edinim ve beceri gelişimini",
+        "C": "Riskli branşları",
+        "D": "Mücadele ve heyecanı",
+        "E": "Para ödülünü"
+      },
+      "correct_answer": "B",
+      "explanation": "Kadınlar daha çok **sosyal edinim ve beceri gelişimini**, erkekler mücadele ve heyecanı tercih eder.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Yapılan çalışmalarda çoğunlukla kadınların spor ya da aktivite seçiminde daha sosyal edinim ve beceri gelişimini tercih ettikleri ortaya konulurken, erkeklerin daha çok mücadele, heyecan gibi durumlar için katılım gösterdikleri tespit edilmiştir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q054",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sosyo-ekonomik düzeyi yüksek bir sporcuyu güdülemede hangisi daha etkili olabilir?",
+      "options": {
+        "A": "Ek antrenman",
+        "B": "Ceza",
+        "C": "Olumlu geribildirim, takdir, prestij",
+        "D": "Takımdan çıkarma",
+        "E": "Para ödülü"
+      },
+      "correct_answer": "C",
+      "explanation": "Sosyo-ekonomik düzeyi yüksek sporcuyu para ödülü değil **olumlu geribildirim, takdir, prestij** daha kolay güdüler.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "sosyo-ekonomik düzeyi yüksek olan bir sporcuyu para ödülü güdülemeyebilir ama olumlu geribildirim, takdir, prestij daha kolay güdüleyebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q055",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Çalışmalara göre başarılı performansta hangi güdülenme türü daha etkilidir?",
+      "options": {
+        "A": "İçsel güdülenme",
+        "B": "Güdülenmeme",
+        "C": "Dışsal güdülenme",
+        "D": "İçeatım",
+        "E": "Dışsal düzenleme"
+      },
+      "correct_answer": "A",
+      "explanation": "**İçsel güdülenme** başarılı performansta daha etkilidir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Yapılan çalışmalar içsel güdülenmenin başarılı performansta daha etkili olduğu yönündedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q056",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuların içsel güdülenme düzeyini yüksek tutmak için görev merkezli hedeflere odaklanmak ne anlama gelir?",
+      "options": {
+        "A": "Rakibi analiz etmek",
+        "B": "Sonuçtan çok sürece odaklı, performans temelli çalışmalar yapmak",
+        "C": "Antrenmanları kısaltmak",
+        "D": "Dışsal ödülleri artırmak",
+        "E": "Yalnızca kazanmaya odaklanmak"
+      },
+      "correct_answer": "B",
+      "explanation": "Görev merkezli hedefler **sonuçtan çok sürece odaklı**, performans temelli çalışmalardır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Görev merkezli hedeflere odaklanmak (Sonuçtan çok sürece odaklı, performans temelli çalışmalar yapmak)",
+        "figure_or_table": "Tablo 3.1"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q057",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenmanları monotonluktan çıkarıp ilgi çekici hale getirmek için önerilen eylem hangisidir?",
+      "options": {
+        "A": "Ceza uygulamak",
+        "B": "Drillerin sırasını ve içeriğini çeşitlendirmek, sporcuları karar verme sürecine dahil etmek",
+        "C": "Antrenman sayısını azaltmak",
+        "D": "Para ödülü vermek",
+        "E": "Sadece maç oynatmak"
+      },
+      "correct_answer": "B",
+      "explanation": "**Drillerin sırasını ve içeriğini çeşitlendirmek** ve sporcuları karara dahil etmek antrenmanı ilgi çekici kılar.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Drillerin sırasını ve içeriğini çeşitlendirmek ve sporcuları karar verme sürecine dahil etmek (Antrenmanları monotonluktan çıkarıp, ilgi çekici hale getirmek)",
+        "figure_or_table": "Tablo 3.1"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q058",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dışsal güdülenmede dikkat edilmesi gereken noktalardan biri nedir?",
+      "options": {
+        "A": "Ödülleri sürekli artırmak",
+        "B": "Yalnızca para ödülü vermek",
+        "C": "Ödülleri gizli tutmak",
+        "D": "Her davranışı ödüllendirmek",
+        "E": "Zaten içsel olarak güdülenen bireyleri dışsal ödüle bağlamamak"
+      },
+      "correct_answer": "E",
+      "explanation": "Zaten içsel güdülenen bireyleri **dışsal ödüle bağlamamak** gerekir; ödül kesilince davranış azalabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Ancak dışsal güdülenmede dikkat edilmesi gereken noktalardan bir tanesi de zaten içsel olarak güdülenen bireyleri dışsal ödüle bağlamamaktır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q059",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dışsal güdülenmede ödüller hangi amaçla yapıldığında daha etkili olabilir?",
+      "options": {
+        "A": "Sporcuları cezalandırmak amacıyla",
+        "B": "Rakipleri etkilemek amacıyla",
+        "C": "Bireylerin yeterliliklerine ilişkin bilgi sağlamak amacıyla",
+        "D": "Medyada yer almak amacıyla",
+        "E": "Sadece kazananı belirlemek amacıyla"
+      },
+      "correct_answer": "C",
+      "explanation": "Ödüller bireylerin **yeterliliklerine ilişkin bilgi** sağlamak amacıyla yapıldığında daha etkilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 75,
+        "pdf_page": 83,
+        "quote": "Dışsal güdülenmede, ödüller bireylerin yeterliliklerine ilişkin bilgi sağlamak amacıyla yapıldığında daha etkili olabilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q060",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Koçun ya da antrenörün yarışma öncesi ateşleyici konuşmaları neyi artırabilir?",
+      "options": {
+        "A": "Yalnızca kaygıyı azaltır",
+        "B": "Güdülenmeyi artırır",
+        "C": "Hem güdülenmeyi hem uyarılmışlığı azaltır",
+        "D": "İçsel güdülenmeyi artırır",
+        "E": "Uyarılmışlığı artırabilir ama güdülenmeyi artırmaz"
+      },
+      "correct_answer": "E",
+      "explanation": "Ateşleyici konuşmalar **uyarılmışlığı artırabilir ama güdülenmeyi artırmaz**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+        "page": 76,
+        "pdf_page": 84,
+        "quote": "Koçun ya da antrenörün yarışma öncesi ateşleyici konuşmaları uyarılmışlığı artırabilir ama güdülenmeyi artırmaz."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q061",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Duygular nasıl tanımlanır?",
+      "options": {
+        "A": "Kalıtımsal kişilik özellikleri",
+        "B": "Derin uykudan yoğun heyecana fizyolojik değişim",
+        "C": "Bir yaşantıya, hisse, davranışlara karşılık verdiğimiz belirli bir yönü ve şiddeti olan tepkiler",
+        "D": "Talepler ve başarılabilecekler arasındaki dengesizlik",
+        "E": "Ahlaki değerlerle özdeşleşen davranışlar"
+      },
+      "correct_answer": "C",
+      "explanation": "Duygular bir yaşantıya karşılık verilen belirli bir **yönü ve şiddeti** olan tepkilerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Duygular bir yaşantıya, hisse, davranışlara karşılık olarak verdiğimiz belirli bir yönü ve şiddeti olan tepkilerdir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q062",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Genellikle bir duygunun şiddeti ile o işi yapmaya karşı motivasyon arasında nasıl bir ilişki vardır?",
+      "options": {
+        "A": "Duygular yalnızca kaygıyı etkiler",
+        "B": "Yalnızca olumsuz duygular motivasyonu artırır",
+        "C": "Duygu ne kadar şiddetli ise motivasyon da o derece artar",
+        "D": "Duygu şiddetlendikçe motivasyon azalır",
+        "E": "İlişki yoktur"
+      },
+      "correct_answer": "C",
+      "explanation": "Genellikle bir duygu ne kadar şiddetli ise **motivasyon da o derece artar**.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Genellikle bir duygu ne kadar şiddetli ise o işi yapmaya karşı motivasyon da o derece artar."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q063",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Paul Ekman'ın tüm insanlarda ortak olduğunu tanımladığı temel duygu sayısı kaçtır?",
+      "options": {
+        "A": "İki",
+        "B": "Altı",
+        "C": "Sekiz",
+        "D": "Dört",
+        "E": "On"
+      },
+      "correct_answer": "B",
+      "explanation": "Paul Ekman **altı temel duygu** (korku, iğrenme, mutluluk, üzüntü, öfke, şaşkınlık) tanımlamıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Bu konuda Paul Ekman tüm insanlarda ortak olan altı temel duygu (korku, iğrenme, mutluluk, üzüntü, öfke, şaşkınlık) tanımlamıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q064",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Suçluluk ve pişmanlık gibi aile, arkadaşlık ve kültürün etkisiyle öğrenilmiş duygulara ne ad verilir?",
+      "options": {
+        "A": "Birincil duygular",
+        "B": "Kalıtımsal duygular",
+        "C": "Temel duygular",
+        "D": "Evrensel duygular",
+        "E": "İkincil duygular"
+      },
+      "correct_answer": "E",
+      "explanation": "Suçluluk, pişmanlık gibi öğrenilmiş duygular **ikincil duygulardır**.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Suçluluk, pişmanlık gibi bazı duygular ise ikincil duygular olarak adlandırılmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q065",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İnsan ve hayvan davranışlarını inceleyerek temel duyguları sekiz kategoride sınıflandıran araştırmacı kimdir?",
+      "options": {
+        "A": "Spielberger",
+        "B": "Yuri Hanin",
+        "C": "Paul Ekman",
+        "D": "Robert Plutchik",
+        "E": "Martens"
+      },
+      "correct_answer": "D",
+      "explanation": "Temel duyguları sekiz kategoride sınıflandıran **Robert Plutchik**'tir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 77,
+        "pdf_page": 85,
+        "quote": "Robert Plutchik, insan ve hayvan davranışlarını inceleyerek temel duyguları sekiz kategoride sınıflandırmıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q066",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Plutchik duygu çemberine göre korkunun daha hafif hali hangisidir?",
+      "options": {
+        "A": "Dehşet",
+        "B": "Kaygı",
+        "C": "Üzüntü",
+        "D": "Tiksinti",
+        "E": "Şaşkınlık"
+      },
+      "correct_answer": "B",
+      "explanation": "Korkunun daha yoğun hali dehşet, daha hafif hali **kaygıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Korkunun daha yoğun hali dehşet, daha hafif hali kaygıdır.",
+        "figure_or_table": "Şekil 3.5"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q067",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Plutchik duygu çemberine göre öfke ve tiksinme gibi farklı duyguların karışımı hangi duyguya neden olabilir?",
+      "options": {
+        "A": "Dehşet",
+        "B": "Hayret",
+        "C": "Kaygı",
+        "D": "Umut",
+        "E": "Küçümseme"
+      },
+      "correct_answer": "E",
+      "explanation": "Öfke ve tiksinmenin karışımı **küçümsemeye** neden olabilir.",
+      "difficulty": "hard",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Öfke ve tiksinme gibi farklı duyguların karışımının küçümsemeye neden olması gibi duygular aralarında birleşerek yeni duygular da üretebilmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q068",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uyarılmışlık hakkında aşağıdakilerden hangisi doğrudur?",
+      "options": {
+        "A": "Bir duygu değildir; ancak duygularla yakından ilişkilidir",
+        "B": "Güdülenme ile eş anlamlıdır",
+        "C": "Yalnızca olumsuz durumlarda artar",
+        "D": "Bir duygudur",
+        "E": "Yalnızca uyku sırasında görülür"
+      },
+      "correct_answer": "A",
+      "explanation": "Uyarılmışlık **bir duygu değildir**, ancak duygularla yakından ilişkilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Uyarılmışlık bir duygu değildir; ancak duygularla yakından ilişkilidir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q069",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Martens ve meslektaşlarına göre bireyin derin uyku halinden yoğun heyecana doğru genel psikolojik ve fizyolojik aktivasyonundaki değişim hangisidir?",
+      "options": {
+        "A": "Stres",
+        "B": "Güdülenme",
+        "C": "Kaygı",
+        "D": "Mizaç",
+        "E": "Uyarılmışlık"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu tanım **uyarılmışlığa** aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "uyarılmışlık bireyin, derin uyku halinden yoğun heyecana doğru genel psikolojik ve fizyolojik aktivasyonundaki değişimdir"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q070",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Talepler ve başarılabilecekler arasında yaşanan dengesizlik durumuna ne denir?",
+      "options": {
+        "A": "Kaygı",
+        "B": "Stres",
+        "C": "Tükenmişlik",
+        "D": "Uyarılmışlık",
+        "E": "Güdülenmeme"
+      },
+      "correct_answer": "B",
+      "explanation": "Talepler ve başarılabilecekler arasındaki dengesizlik **strestir**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Stres, talepler ve başarılabilecekler arasında yaşanan dengesizlik durumudur."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q071",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kişilik özellikleri ve çevrenin etkisiyle öğrendiklerimizin kişiliğin parçası olmasıyla oluşan kaygı türü hangisidir?",
+      "options": {
+        "A": "Somatik kaygı",
+        "B": "Bedensel kaygı",
+        "C": "Durumluk kaygı",
+        "D": "Sürekli kaygı",
+        "E": "Bilişsel kaygı"
+      },
+      "correct_answer": "D",
+      "explanation": "Kişiliğin parçası haline gelen kaygı **sürekli kaygıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Sürekli kaygı: Kişilik özelliklerimiz ve çevrenin etkisiyle öğrendiklerimizin kişiliğin bir parçası olmasıyla, sürekli hale gelmiş kaygı türüdür."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q072",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kalp atım hızında artış, sinirlilik gibi belirtilerle gözlenebilen, fiziksel olarak hissedilen kaygı türü hangisidir?",
+      "options": {
+        "A": "Sürekli kaygı",
+        "B": "Bedensel (somatik) kaygı",
+        "C": "Kronik kaygı",
+        "D": "Bilişsel kaygı",
+        "E": "Durumluk kaygı"
+      },
+      "correct_answer": "B",
+      "explanation": "Fiziksel olarak hissedilen kaygı **bedensel (somatik)** kaygıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Bedensel (somatik) kaygı: Kalp atım hızında artış, sinirlilik gibi belirtilerle gözlenebilen fiziksel olarak hissedilen kaygıdır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q073",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kaygıyı tatsızlık, üzüntü, rahatsızlık ve endişe gibi memnun olunmayan duygularla karakterize edilen negatif duygusal durum olarak tanımlayan kimdir?",
+      "options": {
+        "A": "McGrath",
+        "B": "Spielberger",
+        "C": "Hanin",
+        "D": "Martens",
+        "E": "Kerr"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu tanım **Spielberger**'e aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Spielberger kaygıyı, tatsızlık, üzüntü, rahatsızlık ve endişe gibi memnun olunmayan duygularla karakterize edilen negatif duygusal durum veya tepki olarak tanımlamıştır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q074",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi stres ve kaygının bilişsel belirtilerindendir?",
+      "options": {
+        "A": "Kaslarda gerginlik",
+        "B": "Negatif konuşmalar",
+        "C": "Odaklanma güçlüğü",
+        "D": "Terleme",
+        "E": "Kalp atışında hızlanma"
+      },
+      "correct_answer": "C",
+      "explanation": "**Odaklanma güçlüğü** bilişsel belirtidir; terleme ve kas gerginliği fizyolojik, negatif konuşmalar davranışsaldır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Bilişsel belirtiler Dikkat dağınıklığı Zihni toparlayamama Odaklanma güçlüğü Kendini kontrol edememe",
+        "figure_or_table": "Tablo 3.2"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q075",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi stres ve kaygının davranışsal belirtilerindendir?",
+      "options": {
+        "A": "Yüzde gerginlik ifadeleri",
+        "B": "Terleme",
+        "C": "Ağız ve boğaz kuruluğu",
+        "D": "Zihni toparlayamama",
+        "E": "Dikkat dağınıklığı"
+      },
+      "correct_answer": "A",
+      "explanation": "**Yüzde gerginlik ifadeleri** davranışsal belirtidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Davranışsal belirtiler Sinirlilik Negatif konuşmalar Hastalık belirtileri Yüzde gerginlik ifadeleri",
+        "figure_or_table": "Tablo 3.2"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q076",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "McGrath'ın stres modeline göre stres kaç aşamada değerlendirilir?",
+      "options": {
+        "A": "Beş",
+        "B": "İki",
+        "C": "Altı",
+        "D": "Üç",
+        "E": "Dört"
+      },
+      "correct_answer": "E",
+      "explanation": "McGrath'ın modeline göre stres **dört aşamada** değerlendirilir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "McGrath'ın önerdiği modele göre stres dört aşamada değerlendirilebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q077",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi stres ve kaygı nedenlerinden 'bireysel nitelikler' arasında yer alır?",
+      "options": {
+        "A": "Seyircinin etkisi",
+        "B": "Görevin zorluğu",
+        "C": "Aşırı mükemmeliyetçilik",
+        "D": "Medyanın etkisi",
+        "E": "Belirsizlik"
+      },
+      "correct_answer": "C",
+      "explanation": "**Aşırı mükemmeliyetçilik** bireysel niteliktir; seyirci, medya ve belirsizlik çevrenin etkisi, görevin zorluğu görevin niteliğidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Bireysel Nitelikler Düşük benlik saygısı Düşük kendine güven Kendini olumsuz değerlendirme Sürekli kaygı Aşırı mükemmeliyetçilik",
+        "figure_or_table": "Şekil 3.6"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q078",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "McGrath'ın modelinde kaygı ve stres düzeyi hangi aşamada yükselir?",
+      "options": {
+        "A": "Hiçbir aşamada yükselmez",
+        "B": "Dördüncü aşamada, performans bozulduğunda",
+        "C": "Müsabaka bittikten sonra",
+        "D": "Birinci aşamada, çevresel talepler ortaya çıktığında",
+        "E": "Üçüncü aşamada, talep ile yapabilirlikler arasında dengesizlik algılandığında"
+      },
+      "correct_answer": "E",
+      "explanation": "**Üçüncü aşamada** talep ile yapabilirlikler arasında dengesizlik algılanırsa kaygı ve stres yükselir.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Üçüncü aşamada müsabakayı kazanma talebi ve yapabilirlikler arasında dengesizlik algılıyorsa kaygı ve stres düzeyi yükselir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q079",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kaygı ve uyarılmışlığın fizyolojik ölçümünde deri iletkenliği hangi araçla ölçülür?",
+      "options": {
+        "A": "Biyokimya ölçümü",
+        "B": "Polar saat",
+        "C": "Voltajmetre",
+        "D": "Görüşme",
+        "E": "Anket"
+      },
+      "correct_answer": "C",
+      "explanation": "Deri iletkenliği **voltajmetreyle** ölçülür.",
+      "difficulty": "hard",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Fizyolojik ölçüm araçlarında polar saat gibi araçlarla kalp atışı hızı, voltajmetreyle deri iletkenliği ve biyokimya ölçümleriyle katekolamin gibi maddelerin değişimi incelenmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q080",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi kaygı ve uyarılmışlığın psikolojik ölçüm yöntemlerindendir?",
+      "options": {
+        "A": "Biyokimya analizi",
+        "B": "Voltajmetre",
+        "C": "Polar saatle kalp atışı ölçümü",
+        "D": "Gözlem ve görüşme teknikleri",
+        "E": "Katekolamin ölçümü"
+      },
+      "correct_answer": "D",
+      "explanation": "Psikolojik ölçümlerde **gözlem ve görüşme** teknikleri ile ölçekler kullanılır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Psikolojik ölçümlerde gözlem ve görüşme teknikleri; sporcunun kendi durumunu puanladığı ölçekler ve testler kullanılmaktadır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q081",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Uyarılmışlık-performans ilişkisini açıklamada en fazla kabul gören teori hangisidir?",
+      "options": {
+        "A": "Ters teori",
+        "B": "Katastrof olgusu",
+        "C": "Dürtü teorisi",
+        "D": "Ters U denencesi",
+        "E": "IZOF"
+      },
+      "correct_answer": "D",
+      "explanation": "En fazla kabul gören teori **ters U denencesidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Ters U denencesi: Bu denence uyarılmışlık ve performans ilişkisini açıklamada en fazla kabul gören teoridir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q082",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ters U denencesine göre performans hangi uyarılmışlık düzeyinde en yüksektir?",
+      "options": {
+        "A": "Optimal (orta) düzeyde",
+        "B": "En düşük düzeyde",
+        "C": "En yüksek düzeyde",
+        "D": "Uyarılmışlıktan bağımsızdır",
+        "E": "Uyarılmışlık sıfır olduğunda"
+      },
+      "correct_answer": "A",
+      "explanation": "Ters U'ya göre **optimal (orta)** uyarılmışlıkta performans yüksektir.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Denencede uyarılmışlık düşük ve yüksek olduğunda performansında düşük olacağı; ancak optimal (orta) düzeyde bir uyarılmışlık olduğunda yüksek düzeyde performansın ortaya çıkacağı savunulmaktadır.",
+        "figure_or_table": "Şekil 3.7"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q083",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ters U denencesi hangi adla da bilinir?",
+      "options": {
+        "A": "Kerr kuralı",
+        "B": "Martens yasası",
+        "C": "Yerkes-Dodson kanunu",
+        "D": "McGrath modeli",
+        "E": "Hanin kanunu"
+      },
+      "correct_answer": "C",
+      "explanation": "1908'de Yerkes ve Dodson tarafından ortaya konduğu için **Yerkes-Dodson kanunu** olarak da bilinir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Denence 1908'de Yerkes ve Dodson tarafından ortaya konulduğu için Yerkes-Dodson kanunu olarak da bilinmektedir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q084",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bireysel Optimal Fonksiyon Alanı (IZOF) teorisini ortaya koyan kimdir?",
+      "options": {
+        "A": "Yerkes ve Dodson",
+        "B": "Yuri Hanin",
+        "C": "Martens",
+        "D": "Spielberger",
+        "E": "Kerr"
+      },
+      "correct_answer": "B",
+      "explanation": "IZOF teorisini **Yuri Hanin** ortaya koymuştur.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "Uyarılmışlık performans ilişkisini açıklamada Yuri Hanin Bireysel Optimal Fonksiyon Alanı teorisini ortaya koymuştur."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q085",
+      "card_ids": [
+        "C036"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Hanin'e göre ters U denencesindeki eksikliklerden biri hangisidir?",
+      "options": {
+        "A": "Yalnızca takım sporlarında geçerlidir",
+        "B": "Kaygı her zaman performansı düşürür",
+        "C": "Uyarılmışlık performansı etkilemez",
+        "D": "Optimal düzeydeki kaygı tek bir nokta değil geniş bir bant gibidir",
+        "E": "Tüm sporcuların optimal kaygısı aynıdır"
+      },
+      "correct_answer": "D",
+      "explanation": "Hanin'e göre optimal kaygı **tek bir nokta değil geniş bir bant** gibidir ve sporcudan sporcuya değişir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 80,
+        "pdf_page": 88,
+        "quote": "İkincisi optimal düzeydeki kaygı ters U'daki gibi tek bir nokta değil geniş bir bant gibidir.",
+        "figure_or_table": "Şekil 3.8"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q086",
+      "card_ids": [
+        "C037"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kerr'in zıtlık kuramına göre sporcunun kaygı duyup duymamasını ne etkileyebilir?",
+      "options": {
+        "A": "Yalnızca kalıtım",
+        "B": "Antrenman süresi",
+        "C": "Yalnızca yaşı",
+        "D": "Görevin niteliklerini yorumlaması",
+        "E": "Rakibin sayısı"
+      },
+      "correct_answer": "D",
+      "explanation": "Kerr'e göre sporcunun görevin niteliklerini **yorumlaması** kaygı duyup duymamasını etkiler.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Kerr'in zıtlık kuramına göre de sporcunun görevin niteliklerini yorumlaması kaygı duyup duymamasını da etkileyebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q087",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uyarılmışlık düzenleme stratejilerinde dikkat edilmesi gereken nokta hangisidir?",
+      "options": {
+        "A": "Teknikler bir günde öğrenilir",
+        "B": "Sporcu her zaman gevşetilmelidir",
+        "C": "Uyarılmışlık her zaman en aza indirilmelidir",
+        "D": "Her zaman sporcuyu gevşetmeye çalışmak fayda sağlamayabilir",
+        "E": "Eğitim almamış kişiler de teknik öğretebilir"
+      },
+      "correct_answer": "D",
+      "explanation": "Uyarılmışlık zaten düşük ya da optimalse **her zaman gevşetmeye çalışmak** zarar getirebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Ancak unutulmamalıdır ki bu stratejilerde her zaman sporcuyu gevşetmeye çalışmak fayda sağlamayabilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q088",
+      "card_ids": [
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Duygu ve uyarılmışlık düzenleme tekniklerinin öğrenilmesi ve sonuç alınması ne kadar sürer?",
+      "options": {
+        "A": "Aylar süren uygulamalarla mümkündür",
+        "B": "Müsabaka sırasında",
+        "C": "Bir haftada",
+        "D": "Birkaç saatte",
+        "E": "Tek seansta"
+      },
+      "correct_answer": "A",
+      "explanation": "Tekniklerin öğrenilmesi ve sonuç alınması **aylar** süren uygulamalarla mümkündür.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Tekniklerin öğrenilmesi ve sonuç alınması aylar süren uygulamalarla mümkündür."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q089",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Derinleşen kas gevşemesi antrenmanı ne zaman uygulanması önerilir?",
+      "options": {
+        "A": "Müsabakadan birkaç gün önce",
+        "B": "Devre arasında",
+        "C": "Müsabakadan hemen önce",
+        "D": "Müsabaka sırasında",
+        "E": "Müsabakadan hemen sonra"
+      },
+      "correct_answer": "A",
+      "explanation": "Derinleşen kas gevşemesi müsabakadan hemen önce pek önerilmez, **birkaç gün önce** uygulanabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 82,
+        "pdf_page": 90,
+        "quote": "Müsabakadan hemen önce yapılması pek önerilmez, birkaç gün önce uygulanabilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q090",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun antrenman ve yarışma öncesi, sırasında ve sonrasında ne hissettiğini yazdığı teknik hangisidir?",
+      "options": {
+        "A": "Nefes egzersizi",
+        "B": "İmgeleme",
+        "C": "Duyguları değerlendirme (günlük metodu)",
+        "D": "Derinleşen kas gevşemesi",
+        "E": "Kendilik konuşmaları"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu teknik **duyguları değerlendirme (günlük metodu)**dur.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Duyguları değerlendirme (günlük metodu): Sporcunuzdan bir günlük tutmasını ve antrenman ve yarışma öncesi, sırasında ve sonrasında ne hissettiklerini yazmalarını isteyebilirsiniz."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q091",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenör motivasyon konuşmaları nasıl olmalıdır?",
+      "options": {
+        "A": "Yalnızca kazanmaya odaklı",
+        "B": "Sadece eleştirel",
+        "C": "Her zaman coşkulu ve uyarıcı",
+        "D": "Yalnızca sonuç odaklı",
+        "E": "Salt performans odaklı değil süreç odaklı, mücadeleyi bırakmamaya odaklı"
+      },
+      "correct_answer": "E",
+      "explanation": "Motivasyon konuşmaları salt performans odaklı değil **süreç odaklı** olmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Unutulmaması gereken, salt performans odaklı bir konuşmadansa süreç odaklı, kaybetmeye rağmen devam etmeye, mücadeleyi bırakmamaya odaklı konuşmalar yapmak olmalıdır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q092",
+      "card_ids": [
+        "C039"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Stres altındaki bireylerde solunum genellikle nasıldır?",
+      "options": {
+        "A": "Derin ve yavaş",
+        "B": "Düzenli ve sakin",
+        "C": "Burundan ve yavaş",
+        "D": "Durgun",
+        "E": "Yüzeysel, düzensiz ve hızlı"
+      },
+      "correct_answer": "E",
+      "explanation": "Stres altındaki bireylerde solunum genellikle **yüzeysel, düzensiz ve hızlıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+        "page": 81,
+        "pdf_page": 89,
+        "quote": "Stres altındaki bireylerde genellikle solunum yüzeysel, düzensiz ve hızlıdır."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q093",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi dışa dönük kişilik özelliğidir?",
+      "options": {
+        "A": "Güvenli",
+        "B": "Çalışkan",
+        "C": "Duygusal",
+        "D": "Girişken",
+        "E": "Yenilikçi"
+      },
+      "correct_answer": "D",
+      "explanation": "Dışa dönük bireyler **girişken**, enerjik ve baskın karakterlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Aşağıdakilerden hangisi dışa dönük kişilik özelliğidir?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q094",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi projektif testlerden biridir?",
+      "options": {
+        "A": "Beş Faktörlü Kişilik Özellikleri Ölçeği",
+        "B": "Minnesota Çok Yönlü Kişilik Ölçeği",
+        "C": "Rorschach Testi",
+        "D": "Tematik Algı Testi",
+        "E": "16 PF Kişilik Ölçeği"
+      },
+      "correct_answer": "C",
+      "explanation": "**Rorschach testi** projektif testtir; Beş Faktörlü, MMPI ve 16PF derecelendirme ölçekleridir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Aşağıdakilerden hangisi projektif testlerden biridir?"
+      },
+      "flags": [
+        "Kitaptaki anlatıma göre Tematik Algı Testi (D) de projektif testler arasında anlatılmaktadır (\"Bir başka yöntem olarak; projektif testler kullanılır. Bu testlerden Rorschach testinde ... Tematik Algı testi de kişiliği belirlemede kullanılan yöntemlerden biridir.\"). Yanıt anahtarı C (Rorschach) veriyor; sınavda D de doğru kabul edilebilir gibi görünüyor."
+      ]
+    },
+    {
+      "id": "SPA2-B3-Q095",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Morgan'ın kişilik araştırmaları çerçevesinde ortaya attığı Buz Dağı profili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Sporcuların duygu durumlarının incelenmesi sonucu geliştirilmiştir.",
+        "B": "Başarılı ve başarısız sporcuyu ayırt eden en önemli olgu, sporcuların duygu durumlarıdır.",
+        "C": "Başarılı sporcuların duygu durum profilleri başarısız sporcularla karşılaştırıldığında buz dağı şeklindedir.",
+        "D": "Başarılı sporcular olumsuz duygulanımlarda düşük, olumlu duygulanımlarda yüksek puanlara sahiptir.",
+        "E": "Başarısız sporcular olumsuz duygulanımlarda düşük, olumlu duygulanımlarda yüksek puanlara sahiptir."
+      },
+      "correct_answer": "E",
+      "explanation": "Olumsuz duygulanımlarda düşük, olumlu duygulanımlarda yüksek puan **başarılı** sporculara aittir; başarısızlar için bu ifade yanlıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Morgan'ın kişilik araştırmaları çerçevesinde ortaya attığı Buz Dağı profili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q096",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi katılımcı güdülenmesini etkileyen kişisel faktörlerden biri değildir?",
+      "options": {
+        "A": "İhtiyaçlar",
+        "B": "İlgiler",
+        "C": "Kazanma",
+        "D": "Hedefler",
+        "E": "Kişilik"
+      },
+      "correct_answer": "C",
+      "explanation": "**Kazanma** durumsal faktördür; ihtiyaçlar, ilgiler, hedefler ve kişilik kişisel faktörlerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Aşağıdakilerden hangisi katılımcı güdülenmesini etkileyen kişisel faktörlerden biri değildir?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q097",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Kaan bir başka kişi ya da neden olmadan kendi hür iradesi ile spora katılmakta ve bundan haz almaktadır. Kaan'ın ------- olarak güdülendiği söylenebilir. Boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "dışsal",
+        "B": "içsel",
+        "C": "dışsal düzenleme",
+        "D": "içeatım",
+        "E": "özdeşimle düzenleme"
+      },
+      "correct_answer": "B",
+      "explanation": "Kendi hür iradesiyle katılan ve haz alan birey **içsel** olarak güdülenmiştir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Kaan bir başka kişi ya da neden olmadan kendi hür iradesi ile spora katılmakta ve bundan haz almaktadır. Kaan'ın ------- olarak güdülendiği söylenebilir."
+      }
+    },
+    {
+      "id": "SPA2-B3-Q098",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Güdülenme yaklaşımları: 1. Etkileşimsel merkezli, 2. Katılımcı merkezli, 3. Durumsal merkezli. Tanımlar: A. Kişisel tutumların güdülenmeyi belirlemede yetersiz olduğu ve güdülenme düzeyinin öncelikli olarak ortam tarafından belirlenmesi; B. Sporcunun ya da antrenörün kişiliğinin, gereksinimlerinin ve hedeflerinin güdülenmiş davranışın öncelikli belirleyicisi olması; C. Kişisel özellikler ve güdülenmenin gelişmesine yardımcı olan durumların bir kombinasyonu. Doğru eşleştirme hangisidir?",
+      "options": {
+        "A": "1-A, 2-B, 3-C",
+        "B": "1-B, 2-A, 3-C",
+        "C": "1-C, 2-B, 3-A",
+        "D": "1-A, 2-C, 3-B",
+        "E": "1-B, 2-C, 3-A"
+      },
+      "correct_answer": "C",
+      "explanation": "Etkileşimsel → kombinasyon (C), katılımcı merkezli → kişilik ve hedefler (B), durumsal → **ortam** (A).",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 86,
+        "pdf_page": 94,
+        "quote": "Tabloda yer alan güdülenme yaklaşımları ile tanımlarının doğru eşleştirmesi aşağıdakilerin hangisinde verilmiştir?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q099",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Hür irade kuramında; bireyin davranışlarının dışsal kaynaklar tarafından kontrol edilmesi ve spora katılım nedeninin başkalarının baskıları, ödül, saygı görme isteği olması -------, içsel baskı, utanç duygusundan dolayı aktiviteye katılması -------, bireyin davranışı önemli olarak değerlendirmesi ve kişisel gelişimine katkıda bulunduğuna inanması için katılması ------- olarak ifade edilmektedir. Paragrafı doğru ve sırasıyla tamamlayan hangisidir?",
+      "options": {
+        "A": "Dışsal Düzenleme, Özdeşimle Düzenleme, İçeatım",
+        "B": "İçeatım, Özdeşimle Düzenleme, Dışsal Düzenleme",
+        "C": "Özdeşimle Düzenleme, Dışsal Düzenleme, İçeatım",
+        "D": "Dışsal Düzenleme, İçeatım, Özdeşimle Düzenleme",
+        "E": "Özdeşimle Düzenleme, İçeatım, Dışsal Düzenleme"
+      },
+      "correct_answer": "D",
+      "explanation": "Sıralama **dışsal düzenleme, içeatım, özdeşimle düzenleme** şeklindedir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 87,
+        "pdf_page": 95,
+        "quote": "Yukarıdaki paragrafı aşağıdakilerden hangisi doğru şekilde ve sırasıyla tamamlar?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q100",
+      "card_ids": [
+        "C035",
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Yüksek sürekli kaygısı ve düşük benlik saygısı olan bir sporcunun ters U hipotezine göre yarışma performansı nasıl olacaktır?",
+      "options": {
+        "A": "Yarışma performansı artacaktır.",
+        "B": "Yarışma performansı azalacaktır.",
+        "C": "Yarışma performansı değişmeyecektir.",
+        "D": "Yarışma performansı önce artacak, sonrasında azalacaktır.",
+        "E": "Yarışma performansı önce azalacak, sonrasında artacaktır."
+      },
+      "correct_answer": "B",
+      "explanation": "Ters U'ya göre uyarılmışlık yüksek olduğunda **performans düşük** olur; sürekli kaygı ve düşük benlik saygısı stres ve kaygı nedenlerindendir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 87,
+        "pdf_page": 95,
+        "quote": "Yüksek sürekli kaygısı ve düşük benlik saygısı olan bir sporcunun ters U hipotezine göre yarışma performansı nasıl olacaktır?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q101",
+      "card_ids": [
+        "C039",
+        "C038"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcularına yarışma kaygılarını kontrol etmeleri için yardımcı olmak isteyen bir antrenöre aşağıdakilerden hangisini ilk olarak yapması önerilir?",
+      "options": {
+        "A": "Derinleşen kas gevşemesi antrenmanlarını kullanabilir.",
+        "B": "Daha fazla antrenman yaptırabilir.",
+        "C": "Antrenör motivasyon konuşmaları yapabilir.",
+        "D": "Yarışma için sporcuların duygu durumlarını değerlendirmelidir.",
+        "E": "Hiçbir şey yapmayıp görmezden gelebilir."
+      },
+      "correct_answer": "D",
+      "explanation": "Duygu durumu gözlem, görüşme, ölçeklerle **belirlendikten sonra** düzenleme stratejileri devreye sokulmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 87,
+        "pdf_page": 95,
+        "quote": "Sporcularına yarışma kaygılarını kontrol etmeleri için yardımcı olmak isteyen bir antrenöre aşağıdakilerden hangisini ilk olarak yapması önerilir?"
+      }
+    },
+    {
+      "id": "SPA2-B3-Q102",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Ali'nin her yarışmadan önce midesi bulanmakta, elleri ceplerinde, kontrolsüz ve sinirlice etrafta dolaşmaktadır. Yarışma başladıktan sonra ise elinden gelenin en iyisini yapmaktadır. Bu durum aşağıdakilerden hangisiyle tanımlanabilir?",
+      "options": {
+        "A": "Benlik saygısı",
+        "B": "Sürekli kaygı",
+        "C": "Durumluk kaygı",
+        "D": "Başarı odaklı kişilik",
+        "E": "Başarısızlıktan korkma"
+      },
+      "correct_answer": "C",
+      "explanation": "Müsabakaya çıkmak üzere olan sporcunun kaygısının yükselmesi **durumluk kaygıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 87,
+        "pdf_page": 95,
+        "quote": "Bu durum hangi aşağıdakilerden hangisiyle tanımlanabilir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Kişilik, Karakter, Mizaç ve Yetenek Kavramlarının Tanımı",
+      "pages": [
+        67
+      ],
+      "card_ids": [
+        "C001",
+        "C002",
+        "C003"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q001",
+        "SPA2-B3-Q002",
+        "SPA2-B3-Q003",
+        "SPA2-B3-Q004",
+        "SPA2-B3-Q005",
+        "SPA2-B3-Q006"
+      ]
+    },
+    {
+      "section": "Kişilik Kuramları",
+      "pages": [
+        68,
+        69
+      ],
+      "card_ids": [
+        "C004",
+        "C005",
+        "C006",
+        "C007"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q007",
+        "SPA2-B3-Q008",
+        "SPA2-B3-Q009",
+        "SPA2-B3-Q010",
+        "SPA2-B3-Q011",
+        "SPA2-B3-Q012",
+        "SPA2-B3-Q013",
+        "SPA2-B3-Q014",
+        "SPA2-B3-Q015",
+        "SPA2-B3-Q016",
+        "SPA2-B3-Q017"
+      ]
+    },
+    {
+      "section": "Sporcuları Tanıma Teknikleri",
+      "pages": [
+        69
+      ],
+      "card_ids": [
+        "C008",
+        "C009"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q018",
+        "SPA2-B3-Q019",
+        "SPA2-B3-Q020",
+        "SPA2-B3-Q021",
+        "SPA2-B3-Q022",
+        "SPA2-B3-Q023"
+      ]
+    },
+    {
+      "section": "Sporda Bireysel Farklılıklar",
+      "pages": [
+        70
+      ],
+      "card_ids": [
+        "C010",
+        "C011"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q024",
+        "SPA2-B3-Q025",
+        "SPA2-B3-Q026",
+        "SPA2-B3-Q027",
+        "SPA2-B3-Q028",
+        "SPA2-B3-Q029"
+      ]
+    },
+    {
+      "section": "Güdülenmenin Tanımı ve Güdülenme İle İlişkili Kavramlar",
+      "pages": [
+        71,
+        72,
+        73
+      ],
+      "card_ids": [
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q030",
+        "SPA2-B3-Q031",
+        "SPA2-B3-Q032",
+        "SPA2-B3-Q033",
+        "SPA2-B3-Q034",
+        "SPA2-B3-Q035",
+        "SPA2-B3-Q036",
+        "SPA2-B3-Q037",
+        "SPA2-B3-Q038",
+        "SPA2-B3-Q039",
+        "SPA2-B3-Q040",
+        "SPA2-B3-Q041",
+        "SPA2-B3-Q042",
+        "SPA2-B3-Q043"
+      ]
+    },
+    {
+      "section": "Sporda Güdülenme Türleri",
+      "pages": [
+        73,
+        74
+      ],
+      "card_ids": [
+        "C018",
+        "C019",
+        "C020",
+        "C021"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q044",
+        "SPA2-B3-Q045",
+        "SPA2-B3-Q046",
+        "SPA2-B3-Q047",
+        "SPA2-B3-Q048",
+        "SPA2-B3-Q049",
+        "SPA2-B3-Q050",
+        "SPA2-B3-Q051"
+      ]
+    },
+    {
+      "section": "Sporda Güdülenmeyi Arttırma Yöntemleri",
+      "pages": [
+        75,
+        76
+      ],
+      "card_ids": [
+        "C022",
+        "C023",
+        "C024",
+        "C025"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q052",
+        "SPA2-B3-Q053",
+        "SPA2-B3-Q054",
+        "SPA2-B3-Q055",
+        "SPA2-B3-Q056",
+        "SPA2-B3-Q057",
+        "SPA2-B3-Q058",
+        "SPA2-B3-Q059",
+        "SPA2-B3-Q060"
+      ]
+    },
+    {
+      "section": "Sporda Duygular ve Uyarılmışlık Düzenleme Stratejileri",
+      "pages": [
+        77,
+        78,
+        80,
+        81,
+        82
+      ],
+      "card_ids": [
+        "C026",
+        "C027",
+        "C028",
+        "C035",
+        "C036",
+        "C037",
+        "C038",
+        "C039"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q061",
+        "SPA2-B3-Q062",
+        "SPA2-B3-Q063",
+        "SPA2-B3-Q064",
+        "SPA2-B3-Q065",
+        "SPA2-B3-Q066",
+        "SPA2-B3-Q067",
+        "SPA2-B3-Q081",
+        "SPA2-B3-Q082",
+        "SPA2-B3-Q083",
+        "SPA2-B3-Q084",
+        "SPA2-B3-Q085",
+        "SPA2-B3-Q086",
+        "SPA2-B3-Q087",
+        "SPA2-B3-Q088",
+        "SPA2-B3-Q089",
+        "SPA2-B3-Q090",
+        "SPA2-B3-Q091",
+        "SPA2-B3-Q092"
+      ]
+    },
+    {
+      "section": "Sporda Stres, Kaygı ve Uyarılmışlık",
+      "pages": [
+        78,
+        79,
+        80
+      ],
+      "card_ids": [
+        "C029",
+        "C030",
+        "C031",
+        "C032",
+        "C033",
+        "C034"
+      ],
+      "question_ids": [
+        "SPA2-B3-Q068",
+        "SPA2-B3-Q069",
+        "SPA2-B3-Q070",
+        "SPA2-B3-Q071",
+        "SPA2-B3-Q072",
+        "SPA2-B3-Q073",
+        "SPA2-B3-Q074",
+        "SPA2-B3-Q075",
+        "SPA2-B3-Q076",
+        "SPA2-B3-Q077",
+        "SPA2-B3-Q078",
+        "SPA2-B3-Q079",
+        "SPA2-B3-Q080"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        86,
+        87
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SPA2-B3-Q093",
+        "SPA2-B3-Q094",
+        "SPA2-B3-Q095",
+        "SPA2-B3-Q096",
+        "SPA2-B3-Q097",
+        "SPA2-B3-Q098",
+        "SPA2-B3-Q099",
+        "SPA2-B3-Q100",
+        "SPA2-B3-Q101",
+        "SPA2-B3-Q102"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 86,
+      "pdf_page": 94,
+      "note": "Neler Öğrendik 2 (projektif test): anahtar C (Rorschach). Metinde (s.69) Tematik Algı Testi (şık D) de projektif testlerin hemen ardından kişiliği belirleme yöntemi olarak anlatılıyor; 'projektif' olarak açıkça adlandırılan Rorschach. Soruya not eklendi."
+    },
+    {
+      "page": 66,
+      "pdf_page": 74,
+      "note": "Öğrenme çıktısı 1'de 'yetenek' kavramı geçiyor ancak metinde yetenek için ayrı bir tanım verilmemiş; yetenek kavramından soru üretilmedi."
+    },
+    {
+      "page": 86,
+      "pdf_page": 94,
+      "note": "Neler Öğrendik 3 şıkkı 'Başarılı ve başarısız sporcuyu ayırt eden en önemli olgu, sporcuların duygu durumlarıdır' ifadesi metinde birebir yok; anahtar E (yanlış ifade) metinle tutarlı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

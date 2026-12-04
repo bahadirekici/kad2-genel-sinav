@@ -1,0 +1,3260 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SSB2",
+    "title": "Spor ve Sağlık Bilimleri II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SSB2-B5",
+    "number": 5,
+    "title": "Dopingle Mücadele II",
+    "pages": [
+      116,
+      135
+    ],
+    "pdf_pages": [
+      124,
+      143
+    ],
+    "keywords": [
+      "Dopingle Mücadele",
+      "Yasaklılar Listesi",
+      "Tedavi Amaçlı Kullanım İstisnası"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Doping ve Dopingle Mücadele",
+        "text": "Doping kavramını tanımlayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Doping ve Dopingle Mücadele",
+        "text": "Dopingle mücadele kural ihlallerini açıklayabilme"
+      },
+      {
+        "id": 3,
+        "title": "Yasaklılar Listesi",
+        "text": "Yasaklılar Listesi'ni tanımlayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Yasaklılar Listesi",
+        "text": "Yasaklı madde ve yöntemlerin sporcu açısından önemini açıklayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Doping Kontrol İşlemleri",
+        "text": "Doping kontrol süreçlerini kavrayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "text": "Tedavi Amaçlı Kullanım İstisnası kavramını tanımlayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "text": "Tedavi Amaçlı Kullanım İstisnası başvuru süreçlerini açıklayabilme"
+      },
+      {
+        "id": 8,
+        "title": "Sporcuların ve Antrenörlerin Dopingle Mücadeledeki Görev ve Sorumlulukları",
+        "text": "Sporcuların ve antrenörlerin dopingle mücadeledeki önemlerini kavrayabilme"
+      },
+      {
+        "id": 9,
+        "title": "Sporcuların ve Antrenörlerin Dopingle Mücadeledeki Görev ve Sorumlulukları",
+        "text": "Antrenörün görev ve sorumluluklarını açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Yasaklılar Listesi ve Doping Tanımı",
+      "content": "Yasaklılar Listesi sporda **kullanımı yasaklanan madde ve yöntemlerin** listesidir. Sporcular bu listeyi bilmek ve içindeki madde ve yöntemlerden uzak durmaktan; antrenörler başta olmak üzere sporcu destek personeli ise sporcularına bu listeyle ilgili **farkındalık yaratmaktan** sorumludur. Doping yasaklı maddelerin veya yöntemlerin kullanımı olarak bilinir; ancak Dünya Dopingle Mücadele Ajansının (WADA) tanımlamasına göre Dünya Dopingle Mücadele Kuralları'nın **2. maddesindeki** **bir veya birden fazla** dopingle mücadele kuralının ihlal edilmesi doping olarak kabul edilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping ve Dopingle Mücadele",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Ancak Dünya Dopingle Mücadele Ajansının (WADA) tanımlamasına göre Dünya Dopingle Mücadele Kuralları’nın 2. maddesindeki bir veya birden fazla dopingle mücadele kuralının ihlal edilmesi doping olarak kabul edilir."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Dopingin Yasaklanma Nedenleri",
+      "content": "**On dokuzuncu yüzyılın sonlarından** bu yana bazı sporcular çeşitli madde ve yöntemlerle başarı elde etmeye çalışmıştır; özellikle **son 50 yıldır** çok sayıda doping vakasıyla bu yaklaşımlar sporu ve sporcuları tehdit etmeye başlamıştır. Doping hem sporcunun **sağlığına hem de sporun bütünlüğüne** yönelik olumsuz etkileri olması gerekçeleriyle yasaklanmıştır. Dopinge karşı verilen mücadelenin **en temel ilkesi sporcunun sağlığını korumaktır**. Bireysel ve sportif açıdan: bireysel dürüstlük sporcunun sporun standartlarına bağlı kalmasını sağlar, doping ise bir **aldatmaca** olduğu için buna ters düşer; hile hem sporcunun kendisine hem başkalarına saygısızlıktır; sporcuların birbirlerine saygı göstermeyi bekleme hakları vardır; hile ile elde edilen başarı gerçek mutluluğu getirmez.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dopinge karşı verilen mücadelenin en temel ilkesi sporcunun sağlığını korumaktır."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Dopingin Sağlık Üzerindeki Olumsuz Etkileri",
+      "content": "Doping sporcularda birçok sağlık sorununa neden olur ancak bu olumsuz etkilerin **anlaşılması zor** olabilir. Dopingin sporcuların sağlığı üzerindeki olumsuz etkileri bazı etkenlerle birleştiğinde **çok daha karmaşık** bir hâle gelebilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dopingin sporcuların sağlığı üzerindeki olumsuz etkileri aşağıdaki etkenlerle birleştiğinde çok daha karmaşık bir hâle gelebilir"
+      },
+      "list": [
+        "Doping yapan sporcuların bu konu hakkında konuşmamaları sonucunda sağlık üzerindeki olumsuz etkilerin tespit edilmesinin zorlaşması",
+        "Hasta insanlar veya hayvanlar tarafından kullanılması amacıyla üretilen madde ve yöntemlerin sağlıklı sporcular üzerinde farklı yan etkilere neden olabilmesi",
+        "Söz konusu madde ve yöntemlerin sporcular tarafından normal tedavi dozlarından çok daha yüksek dozlarda kullanılması",
+        "Farklı madde ve yöntemler bir arada kullanılarak yan etkilerinin artırılması"
+      ]
+    },
+    {
+      "id": "C004",
+      "title": "Dopingle Mücadeleden Sorumlu Kuruluşlar ve WADA",
+      "content": "Dopingle mücadele kuruluşları doping kontrol sürecinin herhangi bir bölümünün **başlatılması, uygulanması ve yürütülmesine** ilişkin kuralları belirlemekten sorumlu kuruluşlardır: Dünya Dopingle Mücadele Ajansı (WADA), Ulusal ve Bölgesel Dopingle Mücadele Kuruluşları, Uluslararası Olimpiyat Komitesi, Uluslararası Paralimpik Komitesi, Büyük Çaplı Turnuva Düzenleyicileri ve Uluslararası Federasyonlar. WADA sporda her türlü dopingle mücadele faaliyetini desteklemek, koordine etmek ve denetlemek için **1999** yılında kurulan **bağımsız uluslararası** bir kuruluştur. Hükûmetler ve spor hareketi WADA yönetiminde **eşit olarak temsil** edilir ve eşit ölçüde maddi kaynak sağlar.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dünya Dopingle Mücadele Ajansı (WADA) sporda her türlü dopingle mücadele faaliyetini desteklemek, koordine etmek ve denetlemek için 1999 yılında kurulan bağımsız uluslararası bir kuruluştur."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Ulusal Kuruluşlar, Federasyonlar ve Turnuva Düzenleyicileri",
+      "content": "Ulusal dopingle mücadele kuruluşları **ulusal düzeyde** doping kontrol sürecinin başlatılması, uygulanması ve yürütülmesinden sorumludur. Türkiye Dopingle Mücadele Komisyonu (**TDMK**) ülkemizde WADA tarafından tanınmış **tek ulusal** dopingle mücadele kuruluşudur. Uluslararası federasyonlar **kendi kurallarına tabi** olan sporculara doping kontrolü yapmaya yetkilidir. Büyük çaplı turnuva düzenleyicileri birçok ülkenin katıldığı birden fazla spor dalını kapsayan turnuvaları düzenleyen kıtasal, bölgesel ya da kültürel ortaklıklardır: Akdeniz Oyunları Uluslararası Komitesi (**ICMG**), Commonwealth Oyunları Federasyonu (CGF), Uluslararası Askerî Spor Konseyi (**CISM**). Genellikle kendi müsabakalarına katılan sporculara doping kontrolü yapmaya yetkilidir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Türkiye Dopingle Mücadele Komisyonu (TDMK) ülkemizde Dünya Dopingle Mücadele Ajansı (WADA) tarafından tanınmış tek ulusal dopingle mücadele kuruluşudur."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Doping Kontrol Laboratuvarları",
+      "content": "Doping kontrol örneklerinin analizi **WADA tarafından akredite** edilen laboratuvarlarca gerçekleştirilir. Dünyada **yaklaşık 30** doping kontrol laboratuvarı bulunmaktadır; bunlardan biri ülkemizdeki **Hacettepe** Doping Kontrol Laboratuvarı'dır. Laboratuvarlar Laboratuvarlara İlişkin Uluslararası Standartlara uymakla yükümlüdür ve WADA tarafından düzenli olarak, **haberli ve habersiz** olmak üzere iki çeşit denetime tabi tutulur. Bir uyumsuzluk tespit edildiğinde akreditasyonları WADA'nın belirlediği süre boyunca **askıya alınır ya da iptal** edilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünyada yaklaşık 30 doping kontrol laboratuvarı bulunmaktadır."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Dünya Dopingle Mücadele Kuralları",
+      "content": "Dünya Dopingle Mücadele Kuralları her spor dalında ve her ülkede dopingle mücadeleyle ilgili mevzuatı ve programı **uyumlu hâle getiren** bir belgedir; spor kuruluşları ve ülkelerin dopingle mücadele programlarının ve faaliyetlerinin çerçevesini belirler. Böylece ülkesi, uyruğu ya da spor disiplini ne olursa olsun doping kontrollerinde tüm sporculara **aynı** kuralların ve işlemlerin uygulanması sağlanır. Kurallar ilk olarak **2003** yılında kabul edilmiş, **1 Ocak 2004** tarihinde yürürlüğe girmiştir; sonra 1 Ocak 2009 ve 1 Ocak 2015 tarihlerinde gözden geçirilerek iki kez değiştirilmiştir. Güncellenen yeni kurallar **1 Ocak 2021** tarihinde yürürlüğe girecektir. Dünya Dopingle Mücadele Kuralları'nın amacı **temiz sporcuların haklarını korumaktır**.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünya Dopingle Mücadele Kuralları’nın amacı temiz sporcuların haklarını korumaktır."
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Kuralların Amaçları ve Uluslararası Standartlar",
+      "content": "Dünya Dopingle Mücadele Kuralları'nın ve Programı'nın amaçları sporcuların **dopingsiz spor etkinliklerine katılma temel hakkını** korumak, böylece dünyanın her yerinde sporcular için **sağlığın, dürüstlüğün ve eşitliğin** gelişmesine yardımcı olmak ve dopingin araştırılması, tespiti ve engellenmesiyle ilgili uluslararası ve ulusal düzeyde uyumlu, koordineli ve etkin programlar oluşturmaktır. Kurallar dopingle mücadelenin **ana çerçevesini** oluşturur. WADA ayrıca '**Uluslararası Standartlar**' geliştirmiştir: Yasaklı Madde ve Yöntemler Listesi, Doping Kontrolü ve Soruşturmalar, Tedavi Amaçlı Kullanım İstisnası, Laboratuvarlar, Mahremiyetin ve Kişisel Bilgilerin Korunması, Sonuçların Değerlendirilmesi, Eğitim ve Dopingle Mücadele Kurallarına Uyumluluk.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dünya Dopingle Mücadele Kuralları, dopingle mücadelenin ana çerçevesini oluşturur."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Dopingle Mücadele Kural İhlalleri",
+      "content": "Dünya Dopingle Mücadele Kuralları 2. maddesine göre yasaklı madde ve yöntemleri kullanmaya **teşebbüs etme, bulundurma ve kaçakçılığını** yapmanın yanı sıra doping kontrolünde **hile yapma**, doping kontrolüne **katılmama**, doping yapan sporculara **yardımcı olma** gibi eylemler de dopingle mücadele kural ihlali kabul edilir. 2. maddenin amacı hangi koşul ve davranışların kural ihlali sayılacağını açıklamaktır; doping yargılamaları bu kurallardan bir veya daha fazlasının ihlal edildiğine dair iddialara dayanır. Sporcular ve antrenörler nelerin kural ihlali teşkil edebileceği ve Yasaklılar Listesi'ndeki madde ve yöntemler hakkında **bilgi sahibi olmak zorundadır**. 2. maddede **11** kural ihlali sayılır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadele Kural İhlalleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dünya Dopingle Mücadele Kuralları 2. maddesinin amacı, hangi koşulların ve davranışların dopingle mücadele kural ihlali sayılacağını açıklamaktır."
+      },
+      "table": {
+        "columns": [
+          "Madde",
+          "Kural ihlali"
+        ],
+        "rows": [
+          [
+            "2.1",
+            "Sporcudan alınan örnekte yasaklı bir maddenin veya parçalanma ürünlerinin veya belirteçlerinin tespit edilmesi"
+          ],
+          [
+            "2.2",
+            "Yasaklı bir madde veya yöntemin sporcular tarafından kullanılması veya kullanılmaya teşebbüs edilmesi"
+          ],
+          [
+            "2.3",
+            "Örnek vermekten kaçınılması, örnek vermenin reddedilmesi veya örnek verilmemesi"
+          ],
+          [
+            "2.4",
+            "On iki aylık süre içinde üç kez bulunabilirlik kusurunda bulunulması"
+          ],
+          [
+            "2.5",
+            "Doping kontrolünün herhangi bir bölümünün bozulması veya bozmaya teşebbüs edilmesi, hile yapılması veya teşebbüs edilmesi"
+          ],
+          [
+            "2.6",
+            "Yasaklı bir maddenin veya yöntemin bulundurulması"
+          ],
+          [
+            "2.7",
+            "Yasaklı madde veya yöntemin yasadışı ticaretinin yapılması veya teşebbüs edilmesi"
+          ],
+          [
+            "2.8",
+            "Yasaklı madde veya yöntemin herhangi bir sporcuya müsabaka içinde veya müsabaka dışında tatbik edilmesi veya teşebbüs edilmesi"
+          ],
+          [
+            "2.9",
+            "Herhangi bir dopingle mücadele kural ihlalinde suç ortaklığı yapılması"
+          ],
+          [
+            "2.10",
+            "Ceza almış sporcu destek personeli ile yasak iş birliği yapılması"
+          ],
+          [
+            "2.11",
+            "Bir sporcunun veya başka bir kişinin yetkililere bilgi vermekten vazgeçirilmesi veya gözünün korkutulması (1 Ocak 2021'de yürürlüğe girecek)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Yasaklılar Listesi ve Geçerliliği",
+      "content": "Yasaklı madde ve yöntemlerin listeleri **WADA tarafından hazırlanır** ve **yılda en az bir kez** belirli aralıklarla güncellenir; yayımlanan liste her yılın **1 Ocak tarihinden 31 Aralık** tarihine kadar geçerlidir. Sporcular ve antrenörler hangi madde ve yöntemlerin listede olduğunu **bilmekle yükümlüdür**. Listedeki madde ve yöntemlerin sporcular tarafından kullanımı kesinlikle yasaktır. Müsabakalara katılacak sporcular listedeki madde ve yöntemleri **tedavi amaçlı dahi olsa** kullanamaz. Ancak tıbben belgelenmiş bir rahatsızlığı bulunan ve tedavisi için yasaklı madde veya yöntem kullanması gereken sporcular, bağlı oldukları dopingle mücadele kuruluşundan Tedavi Amaçlı Kullanım İstisnası (**TAKİ**) onayı aldıktan sonra bunları kullanabilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Yayımlanan bu liste her yılın 1 Ocak tarihinden 31 Aralık tarihine kadar geçerlidir."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Sporun Ruhu",
+      "content": "**Sporun ruhunu** oluşturan değerler keyif alma ve eğlence; ahlak, sporda hakkaniyet ve dürüstlük; ekip çalışması; sağlık; adanmışlık ve bağlılık; mükemmel performans; kurallara ve yasalara saygı; kişilik ve eğitim; kendine ve diğer katılımcılara saygıdır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Sporun Ruhu.",
+        "figure_or_table": "Resim 5.1"
+      },
+      "list": [
+        "Keyif alma ve eğlence",
+        "Ahlak, sporda hakkaniyet ve dürüstlük",
+        "Ekip çalışması",
+        "Sağlık",
+        "Adanmışlık ve bağlılık",
+        "Mükemmel performans",
+        "Kurallara ve yasalara saygı",
+        "Kişilik ve eğitim",
+        "Kendine ve diğer katılımcılara saygı"
+      ]
+    },
+    {
+      "id": "C012",
+      "title": "Bir Maddenin Listeye Alınma Ölçütleri",
+      "content": "Yasaklılar Listesi sürekli güncellenir; yeni maddeler eklenir, bazıları çıkarılır. WADA listeyi hazırlarken madde ve yöntemlerde **üç değerlendirme ölçütünden en az ikisinin** bulunmasını yasaklama kararı için gerekli kabul eder.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Dünya Dopingle Mücadele Ajansı, Yasaklılar Listesi’ni hazırlarken madde ve yöntemlerde aşağıdaki üç değerlendirme ölçütünün en az ikisinin bulunmasının yasaklanma kararı için gerekli olduğunu kabul etmektedir"
+      },
+      "list": [
+        "Tek başına veya diğer madde/yöntemlerle birlikte sportif performansı artırdığına veya artırma potansiyeline sahip olduğuna dair tıbbi veya bilimsel kanıt, farmakolojik etki veya deneyim",
+        "Kullanılmasının sporcunun sağlığına fiilî veya potansiyel bir risk oluşturduğuna dair tıbbi veya bilimsel kanıt, farmakolojik etki veya deneyim",
+        "Kullanılmasının sporun ruhuna aykırılık teşkil ettiğinin WADA tarafından belirlenmesi"
+      ]
+    },
+    {
+      "id": "C013",
+      "title": "Yasaklılar Listesi Sınıflaması",
+      "content": "Yasaklılar Listesi'nde **3 sınıf** bulunur: kullanımı her zaman (müsabaka içi ve dışı) yasaklı madde ve yöntemler; kullanımı müsabaka içinde yasaklı madde ve yöntemler; kullanımı bazı spor dallarında yasaklı maddeler. Her zaman yasaklı maddeler **6 ana grup** (S0-S5), her zaman yasaklı yöntemler **3 ana grup** (M1-M3), müsabaka içinde yasaklı maddeler **4 ana grup** (S6-S9), bazı özel sporlarda yasaklı maddeler **1 ana grup** (P1) içerir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Yasaklılar Listesi’nde 3 sınıf bulunmaktadır"
+      },
+      "table": {
+        "columns": [
+          "Sınıf",
+          "Kod",
+          "Grup"
+        ],
+        "rows": [
+          [
+            "Her zaman yasaklı madde",
+            "S0",
+            "Onaylanmamış Maddeler"
+          ],
+          [
+            "Her zaman yasaklı madde",
+            "S1",
+            "Anabolik Maddeler"
+          ],
+          [
+            "Her zaman yasaklı madde",
+            "S2",
+            "Peptid Hormonlar, Büyüme Faktörleri, İlgili Maddeler ve Mimetikleri"
+          ],
+          [
+            "Her zaman yasaklı madde",
+            "S3",
+            "Beta 2 Agonistler"
+          ],
+          [
+            "Her zaman yasaklı madde",
+            "S4",
+            "Hormon ve Metabolik Modülatörler"
+          ],
+          [
+            "Her zaman yasaklı madde",
+            "S5",
+            "İdrar Söktürücüler ve Diğer Maskeleyici Maddeler"
+          ],
+          [
+            "Her zaman yasaklı yöntem",
+            "M1",
+            "Kan ve Kan Ürünlerinin Uygulanması"
+          ],
+          [
+            "Her zaman yasaklı yöntem",
+            "M2",
+            "Kimyasal ve Fiziksel Müdahale"
+          ],
+          [
+            "Her zaman yasaklı yöntem",
+            "M3",
+            "Gen Dopingi"
+          ],
+          [
+            "Müsabaka içinde yasaklı madde",
+            "S6",
+            "Uyarıcılar"
+          ],
+          [
+            "Müsabaka içinde yasaklı madde",
+            "S7",
+            "Narkotikler"
+          ],
+          [
+            "Müsabaka içinde yasaklı madde",
+            "S8",
+            "Kannabinoidler"
+          ],
+          [
+            "Müsabaka içinde yasaklı madde",
+            "S9",
+            "Glukokortikosteroidler"
+          ],
+          [
+            "Bazı özel sporlarda yasaklı madde",
+            "P1",
+            "Beta Bloke Ediciler"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Her Zaman Yasaklı ve Müsabaka İçinde Yasaklı Madde Farkı",
+      "content": "Bir maddenin her zaman yasaklı olması, o maddenin hem antrenman dönemi hem de müsabaka içi dönemde kullanımının **tüm yıl boyunca** yasaklı olduğu anlamına gelir. Örneğin antrenman döneminde kullanıldığında **anabolik steroidlerin** performans artırıcı uzun süreli etkileri olabilir veya doping kanıtlarını saklamak için **maskeleyici** maddeler kullanılabilir. Sadece müsabaka içinde yasaklı bir maddenin müsabaka dışında kullanılması, o maddeye ilişkin bir kanıt müsabaka içi doping kontrolü sırasında sporcunun vücudunda bulunmadığı sürece **kural ihlali sayılmaz**. Ancak pek çok madde **uzun süre vücutta** kalabilir; sporcunun müsabaka dışında aldığı bir madde müsabaka içi doping kontrolünde pozitif sonuç verirse (müsabaka içinde yasaklı olduğu takdirde) sporcu kural ihlaliyle suçlanır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Bir maddenin her zaman yasaklı olması, o maddenin hem antrenman dönemi hem de müsabaka içi dönemde kullanımının tüm yıl boyunca yasaklı olduğu anlamına gelir."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Kusursuz Sorumluluk İlkesi ve Besin Destek Ürünleri",
+      "content": "Kusursuz sorumluluk ilkesine göre sporcu doping kontrol örneğinde bulunan maddeden **doğrudan kendisi sorumludur**; kullandığı tüm ilaç ve besin destek ürünlerinden ve dopingle mücadele yükümlülüklerini bilmekten sorumludur. Besin destek ürünlerinin kullanımı ciddi ölçüde endişe vericidir; birçok ülkede üretimi ve etiketlenmesi **katı kurallara tabi değildir** ve ürün etiketinde **beyan edilmemiş** yasaklı bir madde içerebilir. Ciddi sayıda doping kontrol örneğinde yasaklı madde besin destek ürünleri nedeniyle tespit edilmektedir; aykırı analitik bulgunun (**AAB**) yetersiz etiketlenmiş bir üründen kaynaklandığı açıklamaları yargılamalarda **yeterli savunma kabul edilmez**. İçeriği hakkında şüphe duyulan ürünler kullanılmamalıdır; bilmemek ve farkında olmamak hiçbir zaman **bahane** olarak kabul edilmez.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Besin Destek Ürünü Kullanımı Güvenli Midir?",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "Bir ürünün içeriğinden emin olunamıyorsa, o ürünün kullanılmaması gerekir. Bilmemek ve farkında olmamak, hiçbir zaman bahane olarak kabul edilemez."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Doping Kontrolü Yapmaya Yetkili Kuruluşlar",
+      "content": "Bir sporcu üzerinde doping kontrol örneği alma yetkisi olan her dopingle mücadele kuruluşunun o sporcudan **herhangi bir zamanda ve herhangi bir yerde** idrar ve/veya kan örneği alma ve analiz ettirme hakkı vardır; **her zaman her yerde** örnek alınabilir. Ulusal kuruluşlar o ülkenin vatandaşı, ikametgâh sahibi, lisanslı veya spor kuruluşlarına üye sporculara, **geçici olarak** ülkede bulunan sporculara ve uluslararası federasyon kurallarıyla yetki verildiğinde diğer sporculara kontrol yapabilir. Uluslararası federasyonlar kendi kurallarına tabi sporculara, büyük çaplı turnuva düzenleyicileri genellikle kendi müsabakalarına katılanlara kontrol yapar. WADA **normalde doping kontrolü yapmaz** ancak yapmaya yetkilidir; karar verdiğinde diğer dopingle mücadele kuruluşlarıyla **iş birliği** yapar.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrolü Yapmaya Yetkili Kuruluşlar",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Dünya Dopingle Mücadele Ajansı (WADA) normalde doping kontrolü yapmaz ancak doping kontrolü yapmaya yetkilidir."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Doping Kontrolü: Seçim ve Bildirim",
+      "content": "Doping kontrol işlemlerinde ilk etapta vurgulanması gereken şey sporcudan alınacak **örneğin bütünlüğüdür**; işlemler dizisinden bir sapma olsa da örneğin bütünlüğü bozulmadığı sürece doping kontrolü **geçersiz sayılmaz**. Doping kontrol işlemi **11 basamaktan** oluşur. Sporcular müsabaka içi ve/veya müsabaka dışında kontrole tabi tutulabilir: müsabaka içinde **rastgele, derecesine göre** veya herhangi bir nedenle seçilebilir; müsabaka dışında herhangi bir zamanda, herhangi bir yerde kontrol edilebilir. Yetkili bir doping kontrol görevlisi (DKG; doping kontrolü dahil dopingle mücadelede yetkilendirilmiş kişi) örnek isterse sporcu bu talebi **yerine getirmek zorundadır**. Görevli veya eşlikçi sporcuya bildirim yapar, **bildirim formunu** imzalatır ve hak ve sorumlulukları konusunda bilgilendirir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Aşağıda verilen işlemler dizisinden bir sapma olması durumunda, örneğin bütünlüğü bozulmadığı sürece doping kontrolü geçersiz sayılmaz."
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Sporcunun Hakları ve Sorumlulukları",
+      "content": "Doping kontrolüne seçilen sporcunun hakları ve sorumlulukları vardır. **Kurallara uymamak** dopingle mücadele kural ihlali olarak değerlendirilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Örnek alım işleminin gerektirdiği kurallara uymak (Kurallara uymamak dopingle mücadele kural ihlali olarak değerlendirilir)"
+      },
+      "table": {
+        "columns": [
+          "Haklar",
+          "Sorumluluklar"
+        ],
+        "rows": [
+          [
+            "Beraberinde bir temsilci ve/veya gerekliyse tercüman bulundurmak",
+            "Bildirimden örnek toplama tamamlanıncaya kadar kesintisiz olarak görevli veya eşlikçinin doğrudan gözlemi altında bulunmak"
+          ],
+          [
+            "Örnek alım süreci hakkında detaylı bilgi talep etmek",
+            "Fotoğraflı bir kimlik belgesi göstermek"
+          ],
+          [
+            "Görevlinin onayladığı geçerli nedenlerle istasyona geç gitme talebinde bulunmak",
+            "Örnek alım işleminin kurallarına uymak"
+          ],
+          [
+            "Engelli sporcu ise engel durumuna göre örnek toplamada değişiklik talep etmek",
+            "Geçerli neden olmadıkça derhal doping kontrol istasyonuna gitmek"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C019",
+      "title": "İstasyona Geç Gitmek İçin Geçerli Nedenler",
+      "content": "Bildirim yapılan sporcu **vakit geçirmeden** doping kontrol istasyonuna gitmelidir. Doping kontrol görevlisinin onayladığı geçerli nedenlerle gecikmeli gitmesine izin verilirse, o etkinlik bitinceye kadar görevli veya eşlikçi sporcuyu **gözlem altında** tutar.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Sporcunun doping kontrol görevlisi tarafından onaylanan geçerli nedenlerle istasyona gecikmeli olarak gitmesine izin verilirse, o etkinlik bitinceye kadar doping kontrol görevlisi veya eşlikçisi sporcuyu gözlem altında tutar."
+      },
+      "list": [
+        "Ödül törenine katılma",
+        "Medya yükümlülüklerini yerine getirme",
+        "Aynı gün içerisinde takip eden müsabakalarına katılma",
+        "Soğuma egzersizi yapma",
+        "Gerekli tıbbi tedavi alma",
+        "Temsilci ve/veya tercümana ulaşma",
+        "Resimli bir kimlik belgesi alma",
+        "Gerekçeli ve belgelendirilmiş herhangi başka bir olağanüstü durum"
+      ]
+    },
+    {
+      "id": "C020",
+      "title": "Örnek Toplama Kabı, Örnek Verme ve İdrar Miktarı",
+      "content": "Sporcudan ayrı ayrı kilitli naylon torba içindeki bir dizi örnek toplama kabından birini seçmesi, kabın sağlam, boş, temiz ve torbanın açılmamış olduğunu doğrulaması istenir; kap seçildikten sonra işlem bitene kadar kabın kontrolü **sporcunun sorumluluğundadır**. Örnek verme sırasında sporcuyla **aynı cinsiyetten** bir görevli veya eşlikçi örnek verilişini izlemek için eşlik eder. Sporcu başlamadan önce ellerini **sabunsuz** olarak sadece su ile yıkar; idrar çıkışının açıkça gözlenebilmesi için ellerden **dirseklere**, dizlerden **göbek deliğine** kadar soyunması istenir. Sporcudan en az **90 ml** idrar örneği vermesi istenir; ilk etapta veremezse bu miktara ulaşana kadar ek idrar vermesi istenir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Sporcudan bir doping kontrolünde en az 90 ml idrar örneği vermesi istenir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Örneğin İkiye Bölünmesi: A ve B Örneği",
+      "content": "İdrarın ikiye bölünmesi işleminin **sporcunun kendisi** tarafından yapılması istenir; yardıma ihtiyaç duyarsa temsilcisinden veya doping kontrol görevlisinden kendi adına yapmasını isteyebilir. Sporcudan ayrı ayrı paketlenmiş idrar örneği taşıma kitlerinden birini seçmesi, açılmamış ve üzerinde oynanmamış olduğunu doğrulaması, A ve B şişelerini çıkarıp tüm parçaların tam ve **aynı örnek kod numarasına** sahip olduğunu kontrol etmesi istenir. Örnek alındıktan sonra A örneği ve B örneği olarak **iki eşit parçaya** bölünür. Laboratuvarda **ilk olarak A örneği** analiz edilir; B örneği ileride gerekli görülürse aykırı analitik bulgunun **teyidi için** güvenli şekilde saklanır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Laboratuvarda ilk olarak A örneği analiz edilir. B örneği ise ileride gerekli görülmesi durumunda aykırı analitik bulgunun teyidi için güvenli bir şekilde saklanır."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Şişelerin Doldurulması, Kilitleme ve Özgül Ağırlık",
+      "content": "Sporcu B şişesini en az gerekli hacim çizgisine kadar (**30 ml**), ardından örneğin geri kalanıyla A şişesini doldurabildiği kadar ancak en az asgari hacim çizgisine kadar (**60 ml**) doldurmalıdır. Örnek toplama kabında çok az miktarda idrar bırakılması istenir; nedeni doping kontrol görevlisinin **özgül ağırlık ölçümü** yapabilmesidir. Örneklerin kilitlenmesinde şişe kapakları **sporcu tarafından kapatılır**; sporcu, temsilcisi ve görevli şişelerin iyice kapatıldığından emin olmalıdır, sonra sporcu A ve B şişesini poşetlere koyup ağızlarını kapatır. Özgül ağırlık ölçümünde görevli örneğin analiz için asgari özgül ağırlık değerine sahip olup olmadığını öğrenir; idrar **fazla seyreltik**se ve koşulları sağlamıyorsa sporcudan başka bir örnek vermesi istenir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Sporcudan örnek toplama kabında çok az miktarda idrar bırakılması istenir. Bunun nedeni doping kontrol görevlisinin özgül ağırlık ölçümü yapabilmesi içindir."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Doping Kontrol Formu, Taşıma ve Analiz",
+      "content": "Doping kontrol formunda sporcunun kişisel bilgileri, **son bir hafta** içinde kullandığı maddeler, reçeteli veya reçetesiz ilaçlar ile besin destek ürünlerinin isimleri. Analizler bittikten sonra kimliği kullanılmadan örneğinin **bilimsel çalışma** amacıyla kullanılmasına onay verip vermeyeceği sorulur. Sporcu formdaki her şeyin doğru olduğundan ve laboratuvar kopyasının kimlik bilgilerini ortaya çıkarmadığından emin olmalıdır; form sporcu temsilcisi, görevli ve sporcu tarafından imzalanır ve **bir kopyası sporcuya** teslim edilir. Örnekler sıkı gizlilik önlemleriyle WADA tarafından **akredite** bir laboratuvara gönderilir. Laboratuvarlar sporcuların kimlik bilgilerini değil, sadece örneklerin **kod numaralarını** görebilir; sonuçları ilgili dopingle mücadele kuruluşu ve WADA'ya bildirir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Laboratuvarlar örnekleri analiz ederken sporcuların kimlik bilgilerini değil, sadece örneklerin kod numaralarını görebilir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Aykırı Analitik Bulgu, Kan Örneği ve Saklama Süresi",
+      "content": "Aykırı analitik bulgu (AAB), doping kontrol örneğinde yasaklı bir maddenin varlığını ya da yasaklı bir yöntemin kullanıldığına dair kanıtı gösteren **laboratuvar bulgusudur**; B örneği A örneğinde AAB'ye rastlanması durumunda teyit etmek için kullanılabilir. Bildirim, kimlik tespiti, eşlik edilmesi ve işlemin anlatılması gibi idrar örneği için geçerli koşulların **aynısı** kan örneği alımı için de geçerlidir. Örnekler **10 yıl** süreyle dondurulup depolanabilir ve yeniden analiz edilebilir; günümüzde saptanamayan bazı yasaklı madde ve yöntemler gelecekte kolaylıkla ortaya çıkarılabilecektir. Depolanan örneklerin ileride tekrar analiz edilecek olması güçlü bir **caydırıcı** etki yaratır. İşlemler **18 yaşından küçük ve engelli** sporcular için bazı özel, küçük değişikliklerle gerçekleştirilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Kan Örneği Alım İşlemi ve Örneklerin Saklanma Süreleri",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Örnekler 10 yıl süreyle dondurulup depolanabilir ve yeniden analiz edilebilir."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+      "content": "Bazen **tanısı konmuş** bazı hastalık veya sağlık sorunlarının tedavisi için sporcuların Yasaklılar Listesi'nde bulunan madde veya yöntemleri kullanması gerekebilir; Tedavi Amaçlı Kullanım İstisnası (TAKİ) onayı tedavinin uygulanması için sporcuya **gerekli izni** verebilir. Ancak tedavi amaçlı belirlenen **dozun üzerine çıkılmasına izin verilmez**; dozun üstüne çıkıldığı tespit edilirse **aykırı analitik bulgu** (AAB) olarak kabul edilir ve yaptırımlarla sonuçlanabilir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Ancak, tedavi amaçlı belirlenen dozun üzerine çıkılmasına izin verilmez."
+      },
+      "list": [
+        "TAKİ başvurusu zorunlu olanlar: kayıtlı doping kontrol havuzunda yer alan sporcular",
+        "Ulusal veya uluslararası bir müsabakaya katılan veya katılacak sporcular",
+        "Doping kontrolü yapılabilecek herhangi bir müsabakaya katılan veya katılacak sporcular"
+      ]
+    },
+    {
+      "id": "C026",
+      "title": "TAKİ Gereklilikleri",
+      "content": "TAKİ onayı için Tedavi Amaçlı Kullanım İstisnalarına ilişkin Uluslararası Standart'ta belirtilen **dört gerekliliğin her birinin** sağlanması durumunda sporcunun başvurusu onaylanır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Tedavi Amaçlı Kullanım İstisnalarına ilişkin Uluslararası Standart’ta belirtilen aşağıdaki dört gereklilikten her birinin sağlanması durumunda, sporcunun TAKİ başvurusu onaylanır"
+      },
+      "list": [
+        "Yasaklı madde veya yöntemin uygulanmaması durumunda sporcunun ciddi sağlık sorunları yaşayabilecek olması",
+        "Tedavi amaçlı kullanılan maddenin normal sağlık durumunda olması beklenenden fazla performans artışı sağlamaması",
+        "Yasaklı madde veya yöntemin uygulanması dışında makul bir alternatif tedavinin bulunmaması",
+        "Kullanma gerekliliğinin, TAKİ onayı olmaksızın geçmişte kullanılmış olan bir yasaklı madde veya yöntem nedeniyle ortaya çıkmamış olması"
+      ]
+    },
+    {
+      "id": "C027",
+      "title": "TAKİ Başvuru Zamanı ve Kuruluşu",
+      "content": "Yasaklı bir maddenin kullanımı için TAKİ onayı alınmak istendiğinde ilaç kullanılmadan önce ve ulusal veya uluslararası müsabakadan **en az 30 gün önce** başvuru yapılmalıdır; başvuru **geriye dönük olarak değil** müsabaka öncesinde yapılmalıdır. Ulusal sporcular için TAKİ yetkisi altında olduğu **ulusal dopingle mücadele kuruluşunca** değerlendirilir. Sporcu uluslararası düzeydeyse veya uluslararası federasyonca verilmiş TAKİ gerektiren uluslararası bir müsabakaya katılacaksa başvurusunu ilgili **uluslararası federasyona** yapmalıdır. Büyük çaplı turnuva düzenleyicileri önceki TAKİ onaylarını tanıyabilir; ancak bu müsabakalara katılanların önceden hızlı ve etkili şekilde başvurması gerekir. Sporcular TAKİ başvurularını **aynı anda birden fazla** kuruluşa yapmamalıdır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Yasaklı bir maddenin kullanımı için TAKİ onayı alınmak istendiğinde, ilaç kullanılmadan önce ve ulusal veya uluslararası müsabakadan en az 30 gün önce başvuru yapılması gerekmektedir."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "TAKİ Başvurusu Nasıl Yapılır?",
+      "content": "Acil durumlar dışında **önceden başvuruda** bulunmak gerekir. Doktor reçete etmeden önce Yasaklılar Listesi'ni kontrol etmeli; hatırlatma yapmak **sporcunun sorumluluğundadır**. Uygun alternatif yoksa doktor TAKİ başvuru formunu doldurup imzalar ve uluslararası federasyon ya da ulusal dopingle mücadele kuruluşuna gönderir; başvuru gerekli onay tarihinden en az 30 gün önce gönderilmelidir. Federasyon ya da ulusal kuruluşun kurduğu Tedavi Amaçlı Kullanım İstisnası Kurulu (**TAKİK**) dört gerekliliği değerlendirir; normal şartlarda tüm belgelerin verilmesinden sonraki **21 gün** içinde karar verir ve karar yazılı bildirilir. Reddedilirse sporcu ilacı kullanamaz. TAKİ onayı olmadan yasaklı madde veya yöntem kullanılması kural ihlalidir; **onay yazısı gelmeden** ilaç kullanılmamalıdır.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Normal şartlarda TAKİK, ilgili tüm belgelerin verilmesinden sonraki 21 gün içerisinde karar verir."
+      }
+    },
+    {
+      "id": "C029",
+      "title": "Sporcuların Görev ve Sorumlulukları",
+      "content": "Sporcuların ve antrenörlerin dopingle mücadele kural ihlallerini, '**Kusursuz sorumluluk**' ilkesini bilmesi ve nelerin dopinge yol açtığının farkında olması çok önemlidir. Sporcular yürürlükteki tüm dopingle mücadele ilke ve kurallarını bilmeli ve bunlara **riayet** etmelidir. Yiyip içtikleri ve vücutlarına girebilecek her şey için sorumluluk almaları gerekir; özetle sporcu **vücudunda bulunan her şeyden sorumludur**. Örnek alımı için **her zaman hazır** bulunmalıdırlar. Tedavi uygulayacak sağlık personelini yasaklı madde vermemesi veya yöntem uygulamaması konusunda **uyarmalı** ve aldıkları tedavinin kurallara aykırı olmadığından emin olmalıdırlar. Dopingle mücadele kural ihlalleri konusunda araştırma ve soruşturma yapan kuruluşlarla **iş birliği** yapmaları gerekir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporcuların Görev ve Sorumlulukları",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Özetle sporcu vücudunda bulunan her şeyden sorumludur."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Antrenörlerin Görev ve Sorumlulukları",
+      "content": "Bir antrenörün en önemli sorumluluklarından biri sporcuları dopingle mücadele konusunda **bilgilendirmek** ve bu bilgilendirme sonucu sporcuları olası kural ihlallerinden korumaktır. Antrenör temel kavramları, yasaklı madde ve yöntemleri ve doping kontrol sürecini çok iyi bilmeli ve sporcularına **doğru aktarmalıdır**. Antrenörler **örnek verme işlemi** konusunda eğitim vererek doping kontrolüne yardımcı olmalıdır; bir sporcunun doping kontrolünü reddetmesi veya örnek vermekten kaçınması kural ihlalidir ve **hak mahrumiyeti** cezasıyla sonuçlanabilir. Antrenörlerin dopingin risk faktörlerini değerlendirerek sporcunun doping kullanımına **eğilimli** olup olmadığını öğrenmeye çalışmaları beklenir; **risk altındaki** sporcuların belirlenmesi çok önemlidir.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Bir antrenörün en önemli sorumluluklarından biri sporcuları dopingle mücadele konusunda bilgilendirmek ve bu bilgilendirme sonucu sporcuları olası dopingle mücadele kural ihlallerinden korumaktır."
+      },
+      "list": [
+        "Dopingin risk faktörlerini değerlendirerek sporcuya doping yapmaması için gerekli bilgileri vermek",
+        "Doping kullanımında olası işaret ve belirtiler konusunda bilgi sahibi olmak ve sporcuları uyarmak",
+        "Sporcuyu iyi değerlere teşvik etmek",
+        "Doping kontrol görevlilerine sporcuya ulaşmaları için yardım etmek",
+        "Doping kontrolü sırasında sporculara yardımcı olmak",
+        "Sporcuları dopingle mücadele konusunda bilgilendirmek",
+        "Sporcuları dopingle mücadele kurallarına uymaya teşvik etmek"
+      ]
+    },
+    {
+      "id": "C031",
+      "title": "Özet: Doping Kontrol Süreci",
+      "content": "Doping sadece yasaklı madde ve yöntemlerin kullanımı değildir; aynı zamanda Dünya Dopingle Mücadele Kuralları'nın **2. maddesindeki** bir veya birden fazla kuralı ihlal etmektir. Tüm sporcular **Yasaklılar Listesi'nden sorumludur**. Dopingle mücadele kuruluşu sporcudan herhangi bir zaman ve yerde doping kontrol örneği alabilir. Müsabaka içi ve müsabaka dışı olmak üzere **iki çeşit** doping kontrolü vardır. Doping kontrolü sporcu seçiminden örneklerin analizine kadar giden **11 basamaklı** bir süreçtir; en önemli şey **örneğin bütünlüğüdür**. Sporcu bildirimden sonra işlem bitene kadar tüm kurallara uymakla yükümlüdür.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşlemleri",
+        "page": 130,
+        "pdf_page": 138,
+        "quote": "Doping kontrolü, sporcu seçiminden örneklerin analizine kadar giden 11 basamaklı bir süreçtir."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Antrenörün Pratik Tutumu: İlaç Kullanımı ve Söylentiler",
+      "content": "Antrenör sporcularına vücutlarına giren her şeyden kendilerinin sorumlu olduğunu sıklıkla hatırlatmalıdır; hasta olsalar dahi ilaç kullanmadan önce yasaklı olup olmadığını kontrol etmelerini ve arkadaşlarından duydukları '**çok işe yarıyor**' söylentilerine inanmamalarını söylemelidir. Sporcunun ilaç kullandığına tanık olunursa önce hangi ilacı neden kullandığı öğrenilir, **aileyle teyit** edilir ve ilacın yasaklı olup olmadığı kontrol edilir; bu kontrol Türkiye Dopingle Mücadele Komisyonuna ilacın ismini **e-posta** atarak yapılabilir. Yasaklıysa **TAKİ başvurusu** yapılmalıdır. Performans için ilaç isteyen sporcuya **doğal beslenme, düzenli antrenman ve uyku**nun öneminden bahsedilmeli.",
+      "category": "Dopingle Mücadele",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 134,
+        "pdf_page": 142,
+        "quote": "Bu kontrolü Türkiye Dopingle Mücadele Komisyonuna ilacın ismini e-posta atarak yapabilirsiniz."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SSB2-B5-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "WADA tanımına göre doping nedir?",
+      "options": {
+        "A": "Yalnızca reçetesiz ilaç kullanımı",
+        "B": "Spor dalının disiplin kurallarına uymamak",
+        "C": "Yalnızca yasaklı madde kullanımı",
+        "D": "Dünya Dopingle Mücadele Kuralları'nın 2. maddesindeki bir veya birden fazla kuralın ihlal edilmesi",
+        "E": "Yalnızca kan örneği vermemek"
+      },
+      "correct_answer": "D",
+      "explanation": "Doping **2. maddedeki** bir veya birden fazla kuralın ihlalidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping ve Dopingle Mücadele",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dünya Dopingle Mücadele Kuralları’nın 2. maddesindeki bir veya birden fazla dopingle mücadele kuralının ihlal edilmesi doping olarak kabul edilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yasaklılar Listesi ile ilgili antrenörlerin sorumluluğu nedir?",
+      "options": {
+        "A": "Sporcularına bu listeyle ilgili farkındalık yaratmak",
+        "B": "Laboratuvar analizi yapmak",
+        "C": "Listeyi hazırlamak",
+        "D": "Listeyi sporculardan gizlemek",
+        "E": "Listeyi her ay güncellemek"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenörler sporcularına liste hakkında **farkındalık yaratmaktan** sorumludur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Giriş",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "antrenörler başta olmak üzere sporcu destek personeli ise söz konusu listeyle ilgili sporcularına farkındalık yaratmaktan sorumludur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dopinge karşı verilen mücadelenin en temel ilkesi nedir?",
+      "options": {
+        "A": "Laboratuvar sayısını artırmak",
+        "B": "Rekor kırılmasını sağlamak",
+        "C": "Sporcunun sağlığını korumak",
+        "D": "Madalya sayısını artırmak",
+        "E": "Federasyon gelirlerini artırmak"
+      },
+      "correct_answer": "C",
+      "explanation": "En temel ilke **sporcunun sağlığını korumaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dopinge karşı verilen mücadelenin en temel ilkesi sporcunun sağlığını korumaktır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping hangi gerekçelerle yasaklanmıştır?",
+      "options": {
+        "A": "Sporcunun sağlığına ve sporun bütünlüğüne yönelik olumsuz etkileri nedeniyle",
+        "B": "Yalnızca hakemlerin isteği üzerine",
+        "C": "Yalnızca reklam kuralları nedeniyle",
+        "D": "Performansı düşürdüğü için",
+        "E": "Yalnızca maliyetli olduğu için"
+      },
+      "correct_answer": "A",
+      "explanation": "Doping **sporcunun sağlığına** ve **sporun bütünlüğüne** olumsuz etkileri nedeniyle yasaklanmıştır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Doping hem sporcunun sağlığına hem de sporun bütünlüğüne yönelik, olumsuz etkileri olması gerekçeleriyle yasaklanmıştır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dopingin bireysel ve sportif açıdan yasaklanma nedenleriyle ilgili hangisi yanlıştır?",
+      "options": {
+        "A": "Bireysel dürüstlük sporcunun sporun standartlarına bağlı kalmasını sağlar",
+        "B": "Hile hem sporcunun kendisine hem başkalarına saygısızlıktır",
+        "C": "Hile ile elde edilen başarı gerçek mutluluğu getirir",
+        "D": "Sporcuların birbirlerine saygı göstermeyi bekleme hakları vardır",
+        "E": "Doping bir aldatmaca olduğu için bireysel dürüstlüğe ters düşer"
+      },
+      "correct_answer": "C",
+      "explanation": "Hile ile elde edilen başarı **gerçek mutluluğu getirmez**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Bireysel dürüstlük, sporcunun sporun standartlarına bağlı kalmasını sağlar."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q006",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi dopingin sağlık üzerindeki olumsuz etkilerini daha karmaşık hâle getiren etkenlerden biri değildir?",
+      "options": {
+        "A": "Sporcuların doping hakkında konuşmaması",
+        "B": "Hasta insan veya hayvanlar için üretilen maddelerin sağlıklı sporcularda farklı yan etki yapması",
+        "C": "Maddelerin her zaman normal tedavi dozlarında kullanılması",
+        "D": "Normal tedavi dozlarından çok daha yüksek dozlarda kullanım",
+        "E": "Farklı madde ve yöntemlerin bir arada kullanılması"
+      },
+      "correct_answer": "C",
+      "explanation": "Sorun maddelerin **normal tedavi dozlarından çok daha yüksek** dozlarda kullanılmasıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingin Yasaklanma Nedenleri",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Söz konusu madde ve yöntemlerin sporcular tarafından normal tedavi dozlarından çok daha yüksek dozlarda kullanılması"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q007",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dünya Dopingle Mücadele Ajansı (WADA) hangi yıl kurulmuştur?",
+      "options": {
+        "A": "1999",
+        "B": "2003",
+        "C": "2004",
+        "D": "2009",
+        "E": "2015"
+      },
+      "correct_answer": "A",
+      "explanation": "WADA **1999** yılında kurulmuştur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Dünya Dopingle Mücadele Ajansı (WADA) sporda her türlü dopingle mücadele faaliyetini desteklemek, koordine etmek ve denetlemek için 1999 yılında kurulan bağımsız uluslararası bir kuruluştur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q008",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "WADA yönetimiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Hükûmetler ve spor hareketi yönetimde eşit temsil edilir ve eşit ölçüde maddi kaynak sağlar",
+        "B": "Ulusal federasyonların bir alt birimidir",
+        "C": "Yalnızca Uluslararası Olimpiyat Komitesine bağlıdır",
+        "D": "Yalnızca hükûmetler tarafından yönetilir",
+        "E": "Maddi kaynağın tamamını sporcular sağlar"
+      },
+      "correct_answer": "A",
+      "explanation": "Hükûmetler ve spor hareketi **eşit olarak temsil** edilir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 117,
+        "pdf_page": 125,
+        "quote": "Hükûmetler ve spor hareketi Dünya Dopingle Mücadele Ajansının (WADA) yönetiminde eşit olarak temsil edilir ve eşit ölçüde maddi kaynak sağlarlar."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q009",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Ülkemizde WADA tarafından tanınmış tek ulusal dopingle mücadele kuruluşu hangisidir?",
+      "options": {
+        "A": "Hacettepe Doping Kontrol Laboratuvarı",
+        "B": "Gençlik ve Spor Bakanlığı",
+        "C": "Türkiye Dopingle Mücadele Komisyonu (TDMK)",
+        "D": "Türkiye Futbol Federasyonu",
+        "E": "Türkiye Milli Olimpiyat Komitesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Tek ulusal kuruluş **TDMK**'dir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Türkiye Dopingle Mücadele Komisyonu (TDMK) ülkemizde Dünya Dopingle Mücadele Ajansı (WADA) tarafından tanınmış tek ulusal dopingle mücadele kuruluşudur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q010",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akdeniz Oyunları Uluslararası Komitesi (ICMG) ve Uluslararası Askerî Spor Konseyi (CISM) hangi tür dopingle mücadele kuruluşuna örnektir?",
+      "options": {
+        "A": "Doping kontrol laboratuvarları",
+        "B": "Bölgesel laboratuvarlar",
+        "C": "Ulusal dopingle mücadele kuruluşları",
+        "D": "Büyük çaplı turnuva düzenleyicileri",
+        "E": "Uluslararası federasyonlar"
+      },
+      "correct_answer": "D",
+      "explanation": "ICMG, CGF ve **CISM** büyük çaplı turnuva düzenleyicileridir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Akdeniz Oyunları Uluslararası Komitesi (ICMG), Commonwealth Oyunları Federasyonu (CGF), Uluslararası Askerî Spor Konseyi (CISM)"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q011",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dünyada yaklaşık kaç doping kontrol laboratuvarı bulunmaktadır?",
+      "options": {
+        "A": "30",
+        "B": "5",
+        "C": "100",
+        "D": "300",
+        "E": "10"
+      },
+      "correct_answer": "A",
+      "explanation": "Dünyada yaklaşık **30** laboratuvar vardır; biri **Hacettepe** Doping Kontrol Laboratuvarı'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünyada yaklaşık 30 doping kontrol laboratuvarı bulunmaktadır. Bu laboratuvarlardan biri de ülkemizdeki Hacettepe Doping Kontrol Laboratuvarı’dır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q012",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Doping kontrol laboratuvarları WADA tarafından nasıl denetlenir?",
+      "options": {
+        "A": "Yalnızca sporcular tarafından",
+        "B": "Haberli ve habersiz olmak üzere iki çeşit denetimle",
+        "C": "On yılda bir kez",
+        "D": "Hiç denetlenmez",
+        "E": "Yalnızca yazılı raporla"
+      },
+      "correct_answer": "B",
+      "explanation": "Laboratuvarlar **haberli ve habersiz** denetime tabidir; uyumsuzlukta akreditasyon **askıya alınır ya da iptal** edilir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünya Dopingle Mücadele Ajansı (WADA) tarafından düzenli olarak, haberli ve habersiz olmak üzere iki çeşit denetime tabi tutulur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q013",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dünya Dopingle Mücadele Kuralları'nın amacı nedir?",
+      "options": {
+        "A": "Laboratuvar sayısını artırmak",
+        "B": "Sporculara ilaç sağlamak",
+        "C": "Temiz sporcuların haklarını korumak",
+        "D": "Federasyonlara gelir sağlamak",
+        "E": "Yalnızca olimpik sporları düzenlemek"
+      },
+      "correct_answer": "C",
+      "explanation": "Kuralların amacı **temiz sporcuların haklarını korumaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünya Dopingle Mücadele Kuralları’nın amacı temiz sporcuların haklarını korumaktır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q014",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dünya Dopingle Mücadele Kuralları ilk olarak ne zaman yürürlüğe girmiştir?",
+      "options": {
+        "A": "1 Ocak 2004",
+        "B": "1 Ocak 1999",
+        "C": "1 Ocak 2009",
+        "D": "1 Ocak 2015",
+        "E": "1 Ocak 2021"
+      },
+      "correct_answer": "A",
+      "explanation": "Kurallar **2003**'te kabul edilmiş, **1 Ocak 2004**'te yürürlüğe girmiştir.",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Dünya Dopingle Mücadele Kuralları ilk olarak 2003 yılında kabul edilmiş, 1 Ocak 2004 tarihinde yürürlüğe girmiştir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q015",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dünya Dopingle Mücadele Kuralları sayesinde ne sağlanır?",
+      "options": {
+        "A": "Laboratuvarların kapatılması",
+        "B": "Yalnızca olimpik sporculara kural uygulanması",
+        "C": "Ülkesi, uyruğu ya da spor disiplini ne olursa olsun tüm sporculara aynı kuralların uygulanması",
+        "D": "Sporcuların ilaç kullanmasının serbest bırakılması",
+        "E": "Her ülkenin farklı kurallar uygulaması"
+      },
+      "correct_answer": "C",
+      "explanation": "Tüm sporculara **aynı** kurallar ve işlemler uygulanır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 118,
+        "pdf_page": 126,
+        "quote": "Söz konusu program sayesinde ülkesi, uyruğu ya da spor disiplini ne olursa olsun doping kontrollerinde tüm sporculara aynı dopingle mücadele kurallarının ve işlemlerinin uygulanması sağlanır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q016",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi WADA'nın geliştirdiği Uluslararası Standartlardan biri değildir?",
+      "options": {
+        "A": "Tedavi Amaçlı Kullanım İstisnası",
+        "B": "Yasaklı Madde ve Yöntemler Listesi",
+        "C": "Sporcu Transfer Standardı",
+        "D": "Mahremiyetin ve Kişisel Bilgilerin Korunması",
+        "E": "Laboratuvarlar"
+      },
+      "correct_answer": "C",
+      "explanation": "Uluslararası Standartlar arasında Yasaklılar Listesi, TAKİ, Laboratuvarlar, Mahremiyet, Eğitim gibi alanlar vardır; transfer standardı yoktur.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dünya Dopingle Mücadele Kuralları, dopingle mücadelenin ana çerçevesini oluşturur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q017",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Dünya Dopingle Mücadele Programı'nın amaçlarından biri hangisidir?",
+      "options": {
+        "A": "Müsabaka sayısını azaltmak",
+        "B": "Ulusal federasyonları kapatmak",
+        "C": "Sporculara performans artırıcı sağlamak",
+        "D": "Laboratuvarları özelleştirmek",
+        "E": "Sporcuların dopingsiz spor etkinliklerine katılma temel hakkını korumak"
+      },
+      "correct_answer": "E",
+      "explanation": "Amaç **dopingsiz spora katılma temel hakkını** korumaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dünya Dopingle Mücadele Kuralları",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Sporcuların dopingsiz spor etkinliklerine katılma temel hakkını korumak ve böylece dünyanın her yerinde sporcular için sağlığın, dürüstlüğün ve eşitliğin gelişmesine yardımcı olmak"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q018",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "On iki aylık süre içinde üç kez bulunabilirlik kusurunda bulunulması hangi maddede kural ihlali olarak tanımlanmıştır?",
+      "options": {
+        "A": "2.1",
+        "B": "2.4",
+        "C": "2.6",
+        "D": "2.3",
+        "E": "2.10"
+      },
+      "correct_answer": "B",
+      "explanation": "12 ayda **üç kez bulunabilirlik kusuru** madde 2.4'tür.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadele Kural İhlalleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dopingle Mücadele Kural İhlalleri.",
+        "figure_or_table": "Tablo 5.1"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q019",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "1 Ocak 2021'de yürürlüğe girecek olan 2.11 maddesindeki kural ihlali hangisidir?",
+      "options": {
+        "A": "Yasaklı maddenin bulundurulması",
+        "B": "Örnek vermekten kaçınma",
+        "C": "Suç ortaklığı",
+        "D": "Bir sporcunun veya başka bir kişinin yetkililere bilgi vermekten vazgeçirilmesi veya gözünün korkutulması",
+        "E": "Ceza almış destek personeliyle iş birliği"
+      },
+      "correct_answer": "D",
+      "explanation": "2.11 bilgi vermekten **vazgeçirme veya gözünün korkutulması**dır.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadele Kural İhlalleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dopingle Mücadele Kural İhlalleri.",
+        "figure_or_table": "Tablo 5.1"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q020",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi dopingle mücadele kural ihlali değildir?",
+      "options": {
+        "A": "Doping yapan sporculara yardımcı olmak",
+        "B": "Ceza almış sporcu destek personeliyle iş birliği yapmak",
+        "C": "Doping kontrolüne katılmamak",
+        "D": "TAKİ onayı alarak tedavi dozunda ilaç kullanmak",
+        "E": "Yasaklı maddeyi bulundurmak"
+      },
+      "correct_answer": "D",
+      "explanation": "**TAKİ onayı** ile belirlenen dozda kullanım ihlal değildir; bulundurma, kontrole katılmama ve yardım ihlaldir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadele Kural İhlalleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dünya Dopingle Mücadele Kuralları 2. maddesine göre; yasaklı maddeleri ve yöntemleri kullanmaya teşebbüs etme, bulundurma ve kaçakçılığını yapmanın yanı sıra doping kontrolünde hile yapma, doping kontrolüne katılmama, doping yapan sporculara yardımcı olma gibi eylemler de dopingle mücadele kurallarının ihlali olarak kabul edilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q021",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dünya Dopingle Mücadele Kuralları'nda kaç kural ihlali tanımlanmıştır?",
+      "options": {
+        "A": "2",
+        "B": "11",
+        "C": "5",
+        "D": "20",
+        "E": "8"
+      },
+      "correct_answer": "B",
+      "explanation": "2. maddede **11** kural ihlali tanımlanmıştır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Dopingle Mücadele Kural İhlalleri",
+        "page": 119,
+        "pdf_page": 127,
+        "quote": "Dünya Dopingle Mücadele Kuralları 2. maddesinin amacı, hangi koşulların ve davranışların dopingle mücadele kural ihlali sayılacağını açıklamaktır.",
+        "figure_or_table": "Tablo 5.1"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q022",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yayımlanan Yasaklılar Listesi ne zamandan ne zamana kadar geçerlidir?",
+      "options": {
+        "A": "Dört yıl boyunca",
+        "B": "Süresiz",
+        "C": "Yalnızca müsabaka sezonunda",
+        "D": "Her yılın 1 Ocak - 31 Aralık tarihleri arasında",
+        "E": "Olimpiyat dönemleri boyunca"
+      },
+      "correct_answer": "D",
+      "explanation": "Liste her yılın **1 Ocak - 31 Aralık** arasında geçerlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Yayımlanan bu liste her yılın 1 Ocak tarihinden 31 Aralık tarihine kadar geçerlidir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q023",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yasaklılar Listesi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Tıbben belgelenmiş rahatsızlığı olanlar TAKİ onayıyla kullanabilir",
+        "B": "Yılda en az bir kez güncellenir",
+        "C": "Sporcular ve antrenörler listeyi bilmekle yükümlüdür",
+        "D": "Sporcular listedeki maddeleri tedavi amaçlı ise TAKİ almadan kullanabilir",
+        "E": "Liste WADA tarafından hazırlanır"
+      },
+      "correct_answer": "D",
+      "explanation": "Listedeki maddeler **tedavi amaçlı dahi olsa** TAKİ onayı olmadan kullanılamaz.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Sporcular ve antrenörler hangi madde ve yöntemlerin Yasaklılar Listesi’nde olduğunu bilmekle yükümlüdür."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q024",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi sporun ruhunu oluşturan değerlerden biri değildir?",
+      "options": {
+        "A": "Ne pahasına olursa olsun kazanmak",
+        "B": "Kendine ve diğer katılımcılara saygı",
+        "C": "Kurallara ve yasalara saygı",
+        "D": "Ekip çalışması",
+        "E": "Keyif alma ve eğlence"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporun ruhu keyif, hakkaniyet, ekip çalışması, sağlık, **kurallara saygı** gibi değerlerdir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 120,
+        "pdf_page": 128,
+        "quote": "Sporun Ruhu.",
+        "figure_or_table": "Resim 5.1"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q025",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "WADA bir madde veya yöntemi Yasaklılar Listesi'ne almak için kaç değerlendirme ölçütünün bulunmasını gerekli kabul eder?",
+      "options": {
+        "A": "Üç ölçütten en az ikisinin",
+        "B": "Hiçbir ölçüt gerekmez",
+        "C": "Üç ölçütün tamamının",
+        "D": "Yalnızca birinin",
+        "E": "Beş ölçütten üçünün"
+      },
+      "correct_answer": "A",
+      "explanation": "**Üç ölçütten en az ikisi** bulunmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "madde ve yöntemlerde aşağıdaki üç değerlendirme ölçütünün en az ikisinin bulunmasının yasaklanma kararı için gerekli olduğunu kabul etmektedir"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q026",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi bir maddenin Yasaklılar Listesi'ne alınma ölçütlerinden biri değildir?",
+      "options": {
+        "A": "Sporcunun sağlığına risk oluşturması",
+        "B": "Sporun ruhuna aykırılık teşkil etmesi",
+        "C": "Sportif performansı artırma potansiyeli",
+        "D": "Kullanımına dair tıbbi veya bilimsel kanıt bulunması",
+        "E": "Maddenin pahalı olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Ölçütler **performans artırma**, **sağlığa risk** ve **sporun ruhuna aykırılık**tır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Söz konusu madde veya yöntemin kullanılmasının, Dünya Dopingle Mücadele Kuralları’nın giriş kısmında tanımlandığı şekliyle sporun ruhuna aykırılık teşkil ettiğinin Dünya Dopingle Mücadele Ajansı (WADA) tarafından belirlenmesi"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q027",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kullanımı müsabaka içinde yasaklı olan madde grubu hangisidir?",
+      "options": {
+        "A": "S5 İdrar Söktürücüler",
+        "B": "S6 Uyarıcılar",
+        "C": "S1 Anabolik Maddeler",
+        "D": "M3 Gen Dopingi",
+        "E": "S0 Onaylanmamış Maddeler"
+      },
+      "correct_answer": "B",
+      "explanation": "**S6-S9** (uyarıcılar, narkotikler, kannabinoidler, glukokortikosteroidler) müsabaka içinde yasaklıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Yasaklılar Listesi’nde 3 sınıf bulunmaktadır"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q028",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kullanımı bazı özel sporlarda yasaklı olan madde grubu hangisidir?",
+      "options": {
+        "A": "P1 Beta Bloke Ediciler",
+        "B": "S9 Glukokortikosteroidler",
+        "C": "M2 Kimyasal ve Fiziksel Müdahale",
+        "D": "S3 Beta 2 Agonistler",
+        "E": "S7 Narkotikler"
+      },
+      "correct_answer": "A",
+      "explanation": "Bazı özel sporlarda yasaklı tek grup **P1 Beta Bloke Ediciler**dir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "P1- Beta Bloke Ediciler"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q029",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kullanımı her zaman yasaklı yöntemler sınıfında yer alan 3 ana grup hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Uyarıcılar, narkotikler, kannabinoidler",
+        "B": "Kan ve kan ürünlerinin uygulanması, kimyasal ve fiziksel müdahale, gen dopingi",
+        "C": "Beta bloke ediciler, glukokortikosteroidler, uyarıcılar",
+        "D": "Peptid hormonlar, gen dopingi, narkotikler",
+        "E": "Anabolik maddeler, beta 2 agonistler, diüretikler"
+      },
+      "correct_answer": "B",
+      "explanation": "Her zaman yasaklı yöntemler **M1 kan ve kan ürünleri**, **M2 kimyasal ve fiziksel müdahale**, **M3 gen dopingi**dir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "M3- Gen Dopingi"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q030",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yasaklılar Listesi'nde kullanımı her zaman yasaklı maddeler sınıfında kaç ana grup vardır?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "1",
+        "D": "9",
+        "E": "3"
+      },
+      "correct_answer": "B",
+      "explanation": "Her zaman yasaklı maddeler **6 ana grup**tur (S0-S5).",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Yasaklılar Listesi’nde 3 sınıf bulunmaktadır"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q031",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sadece müsabaka içinde yasaklı bir maddenin müsabaka dışında kullanılmasıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Müsabaka içi kontrolde vücutta kanıtı bulunmadığı sürece kural ihlali sayılmaz",
+        "B": "TAKİ almadan kullanılması zorunludur",
+        "C": "Hiçbir durumda risk yoktur, madde vücutta kalmaz",
+        "D": "Yalnızca kan örneğiyle tespit edilir",
+        "E": "Her durumda kural ihlalidir"
+      },
+      "correct_answer": "A",
+      "explanation": "Kanıt müsabaka içi kontrolde bulunmadığı sürece **kural ihlali sayılmaz**; ancak madde **uzun süre vücutta** kalabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Yasaklılar Listesi Sınıflaması",
+        "page": 121,
+        "pdf_page": 129,
+        "quote": "Bir maddenin her zaman yasaklı olması, o maddenin hem antrenman dönemi hem de müsabaka içi dönemde kullanımının tüm yıl boyunca yasaklı olduğu anlamına gelir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q032",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kusursuz sorumluluk ilkesine göre doping kontrol örneğinde bulunan maddeden kim sorumludur?",
+      "options": {
+        "A": "Federasyon",
+        "B": "Doktor",
+        "C": "Doğrudan sporcunun kendisi",
+        "D": "Antrenör",
+        "E": "Besin destek ürünü üreticisi"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcu örnekte bulunan maddeden **doğrudan kendisi sorumludur**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Besin Destek Ürünü Kullanımı Güvenli Midir?",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "Sporcu doping kontrol örneğinde bulunan maddeden doğrudan kendisi sorumludur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q033",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Besin destek ürünleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Bilmemek ve farkında olmamak bahane kabul edilmez",
+        "B": "Etikette beyan edilmemiş yasaklı madde içerebilir",
+        "C": "İçeriği hakkında şüphe duyulan ürünler kullanılmamalıdır",
+        "D": "Birçok ülkede üretim ve etiketleme katı kurallara tabi değildir",
+        "E": "AAB'nin yetersiz etiketlenmiş üründen kaynaklandığı açıklaması yargılamalarda yeterli savunmadır"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu açıklama **yeterli savunma kabul edilmez**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Besin Destek Ürünü Kullanımı Güvenli Midir?",
+        "page": 122,
+        "pdf_page": 130,
+        "quote": "aykırı analitik bulgunun (AAB) yetersiz şekilde etiketlenmiş bir besin destek ürününden kaynaklandığı yönünde yapılan açıklamalar, dopingle mücadele yargılamalarında yeterli bir savunma olarak kabul edilmez."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q034",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "WADA'nın doping kontrolü yapma yetkisiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Normalde doping kontrolü yapmaz ancak yapmaya yetkilidir",
+        "B": "Yalnızca laboratuvar denetler, kontrol yetkisi yoktur",
+        "C": "Doping kontrolü yapmaya yetkili değildir",
+        "D": "Yalnızca olimpiyatlarda kontrol yapar",
+        "E": "Tüm doping kontrollerini kendisi yapar"
+      },
+      "correct_answer": "A",
+      "explanation": "WADA **normalde kontrol yapmaz ama yetkilidir**; karar verdiğinde diğer kuruluşlarla iş birliği yapar.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrolü Yapmaya Yetkili Kuruluşlar",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Dünya Dopingle Mücadele Ajansı (WADA) normalde doping kontrolü yapmaz ancak doping kontrolü yapmaya yetkilidir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q035",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrol örneği ne zaman ve nerede alınabilir?",
+      "options": {
+        "A": "Her zaman, her yerde",
+        "B": "Yalnızca sporcu izin verirse",
+        "C": "Yalnızca sezon başında",
+        "D": "Yalnızca müsabaka günü",
+        "E": "Yalnızca antrenman tesisinde"
+      },
+      "correct_answer": "A",
+      "explanation": "Doping kontrol örneği **her zaman her yerde** alınabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrolü Yapmaya Yetkili Kuruluşlar",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Her zaman her yerde doping kontrol örneği alınabilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q036",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrol işlemlerinde ilk etapta vurgulanması gereken şey nedir?",
+      "options": {
+        "A": "Görevlinin unvanı",
+        "B": "Sporcunun derecesi",
+        "C": "Müsabakanın büyüklüğü",
+        "D": "Laboratuvarın uzaklığı",
+        "E": "Sporcudan alınacak örneğin bütünlüğü"
+      },
+      "correct_answer": "E",
+      "explanation": "En önemli şey **örneğin bütünlüğüdür**; bozulmadıkça kontrol geçersiz sayılmaz.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Aşağıda verilen işlemler dizisinden bir sapma olması durumunda, örneğin bütünlüğü bozulmadığı sürece doping kontrolü geçersiz sayılmaz."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q037",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrol işlemi kaç basamaktan oluşur?",
+      "options": {
+        "A": "5",
+        "B": "15",
+        "C": "11",
+        "D": "7",
+        "E": "9"
+      },
+      "correct_answer": "C",
+      "explanation": "Doping kontrolü **11 basamaklı** bir süreçtir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Müsabaka içi doping kontrolü: Sporcu rastgele, derecesine göre veya herhangi bir nedenden dolayı doping kontrolüne seçilebilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q038",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrolü de dahil olmak üzere dopingle mücadele konusunda yetkilendirilmiş kişiye ne ad verilir?",
+      "options": {
+        "A": "Hakem",
+        "B": "Takım doktoru",
+        "C": "Doping kontrol görevlisi (DKG)",
+        "D": "Sporcu temsilcisi",
+        "E": "Laboratuvar teknisyeni"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu kişi **doping kontrol görevlisi (DKG)**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 123,
+        "pdf_page": 131,
+        "quote": "Doping kontrolü de dâhil olmak üzere dopingle mücadele konusunda yetkilendirilmiş kişidir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q039",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi doping kontrolüne seçilen sporcunun haklarından biridir?",
+      "options": {
+        "A": "Örnek alım kurallarına uymak",
+        "B": "Fotoğraflı kimlik belgesi göstermek",
+        "C": "Kesintisiz olarak görevlinin gözlemi altında bulunmak",
+        "D": "Beraberinde bir temsilci ve/veya gerekliyse tercüman bulundurmak",
+        "E": "Geçerli neden olmadıkça derhal istasyona gitmek"
+      },
+      "correct_answer": "D",
+      "explanation": "**Temsilci/tercüman bulundurmak** haktır; diğerleri sorumluluktur.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Örnek alım işleminin gerektirdiği kurallara uymak (Kurallara uymamak dopingle mücadele kural ihlali olarak değerlendirilir)"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q040",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrolü sırasında örnek alım kurallarına uymamak nasıl değerlendirilir?",
+      "options": {
+        "A": "Laboratuvarın sorumluluğu olarak",
+        "B": "Yalnızca sözlü uyarı gerektiren durum olarak",
+        "C": "Önemsiz bir hata olarak",
+        "D": "Sporcunun hakkı olarak",
+        "E": "Dopingle mücadele kural ihlali olarak"
+      },
+      "correct_answer": "E",
+      "explanation": "**Kurallara uymamak** dopingle mücadele kural ihlalidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Örnek alım işleminin gerektirdiği kurallara uymak (Kurallara uymamak dopingle mücadele kural ihlali olarak değerlendirilir)"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q041",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi doping kontrol istasyonuna geç gelmek için geçerli nedenlerden biri değildir?",
+      "options": {
+        "A": "Ödül törenine katılma",
+        "B": "Medya yükümlülüklerini yerine getirme",
+        "C": "Soğuma egzersizi yapma",
+        "D": "Arkadaşlarıyla yemeğe gitmek",
+        "E": "Gerekli tıbbi tedavi alma"
+      },
+      "correct_answer": "D",
+      "explanation": "Geçerli nedenler ödül töreni, medya, takip eden müsabaka, soğuma, tıbbi tedavi gibi durumlardır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Sporcunun doping kontrol görevlisi tarafından onaylanan geçerli nedenlerle istasyona gecikmeli olarak gitmesine izin verilirse, o etkinlik bitinceye kadar doping kontrol görevlisi veya eşlikçisi sporcuyu gözlem altında tutar."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q042",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuya geçerli bir nedenle istasyona gecikmeli gitme izni verilirse ne olur?",
+      "options": {
+        "A": "Sporcu ertesi gün istasyona gelir",
+        "B": "Kontrol iptal edilir",
+        "C": "Yalnızca kan örneği alınır",
+        "D": "Etkinlik bitinceye kadar görevli veya eşlikçi sporcuyu gözlem altında tutar",
+        "E": "Sporcu serbestçe ayrılabilir"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporcu etkinlik bitene kadar **gözlem altında** tutulur.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "o etkinlik bitinceye kadar doping kontrol görevlisi veya eşlikçisi sporcuyu gözlem altında tutar."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q043",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrolünde sporcudan en az ne kadar idrar örneği istenir?",
+      "options": {
+        "A": "30 ml",
+        "B": "90 ml",
+        "C": "60 ml",
+        "D": "150 ml",
+        "E": "250 ml"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcudan **en az 90 ml** idrar örneği istenir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Sporcudan bir doping kontrolünde en az 90 ml idrar örneği vermesi istenir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q044",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Örnek verme işlemiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Örnek toplama kabının kontrolü işlem bitene kadar sporcunun sorumluluğundadır",
+        "B": "Sporcu kabın sağlam ve temiz olduğunu doğrular",
+        "C": "Sporcu örnek vermeden önce ellerini sabunla yıkamalıdır",
+        "D": "Sporcuyla aynı cinsiyetten görevli eşlik eder",
+        "E": "Ellerden dirseklere, dizlerden göbek deliğine kadar soyunması istenir"
+      },
+      "correct_answer": "C",
+      "explanation": "Eller **sabunsuz**, sadece su ile yıkanır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Sporcu örnek verme işlemine başlamadan önce, ellerini sabunsuz olarak sadece su ile yıkar ve örneğe yabancı maddelerin bulaşmaması sağlanır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q045",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrolünde B örneği ne amaçla saklanır?",
+      "options": {
+        "A": "Sporcuya iade edilmek için",
+        "B": "Yalnızca DNA testi için",
+        "C": "Ödül töreninde sergilenmek için",
+        "D": "Hiç kullanılmamak üzere imha edilmek için",
+        "E": "İleride gerekli görülürse aykırı analitik bulgunun teyidi için"
+      },
+      "correct_answer": "E",
+      "explanation": "Önce **A örneği** analiz edilir; B örneği AAB'nin **teyidi** için saklanır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 124,
+        "pdf_page": 132,
+        "quote": "Laboratuvarda ilk olarak A örneği analiz edilir. B örneği ise ileride gerekli görülmesi durumunda aykırı analitik bulgunun teyidi için güvenli bir şekilde saklanır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q046",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Örneğin ikiye bölünmesinde B ve A şişelerinin asgari dolum miktarları hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Her ikisi 45 ml",
+        "B": "B en az 30 ml, A en az 60 ml",
+        "C": "B en az 60 ml, A en az 30 ml",
+        "D": "B 90 ml, A 90 ml",
+        "E": "B 10 ml, A 80 ml"
+      },
+      "correct_answer": "B",
+      "explanation": "B şişesi en az **30 ml**, A şişesi en az **60 ml** doldurulur.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Sporcu, daha sonra B şişesini en az gerekli olan hacim çizgisine kadar (30 ml) doldurmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q047",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcudan örnek toplama kabında çok az miktarda idrar bırakması istenmesinin nedeni nedir?",
+      "options": {
+        "A": "B şişesine sonradan eklenmesi",
+        "B": "Sporcunun tekrar kullanması",
+        "C": "Laboratuvara ayrıca gönderilmesi",
+        "D": "Görevlinin özgül ağırlık ölçümü yapabilmesi",
+        "E": "İdrarın atılması"
+      },
+      "correct_answer": "D",
+      "explanation": "Kalan idrar **özgül ağırlık ölçümü** için kullanılır; idrar fazla seyreltikse yeni örnek istenir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Sporcudan örnek toplama kabında çok az miktarda idrar bırakılması istenir. Bunun nedeni doping kontrol görevlisinin özgül ağırlık ölçümü yapabilmesi içindir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q048",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Laboratuvarlar örnekleri analiz ederken neyi görebilir?",
+      "options": {
+        "A": "Sporcunun adını ve soyadını",
+        "B": "Sporcunun ülkesini ve takımını",
+        "C": "Sporcunun müsabaka derecesini",
+        "D": "Yalnızca örneklerin kod numaralarını",
+        "E": "Sporcunun antrenörünü"
+      },
+      "correct_answer": "D",
+      "explanation": "Laboratuvarlar yalnızca **kod numaralarını** görebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Laboratuvarlar örnekleri analiz ederken sporcuların kimlik bilgilerini değil, sadece örneklerin kod numaralarını görebilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q049",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Doping kontrol formunda sporcunun hangi süre içinde kullandığı maddeler yer alır?",
+      "options": {
+        "A": "Son bir hafta",
+        "B": "Son altı ay",
+        "C": "Son bir yıl",
+        "D": "Son bir gün",
+        "E": "Son 30 gün"
+      },
+      "correct_answer": "A",
+      "explanation": "Formda **son bir hafta** içinde kullanılan maddeler yer alır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşleminin 11 Basamağı",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Doping kontrol formunda sporcunun kişisel bilgileri, son bir hafta içinde kullandığı maddeler, reçeteli veya reçetesiz ilaçlar ile besin destek ürünlerinin isimleri"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q050",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Doping kontrol örnekleri ne kadar süreyle dondurulup depolanabilir?",
+      "options": {
+        "A": "20 yıl",
+        "B": "5 yıl",
+        "C": "2 yıl",
+        "D": "1 yıl",
+        "E": "10 yıl"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnekler **10 yıl** süreyle depolanabilir; bu güçlü bir **caydırıcı** etki yaratır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Kan Örneği Alım İşlemi ve Örneklerin Saklanma Süreleri",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Örnekler 10 yıl süreyle dondurulup depolanabilir ve yeniden analiz edilebilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q051",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doping kontrol örneğinde yasaklı bir maddenin varlığını ya da yasaklı yöntem kullanıldığına dair kanıtı gösteren laboratuvar bulgusuna ne ad verilir?",
+      "options": {
+        "A": "Bulunabilirlik kusuru",
+        "B": "Aykırı analitik bulgu (AAB)",
+        "C": "Kusursuz sorumluluk",
+        "D": "Özgül ağırlık",
+        "E": "Tedavi Amaçlı Kullanım İstisnası"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu bulgu **aykırı analitik bulgu (AAB)**dur.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Kan Örneği Alım İşlemi ve Örneklerin Saklanma Süreleri",
+        "page": 125,
+        "pdf_page": 133,
+        "quote": "Doping kontrol örneğinde yasaklı bir maddenin varlığını ya da yasaklı bir yöntemin kullanıldığına dair kanıtı gösteren laboratuvar bulgusudur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q052",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "TAKİ onayı alan sporcunun tedavi amaçlı belirlenen dozun üzerine çıktığı tespit edilirse ne olur?",
+      "options": {
+        "A": "Yeni TAKİ verilir",
+        "B": "Hiçbir yaptırım uygulanmaz",
+        "C": "Yalnızca antrenör uyarılır",
+        "D": "Doz otomatik olarak artırılır",
+        "E": "Aykırı analitik bulgu olarak kabul edilir ve yaptırımlarla sonuçlanabilir"
+      },
+      "correct_answer": "E",
+      "explanation": "Dozun üzerine çıkılırsa **AAB** kabul edilir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Ancak, tedavi amaçlı belirlenen dozun üzerine çıkılmasına izin verilmez."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q053",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi TAKİ başvurusu yapmak zorunda olan sporculardan biri değildir?",
+      "options": {
+        "A": "Kayıtlı doping kontrol havuzundaki sporcular",
+        "B": "Hiçbir müsabakaya katılmayan rekreasyonel egzersiz yapan kişi",
+        "C": "Uluslararası bir müsabakaya katılan sporcular",
+        "D": "Doping kontrolü yapılabilecek müsabakaya katılacak sporcular",
+        "E": "Ulusal bir müsabakaya katılacak sporcular"
+      },
+      "correct_answer": "B",
+      "explanation": "TAKİ zorunluluğu **kayıtlı havuzdaki** ve müsabakaya katılan sporcular içindir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Aşağıdaki özelliklerden herhangi biri doping kontrolüne tabi olan bir sporcuya uyuyorsa, TAKİ başvurusu yapmak zorundadır"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q054",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "TAKİ başvurusunun onaylanması için kaç gerekliliğin sağlanması gerekir?",
+      "options": {
+        "A": "Üç gereklilikten ikisinin",
+        "B": "İki gereklilikten birinin",
+        "C": "Dört gerekliliğin her birinin",
+        "D": "Hiçbir gereklilik gerekmez",
+        "E": "Yalnızca doktor imzasının"
+      },
+      "correct_answer": "C",
+      "explanation": "**Dört gerekliliğin her biri** sağlanmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Tedavi Amaçlı Kullanım İstisnalarına ilişkin Uluslararası Standart’ta belirtilen aşağıdaki dört gereklilikten her birinin sağlanması durumunda, sporcunun TAKİ başvurusu onaylanır"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q055",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi TAKİ gerekliliklerinden biri değildir?",
+      "options": {
+        "A": "Maddenin sporcunun performansını rakiplerinden daha fazla artırması",
+        "B": "Normal sağlık durumunda beklenenden fazla performans artışı sağlamaması",
+        "C": "Makul bir alternatif tedavinin bulunmaması",
+        "D": "Gerekliliğin TAKİ'siz geçmiş bir yasaklı kullanımdan doğmamış olması",
+        "E": "Uygulanmazsa sporcunun ciddi sağlık sorunları yaşayabilecek olması"
+      },
+      "correct_answer": "A",
+      "explanation": "Madde normal sağlık durumunda beklenenden **fazla performans artışı sağlamamalıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Tedavi amaçlı kullanılan maddenin normal sağlık durumunda, olması beklenenden fazla performans artışı sağlamaması"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q056",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "TAKİ başvurusu müsabakadan en az ne kadar önce yapılmalıdır?",
+      "options": {
+        "A": "7 gün",
+        "B": "30 gün",
+        "C": "3 gün",
+        "D": "21 gün",
+        "E": "90 gün"
+      },
+      "correct_answer": "B",
+      "explanation": "Başvuru müsabakadan **en az 30 gün önce** yapılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 126,
+        "pdf_page": 134,
+        "quote": "Yasaklı bir maddenin kullanımı için TAKİ onayı alınmak istendiğinde, ilaç kullanılmadan önce ve ulusal veya uluslararası müsabakadan en az 30 gün önce başvuru yapılması gerekmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q057",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "TAKİ başvurusuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Sporcular başvurularını aynı anda birden fazla kuruluşa yapmalıdır",
+        "B": "Uluslararası düzeydeki sporcu başvurusunu uluslararası federasyona yapar",
+        "C": "Başvuru geriye dönük değil müsabaka öncesinde yapılmalıdır",
+        "D": "Ulusal sporcular için ulusal dopingle mücadele kuruluşu değerlendirir",
+        "E": "Büyük çaplı turnuva düzenleyicileri önceki TAKİ onaylarını tanıyabilir"
+      },
+      "correct_answer": "A",
+      "explanation": "Başvuru **aynı anda birden fazla** kuruluşa yapılmamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Sporcular, TAKİ başvurularını aynı anda birden fazla kuruluşa yapmamalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q058",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "TAKİK normal şartlarda tüm belgelerin verilmesinden sonra kaç gün içinde karar verir?",
+      "options": {
+        "A": "3 gün",
+        "B": "21 gün",
+        "C": "30 gün",
+        "D": "7 gün",
+        "E": "90 gün"
+      },
+      "correct_answer": "B",
+      "explanation": "TAKİK **21 gün** içinde karar verir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Normal şartlarda TAKİK, ilgili tüm belgelerin verilmesinden sonraki 21 gün içerisinde karar verir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q059",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Doktora Yasaklılar Listesi'ni kontrol etmesi için hatırlatma yapmak kimin sorumluluğundadır?",
+      "options": {
+        "A": "Federasyonun",
+        "B": "Sporcunun",
+        "C": "Hakemin",
+        "D": "WADA'nın",
+        "E": "Laboratuvarın"
+      },
+      "correct_answer": "B",
+      "explanation": "Hatırlatma yapmak **sporcunun sorumluluğundadır**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Doktora, Yasaklılar Listesi’ni kontrol etmesi için hatırlatma yapmak sporcunun sorumluluğundadır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q060",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "TAKİ başvurusu yapan sporcu ilacı ne zaman kullanabilir?",
+      "options": {
+        "A": "Müsabakadan bir gün önce",
+        "B": "Doktor reçete yazdığında",
+        "C": "Başvurusu reddedilse bile",
+        "D": "Başvuruyu yaptığı anda",
+        "E": "Onay yazısı geldikten sonra, yazıda belirtilen koşullara uygun şekilde"
+      },
+      "correct_answer": "E",
+      "explanation": "İlaç **onay yazısı gelmeden** kullanılmamalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+        "page": 127,
+        "pdf_page": 135,
+        "quote": "Tedavi Amaçlı Kullanım İstisnası (TAKİ) başvuru onay yazısı gelmeden söz konusu ilacın kullanılmaması gerekmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q061",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların görev ve sorumluluklarıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sporcu vücudunda bulunan her şeyden sorumludur ve örnek alımı için her zaman hazır bulunmalıdır",
+        "B": "Sporcu kuralları bilmek zorunda değildir",
+        "C": "Sporcu soruşturmalarda iş birliği yapmak zorunda değildir",
+        "D": "Sporcu yalnızca müsabaka günü kontrole hazır olmalıdır",
+        "E": "Sporcu yalnızca antrenörün verdiği maddelerden sorumludur"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporcu **vücudunda bulunan her şeyden sorumludur**.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Sporcuların Görev ve Sorumlulukları",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Özetle sporcu vücudunda bulunan her şeyden sorumludur."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q062",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir antrenörün dopingle mücadeledeki en önemli sorumluluklarından biri nedir?",
+      "options": {
+        "A": "TAKİ kararı vermek",
+        "B": "Doping kontrol formunu sporcu yerine imzalamak",
+        "C": "Sporcuları bilgilendirerek olası kural ihlallerinden korumak",
+        "D": "Sporculara ilaç temin etmek",
+        "E": "Laboratuvar analizi yapmak"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenörün en önemli sorumluluğu sporcuları **bilgilendirmek** ve korumaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 128,
+        "pdf_page": 136,
+        "quote": "Bir antrenörün en önemli sorumluluklarından biri sporcuları dopingle mücadele konusunda bilgilendirmek ve bu bilgilendirme sonucu sporcuları olası dopingle mücadele kural ihlallerinden korumaktır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q063",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun doping kontrolünü reddetmesi neyle sonuçlanabilir?",
+      "options": {
+        "A": "Hiçbir sonucu yoktur",
+        "B": "Ek müsabaka hakkı",
+        "C": "Ödül",
+        "D": "TAKİ onayı",
+        "E": "Hak mahrumiyeti cezası"
+      },
+      "correct_answer": "E",
+      "explanation": "Kontrolü reddetmek kural ihlalidir ve **hak mahrumiyeti** cezasıyla sonuçlanabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 129,
+        "pdf_page": 137,
+        "quote": "Bir sporcunun doping kontrolünü reddetmesi veya örnek vermekten kaçınması bir dopingle mücadele kural ihlalidir. Bu durum, sporcunun hak mahrumiyeti cezası almasıyla sonuçlanabilir."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q064",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kaç çeşit doping kontrolü vardır?",
+      "options": {
+        "A": "Üç: idrar, kan ve tükürük",
+        "B": "Dört: ulusal, uluslararası, bölgesel, kıtasal",
+        "C": "Beş",
+        "D": "İki: müsabaka içi ve müsabaka dışı",
+        "E": "Bir: yalnızca müsabaka içi"
+      },
+      "correct_answer": "D",
+      "explanation": "**İki çeşit** kontrol vardır: müsabaka içi ve müsabaka dışı.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Doping Kontrol İşlemleri",
+        "page": 130,
+        "pdf_page": 138,
+        "quote": "Müsabaka içi ve müsabaka dışı olmak üzere iki çeşit doping kontrolü bulunmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q065",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcunun kullandığı ilacın yasaklı olup olmadığı nasıl kontrol edilebilir?",
+      "options": {
+        "A": "Takım arkadaşlarına sorarak",
+        "B": "Rakip antrenöre danışarak",
+        "C": "Eczacıya sormadan kullanarak",
+        "D": "İnternet forumlarından",
+        "E": "Türkiye Dopingle Mücadele Komisyonuna ilacın ismini e-posta atarak"
+      },
+      "correct_answer": "E",
+      "explanation": "Kontrol **TDMK'ya e-posta** atılarak yapılabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 134,
+        "pdf_page": 142,
+        "quote": "Bu kontrolü Türkiye Dopingle Mücadele Komisyonuna ilacın ismini e-posta atarak yapabilirsiniz."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q066",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Performansını artırmak için ilaç isteyen sporcuya antrenör ne yapmalıdır?",
+      "options": {
+        "A": "Diğer sporculardan ilaç bulmasını söylemelidir",
+        "B": "Hiçbir şey yapmamalıdır",
+        "C": "İlaç temin etmelidir",
+        "D": "Sporcuyu takımdan çıkarmalıdır",
+        "E": "Doğal beslenme, düzenli antrenman ve uyku düzeninin önemini anlatmalı, ilaç kullanmanın zararlarını açıkça belirtmelidir"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenör **doğal beslenme, düzenli antrenman ve uyku**nun önemini anlatmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Antrenörlerin Görev ve Sorumlulukları",
+        "page": 134,
+        "pdf_page": 142,
+        "quote": "Yapabileceğiniz en iyi şey, doğal beslenme, düzenli antrenman ve uyku düzeninin öneminden bahsetmek olmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B5-Q067",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "WADA aşağıdakilerden hangisinin kısaltmasıdır?",
+      "options": {
+        "A": "Dünya Dopingle Mücadele Yönetimi",
+        "B": "Dünya Uyuşturucuyla Mücadele Derneği",
+        "C": "Dünya Dopingle Mücadele Ajansı",
+        "D": "Dünya Uyuşturucuyla Mücadele Hareketi",
+        "E": "Dünya Dopingle Mücadele Ajandası"
+      },
+      "correct_answer": "C",
+      "explanation": "WADA **Dünya Dopingle Mücadele Ajansı**dır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "WADA aşağıdakilerden hangisinin kısaltmasıdır?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q068",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi Dünya Dopingle Mücadele Kuralları'nın doping tanımına dâhildir?",
+      "options": {
+        "A": "Herhangi bir reçeteli ilacı kullanmak",
+        "B": "Doping kontrol örneği vermeyi reddetmek",
+        "C": "Herhangi bir reçetesiz ilacı kullanmak",
+        "D": "Spor dalının disiplin kurallarına uymamak",
+        "E": "Spor dalının ekipmanlarla ilgili kurallarına uymamak"
+      },
+      "correct_answer": "B",
+      "explanation": "**Örnek vermenin reddedilmesi** madde 2.3'te kural ihlalidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Aşağıdakilerden hangisi Dünya Dopingle Mücadele Kuralları’nın doping tanımına dâhildir?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q069",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcu doping kontrol formunun bir kopyasını ne zaman alır?",
+      "options": {
+        "A": "Doping kontrolünü takiben bir hafta içinde",
+        "B": "Doping kontrolünü takiben bir ay içinde",
+        "C": "Doping kontrolünden bir ay sonra",
+        "D": "Hiçbir zaman",
+        "E": "Doping kontrol örnek alma işlemleri bittikten hemen sonra"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnek alım işlemi bittikten sonra formun **bir kopyası sporcuya** teslim edilir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Sporcu doping kontrol formunun bir kopyasını ne zaman alır?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q070",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Yasaklılar Listesi hangi sıklıkla güncellenir?",
+      "options": {
+        "A": "Her yıl",
+        "B": "Her dört yılda bir",
+        "C": "Olimpiyatlardan önce",
+        "D": "Her iki yılda bir",
+        "E": "Her yıl iki kere"
+      },
+      "correct_answer": "A",
+      "explanation": "Liste **yılda en az bir kez** güncellenir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Yasaklılar Listesi hangi sıklıkla güncellenir?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q071",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Doping kontrolü amacıyla kan veya idrar örneklerini analiz eden laboratuvarlar için gereklilik nedir?",
+      "options": {
+        "A": "Doping kontrol örnekleri herhangi bir laboratuvarda analiz edilebilir.",
+        "B": "Laboratuvar, sporcunun ülkesinde bulunmalıdır.",
+        "C": "Laboratuvar, Uluslararası Olimpiyat Komitesi tarafından akredite edilmiş olmalıdır.",
+        "D": "Laboratuvar, Dünya Dopingle Mücadele Ajansı (WADA) tarafından akredite edilmiş olmalıdır.",
+        "E": "Laboratuvar, sporcunun uluslararası federasyonu tarafından akredite edilmiş olmalıdır."
+      },
+      "correct_answer": "D",
+      "explanation": "Analizler **WADA tarafından akredite** laboratuvarlarda yapılır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Doping kontrolü amacıyla kan veya idrar örneklerini analiz eden laboratuvarlar için gereklilik nedir?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q072",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Bir sporcu hangi durumda müsabaka içi doping kontrolü için seçilebilir?",
+      "options": {
+        "A": "Sporcu müsabakada birinci olduysa",
+        "B": "Sporcu yedek değil asil listedeyse",
+        "C": "Sporcuda herhangi bir sağlık sorunu yoksa",
+        "D": "Sporcu müsabakada ilk üçe girdiyse",
+        "E": "Sporcu herhangi bir nedenle müsabaka içi doping kontrolü için seçilebilir."
+      },
+      "correct_answer": "E",
+      "explanation": "Müsabaka içinde sporcu **rastgele, derecesine göre veya herhangi bir nedenle** seçilebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Bir sporcu hangi durumda müsabaka içi doping kontrolü için seçilebilir?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q073",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcular ulusal ve uluslararası düzeyde müsabakalara katıldıklarını doktorlarına neden hatırlatmalıdır?",
+      "options": {
+        "A": "Olimpik sporcuların doping kontrollerinden pozitif çıkmamalarına yardımcı olmak için",
+        "B": "Doktorların ilaç yazarken Yasaklılar Listesi'ni kontrol ettiklerinden emin olmak için",
+        "C": "Doktorları alternatif bir tanı koymaya teşvik etmek için",
+        "D": "Sporcuların diğer hastalarla aynı tedaviyi gördüklerinden emin olmak için",
+        "E": "Sporcuların diğer hastalardan farklı tedaviyi gördüklerinden emin olmak için"
+      },
+      "correct_answer": "B",
+      "explanation": "Doktora **Yasaklılar Listesi'ni kontrol etmesi** için hatırlatma yapmak sporcunun sorumluluğudur.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Sporcular ulusal ve uluslararası düzeyde müsabakalara katıldıklarını doktorlarına neden hatırlatmalıdır?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q074",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Sporcu idrar örneği verirken yanında gözlemci olarak kim bulunur?",
+      "options": {
+        "A": "Sporcudan farklı cinsiyette bir gözlemci",
+        "B": "Sporcu idrar örneğini yalnız başına verir.",
+        "C": "Doping kontrol laboratuvarından herhangi bir cinsiyette bir temsilci",
+        "D": "Doping kontrol laboratuvarından aynı cinsiyette bir temsilci",
+        "E": "Sporcuyla aynı cinsiyette bir gözlemci"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnek verirken sporcuyla **aynı cinsiyetten** bir görevli veya eşlikçi bulunur.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 132,
+        "pdf_page": 140,
+        "quote": "Sporcu idrar örneği verirken yanında gözlemci olarak kim bulunur?"
+      }
+    },
+    {
+      "id": "SSB2-B5-Q075",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi sporcuların doping kontrol istasyonuna geç gitme gerekçelerinden biri değildir?",
+      "options": {
+        "A": "Ödül törenine katılma",
+        "B": "Röportaj",
+        "C": "Rakiplerinin yarışını izleme",
+        "D": "Soğuma egzersizi yapma",
+        "E": "Resimli bir kimlik belgesi alma"
+      },
+      "correct_answer": "C",
+      "explanation": "**Rakiplerinin yarışını izlemek** geçerli bir neden değildir; ödül töreni, medya, soğuma ve kimlik belgesi alma geçerlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 133,
+        "pdf_page": 141,
+        "quote": "Aşağıdakilerden hangisi sporcuların doping kontrol istasyonuna geç gitme gerekçelerinden biri değildir?"
+      },
+      "flags": [
+        "Orijinal soruda şıklar hatalı basılmış: 'Rakiplerinin yarışını izleme' harfsiz, 'Soğuma egzersizi yapma' C, 'Resimli kimlik belgesi alma' D olarak verilmiş ve E şıkkı yok. Yanıt anahtarı C'yi gösteriyor; amaçlanan sıralama A-E olarak düzeltildi, cevap 'Rakiplerinin yarışını izleme' (C)."
+      ]
+    },
+    {
+      "id": "SSB2-B5-Q076",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenör sorumluluklarından biri değildir?",
+      "options": {
+        "A": "Sporcularına doping kontrolü sırasında yardımcı olmak",
+        "B": "Sporcularını doping kontrolü konusunda eğitmek",
+        "C": "Sporcuları kurallara uymaya teşvik etmek",
+        "D": "Doping kontrol görevlilerine sporcuya ulaşmaları için yardım etmek",
+        "E": "Doping kontrolü sırasında sporcularının örnek verme işlemini gözlemlemek"
+      },
+      "correct_answer": "E",
+      "explanation": "Örnek verme işlemini sporcuyla **aynı cinsiyetten görevli veya eşlikçi** gözlemler; antrenörün görevi değildir.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 5",
+        "section": "Neler Öğrendik?",
+        "page": 133,
+        "pdf_page": 141,
+        "quote": "Aşağıdakilerden hangisi antrenör sorumluluklarından biri değildir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Doping ve Dopingle Mücadele",
+      "pages": [
+        117
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q001"
+      ]
+    },
+    {
+      "section": "Dopingin Yasaklanma Nedenleri",
+      "pages": [
+        117
+      ],
+      "card_ids": [
+        "C002",
+        "C003"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q003",
+        "SSB2-B5-Q004",
+        "SSB2-B5-Q005",
+        "SSB2-B5-Q006"
+      ]
+    },
+    {
+      "section": "Dopingle Mücadeleden Sorumlu Kuruluşlar",
+      "pages": [
+        117,
+        118
+      ],
+      "card_ids": [
+        "C004",
+        "C005",
+        "C006"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q007",
+        "SSB2-B5-Q008",
+        "SSB2-B5-Q009",
+        "SSB2-B5-Q010",
+        "SSB2-B5-Q011",
+        "SSB2-B5-Q012"
+      ]
+    },
+    {
+      "section": "Dünya Dopingle Mücadele Kuralları",
+      "pages": [
+        118,
+        119
+      ],
+      "card_ids": [
+        "C007",
+        "C008"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q013",
+        "SSB2-B5-Q014",
+        "SSB2-B5-Q015",
+        "SSB2-B5-Q016",
+        "SSB2-B5-Q017"
+      ]
+    },
+    {
+      "section": "Dopingle Mücadele Kural İhlalleri",
+      "pages": [
+        119
+      ],
+      "card_ids": [
+        "C009"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q018",
+        "SSB2-B5-Q019",
+        "SSB2-B5-Q020",
+        "SSB2-B5-Q021"
+      ]
+    },
+    {
+      "section": "Yasaklılar Listesi",
+      "pages": [
+        120,
+        121
+      ],
+      "card_ids": [
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q022",
+        "SSB2-B5-Q023",
+        "SSB2-B5-Q024",
+        "SSB2-B5-Q025",
+        "SSB2-B5-Q026"
+      ]
+    },
+    {
+      "section": "Yasaklılar Listesi Sınıflaması",
+      "pages": [
+        121
+      ],
+      "card_ids": [
+        "C013",
+        "C014"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q027",
+        "SSB2-B5-Q028",
+        "SSB2-B5-Q029",
+        "SSB2-B5-Q030",
+        "SSB2-B5-Q031"
+      ]
+    },
+    {
+      "section": "Besin Destek Ürünü Kullanımı Güvenli Midir?",
+      "pages": [
+        122
+      ],
+      "card_ids": [
+        "C015"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q032",
+        "SSB2-B5-Q033"
+      ]
+    },
+    {
+      "section": "Doping Kontrolü Yapmaya Yetkili Kuruluşlar",
+      "pages": [
+        123
+      ],
+      "card_ids": [
+        "C016"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q034",
+        "SSB2-B5-Q035"
+      ]
+    },
+    {
+      "section": "Doping Kontrol İşleminin 11 Basamağı",
+      "pages": [
+        123,
+        124,
+        125
+      ],
+      "card_ids": [
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q036",
+        "SSB2-B5-Q037",
+        "SSB2-B5-Q038",
+        "SSB2-B5-Q039",
+        "SSB2-B5-Q040",
+        "SSB2-B5-Q041",
+        "SSB2-B5-Q042",
+        "SSB2-B5-Q043",
+        "SSB2-B5-Q044",
+        "SSB2-B5-Q045",
+        "SSB2-B5-Q046",
+        "SSB2-B5-Q047",
+        "SSB2-B5-Q048",
+        "SSB2-B5-Q049"
+      ]
+    },
+    {
+      "section": "Kan Örneği Alım İşlemi ve Örneklerin Saklanma Süreleri",
+      "pages": [
+        125
+      ],
+      "card_ids": [
+        "C024"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q050",
+        "SSB2-B5-Q051"
+      ]
+    },
+    {
+      "section": "Tedavi Amaçlı Kullanım İstisnası (TAKİ)",
+      "pages": [
+        126
+      ],
+      "card_ids": [
+        "C025",
+        "C026"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q052",
+        "SSB2-B5-Q053",
+        "SSB2-B5-Q054",
+        "SSB2-B5-Q055"
+      ]
+    },
+    {
+      "section": "Tedavi Amaçlı Kullanım İstisnası Başvurusu",
+      "pages": [
+        126,
+        127
+      ],
+      "card_ids": [
+        "C027",
+        "C028"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q056",
+        "SSB2-B5-Q057",
+        "SSB2-B5-Q058",
+        "SSB2-B5-Q059",
+        "SSB2-B5-Q060"
+      ]
+    },
+    {
+      "section": "Sporcuların Görev ve Sorumlulukları",
+      "pages": [
+        128
+      ],
+      "card_ids": [
+        "C029"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q061"
+      ]
+    },
+    {
+      "section": "Antrenörlerin Görev ve Sorumlulukları",
+      "pages": [
+        128,
+        129,
+        134
+      ],
+      "card_ids": [
+        "C030",
+        "C032"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q062",
+        "SSB2-B5-Q063",
+        "SSB2-B5-Q065",
+        "SSB2-B5-Q066"
+      ]
+    },
+    {
+      "section": "Doping Kontrol İşlemleri",
+      "pages": [
+        130
+      ],
+      "card_ids": [
+        "C031"
+      ],
+      "question_ids": [
+        "SSB2-B5-Q064"
+      ]
+    },
+    {
+      "section": "Giriş",
+      "pages": [
+        117
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SSB2-B5-Q002"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        132,
+        133
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SSB2-B5-Q067",
+        "SSB2-B5-Q068",
+        "SSB2-B5-Q069",
+        "SSB2-B5-Q070",
+        "SSB2-B5-Q071",
+        "SSB2-B5-Q072",
+        "SSB2-B5-Q073",
+        "SSB2-B5-Q074",
+        "SSB2-B5-Q075",
+        "SSB2-B5-Q076"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 133,
+      "pdf_page": 141,
+      "note": "Neler Öğrendik 9: şıklar baskıda kaymış (A Ödül, B Röportaj, harfsiz 'Rakiplerinin yarışını izleme', C Soğuma, D Kimlik; E yok). Anahtar C. Amaçlanan sıralama A-E olarak düzeltildi, cevap 'Rakiplerinin yarışını izleme'; flag eklendi."
+    },
+    {
+      "page": 132,
+      "pdf_page": 140,
+      "note": "Neler Öğrendik 4: anahtar A (Her yıl); metin 'yılda en az bir kez olmak üzere belirli aralıklarla güncellenir'. Uyumlu kabul edildi."
+    },
+    {
+      "page": 118,
+      "pdf_page": 126,
+      "note": "Metin 'Güncellenen yeni Kurallar 1 Ocak 2021 tarihinde yürürlüğe girecektir' diyor (kitap baskısı tarihine göre gelecek zaman). Aynen aktarıldı."
+    },
+    {
+      "page": 134,
+      "pdf_page": 142,
+      "note": "Araştır 2, 4, 5 yanıtlarındaki pratik öneriler (TDMK'ya e-posta, söylentiler, doğal beslenme) C032 kartına alındı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

@@ -1,0 +1,3950 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SSB2",
+    "title": "Spor ve Sağlık Bilimleri II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SSB2-B3",
+    "number": 3,
+    "title": "Sporda Beslenme II",
+    "pages": [
+      60,
+      80
+    ],
+    "pdf_pages": [
+      68,
+      88
+    ],
+    "keywords": [
+      "Bazal Metabolizma",
+      "Günlük Enerji",
+      "Besin Ögeleri",
+      "Antrenman Öncesi-Sırası-Sonrası Beslenme",
+      "Sıvı Elektrolit Dengesi",
+      "Sporcu İçecekleri",
+      "Vücut Yağ Oranı"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Sporcunun Enerji İhtiyacının Belirlenmesi",
+        "text": "Sporcunun enerji ihtiyacının belirlenmesi hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 2,
+        "title": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "text": "Enerji ihtiyacına uygun besin ögelerinin belirlenmesi hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 3,
+        "title": "Antrenman ve Müsabaka Beslenmesi",
+        "text": "Antrenman ve müsabaka beslenmesini açıklayabilme"
+      },
+      {
+        "id": 4,
+        "title": "Toparlanma Stratejileri ve Beslenmesi",
+        "text": "Toparlanma stratejileri ve beslenmesi hakkında bilgi sahibi olabilme"
+      },
+      {
+        "id": 5,
+        "title": "Sıvı Elektrolit Dengesi ve Sporcu İçecekleri",
+        "text": "Sıvı elektrolit dengesi ve sporcu içeceklerini açıklayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Kilo Kontrol ve Stratejileri",
+        "text": "Kilo kontrol ve stratejilerini açıklayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Sporcu Beslenmesine Giriş",
+      "content": "Sporcuların enerji ihtiyacını sporcunun **fiziksel aktivite seviyesi ve antrenman yüklenmeleri** belirler. **6 tane** besin ögesi vardır: karbonhidrat, protein, yağ, vitamin, mineral ve su. Sporcu enerji ihtiyacından daha az veya dengesiz beslenirse ilerleyen antrenman sürecinde hücresel toparlanma sağlayamaz ve sakatlıklar oluşur; besin alımı eksikliğinden oluşan sakatlıklar genellikle **kendini tekrarlar**. Fazla beslenme de zararlıdır: fazla alınan karbonhidrat, protein ve yağ vücutta **yağ olarak depolanır**. Yüksek vücut yağ oranı eklemlere binen yükü artırır ve sakatlık riskini **biyomekanik** olarak tetikler; ayrıca iç organ yağlanmasını ve genetik risk faktörlerini artırarak tansiyon, diyabet ve kardiyolojik hastalıkların daha erken yaşlarda ortaya çıkmasına neden olur.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "6 tane besin ögesi vardır. Bu ögeler karbonhidrat, protein, yağ, vitamin, mineral ve sudur."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Sporcunun Günlük Enerjisi ve Bileşenleri",
+      "content": "Sporcunun günlük enerjisi **bazal metabolizma enerjisi, günlük işler** için gerekli enerji ve antrenman yaparak harcanan enerjinin toplamıdır. Bu enerjinin hangi besin ögelerinden alınacağı antrenmanın çeşidine göre değişir: kuvvet antrenmanlarında **proteinle** beslenmenin önceliği vardır, dayanıklılık antrenmanlarında **karbonhidratla** beslenmenin artırılması gerekir. Bazal metabolizma enerjisi, vücudun işlevlerinin yerine getirilmesi için **fiziksel aktivite olmaksızın** kalp kası, solunum ve dolaşım, enzim ve endokrin ve sindirim sistemlerinin çalışması için gereken enerjidir. Bazal metabolizma enerjisinden daha az kkal ile beslenirsek **kas kaybederiz**; günlük alınacak **en düşük enerji** miktarı bazal metabolizma enerjisi kadar olmalıdır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Günlük olarak alınacak en düşük enerji miktarı bazal metabolizma enerjisi miktarı kadar olmalıdır."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Bazal Metabolizma Enerjisi Hesaplama Formülleri",
+      "content": "**WHO** (Dünya Sağlık Örgütü) pratik bazal metabolizma enerjisi formülü yetişkin, genç ve çocuk sporcular için kullanılabilir: erkek = vücut ağırlığı (kg) **x 24 x 1 kkal**; kadın = vücut ağırlığı (kg) **x 24 x 0,95 kkal**. Farklı yaş grupları için ayrı formüller de kullanılabilir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Erkek = Vücut ağırlığı (kg) X 24 x 1 kkal Kadın = Vücut ağırlığı (kg) X 24 x 0,95 kkal"
+      },
+      "table": {
+        "columns": [
+          "Yaş",
+          "Kadın",
+          "Erkek"
+        ],
+        "rows": [
+          [
+            "10-18 yaş",
+            "V.A. kg x 12,2 + 746",
+            "V.A. x 17,5 + 651"
+          ],
+          [
+            "18-30 yaş",
+            "V.A. kg x 14,7 + 496",
+            "V.A. x 15,3 + 679"
+          ],
+          [
+            "31-60 yaş",
+            "V.A. kg x 8,7 + 829",
+            "V.A. x 11,6 + 879"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Günlük ve Antrenman Enerji İhtiyacı Formülleri",
+      "content": "Günlük enerji harcaması aktivite düzeyine göre bazal metabolizma enerjisinin bir katsayıyla çarpılmasıyla hesaplanır: düşük aktivite (sedanter, gün boyu oturarak ve ayakta) **x 1,4**; orta düzeyde aktivite (düzenli hafif yürüme vb.) **x 1,7**; yüksek düzeyde aktivite (gün boyu fiziksel aktivite) **x 2,0**. Antrenman yaparak harcanan enerji (kkal) = vücut ağırlığı (kg) x spor branşı enerji tüketim yükü **sabit sayısı (4)** x antrenman süresi (saat). Antrenman yapılan gün enerji ihtiyacı = **günlük enerji ihtiyacı + antrenman** yaparak harcanan enerji.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Antrenman Yaparak Harcanan Enerji (kkal) = Vücut Ağırlığı (kg) x Spor Branşı Enerji Tüketim Yükü Sabit Sayısı (4) x Antrenman Yapma Süresi (Saat)"
+      }
+    },
+    {
+      "id": "C005",
+      "title": "Enerji İhtiyacı Hesaplama Örneği",
+      "content": "20 yaşında, 182 cm boyunda, 70 kg erkek sporcu orta düzey aktif olarak gününü geçirip 1,5 saat antrenman yapıyor. Bazal metabolizma enerjisi (WHO): 70 x 24 x 1 = **1680 kkal**; bu, günlük alınması gereken en düşük miktardır. Günlük enerji harcaması (orta düzey): 1680 x 1,7 = **2856 kkal**. Antrenman yaparak harcanan enerji: 70 x 4 x 1,5 = **420 kkal**. Antrenman yapılan gün enerji ihtiyacı: 2856 + 420 = **3276 kkal**.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Antrenman yapılan gün enerji ihtiyacı (kkal) = 2856 kkal + 420 kkal = 3276 kkal"
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Makro ve Mikro Besin Ögeleri",
+      "content": "Kkal değeri olarak enerji sağlayan **3 besin** ögesi vardır: karbonhidrat, protein ve yağ; bunlar makro besin ögeleri olarak adlandırılır ve günlük diyetle mikro besinlere göre daha fazla miktarda alınır. Mikro besin ögeleri **vitamin ve minerallerdir**. Su yaşam için elzemdir ve besin ögesi olarak kabul edilir. Makro besin ögelerinden günlük alınması gereken yüzdeler: karbonhidrat **%50-70**, protein **%15-22**, yağ **%10-30**. 1 g karbonhidrat 4 kkal, 1 g protein 4 kkal, 1 g yağ **9 kkal** enerji sağlar.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "1 g karbonhidrat 4 kkal, 1 g protein 4 kkal ve 1 g yağ 9 kkal enerji sağlar."
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Makro Besin Miktarı Hesaplama Örneği",
+      "content": "Antrenman yapılan gün enerji ihtiyacı 3276 kkal olan sporcu için makro besin aralıkları şöyle hesaplanır. Karbonhidrat %50: 1638 kkal / 4 = **409,5 g**; %70: 2293,2 kkal / 4 = 573,3 g. Protein %15: 491,4 kkal / 4 = **122,85 g**; %22: 720,72 kkal / 4 = 180,18 g. Yağ %10: 327,6 kkal / 9 = **36,4 g**; %30: 982,8 kkal / 9 = **109,2 g**.",
+      "category": "Sporda Beslenme",
+      "difficulty": "hard",
+      "priority": "detail",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "3.276 kkal x %50 = 1.638 kkal 1.638 kkal / 4 kkal = 409,5 g"
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Antrenmana Göre Makro Besin Seçimi",
+      "content": "Enerji ihtiyacına uygun makro besin ögeleri, antrenman planlamasında hangi biyomotor özelliği geliştirmek istiyorsak ona göre kullanılır; en yüksek ya da en düşük miktar antrene etmek istenen **biyomotor özelliğe** göre belirlenir. Dayanıklılık antrenmanı yapılacaksa **%60-70** oranında karbonhidrat almak bu özelliğin gelişmesine yardımcı olur. Kuvvet, patlayıcı güç, sürat ve çabukluk antrenmanı yapılacaksa **%18-22** oranında protein alımı kas kazanımı ve kuvvet artışı için yararlıdır. Antrenmanın özelliği **makro besin alım miktarını belirleyen** koşuldur; antrenmanın **süresi ve şiddeti** makro besinlerin kullanım miktarını belirler.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "Antrenmanın özelliği makro besin alım miktarını belirleyen koşuldur."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Karbonhidrat: Görevleri ve Depolanması",
+      "content": "Karbonhidrat kaslar için yakıt kaynağıdır; kasların gelişimini ve kendini yenilemesini sağlar. ATP üretiminde **hem aerobik hem anaerobik** ortamda kullanılan besin ögesidir ve enerji üretimi sonucunda **enflamasyonun** oluşumunu engeller. Karbonhidrat kanda glikoz, karaciğerde ve kasta glikojen olarak depolanır. 100 g'lık kas **13 g** karbonhidrat depolayabilirken antrene olmuş kas **30-32 g**, karbonhidrat yüklenmiş kas **35-40 g** karbonhidrat depolayabilir. Antrenmanda tüketilen karbonhidratın en hızlı şekilde yerine konması yorgunluğun oluşmasını önler ve sporcunun vücudunu tekrar antrenman yüküne hazırlar. Karbonhidratlar inanılanın aksine sporcunun vücut ağırlığını ve **yağ oranını artırmaz**; ancak vücut yağ oranı yüksekse yüksek karbonhidrat alımı antrenmanlarda yağın efektif kullanımını sınırlandırabilir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "100 g’lık kas 13 g karbonhidratı depolayabilirken, antrene olmuş kas ise 30-32 g, karbonhidrat yüklenmiş kas ise 35-40 g karbonhidratı depolayabilir."
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Basit ve Kompleks Karbonhidratlar",
+      "content": "Karbonhidrat basit ve birleşik formlarda bulunur. Basit karbonhidratlar **monosakkarit** (tek bağlı), disakkarit (çift bağlı) ve polisakkarit (çoklu bağlı) şeker molekülleridir; günlük alınması gereken karbonhidrat miktarının **en fazla %15'i** oranında alınmalıdır. Masa şekeri **sakkaroz**, süt şekeri laktoz, galaktoz ve fruktoz (meyve) basit şekerlerdir; çay şekeri, bal, pekmez ve tüm meyveler basit şekerdir. Bileşik (kompleks) karbonhidratlar günlük karbonhidrat miktarının **%85'i** oranında alınmalıdır; bitkilerde **nişasta** olarak bulunur. Bekleme süresi ve ısıya maruz kalma içeriklerini değiştirir: ısıyla olgunlaşan yiyeceklerde nişasta azalır, şeker artar. Patates, pirinç, bulgur ve unlu gıdalar (ekmek, makarna) **kompleks karbonhidratlardır**.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "Basit karbonhidratlar; günlük alınması gereken karbonhidrat miktarının en fazla %15’i oranında alınmalıdır."
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Glisemik İndeks",
+      "content": "**50 g karbonhidratın kana karışma hızına** glisemik indeks denir. Glisemik indeks şeker hastalarının az ya da çok salınan **insülin** hormonunun kontrolü için kullanılır; antrenmanda yüksek enerji tüketip bunu karbonhidrattan sağlayan sporcular için kullanılırsa tüketilen karbonhidrat en kısa sürede yerine konabilir. Ancak kan, karaciğer ve kasta depolanan karbonhidratın fazlası vücutta **yağ olarak depolanır**; fazla karbonhidrat alımı yağ oranını artırır ve yağlı beden kas ve eklemlere daha yüksek yükle yüklenme anlamına gelir. Glisemik indeksi düşük, orta ve yüksek besinlerle beslenerek performans en iyi durumda tutulabilir. Glisemik indeks yüksek **(100-60)**, orta **(60-41)** ve düşük (40 ve altı) olarak sınıflandırılır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "50 g karbonhidratın kana karışma hızına glisemik indeks denir."
+      },
+      "table": {
+        "columns": [
+          "Grup",
+          "Örnek besinler (glisemik indeks)"
+        ],
+        "rows": [
+          [
+            "Yüksek (100-60)",
+            "Glikoz 100, pirinç patlağı 87, mısır gevreği 81, haşlanmış patates 78, karpuz 76, beyaz ekmek 75, tam buğday ekmeği 74, haşlanmış beyaz pirinç 73, haşlanmış kahverengi pirinç 68, sakkaroz 65, patlamış mısır 65, haşlanmış kabak 64, patates kızartması 63, bal 61"
+          ],
+          [
+            "Orta (60-41)",
+            "Ananas 59, müsli 57, patates cipsi 56, konserve mısır 52, muz 51, mango 51, portakal suyu 50, çilek reçeli 49, beyaz makarna 49, tam buğday makarna 48, portakal 43, hurma 42, meyveli yoğurt 41, elma suyu 41"
+          ],
+          [
+            "Düşük (40 ve altı)",
+            "Bitter çikolata 40, tam yağlı süt 39, haşlanmış havuç 39, yağsız süt 37, elma 36, soya sütü 34, mercimek 32, nohut 28, soya fasulyesi 16, fruktoz 15"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Yağ ve Lipoproteinler",
+      "content": "Yağları enerji kaynağı olarak kullanmak **aerobik ortamda** enerji üretmek anlamına gelir. Elzem yağ asitlerinin yeterli alınması yağ metabolizması için, yağ alımı ise yağda çözünen vitaminlerin (**A-D-E-K**) kullanımı için önemlidir. Kalsiyum kas kasılması ve kemik dansitesi için **D vitamini** ile çalışır. **Omega-3** elzem yağ asitleri antrenman sonucu kas gelişimini sağlayan hormonların (testesteron, growth ve insülin) çalışmasını destekler. Lipoproteinler lipit ve proteinden oluşur ve hücrenin korunması için kanda bulunur. HDL'nin (yüksek yoğunluklu lipoprotein) kandaki yüksekliği **antrenmanlılık durumunu** belirtir ve **koroner kalp** hastalıkları riskinin azaldığını gösterir. LDL %25 protein, %50 kolesterol; VLDL %50 trigliserit, %10 protein, %20 kolesterol içerir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "HDL’nin kandaki yüksekliği, kişinin antrenmanlılık durumunu belirtir."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Yağ Alım Oranı ve Elzem Yağlar",
+      "content": "Yağ dokusunun artması kandaki yağ değerlerinin de artmasına neden olur; bu nedenle yağın fazla tüketimi sağlık açısından zararlıdır. Yağlar çok uzun süreli eforlardan sonra enerji üretmek için **en fazla %30**, **en az %10** oranında alınmalıdır; **yağda eriyen vitaminlerin** kullanımı için bu alt oran miktarında mutlaka yağ alınmalıdır. Elzem yağların kullanılma nedeni antrenman yüküne adaptasyon ve **sürantreneden korunmaktır**; bu katkıyla nörolojik olarak hücre yapısı ve sağlığı korunur.",
+      "category": "Sporda Beslenme",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Elzem yağların kullanılması nedeni; antrenman yüküne adaptasyon ve sürantreneden korunmaktır."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Protein ve Fazla Protein Alımının Etkileri",
+      "content": "Peptit bağlarla bağlanmış aminoasitlerden oluşan proteinler vücudun **yapı taşıdır**; büyüme, yeni dokuların oluşumu ve dokuların kendini yenilemesi görevlerini gerçekleştirir, besin maddelerinin hücre içi ve dışına geçişinde ve **kan yapımında** görevlidir. Protein strese maruz kalan kası **onarır ve yeniler**; protein yönünden zengin beslenmek değil, antrene olmuş kasın kendi işlevini tekrardan ve daha iyi gerçekleştirmesi sonucu kas gelişimi oluşur. Fazla alınan (emilemeyen) protein protein olarak depo edilemez, **yağ olarak depo edilir**.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Çünkü fazla alınan protein, daha doğrusu vücut tarafından emilemeyen protein, protein olarak depo edilemez. Yağ olarak depo edilir."
+      },
+      "list": [
+        "Su kaybı: Proteinlerin parçalanmasıyla oluşan atıklar (ürik asit gibi) böbrek ve idrar yoluyla atılır; protein fazla alınırsa su kaybı artar ve böbreklere aşırı yük biner",
+        "İdrarla kalsiyum atılımı: Fazla protein idrarla kalsiyum atılımını artırır; osteopeni (%30'dan az kemik erimesi) ve osteoporoz (%30'dan çok erime) oluşmasına neden olur",
+        "Yağlanma: Fazla protein yağ olarak depolanır; özellikle hayvansal proteinler doymuş yağ ve kolesterol nedeniyle kalp damar hastalığı yatkınlığını ve iç organ yağlanmasını artırır",
+        "Gut hastalığını tetikler: Fazla protein proteinin kullanılması fonksiyonunu bozar"
+      ]
+    },
+    {
+      "id": "C015",
+      "title": "Aminoasitler ve Protein İhtiyacı",
+      "content": "Proteinler gerekli ve gereksiz aminoasitler olarak sınıflandırılır. Vücut tarafından yapılamayıp dışarıdan alınması gereken **8 aminoasit** vardır; geriye kalan **12 aminoasit** vücut tarafından sentezlenebilir. Gerekli aminoasitler: lösin, izolösin, valin, triptofan, lizin, metionin, treonin, fenilalanin. Gereksiz aminoasitler: alanin, glutamin, glutamik asit, tirozin, arginin, asparagin, aspartik asit, sistin, glisin, prolin, serin, histidin. Sedanter yetişkinler vücut ağırlığının her kg'ı için **0,8 g**, yetişkin dayanıklılık sporcuları **1,2-1,4 g**, yetişkin kuvvet sporcuları **1,4-1,8 g** protein almalıdır. **16 yaşından küçük** sporcular sağlıklı büyüme ve gelişme için asla sentetik proteinleri (protein toz ve barları) kullanmamalıdır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Sedanterler yetişkinler vücut ağırlıklarının her kg’ı için 0,8 g, yetişkin dayanıklılık sporcuları vücut ağırlıklarının her kg’ı için1,2-1,4 g, yetişkin kuvvet sporcuları ise 1,4-1,8 g protein almalıdırlar."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Protein Kaynaklarının Emilimi",
+      "content": "Proteinlerin emilim miktarları kaynaklarına göre değişir. Yumurta proteini **%93-95** oranında vücut tarafından kullanılır. Hayvansal kaynaklı (et ve türevleri: balık, kırmızı et, beyaz et; süt ve türevleri: süt, yoğurt, kefir) proteinlerin %91-100'ü sindirilir ve **%75-80'i** vücutta protein olarak kullanılır. Bitkisel kaynaklı proteinlerin %79-90'ı sindirilir ve **%40'ı** vücutta protein olarak kullanılır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yumurta proteini; %93-95 oranında vücut tarafından kullanılır."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Porsiyon Düzenlemesi",
+      "content": "Porsiyon düzenlemesi, porsiyon yardımıyla besinlerin miktarında alınmasını sağlar. Dilim, **el ayası** büyüklüğünde ise 1 porsiyondur (25-30 g ekmek, 60 g et-köfte gibi). **İki tepeleme yemek kaşığı** 1 porsiyondur (yulaf, makarna, pirinç, sebze yemekleri). **Bir yumruk** büyüklüğü 1 porsiyondur (meyveler, sebzeler; taneli meyveler bir avuç içine sığan miktar). **Bir avuç** 1 porsiyondur (kuruyemişler). Bir yumurta ve bir su bardağı (**200 ml**) yoğurt, süt de 1 porsiyondur.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Dilim, el ayası büyüklüğündeyse1 porsiyondur; 25-30 g ekmek, 60 g et-köfte gibi"
+      },
+      "table": {
+        "columns": [
+          "Besin grubu",
+          "Günlük porsiyon"
+        ],
+        "rows": [
+          [
+            "Et ve baklagiller",
+            "3-4"
+          ],
+          [
+            "Süt",
+            "2-3"
+          ],
+          [
+            "Sebze",
+            "2-4"
+          ],
+          [
+            "Meyve",
+            "3-5"
+          ],
+          [
+            "Tahıl",
+            "8-10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C018",
+      "title": "Sindirim Sistemi ve Sindirim Zamanlaması",
+      "content": "Antrenman ve müsabaka öncesinde, sırasında ve sonrasında beslenmede besinlerin **sindirim zamanlaması** önemlidir. Sindirim sistemi ağız, farinks (yutak), özofagus (yemek borusu), mide, ince ve kalın bağırsaklar, rektum ve anal kanal şeklindeki tübüler yapı ile bununla ilişkili tükürük bezleri, safra kesesi, karaciğer ve pankreastan oluşur. Sindirim alınan gıdaların küçük emilebilir moleküllere kadar enzimlerle parçalanmasıdır; **emilim**, emilebilir hale gelmiş moleküllerin kan ve lenf sıvısına geçişi ve ince bağırsakların çalışmasıdır; **boşaltım**, emilemeyen gıda artıklarının depolanması ve anal yolla atılmasıdır (kalın bağırsakların çalışması).",
+      "category": "Sporda Beslenme",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Beslenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Antrenman ve müsabaka öncesinde, sırasında ve sonrasında beslenmede, besinlerin sindirim zamanlaması önemlidir."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Antrenman ve Müsabaka Öncesi Beslenme",
+      "content": "Egzersiz öncesi besinler reflü, kramp, diyare gibi sindirim rahatsızlıklarına yol açabilir; bu sporcudan sporcuya değişir. Antrenman ve müsabaka öncesi **bileşik karbonhidratlar yönünden yüksek**, protein ve yağ açısından düşük yiyeceklerle beslenmek doğrudur. Düşük ve orta glisemik indeksli bileşik karbonhidratlar antrenmandan **1-4 saat önce** **1-5 g/kg** olarak kullanılmalıdır. 4 saat önce kullanılan karbonhidratlar katı formda olabilirken 1 saat önceki karbonhidratların **1-2 g/kg ve sıvı** olması zamanında emilimi sağlar. Alınacak sıvıdaki karbonhidratın **%4-8** oranında ve **5-10 °C** serinlikte olması emilimi artırır. Bir saat önce kolay sindirilen, mide suyunu emen ve açlık hissini azaltan az miktarda bileşik karbonhidrat tercih edilmelidir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Düşük ve orta glisemik indeksli bileşik karbonhidratlar antrenmandan 1-4 saat önce kas ağırlığı başına 1-5 g/kg olarak kullanılmalıdır."
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Öncesinde Kaçınılması Gerekenler ve Örnek Öğün",
+      "content": "Antrenman ve müsabaka öncesinde **yüksek glisemik indeksli** karbonhidratlardan kaçınılmalıdır: insülin salınımını artırıp kan şekerini düşüren basit şekerler müsabaka ve antrenmandan **en az 45 dk önce** tüketilmelidir; amaç **hipoglisemiyi** önlemektir, aksi halde yorgunluk, baş dönmesi gibi tepkiler oluşabilir. Protein açısından yüksek ve **yağ içeren** besinler sindirim ve emilim açısından rahatsızlık verir. Örnek öğün: 3 dilim tam buğday ekmeği, 2 adet haşlanmış yumurta, 2 dilim peynir, 1 çorba kaşığı (3/4 tahin, 1/4 pekmez), 1 avuç kuru üzüm, 3 adet bütün ceviz ya da 10-15 adet badem, fındık.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "İnsülin salınışını artırıp kan şekerini düşüren basit şekerler, müsabaka ve antrenmandan en az 45 dk önce tüketilmelidir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Müsabaka İçin Karbonhidrat Yükleme",
+      "content": "Antrenman ve müsabaka öncesi beslenme yüksek karbonhidratlı, düşük yağlı ve uygun protein miktarı ile dengelenmelidir; önemli olan karbonhidratın alım miktarı değil, diğer besin ögeleriyle dengeli alınmasıdır. Günlük **%60-70** karbonhidrat alımı kronik glikojen tükenmesini önler. Vücudun her **1/2 kg'ı başına 4 g** karbonhidrat almak en iyi hedeftir. Diyetle karbonhidrat yükleme günde **350-500 g** karbonhidrat alımı ve müsabaka öncesi 3-4 gün **600 g** karbonhidrat alımı yapılarak uygulanır; bu diyet sonrası kastaki karbonhidrat **20 g/kg'dan 35 g/kg** düzeyine çıkar. Karbonhidrat yükleme kadar önemli olan bu süreçteki antrenman yüküdür: müsabakaya **3 hafta kala** yükü fazla antrenmanlar tamamlanmalı, 2 hafta kala antrenman şiddeti azaltılarak devam edilmelidir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Diyetle yapılan karbonhidrat yükleme yöntemi günde 350-500 g karbonhidrat alımı ve müsabaka öncesi 3-4 gün 600 g karbonhidrat alımı yapılarak uygulanır."
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Antrenman ve Müsabaka Sırasında Beslenme",
+      "content": "Süre ve yoğunluk özellikle karbonhidrat depolarını azaltır. Bir saatten uzun yoğun egzersizlerde veya 1 saati aşan yarışmalarda **30-60 g/saat** karbonhidrat tüketimi karbonhidrat oksidasyonunun sürdürülmesini ve yorgunluğun geciktirilmesini sağlar. Emilim süresi kısa olduğu için **sıvı veya jel** formundaki karbonhidratlar kullanılmalıdır. Egzersiz sırasında alınacak sıvı %4-8 karbonhidrat (glikoz, sükroz, maltodekstrin) ve sodyum (**0.5-0.7 g/L**) içermelidir. Sıcak havalarda su kaybını karşılamak için bu oranın **%2,5-4'e** indirilmesi, soğuk havalarda **%10'a** çıkarılması önerilir. Karbonhidratlı sıvı **5-8 °C**, serin olmalıdır; sıvının ısısı emilim miktarını artıran etkendir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sırasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bir saatten uzun süren yoğun egzersizler sırasında ya da müsabakaların 1 saatin üzerinde olduğu yarışma performanslarında 30-60 g/saat karbonhidrat tüketimi"
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Antrenman ve Müsabaka Sonrasında Beslenme",
+      "content": "Antrenman ve müsabaka sonrasında enerji kaynaklarının yenilenmesi ve toparlanma için özellikle **1-2 saat** sonrasındaki glikojen depolama hızı yüksektir; bu sürede 1-2 saatte **1 g/kg** karbonhidrat alımı tavsiye edilir. Bileşik karbonhidratların antrenman ve müsabakadan sonra günlük %50-70 seviyesine uyularak **8-10 g/kg** kadar alınması uygundur. Kas glikojeninin toparlanması **24 saatlik** süreçte büyük oranda tamamlanır. Su ve elektrolitlerin yerine konması da toparlanma için önemlidir; sıvı alımı ve kayıpları (ter, idrar) dengeli olmalıdır. Antrenman öncesi ve sonrası **tartı farkı** kaybedilen sıvı miktarı hakkında farkındalık sağlar. Sadece su alınırsa **sodyum konsantrasyonu azalır** ve idrarla sıvı atımı artar; bu nedenle sporcu içecekleri toparlanmaya katkıda bulunur.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sonrasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu sürede 1-2 saatte 1 g/kg karbonhidrat alımı tavsiye edilmektedir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Toparlanmada Karbonhidrat Stratejisi",
+      "content": "Terlemeyle özellikle sodyum ve potasyum kayıpları çok yüksektir. Toparlanmada kaslara iletilen karbonhidratın miktarından çok karbonhidrat depolarının **dolma süresi** önemlidir. Toparlanma için **ilk 30 dk** içinde yüksek glisemik indeksli/basit karbonhidratlı, **sonraki 2 saat** içinde düşük ve orta glisemik indeksli/bileşik karbonhidratlı beslenmek önemlidir. İlk 30 dakika içinde vücut ağırlığının kg'ı başına **0.7-1.5 g** karbonhidrat alınması önerilir. İlk 2 saatte ve sonraki her iki saatte **50 g** karbonhidrat alınması glikojen deposunun yenilenmesi için çok önemlidir; bu durumda kas glikojeni 24 saatte tam dolar, geciktirilir veya atlanırsa dolma süresi **72 saate** kadar uzar.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "İlk 30 dakika içinde vücut ağırlığının kg’ı başına 0.7-1.5 g karbonhidrat alınması önerilmektedir."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Toparlanmada Protein, BCAA ve Örnek Besinler",
+      "content": "Recovery, antrenmanın etkisiyle yıkıma uğramış kasın mevcut durumundan daha iyi duruma gelmesidir; **kazein, yumurta ve soya** proteini recovery için önemlidir, **whey protein** kasın hipertrofisi için kullanılır. BCAA (kısa zincirli aminoasitler) yıkılan kasın yeniden yapılanmasını sağlayan **valin, lösin ve izolösin** aminoasitleridir; kas proteininin **1/3'ünü** oluşturur. Yoğun egzersizlerde **glutamin ve alanin** kas dokusunun bozulmasını engeller ve glikojen tükendiğinde yakıt olarak kullanılabilir. Kas glikojeni **1,5-2 saatlik** egzersizle tamamen boşalabilir; hızlı doldurmak için ilk yarım saatte yüksek karbonhidratlı yiyecekler proteinli besinlerle beraber tüketilmelidir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "BCAA (kısa zincirli aminoasitler) antrenman yükü nedeniyle yıkılan kasın yeniden yapılanmasını sağlayan valin, lösin ve izolösin aminoasitleridir."
+      },
+      "list": [
+        "1 büyük boy muz ve 1 su bardağı süt",
+        "1 adet peynirli/tavuklu ya da ton balıklı sandviç ve 1 bardak meyve suyu",
+        "1 kase tahıl gevreği, 1 bardak süt ve 1 avuç kuru üzüm",
+        "3 adet kuru incir veya 4-5 adet hurma ve 1 su bardağı süt",
+        "1 dilim üzümlü ev yapımı kek ve 1 su bardağı süt",
+        "250 ml üzüm/elma suyu ve 1 dilim ev yapımı kek"
+      ]
+    },
+    {
+      "id": "C026",
+      "title": "Suyun Görevleri ve Vücut Su Oranları",
+      "content": "Su alınan besinlerin sindirimi, emilimi ve hücrelere taşınma metabolizması için kullanılır; besinleri kaslara taşır, atıkları uzaklaştırır; **vücut ısısının en önemli düzenleyicisidir**. Kas hücreleri yağ hücrelerine göre daha fazla su içerir; kasların **%72'si**, kanın **%80'i** sudan oluşur. Vücuttaki su miktarı yaşa ve cinsiyete göre %46-75 arasında değişir: kadınlarda **%53**, erkeklerde %50-55, çocuklarda **%75**. Çocuk sporcuların ter bezleri yeterince aktif çalışmaz; kıl köklerinde terleme gerçekleşir ve saç bölgesi terlemesi görülür; dayanıklılık performansı çocuklukta çok zordur, bu nedenle su tüketimi **daha sık aralıklarla** olmalıdır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Kasların %72’si, kanın %80’i sudan oluşur."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Dehidratasyon ve Sınıfları",
+      "content": "Egzersizin etkisiyle veya yeterli su alınmaması sebebiyle oluşan su ve elektrolit kayıplarına dehidratasyon denir; kaybedilen sıvı elektrolitlere göre **3 sınıfta** tanımlanır. **İzotonik** dehidratasyon: su ve tuz kaybı eşittir, hücre dışında sıvı kaybı vardır; en sık görülen şekildir; susuzluk, ağızda kuruluk ve gözlerde çökme belirtileridir. **Hipotonik** dehidratasyon: tuz kaybı sıvı kaybından daha çoktur; cilt kuru, gözler çöküktür, kas krampları, dikkat dağınıklığı ve uyku hâli görülür. **Hipertonik** dehidratasyon: kayıplar hücre içi sıvıdadır, toplam vücut suyu azalır. Akut dehidratasyon kısa süreli su kaybına bağlıdır; kronik dehidratasyon dokulardaki su açığının yerine konamamasıyla oluşur. Vücutta **%2'lik** sıvı kaybı performansta düşüklüğe, **%20'lik** sıvı kaybı yaşamın sonlanmasına yol açar.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Vücutta %2’lik sıvı kaybı performansta düşüklüğe, %20’lik sıvı kaybı ise yaşamın sonlanmasına yol açar."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Dehidratasyonun Etkileri ve Tuz Kaybı",
+      "content": "Ter vücut sıvılarına göre **hipotonik** (elektrolit yoğunluğu daha az) bir çözeltidir; terlemeyle elektrolit kaybına göre su kaybı daha fazladır, bu nedenle **vücut suyunu karşılamak** elektrolit kaybını karşılamaktan daha önemlidir. Sıcak ortamda uzun ve bol terlemeli çalışmada tuz (sodyum ve klor) kaybı olur. Genel olarak ter kaybının litresi başına **3 gram tuz** alınması önerilir; örneğin terle 2 kg kaybedilmişse fazladan **1 tatlı kaşığı** tuz yeterlidir. **Tuz hapı** gereksiz, hatta zararlıdır; fazla tuz sodyum-potasyum dengesini bozar ve **potasyum kaybını** artırır. Potasyum kaybı performansı azaltır; maden suyu, portakal suyu, domates suyu, çay, kakao, muz, kayısı, patates haşlaması, maydanoz ile karşılanabilir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Genel olarak ter kaybının litresi başına 3 gram tuz alınması önerilmektedir."
+      },
+      "list": [
+        "Kan hacmi azalır",
+        "Vücut iç ısısı (rektal ısı) artar",
+        "KAH artar, nabız yükselir",
+        "Koordinasyon kaybı oluşur",
+        "Çalışma süresi ve kapasitesi azalır",
+        "Performans bozulur",
+        "Bitkinlik, baş dönmesi görülür",
+        "Erken yorulma görülür"
+      ]
+    },
+    {
+      "id": "C029",
+      "title": "Sıvı Alım Önerileri",
+      "content": "Antrenman ve müsabakayı takiben yemeklere tuz eklemek, portakal ve domates suyu, tuzlu ve sodalı ayran, maden suyu, çay, meyve suları ve dengeli bir diyet terle kaybolan sıvı ve elektrolitleri karşılamaya yeterlidir. Yarışma sıcak ortamda yapılıyorsa yarışmadan **1-2 saat önce** bol su içilmesi önerilir; fazla su içmek her zaman tercih edilmeli, **azar azar, sık sık** içilmelidir. Sporcu her antrenmandan önce **tartılmalı**; böylece farklı ısı ve nem derecelerinde kaybettiği su miktarı ortaya çıkar ve rehidratasyon sağlanır. Amerikan Diyetetik Birliğinin tavsiyesi (1980): müsabakadan 4 saat önce **600 cc**, 30 dk önce **400-500 cc**, müsabaka sırasında 10-15 dakika aralıklarla **90-180 cc** su içilmesidir. Yeterli su içilip içilmediği tartılarak kontrol edilir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Amerikan Diyetetik Birliğinin tavsiyesi (1980) müsabakadan 4 saat önce 600 cc, müsabakadan 30 dk önce 400-500 cc, müsabaka sırasında 10-15 dakika aralıklarla 90-180 cc su içilmesidir."
+      }
+    },
+    {
+      "id": "C030",
+      "title": "Sporcu İçecekleri",
+      "content": "Sporcu içeceği midede fazla kalmamalı, **çabuk emilmelidir**. Karbonhidratlı içecekler sıvının mideden **boşalma zamanını uzatır**. Egzersizin başında glikoz solüsyonu verilirse insülin salınımı uyarılır, hipoglisemi çabuklaşır ve dehidratasyon artar. Yarışma sırasında verilecek sıvıya katılacak glikoz oranı **%5-8'i** geçmemelidir; glikoz yerine fruktoz yüksek miktarda (%12 ve üzeri) verilirse mide-bağırsak bozuklukları, kusma, ishal görülebilir. Meyve suyu verilecekse **pH'ı 6** civarında olmalıdır. Elektrolit olarak genellikle Na, Ca ve Mg bulunur; **Na özellikle** tercih edilir ve elektrolit katılması glikoz ve suyun emilimini kolaylaştırır. Egzersizin ilk 10-15 dakikasında plazmada volüm kaybı olur; izotonik tuz solüsyonu bu kaybı **%15** azaltabilir.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Yarışma sırasında verilecek sıvıya katılacak glikoz oranı %5-8’i geçmemelidir."
+      }
+    },
+    {
+      "id": "C031",
+      "title": "Sporcu İçeceklerinin İçeriği ve Kullanımı",
+      "content": "Sporcu içecekleri egzersiz süresince ve sonrasında sıvı ve enerjinin hızla yerine konmasını sağlar; karbonhidrat (%4-8), sodyum (**10-20 mmol/L**) ve potasyum (**3-5 mmol/L**) içerir. Özellikle sodyumun yerine konması önemlidir: **susama hissini** kontrol eder, idrara çıkma ile sıvı kaybını önler ve suyun vücutta kalmasını sağlar. Aşırı sıcak ve çok ter kaybedilen antrenmanlarda karbonhidrat konsantrasyonu azaltılmalı, soğuk havada artırılmalıdır. Egzersiz sonrası tartıyla belirlenen sıvı kaybının **%150'si** kadar sıvı ilk 1-2 saatte alınmalıdır. 250 ml'lik bir enerji içeceği **80 mg kafein** ve %9-10 karbonhidrat içerir; güç, sürat ve maksimal kuvvet antrenmanlarından önce kafein nedeniyle kardiyak sağlıksızlık riski olduğundan **kesinlikle kullanılmamalıdır**.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Sporcu içecekleri karbonhidrat (%4-8), sodyum (10-20 mmol/L) ve potasyum (3-5 mmol/L) içeren içeceklerdir."
+      }
+    },
+    {
+      "id": "C032",
+      "title": "Optimal Vücut Yağ Oranı ve Cinsiyet",
+      "content": "Optimal vücut yağ oranı sporcu kadınlarda **%10-18**, erkeklerde **%7-15** aralığındadır; özellikle kadınlarda %10'un altında yağ oranına sahip sporcular vardır. Düşük yağ oranı performansın maksimumda kullanılmasını sağlar; ancak aşırı antrenman ve aşırı kalori kısıtlaması yağ oranını sağlıksız düzeye düşürebilir. Kadınlarda yağ oranının düşüşü hormon seviyelerinin düşüşüne (menopozdaki östrojen eksikliğine benzer) ve **periyotların kısalmasına** neden olabilir; osteopeni, kalp hastalıkları yatkınlığı ve **üreyememe** gibi etkiler oluşturabilir. Erkeklerde yağ oranı kadınlara göre daha düşüktür; aynı egzersiz ve diyet programında erkekler **daha fazla yağ kaybeder**, çünkü protein sentezleme miktarları daha fazladır. Bir erkeğin yağ oranı **%3 ve altına** düşerse kas kaybetmeye başlar.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Optimal vücut ağırlığı, sporcu kadınlarda %10-18, erkeklerde ise %7-15 aralığındadır."
+      }
+    },
+    {
+      "id": "C033",
+      "title": "Vücut Yağ Oranı ve Hedef Ağırlık Formülleri",
+      "content": "Vücut yağ oranı ve beden kompozisyonunu belirlemek için mevcut vücut ağırlığı ve yağ yüzdesi kullanılır. Yağsız vücut ağırlığı (kas+kemik+su+mineraller vb.) = mevcut vücut ağırlığı - **mevcut yağ ağırlığı**. Hedeflenen vücut ağırlığı = yağsız vücut ağırlığı / **(1 - hedeflenen yağ yüzdesi)**; yüzde 0,… şeklinde yazılır (%15 ise 0,15). Hedef kilo kaybı = mevcut vücut ağırlığı - hedeflenen ağırlık. Vücut yağ kütlesi (kg) = **1,2 x BKİ** + 0,23 x yaş - 10,8 x cinsiyet - 5,4 (cinsiyet: **kadın 0, erkek 1**). BKİ = ağırlık / **boy²** (kg/m²).",
+      "category": "Sporda Beslenme",
+      "difficulty": "hard",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Vücut yağ kütlesi kg = 1,2 x (BMI) +(0,23x(yaş) –10,8x (cinsiyet)-5,4"
+      }
+    },
+    {
+      "id": "C034",
+      "title": "Kilo Kaybı Hesaplama Örneği",
+      "content": "70 kg, 182 cm, 20 yaşında erkek sporcunun yağ oranı hedefi %10'dur. BKİ = 70 / (1,82 x 1,82) = **21,15** kg/m². Vücut yağ kütlesi = (1,2 x 21,15) + (0,23 x 20) - (10,8 x 1) - 5,4 = **13,78 kg**; yağsız beden kütlesi = 70 - 13,78 = 56,22 kg. Hedeflenen vücut ağırlığı = yağsız vücut ağırlığı / (1 - 0,10) = **62,47 kg**; kaybetmesi gereken ağırlık 70 - 62,47 = 7,53 kg'dır. **7.000 kkal = 1 kg**'dır. Antrenmanlarda yaklaşık 250-500 kkal harcanır; 7 gün antrenman yapılırsa 3.500 kkal, yani haftada **0,5 kg** kaybedilebilir. Antrenman kas kütlesini artırdığı için metabolik hızı da artırır. Sağlıklı kilo kaybı için hazırlık devresinde haftalık 7.000 kkal iş yükü ve kalori alımı ayarlanarak sporcu **7,5 haftada** hedeflenen ağırlığa ulaşır.",
+      "category": "Sporda Beslenme",
+      "difficulty": "hard",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Vücut ağırlığını azaltmak için kkal harcamam gerekir. 7.000 kkal= 1 kg’dır."
+      }
+    },
+    {
+      "id": "C035",
+      "title": "Özet: Glisemik İndeks ve Zamanlama",
+      "content": "Glisemik indeksi **orta ve düşük** karbonhidratlar antrenman ve müsabaka öncesi, glisemik indeksi **yüksek karbonhidratlar antrenman ve müsabaka sırası**, glisemik indeksi yüksek ve orta karbonhidratlar antrenman ve müsabaka sonrasında kullanılmalıdır. Toparlanmanın hızlı olması için glisemik indeksi yüksek karbonhidratlar antrenman ve müsabakadan **hemen sonra** alınmalıdır; dokuların onarımı için protein alımı da önemlidir. Karbonhidrat içeriği proteinin dokulara **daha hızlı iletilmesini** sağlar.",
+      "category": "Sporda Beslenme",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Beslenmesi",
+        "page": 76,
+        "pdf_page": 84,
+        "quote": "Glisemik indeksi orta ve düşük karbonhidratlar antrenman ve müsabaka öncesi, glisemik indeksi yüksek karbonhidratlar antrenman ve müsabaka sırası, glisemik indeksi yüksek ve orta karbonhidratlar antrenman ve müsabaka sonrasında kullanılmalıdır."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SSB2-B3-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi altı besin ögesinden biri değildir?",
+      "options": {
+        "A": "Vitamin",
+        "B": "Lif",
+        "C": "Karbonhidrat",
+        "D": "Mineral",
+        "E": "Su"
+      },
+      "correct_answer": "B",
+      "explanation": "Altı besin ögesi **karbonhidrat, protein, yağ, vitamin, mineral ve su**dur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "6 tane besin ögesi vardır. Bu ögeler karbonhidrat, protein, yağ, vitamin, mineral ve sudur."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların enerji ihtiyacını ne belirler?",
+      "options": {
+        "A": "Yalnızca boy uzunluğu",
+        "B": "Branş federasyonu",
+        "C": "Fiziksel aktivite seviyesi ve antrenman yüklenmeleri",
+        "D": "Göz rengi",
+        "E": "Yalnızca yaş"
+      },
+      "correct_answer": "C",
+      "explanation": "Enerji ihtiyacını **fiziksel aktivite seviyesi ve antrenman yüklenmeleri** belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Sporcuların enerji ihtiyacını; sporcunun fiziksel aktivite seviyesi ve antrenman yüklenmeleri belirler."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q003",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Fazla beslenme ve yüksek vücut yağ oranıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Fazla protein yalnızca kas olarak depolanır",
+        "B": "Fazla beslenme genetik risk faktörlerini azaltır",
+        "C": "Fazla alınan karbonhidrat, protein ve yağ yağ olarak depolanır; yüksek yağ oranı eklem yükünü artırıp sakatlık riskini tetikler",
+        "D": "Yüksek yağ oranı sakatlık riskini azaltır",
+        "E": "Fazla beslenme sporcu için zararsızdır"
+      },
+      "correct_answer": "C",
+      "explanation": "Fazla alınan besinler **yağ olarak depolanır**; yüksek yağ oranı sakatlık riskini **biyomekanik** olarak tetikler.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Giriş",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Vücudun yağ oranının yüksek olması ise eklemlere binen yükü artırır ve sakatlık riskini biyomekanik olarak tetikler."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Günlük alınacak en düşük enerji miktarı ne kadar olmalıdır?",
+      "options": {
+        "A": "Antrenman yapılan gün enerjisinin iki katı",
+        "B": "Bazal metabolizma enerjisi kadar",
+        "C": "1000 kkal",
+        "D": "Antrenmanla harcanan enerji kadar",
+        "E": "Günlük enerji ihtiyacının yarısı kadar"
+      },
+      "correct_answer": "B",
+      "explanation": "Günlük alınacak **en düşük enerji** bazal metabolizma enerjisi kadardır; daha azıyla beslenirsek **kas kaybederiz**.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Günlük olarak alınacak en düşük enerji miktarı bazal metabolizma enerjisi miktarı kadar olmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kuvvet ve dayanıklılık antrenmanlarında beslenme önceliği hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Antrenman türü beslenmeyi etkilemez",
+        "B": "Kuvvette karbonhidrat, dayanıklılıkta protein önceliklidir",
+        "C": "Her ikisinde de yalnızca yağ önceliklidir",
+        "D": "Kuvvette protein önceliklidir, dayanıklılıkta karbonhidrat artırılmalıdır",
+        "E": "Kuvvette yağ, dayanıklılıkta protein önceliklidir"
+      },
+      "correct_answer": "D",
+      "explanation": "Kuvvet antrenmanında **protein**, dayanıklılıkta **karbonhidrat** öne çıkar.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Yani kuvvet antrenmanları yapılırken proteinle beslenmenin önceliği varken dayanıklılık antrenmanları sırasında karbonhidratla beslenmenin artırılması gereklidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q006",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun günlük enerjisini oluşturan bileşenler hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Bazal metabolizma enerjisi, günlük işler için enerji ve antrenmanla harcanan enerji",
+        "B": "Karbonhidrat, protein ve yağ enerjisi",
+        "C": "Yalnızca bazal metabolizma enerjisi",
+        "D": "Aerobik ve anaerobik enerji",
+        "E": "Uyku, beslenme ve dinlenme enerjisi"
+      },
+      "correct_answer": "A",
+      "explanation": "Günlük enerji **bazal metabolizma enerjisi, günlük işler** ve antrenman enerjisinin toplamıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Sporcunun günlük enerjisi; bazal metabolizma enerjisi, günlük işler için gerekli enerji ve antrenman yaparak harcanan enerjinin toplamıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q007",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "WHO pratik bazal metabolizma formülüne göre 60 kg ağırlığındaki bir kadın sporcunun bazal metabolizma enerjisi kaç kkal'dir?",
+      "options": {
+        "A": "1368",
+        "B": "1200",
+        "C": "1296",
+        "D": "1500",
+        "E": "1440"
+      },
+      "correct_answer": "A",
+      "explanation": "Kadın: vücut ağırlığı **x 24 x 0,95 kkal** → 60 x 24 x 0,95 = 1368 kkal. (Sayılar uygulama örneğidir.)",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Erkek = Vücut ağırlığı (kg) X 24 x 1 kkal"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q008",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yaşa göre bazal metabolizma formüllerinde 18-30 yaş erkek için formül hangisidir?",
+      "options": {
+        "A": "V.A. kg x 12,2 + 746",
+        "B": "V.A. x 15,3 + 679",
+        "C": "V.A. x 17,5 + 651",
+        "D": "V.A. x 11,6 + 879",
+        "E": "V.A. kg x 14,7 + 496"
+      },
+      "correct_answer": "B",
+      "explanation": "18-30 yaş erkek formülü **V.A. x 15,3 + 679**'dur.",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 61,
+        "pdf_page": 69,
+        "quote": "Bazal metabolizma enerjisi hesaplama formülleri.",
+        "figure_or_table": "Tablo 3.1"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q009",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gün boyunca düzenli hafif yürüme yapan orta düzeyde aktif biri için günlük enerji harcaması bazal metabolizma enerjisinin kaç katıdır?",
+      "options": {
+        "A": "1,0",
+        "B": "1,4",
+        "C": "2,5",
+        "D": "1,7",
+        "E": "2,0"
+      },
+      "correct_answer": "D",
+      "explanation": "Düşük aktivite **x 1,4**, orta düzey **x 1,7**, yüksek düzey **x 2,0**'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Orta düzeyde Aktivite: gün boyunca düzenli hafif yürüme ve benzeri aktiviteler yapanlar için hesaplama; Günlük Enerji Harcaması (kkal) = Bazal Metabolizma Enerjisi x 1,7"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q010",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "80 kg ağırlığındaki bir sporcunun 2 saatlik antrenmanda harcadığı enerji formüle göre kaç kkal'dir?",
+      "options": {
+        "A": "1280",
+        "B": "640",
+        "C": "960",
+        "D": "320",
+        "E": "160"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenmanla harcanan enerji = ağırlık x **sabit sayı (4)** x süre → 80 x 4 x 2 = 640 kkal. (Sayılar uygulama örneğidir.)",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Antrenman Yaparak Harcanan Enerji (kkal) = Vücut Ağırlığı (kg) x Spor Branşı Enerji Tüketim Yükü Sabit Sayısı (4) x Antrenman Yapma Süresi (Saat)"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q011",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "20 yaşında, 70 kg, orta düzey aktif ve günde 1,5 saat antrenman yapan erkek sporcunun antrenman yapılan gün enerji ihtiyacı kaç kkal'dir?",
+      "options": {
+        "A": "3696",
+        "B": "3276",
+        "C": "1680",
+        "D": "2856",
+        "E": "420"
+      },
+      "correct_answer": "B",
+      "explanation": "Bazal 1680 x 1,7 = 2856; antrenman 70 x 4 x 1,5 = 420; toplam **3276 kkal**.",
+      "difficulty": "hard",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Antrenman yapılan gün enerji ihtiyacı (kkal) = 2856 kkal + 420 kkal = 3276 kkal"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q012",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "70 kg erkek sporcunun WHO formülüne göre günlük alması gereken en düşük enerji miktarı kaç kkal'dir?",
+      "options": {
+        "A": "1400",
+        "B": "1596",
+        "C": "1680",
+        "D": "3276",
+        "E": "2856"
+      },
+      "correct_answer": "C",
+      "explanation": "En düşük miktar bazal metabolizma enerjisidir: 70 x 24 x 1 = **1680 kkal**.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Bazal Metabolizma Enerjisi kkal = 70 kg x 24 x 1 kkal = 1680 kkal"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q013",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "1 g yağın sağladığı enerji kaç kkal'dir?",
+      "options": {
+        "A": "12",
+        "B": "7",
+        "C": "4",
+        "D": "2",
+        "E": "9"
+      },
+      "correct_answer": "E",
+      "explanation": "1 g karbonhidrat ve protein 4 kkal, 1 g yağ **9 kkal** sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "1 g karbonhidrat 4 kkal, 1 g protein 4 kkal ve 1 g yağ 9 kkal enerji sağlar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q014",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Mikro besin ögeleri hangileridir?",
+      "options": {
+        "A": "Karbonhidrat ve protein",
+        "B": "Protein ve yağ",
+        "C": "Yağ ve su",
+        "D": "Vitamin ve mineraller",
+        "E": "Karbonhidrat ve su"
+      },
+      "correct_answer": "D",
+      "explanation": "Mikro besin ögeleri **vitamin ve minerallerdir**; makro besinler karbonhidrat, protein ve yağdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "Mikro besin ögeleri ise vitamin ve minerallerdir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q015",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Makro besin ögelerinden günlük alınması gereken protein oranı ne kadardır?",
+      "options": {
+        "A": "%15-22",
+        "B": "%50-70",
+        "C": "%10-30",
+        "D": "%30-40",
+        "E": "%5-10"
+      },
+      "correct_answer": "A",
+      "explanation": "Protein **%15-22**, karbonhidrat %50-70, yağ %10-30 oranında alınmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 62,
+        "pdf_page": 70,
+        "quote": "karbonhidratlar % 50-70, proteinler % 15-22 ve yağlar %10-30."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q016",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman günü enerji ihtiyacı 3276 kkal olan sporcu için yağdan alınabilecek en fazla miktar kaç gramdır?",
+      "options": {
+        "A": "982,8 g",
+        "B": "180,18 g",
+        "C": "109,2 g",
+        "D": "327,6 g",
+        "E": "36,4 g"
+      },
+      "correct_answer": "C",
+      "explanation": "Yağ en fazla %30: 3276 x 0,30 = 982,8 kkal; 982,8 / 9 = **109,2 g**.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "3.276 kkal x %30 = 982,8 kkal 982,8 kkal / 9 kkal = 109,2 g"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q017",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman günü enerji ihtiyacı 3276 kkal olan sporcu için en az protein miktarı kaç gramdır?",
+      "options": {
+        "A": "36,4 g",
+        "B": "409,5 g",
+        "C": "491,4 g",
+        "D": "180,18 g",
+        "E": "122,85 g"
+      },
+      "correct_answer": "E",
+      "explanation": "Protein en az %15: 491,4 kkal / 4 = **122,85 g**.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Besinlerin Enerji İçerikleri",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "3.276 kkal x %15 = 491,4 kkal 491,4 kkal / 4 kkal =122,85 g"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q018",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Dayanıklılık antrenmanı yapılacaksa karbonhidrat alım oranı ne olmalıdır?",
+      "options": {
+        "A": "%60-70",
+        "B": "%10-30",
+        "C": "%30-40",
+        "D": "%80-90",
+        "E": "%18-22"
+      },
+      "correct_answer": "A",
+      "explanation": "Dayanıklılık antrenmanında **%60-70** karbonhidrat alınması önerilir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "Örneğin dayanıklılık antrenmanı yapılacaksa yüzdelik olarak karbonhidrat alımının yüksek olması, yani %60-70 oranında karbonhidrat almamız"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q019",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kuvvet, patlayıcı güç, sürat ve çabukluk antrenmanlarında önerilen protein alım oranı nedir?",
+      "options": {
+        "A": "%5-10",
+        "B": "%10-15",
+        "C": "%50-70",
+        "D": "%18-22",
+        "E": "%30-40"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu antrenmanlarda **%18-22** protein alımı yararlıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "yüzdelik olarak %18-22 oranında protein alımı, kas kazanımı ve kuvvetin artması için yararlı olacaktır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q020",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Makro besin alım miktarını belirleyen koşul nedir?",
+      "options": {
+        "A": "Sporcunun boyu",
+        "B": "Sporcunun cinsiyeti",
+        "C": "Mevsim",
+        "D": "Antrenmanın özelliği",
+        "E": "Günün saati"
+      },
+      "correct_answer": "D",
+      "explanation": "**Antrenmanın özelliği** makro besin alım miktarını belirler; süresi ve şiddeti kullanım miktarını belirler.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 63,
+        "pdf_page": 71,
+        "quote": "Antrenmanın özelliği makro besin alım miktarını belirleyen koşuldur."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q021",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "100 g'lık antrene olmuş kas ne kadar karbonhidrat depolayabilir?",
+      "options": {
+        "A": "35-40 g",
+        "B": "5-8 g",
+        "C": "50-60 g",
+        "D": "13 g",
+        "E": "30-32 g"
+      },
+      "correct_answer": "E",
+      "explanation": "Normal kas 13 g, **antrene kas 30-32 g**, karbonhidrat yüklenmiş kas 35-40 g depolar.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "100 g’lık kas 13 g karbonhidratı depolayabilirken, antrene olmuş kas ise 30-32 g, karbonhidrat yüklenmiş kas ise 35-40 g karbonhidratı depolayabilir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q022",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Karbonhidratlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Enerji üretimi sonucunda enflamasyonun oluşumunu engeller",
+        "B": "Kanda glikoz, karaciğer ve kasta glikojen olarak depolanır",
+        "C": "Kaslar için yakıt kaynağıdır",
+        "D": "Karbonhidratlar sporcunun vücut ağırlığını ve yağ oranını her durumda artırır",
+        "E": "ATP üretiminde hem aerobik hem anaerobik ortamda kullanılır"
+      },
+      "correct_answer": "D",
+      "explanation": "Karbonhidratlar inanılanın aksine **yağ oranını artırmaz**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "Karbonhidratlar aslında inanılanın aksine sporcumuzun vücut ağırlığını, yağ oranını artırmaz."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q023",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Günlük karbonhidrat miktarının basit ve kompleks karbonhidratlardan dağılımı nasıl olmalıdır?",
+      "options": {
+        "A": "Basit en fazla %15, kompleks %85",
+        "B": "Basit %30, kompleks %70",
+        "C": "Basit %50, kompleks %50",
+        "D": "Basit %85, kompleks %15",
+        "E": "Yalnızca basit karbonhidrat"
+      },
+      "correct_answer": "A",
+      "explanation": "Basit karbonhidrat **en fazla %15**, kompleks **%85** oranında alınmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "Basit karbonhidratlar; günlük alınması gereken karbonhidrat miktarının en fazla %15’i oranında alınmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q024",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi kompleks karbonhidrattır?",
+      "options": {
+        "A": "Bal",
+        "B": "Bulgur",
+        "C": "Pekmez",
+        "D": "Fruktoz",
+        "E": "Sakkaroz"
+      },
+      "correct_answer": "B",
+      "explanation": "Patates, pirinç, **bulgur** ve unlu gıdalar kompleks karbonhidratlardır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "Patates, pirinç, bulgur, unlu gıdalar (ekmek, makarna gibi) kompleks karbonhidratlardır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q025",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Isıya maruz kalarak olgunlaşan karbonhidratlı yiyeceklerde ne olur?",
+      "options": {
+        "A": "Nişasta azalır, şeker artar",
+        "B": "Yağ miktarı artar",
+        "C": "Nişasta artar, şeker azalır",
+        "D": "Protein miktarı artar",
+        "E": "Hiçbir değişiklik olmaz"
+      },
+      "correct_answer": "A",
+      "explanation": "Isıyla olgunlaşan yiyeceklerde **nişasta azalır, şeker artar**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "Örneğin ısıya maruz kalarak olgunlaşan karbonhidratlı yiyeceklerde nişasta miktarı azalır, şeker miktarı artar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q026",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "50 g karbonhidratın kana karışma hızına ne ad verilir?",
+      "options": {
+        "A": "Beden kitle indeksi",
+        "B": "Oksijen borcu",
+        "C": "Glisemik indeks",
+        "D": "Bazal metabolizma",
+        "E": "İnsülin direnci"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu tanım **glisemik indeks**e aittir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 64,
+        "pdf_page": 72,
+        "quote": "50 g karbonhidratın kana karışma hızına glisemik indeks denir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q027",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdaki besinlerden hangisi düşük glisemik indeksli karbonhidratlar grubundadır?",
+      "options": {
+        "A": "Pirinç patlağı",
+        "B": "Beyaz ekmek",
+        "C": "Bal",
+        "D": "Haşlanmış patates",
+        "E": "Mercimek"
+      },
+      "correct_answer": "E",
+      "explanation": "**Mercimek** (32) düşük, diğerleri yüksek glisemik indekslidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Karbonhidratların Glisemik İndeks Tablosu.",
+        "figure_or_table": "Tablo 3.2"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q028",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdaki besinlerden hangisi orta glisemik indeksli (60-41) karbonhidratlar grubundadır?",
+      "options": {
+        "A": "Muz",
+        "B": "Fruktoz",
+        "C": "Karpuz",
+        "D": "Glikoz",
+        "E": "Nohut"
+      },
+      "correct_answer": "A",
+      "explanation": "**Muz** (51) orta glisemik indekslidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Karbonhidratların Glisemik İndeks Tablosu.",
+        "figure_or_table": "Tablo 3.2"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q029",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Glisemik indeks tablosunda en düşük değere sahip besin hangisidir?",
+      "options": {
+        "A": "Elma",
+        "B": "Nohut",
+        "C": "Glikoz",
+        "D": "Soya fasulyesi",
+        "E": "Fruktoz"
+      },
+      "correct_answer": "E",
+      "explanation": "En düşük değer **fruktoz** (15), en yüksek değer glikozdur (100).",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Karbonhidratların Glisemik İndeks Tablosu.",
+        "figure_or_table": "Tablo 3.2"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q030",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yağda çözünen vitaminler hangileridir?",
+      "options": {
+        "A": "B1, B6, B12",
+        "B": "B, C",
+        "C": "C, D, K",
+        "D": "A, B, C",
+        "E": "A, D, E, K"
+      },
+      "correct_answer": "E",
+      "explanation": "Yağda çözünen vitaminler **A-D-E-K**'dir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Yağda çözünen vitaminler A-D-E-K vitaminleridir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q031",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kandaki yüksekliği kişinin antrenmanlılık durumunu belirten ve koroner kalp hastalığı riskinin azaldığını gösteren lipoprotein hangisidir?",
+      "options": {
+        "A": "VLDL",
+        "B": "Trigliserit",
+        "C": "HDL",
+        "D": "LDL",
+        "E": "Kolesterol"
+      },
+      "correct_answer": "C",
+      "explanation": "**HDL**'nin yüksekliği **antrenmanlılık durumunu** belirtir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "HDL’nin kandaki yüksekliği, kişinin antrenmanlılık durumunu belirtir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q032",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman sonucunda kas gelişimini sağlayan hormonların çalışmasını destekleyen yağ asitleri hangileridir?",
+      "options": {
+        "A": "Kolesterol",
+        "B": "Doymuş yağ asitleri",
+        "C": "Trans yağ asitleri",
+        "D": "Omega-3 elzem yağ asitleri",
+        "E": "VLDL"
+      },
+      "correct_answer": "D",
+      "explanation": "**Omega-3** elzem yağ asitleri testosteron, growth ve insülinin çalışmasını destekler.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Özellikle antrenman sonucunda kas gelişimi sağlayan hormonların (testesteron, growth ve insülin) çalışmasını, omega-3 elzem yağ asitleri destekler."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q033",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kalsiyum kas kasılması ve kemik dansitesinin sağlanması için hangi vitaminle birlikte çalışır?",
+      "options": {
+        "A": "K vitamini",
+        "B": "B12 vitamini",
+        "C": "C vitamini",
+        "D": "D vitamini",
+        "E": "A vitamini"
+      },
+      "correct_answer": "D",
+      "explanation": "Kalsiyum **D vitamini** ile çalışır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 65,
+        "pdf_page": 73,
+        "quote": "Kalsiyum kas kasılması ve kemik dansitesinin sağlanması için D vitamini ile çalışır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q034",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Elzem yağların kullanılma nedeni nedir?",
+      "options": {
+        "A": "Kafein etkisini artırmak",
+        "B": "Kas glikojenini doldurmak",
+        "C": "Vücut ağırlığını hızla artırmak",
+        "D": "Su kaybını önlemek",
+        "E": "Antrenman yüküne adaptasyon ve sürantreneden korunmak"
+      },
+      "correct_answer": "E",
+      "explanation": "Elzem yağlar **antrenman yüküne adaptasyon** ve **sürantreneden korunmak** için kullanılır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Elzem yağların kullanılması nedeni; antrenman yüküne adaptasyon ve sürantreneden korunmaktır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q035",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yağ alımıyla ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Yağ dokusunun artması kandaki yağ değerlerini düşürür",
+        "B": "Yağ alımı tamamen kesilmelidir",
+        "C": "En fazla %30, en az %10 oranında alınmalıdır; yağda eriyen vitaminler için alt oranda mutlaka yağ alınmalıdır",
+        "D": "Yağlar yalnızca anaerobik ortamda enerji üretir",
+        "E": "En az %40 oranında alınmalıdır"
+      },
+      "correct_answer": "C",
+      "explanation": "Yağ **en fazla %30, en az %10** alınmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Yağlar çok uzun süreli eforlardan sonra enerji üretmek için en fazla %30 oranında, en az olarak da %10 oranında alınmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q036",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Vücut tarafından emilemeyen fazla protein nasıl depo edilir?",
+      "options": {
+        "A": "Protein olarak",
+        "B": "Kas olarak",
+        "C": "Hiç depolanmaz, tamamen idrarla atılır",
+        "D": "Yağ olarak",
+        "E": "Glikojen olarak"
+      },
+      "correct_answer": "D",
+      "explanation": "Fazla protein protein olarak depo edilemez, **yağ olarak** depo edilir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Çünkü fazla alınan protein, daha doğrusu vücut tarafından emilemeyen protein, protein olarak depo edilemez. Yağ olarak depo edilir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q037",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi fazla protein alımının olumsuz etkilerinden biri değildir?",
+      "options": {
+        "A": "Yağlanma",
+        "B": "Gut hastalığını tetiklemesi",
+        "C": "Su kaybı",
+        "D": "Kemik dansitesinin artması",
+        "E": "İdrarla kalsiyum atılımı"
+      },
+      "correct_answer": "D",
+      "explanation": "Fazla protein **su kaybı**, idrarla kalsiyum atılımı (osteopeni-osteoporoz), yağlanma ve gut hastalığına yol açar.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Fazla protein alımı idrarla kalsiyum atılımını artırır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q038",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "%30 oranından az kemik erimesi başlangıcına ne ad verilir?",
+      "options": {
+        "A": "Anemi",
+        "B": "Dehidratasyon",
+        "C": "Osteoporoz",
+        "D": "Gut",
+        "E": "Osteopeni"
+      },
+      "correct_answer": "E",
+      "explanation": "%30'dan az erime **osteopeni**, %30'dan çok erime **osteoporoz**dur.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Osteopeni (%30 oranından az kemik erimesi başlangıcı, kemik dansitesi eksikliği) ve osteoporozun (%30 oranından çok erime, kemik erimesi oluşmuş durum)"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q039",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yetişkin kuvvet sporcuları vücut ağırlığının her kg'ı için ne kadar protein almalıdır?",
+      "options": {
+        "A": "2,5-3,0 g",
+        "B": "1,4-1,8 g",
+        "C": "0,8 g",
+        "D": "1,2-1,4 g",
+        "E": "0,4-0,6 g"
+      },
+      "correct_answer": "B",
+      "explanation": "Sedanter **0,8 g**, dayanıklılık **1,2-1,4 g**, kuvvet sporcusu **1,4-1,8 g**/kg protein almalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Sedanterler yetişkinler vücut ağırlıklarının her kg’ı için 0,8 g, yetişkin dayanıklılık sporcuları vücut ağırlıklarının her kg’ı için1,2-1,4 g, yetişkin kuvvet sporcuları ise 1,4-1,8 g protein almalıdırlar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q040",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sağlıklı büyüme ve gelişme için hangi yaşın altındaki sporcular asla sentetik protein (protein toz ve barları) kullanmamalıdır?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "16",
+        "D": "21",
+        "E": "14"
+      },
+      "correct_answer": "C",
+      "explanation": "**16 yaşından küçük** sporcular sentetik protein kullanmamalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "16 yaşından küçük sporcular, sağlıklı büyüme ve gelişme için asla sentetik proteinleri yani protein toz ve barlarını kullanmamalıdırlar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q041",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aşağıdakilerden hangisi vücut tarafından yapılamayan, dışarıdan alınması gereken (gerekli) aminoasitlerden biridir?",
+      "options": {
+        "A": "Glisin",
+        "B": "Glutamin",
+        "C": "Alanin",
+        "D": "Triptofan",
+        "E": "Prolin"
+      },
+      "correct_answer": "D",
+      "explanation": "**Triptofan** gerekli aminoasittir; alanin, glutamin, glisin, prolin gereksizdir.",
+      "difficulty": "hard",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Gerekli Amino Asitler: Lösin, İzolösin, Valin, Triptofan, Lizin, Metionin, Treonin, Fenilalanin"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q042",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Vücut tarafından yapılamayıp dışarıdan alınması gereken ve vücutta sentezlenebilen aminoasit sayıları hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "8 dışarıdan alınır, 12 vücutta sentezlenir",
+        "B": "Hepsi vücutta sentezlenir",
+        "C": "12 dışarıdan alınır, 8 vücutta sentezlenir",
+        "D": "10 ve 10",
+        "E": "20 dışarıdan alınır"
+      },
+      "correct_answer": "A",
+      "explanation": "**8** aminoasit dışarıdan alınmalı, **12** aminoasit vücutta sentezlenebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 66,
+        "pdf_page": 74,
+        "quote": "Gereksiz 8 amino asit, vücut tarafından yapılamaz, bu yüzden dışarıdan alınmalıdır. Geriye kalan 12 aminoasit ise gerekli aminoasitler yoluyla vücut tarafından sentezlenebilir."
+      },
+      "flags": [
+        "Metin bu cümlede 'Gereksiz 8 amino asit, vücut tarafından yapılamaz' diyor, ancak hemen sonra 8 aminoasidi (lösin, izolösin...) 'Gerekli Amino Asitler' başlığıyla veriyor. Sayılar (8 ve 12) tutarlı, adlandırma baskı hatası olarak değerlendirildi."
+      ]
+    },
+    {
+      "id": "SSB2-B3-Q043",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bitkisel kaynaklı proteinlerin yüzde kaçı vücutta protein olarak kullanılır?",
+      "options": {
+        "A": "%75-80",
+        "B": "%10",
+        "C": "%93-95",
+        "D": "%91-100",
+        "E": "%40"
+      },
+      "correct_answer": "E",
+      "explanation": "Yumurta **%93-95**, hayvansal **%75-80**, bitkisel **%40** oranında protein olarak kullanılır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Yumurta proteini; %93-95 oranında vücut tarafından kullanılır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q044",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Günlük porsiyon dağılımında en fazla porsiyon hangi besin grubundan alınmalıdır?",
+      "options": {
+        "A": "Tahıl grubu (8-10 porsiyon)",
+        "B": "Et ve baklagiller (3-4 porsiyon)",
+        "C": "Sebze grubu (2-4 porsiyon)",
+        "D": "Meyve grubu (3-5 porsiyon)",
+        "E": "Süt grubu (2-3 porsiyon)"
+      },
+      "correct_answer": "A",
+      "explanation": "En fazla porsiyon **tahıl grubundan** (8-10) alınır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Tahıl grubu; 8-10 porsiyon"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q045",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Meyve ve sebzelerde 1 porsiyon hangi ölçüyle belirlenir?",
+      "options": {
+        "A": "Bir yumruk büyüklüğü",
+        "B": "Bir su bardağı",
+        "C": "Bir çay kaşığı",
+        "D": "İki tepeleme yemek kaşığı",
+        "E": "Bir el ayası dilim"
+      },
+      "correct_answer": "A",
+      "explanation": "Meyve ve sebzelerde **bir yumruk** büyüklüğü 1 porsiyondur.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "Bir yumruk büyüklüğü, 1 porsiyondur. Meyveler, sebzeler"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q046",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Emilebilir hale gelmiş moleküllerin kan ve lenf sıvısına geçişine ne ad verilir?",
+      "options": {
+        "A": "Emilim",
+        "B": "Yutma",
+        "C": "Sindirim",
+        "D": "Çiğneme",
+        "E": "Boşaltım"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu süreç **emilim**dir; sindirim enzimlerle parçalanma, boşaltım artıkların atılmasıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Beslenmesi",
+        "page": 67,
+        "pdf_page": 75,
+        "quote": "emilim, emilebilir hale gelmiş moleküllerin (karbonhidrat, yağ, protein, mineral ve vitaminlerin) kan ve lenf sıvısına geçişi ve ince bağırsakların çalışması"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q047",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Düşük ve orta glisemik indeksli bileşik karbonhidratlar antrenmandan ne kadar önce ve ne miktarda kullanılmalıdır?",
+      "options": {
+        "A": "Antrenman sırasında, 30-60 g/saat",
+        "B": "6-8 saat önce, 0,1 g/kg",
+        "C": "1-4 saat önce, 1-5 g/kg",
+        "D": "15 dakika önce, 10 g/kg",
+        "E": "1-2 saat sonra, 1 g/kg"
+      },
+      "correct_answer": "C",
+      "explanation": "Antrenmandan **1-4 saat önce 1-5 g/kg** kullanılmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Düşük ve orta glisemik indeksli bileşik karbonhidratlar antrenmandan 1-4 saat önce kas ağırlığı başına 1-5 g/kg olarak kullanılmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q048",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenman ve müsabaka öncesi beslenme hangi özellikte olmalıdır?",
+      "options": {
+        "A": "Protein ve yağ açısından yüksek",
+        "B": "Bileşik karbonhidratlar yönünden yüksek, protein ve yağ açısından düşük",
+        "C": "Yüksek glisemik indeksli ve yağlı",
+        "D": "Yalnızca basit şekerlerden oluşan",
+        "E": "Karbonhidrat içermeyen"
+      },
+      "correct_answer": "B",
+      "explanation": "Öncesinde **bileşik karbonhidratlar yönünden yüksek**, protein ve yağ açısından düşük beslenilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Antrenman ve müsabaka öncesi bileşik karbonhidratlar yönünden yüksek, protein ve yağ açısından düşük yiyeceklerle beslenmek doğru seçimler olacaktır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q049",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Basit şekerler müsabaka ve antrenmandan en az ne kadar önce tüketilmelidir?",
+      "options": {
+        "A": "10 dakika",
+        "B": "45 dakika",
+        "C": "4 saat",
+        "D": "24 saat",
+        "E": "5 dakika"
+      },
+      "correct_answer": "B",
+      "explanation": "Basit şekerler **en az 45 dk önce** tüketilmelidir; amaç **hipoglisemiyi** önlemektir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "İnsülin salınışını artırıp kan şekerini düşüren basit şekerler, müsabaka ve antrenmandan en az 45 dk önce tüketilmelidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q050",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Diyetle karbonhidrat yükleme yönteminde müsabaka öncesi 3-4 gün günlük ne kadar karbonhidrat alınır?",
+      "options": {
+        "A": "350 g",
+        "B": "100 g",
+        "C": "600 g",
+        "D": "50 g",
+        "E": "1000 g"
+      },
+      "correct_answer": "C",
+      "explanation": "Günde 350-500 g, müsabaka öncesi 3-4 gün **600 g** karbonhidrat alınır.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Diyetle yapılan karbonhidrat yükleme yöntemi günde 350-500 g karbonhidrat alımı ve müsabaka öncesi 3-4 gün 600 g karbonhidrat alımı yapılarak uygulanır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q051",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Karbonhidrat yükleme sürecinde antrenman yükü nasıl düzenlenmelidir?",
+      "options": {
+        "A": "Son hafta en yüksek şiddette çalışılmalıdır",
+        "B": "Antrenmanlar tamamen bırakılmalıdır",
+        "C": "Müsabakaya 1 gün kala yükü fazla antrenman yapılmalıdır",
+        "D": "Antrenman yükü önemli değildir",
+        "E": "Müsabakaya 3 hafta kala yükü fazla antrenmanlar tamamlanmalı, 2 hafta kala şiddet azaltılmalıdır"
+      },
+      "correct_answer": "E",
+      "explanation": "**3 hafta kala** yükü fazla antrenmanlar tamamlanır, **2 hafta kala** şiddet azaltılır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Müsabakaya 3 hafta kala antrenman yükü fazla olan antrenmanlar tamamlanmalıdır. 2 hafta kala ise antrenman şiddeti azaltılarak devam edilmelidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q052",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Karbonhidrat yüklemede vücudun her 1/2 kg'ı başına alınması en iyi hedef olan karbonhidrat miktarı nedir?",
+      "options": {
+        "A": "0,5 g",
+        "B": "10 g",
+        "C": "4 g",
+        "D": "20 g",
+        "E": "1 g"
+      },
+      "correct_answer": "C",
+      "explanation": "Vücudun her **1/2 kg'ı başına 4 g** karbonhidrat en iyi hedeftir.",
+      "difficulty": "hard",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+        "page": 68,
+        "pdf_page": 76,
+        "quote": "Vücudun her ½ kg başına 4 g karbonhidrat alması en iyi hedeftir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q053",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir saatten uzun süren yoğun egzersizlerde saatte ne kadar karbonhidrat tüketilmesi önerilir?",
+      "options": {
+        "A": "200 g/saat",
+        "B": "100-150 g/saat",
+        "C": "1-2 g/saat",
+        "D": "30-60 g/saat",
+        "E": "5-10 g/saat"
+      },
+      "correct_answer": "D",
+      "explanation": "Bir saati aşan yoğun egzersizlerde **30-60 g/saat** karbonhidrat önerilir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sırasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bir saatten uzun süren yoğun egzersizler sırasında ya da müsabakaların 1 saatin üzerinde olduğu yarışma performanslarında 30-60 g/saat karbonhidrat tüketimi"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q054",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sıcak havalarda egzersiz sırasında alınacak sıvıdaki karbonhidrat oranı nasıl düzenlenmelidir?",
+      "options": {
+        "A": "%4-8'de sabit tutulmalıdır",
+        "B": "%2,5-4'e indirilmelidir",
+        "C": "%20'ye çıkarılmalıdır",
+        "D": "Hiç karbonhidrat konmamalıdır",
+        "E": "%10'a çıkarılmalıdır"
+      },
+      "correct_answer": "B",
+      "explanation": "Sıcak havada oran **%2,5-4'e** indirilir, soğuk havada **%10'a** çıkarılır.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sırasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "sıcak havalarda su kaybının da karşılanması için bu oranın %2,5-4’e indirilmesi, soğuk havalarda ise %10’a çıkarılması önerilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q055",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Egzersiz sırasında sıvı ya da jel formundaki karbonhidratların tercih edilme nedeni nedir?",
+      "options": {
+        "A": "Yağ oranlarının yüksek olması",
+        "B": "Mideden geç boşalmaları",
+        "C": "Emilim sürelerinin kısa olması",
+        "D": "Daha ucuz olmaları",
+        "E": "Daha fazla protein içermeleri"
+      },
+      "correct_answer": "C",
+      "explanation": "**Sıvı veya jel** formundaki karbonhidratların emilim süresi kısadır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sırasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu nedenle sıvı ya da jel formundaki karbonhidratlar, emilim süresi kısa olduğu için kullanılmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q056",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman sonrası glikojen depolama hızının yüksek olduğu ilk 1-2 saatte ne kadar karbonhidrat alımı tavsiye edilir?",
+      "options": {
+        "A": "1 g/kg",
+        "B": "20 g/kg",
+        "C": "5 g/kg",
+        "D": "10 g/kg",
+        "E": "0,1 g/kg"
+      },
+      "correct_answer": "A",
+      "explanation": "İlk 1-2 saatte **1 g/kg** karbonhidrat tavsiye edilir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sonrasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Bu sürede 1-2 saatte 1 g/kg karbonhidrat alımı tavsiye edilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q057",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenman sonrası toparlanmada sporcuların sadece su alması neye yol açar?",
+      "options": {
+        "A": "Kilo artışı",
+        "B": "Sodyum konsantrasyonunda azalma ve idrarla sıvı atımında artış",
+        "C": "Elektrolit dengesinin hemen sağlanması",
+        "D": "Sodyum konsantrasyonunda artış",
+        "E": "Kas glikojeninin hızla dolması"
+      },
+      "correct_answer": "B",
+      "explanation": "Sadece su alınırsa **sodyum konsantrasyonu azalır**; bu nedenle sporcu içecekleri toparlanmaya katkı sağlar.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sonrasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "Sadece su alırlarsa, bu durum sodyum konsantrasyonunda azalma ve idrarla sıvı atımını artırmaya yol açar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q058",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenmanda kaybedilen sıvı miktarı hakkında farkındalığı ne sağlar?",
+      "options": {
+        "A": "Kan şekeri ölçümü",
+        "B": "Antrenman öncesi ve sonrası tartı farkı",
+        "C": "Glisemik indeks",
+        "D": "Boy ölçümü",
+        "E": "Nabız ölçümü"
+      },
+      "correct_answer": "B",
+      "explanation": "Antrenman öncesi ve sonrası **tartı farkı** kaybedilen sıvı hakkında farkındalık sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Sonrasında Beslenme",
+        "page": 69,
+        "pdf_page": 77,
+        "quote": "antrenman öncesi ve sonrası tartı miktarı arasındaki fark, antrenmanda kaybedilen sıvı miktarı hakkında farkındalığı sağlar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q059",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Toparlanma için egzersizden sonraki ilk 30 dakika içinde önerilen karbonhidrat miktarı nedir?",
+      "options": {
+        "A": "Vücut ağırlığının kg'ı başına 0.7-1.5 g",
+        "B": "Hiç karbonhidrat alınmamalıdır",
+        "C": "Vücut ağırlığının kg'ı başına 8-10 g",
+        "D": "Toplam 600 g",
+        "E": "Toplam 5 g"
+      },
+      "correct_answer": "A",
+      "explanation": "İlk 30 dakikada **0.7-1.5 g/kg** karbonhidrat önerilir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "İlk 30 dakika içinde vücut ağırlığının kg’ı başına 0.7-1.5 g karbonhidrat alınması önerilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q060",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenman sonrası toparlanmada ilk 30 dakikada ve sonraki 2 saatte hangi karbonhidratlar tercih edilmelidir?",
+      "options": {
+        "A": "İlk 30 dk düşük glisemik indeksli, sonraki 2 saat yüksek glisemik indeksli",
+        "B": "Her iki dönemde de yalnızca yağ",
+        "C": "Her iki dönemde de yalnızca su",
+        "D": "İlk 30 dk hiçbir şey, sonraki 2 saat yalnızca protein",
+        "E": "İlk 30 dk yüksek glisemik indeksli/basit, sonraki 2 saat düşük-orta glisemik indeksli/bileşik"
+      },
+      "correct_answer": "E",
+      "explanation": "İlk 30 dk **yüksek glisemik indeksli/basit**, sonraki 2 saat **düşük-orta/bileşik** karbonhidratlar alınmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Antrenman ve müsabaka sonrası toparlanma için ilk 30 dk içinde yüksek glisemik indeksli/basit karbonhidratlı, sonraki 2 saat içinde düşük ve orta glisemik indeksli/bileşik karbonhidratlarlı beslenmek önemlidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q061",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Toparlanmada karbonhidrat alımı geciktirilir veya atlanırsa kas glikojeninin dolma süresi ne kadara uzayabilir?",
+      "options": {
+        "A": "72 saate",
+        "B": "24 saate",
+        "C": "10 saate",
+        "D": "2 saate",
+        "E": "1 haftaya"
+      },
+      "correct_answer": "A",
+      "explanation": "Gecikme olursa dolma süresi **72 saate** kadar uzar; düzenli alımla **24 saatte** dolar.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Bu sürenin geciktirilmesi veya çeşitli sebeplerle atlanması hâlinde dolma süresi 72 saate kadar uzamaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q062",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "BCAA (kısa zincirli aminoasitler) hangi aminoasitlerden oluşur?",
+      "options": {
+        "A": "Valin, lösin ve izolösin",
+        "B": "Triptofan, lizin ve metionin",
+        "C": "Fenilalanin, treonin ve serin",
+        "D": "Glutamin, alanin ve glisin",
+        "E": "Arjinin, sistin ve prolin"
+      },
+      "correct_answer": "A",
+      "explanation": "BCAA **valin, lösin ve izolösin**dir; kas proteininin 1/3'ünü oluşturur.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "BCAA (kısa zincirli aminoasitler) antrenman yükü nedeniyle yıkılan kasın yeniden yapılanmasını sağlayan valin, lösin ve izolösin aminoasitleridir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q063",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kasın hipertrofisi için kullanılan protein hangisidir?",
+      "options": {
+        "A": "Kazein",
+        "B": "Soya proteini",
+        "C": "Glutamin",
+        "D": "Yumurta proteini",
+        "E": "Whey protein"
+      },
+      "correct_answer": "E",
+      "explanation": "Kazein, yumurta ve soya recovery için; **whey protein** hipertrofi için kullanılır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Whey protein kasın hipertrofisi (kesitinin büyümesi) için kullanılmaktadır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q064",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yoğun egzersizlerde kas dokusunun bozulmasını engelleyen ve glikojen tükendiğinde yakıt olarak kullanılabilen aminoasitler hangileridir?",
+      "options": {
+        "A": "Metionin ve treonin",
+        "B": "Sistin ve serin",
+        "C": "Glutamin ve alanin",
+        "D": "Valin ve lösin",
+        "E": "Triptofan ve lizin"
+      },
+      "correct_answer": "C",
+      "explanation": "**Glutamin ve alanin** kas dokusunun bozulmasını engeller.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "Kas yapısının zorlanmasında veya yoğun egzersizlerde ise glutamin ve alanin amino asitleri kas dokusunun bozulmasını engeller"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q065",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kas glikojen depoları kaç saatlik egzersizle tamamen boşalabilir?",
+      "options": {
+        "A": "15 dakika",
+        "B": "24 saat",
+        "C": "30 dakika",
+        "D": "5-6 saat",
+        "E": "1,5-2 saat"
+      },
+      "correct_answer": "E",
+      "explanation": "Kas glikojeni **1,5-2 saatlik** egzersizle tamamen boşalabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Toparlanma Stratejileri ve Beslenmesi",
+        "page": 70,
+        "pdf_page": 78,
+        "quote": "*Kas glikojen depoları 1,5-2 saatlik egzersiz ile tamamen boşalabilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q066",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kasların yüzde kaçı sudan oluşur?",
+      "options": {
+        "A": "%72",
+        "B": "%53",
+        "C": "%80",
+        "D": "%46",
+        "E": "%90"
+      },
+      "correct_answer": "A",
+      "explanation": "Kasların **%72'si**, kanın **%80'i** sudur.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Kasların %72’si, kanın %80’i sudan oluşur."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q067",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Vücut ısısının en önemli düzenleyicisi hangisidir?",
+      "options": {
+        "A": "Protein",
+        "B": "Su",
+        "C": "Karbonhidrat",
+        "D": "Kafein",
+        "E": "Vitamin"
+      },
+      "correct_answer": "B",
+      "explanation": "**Su** vücut ısısının en önemli düzenleyicisidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Vücut ısısının en önemli düzenleyicisidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q068",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Çocuk sporcularda su tüketimiyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Çocuklarda vücut su oranı %46'dır",
+        "B": "Çocuklar yetişkinlerle aynı fizyolojik özellikleri taşır",
+        "C": "Çocuklarda dayanıklılık performansı yetişkinlerden kolaydır",
+        "D": "Çocukların su tüketmesine gerek yoktur",
+        "E": "Ter bezleri yeterince aktif çalışmadığı için su tüketimi daha sık aralıklarla olmalıdır"
+      },
+      "correct_answer": "E",
+      "explanation": "Çocukların ter bezleri yeterince aktif değildir; su tüketimi **daha sık aralıklarla** olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Bu nedenle de su tüketimi daha sık aralıklarla olmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q069",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Su ve tuz kaybının eşit olduğu, en sık görülen dehidratasyon şekli hangisidir?",
+      "options": {
+        "A": "İzotonik",
+        "B": "Kronik",
+        "C": "Hipertonik",
+        "D": "Akut",
+        "E": "Hipotonik"
+      },
+      "correct_answer": "A",
+      "explanation": "**İzotonik** dehidratasyonda su ve tuz kaybı eşittir ve en sık görülen şekildir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "İzotonik: Su ve tuz kaybı eşittir. Hücre dışında sıvı kaybı vardır. En sık görülen dehidratasyon şeklidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q070",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Tuz kaybının sıvı kaybından daha çok olduğu, kas kramplarının ve dikkat dağınıklığının görüldüğü dehidratasyon tipi hangisidir?",
+      "options": {
+        "A": "Hipertonik",
+        "B": "Akut",
+        "C": "İzotonik",
+        "D": "Kronik",
+        "E": "Hipotonik"
+      },
+      "correct_answer": "E",
+      "explanation": "**Hipotonik** dehidratasyonda tuz kaybı sıvı kaybından fazladır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Hipotonik: Tuz kaybı, sıvı kaybından daha çoktur."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q071",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Vücutta yüzde kaçlık sıvı kaybı performansta düşüklüğe yol açar?",
+      "options": {
+        "A": "%50",
+        "B": "%2",
+        "C": "%20",
+        "D": "%0,5",
+        "E": "%10"
+      },
+      "correct_answer": "B",
+      "explanation": "**%2**'lik sıvı kaybı performansı düşürür, **%20**'lik kayıp yaşamı sonlandırır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 71,
+        "pdf_page": 79,
+        "quote": "Vücutta %2’lik sıvı kaybı performansta düşüklüğe, %20’lik sıvı kaybı ise yaşamın sonlanmasına yol açar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q072",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ter kaybının litresi başına ne kadar tuz alınması önerilir?",
+      "options": {
+        "A": "10 gram",
+        "B": "30 gram",
+        "C": "1 tatlı kaşığı",
+        "D": "3 gram",
+        "E": "0,3 gram"
+      },
+      "correct_answer": "D",
+      "explanation": "Ter kaybının litresi başına **3 gram tuz** önerilir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Genel olarak ter kaybının litresi başına 3 gram tuz alınması önerilmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q073",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Terle kaybedilen tuz ve potasyumla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Terlemeyle su kaybı elektrolit kaybından fazladır",
+        "B": "Tuz hapı kullanmak kaybı karşılamak için en uygun yöntemdir",
+        "C": "Potasyum muz, kayısı, domates suyu gibi besinlerle karşılanabilir",
+        "D": "Fazla tuz alımı sodyum-potasyum dengesini bozar",
+        "E": "Potasyum kaybı sporcu performansını azaltır"
+      },
+      "correct_answer": "B",
+      "explanation": "**Tuz hapı** kullanmak gereksiz, hatta zararlıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Tuz hapı kullanmak gereksiz, hatta zararlı olabilir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q074",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Ter, vücut sıvılarına göre nasıl bir çözeltidir?",
+      "options": {
+        "A": "Hipertonik (elektrolit yoğunluğu daha fazla)",
+        "B": "Hipotonik (elektrolit yoğunluğu daha az)",
+        "C": "Asidik",
+        "D": "Protein yoğun",
+        "E": "İzotonik"
+      },
+      "correct_answer": "B",
+      "explanation": "Ter **hipotonik** bir çözeltidir; bu nedenle vücut suyunu karşılamak daha önemlidir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Ter, vücut sıvılarına göre hipotonik (elektrolit yoğunluğu daha az) bir çözeltidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q075",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi dehidratasyonun olumsuz etkilerinden biri değildir?",
+      "options": {
+        "A": "Vücut iç ısısının artması",
+        "B": "Koordinasyon kaybı",
+        "C": "Kan hacminin artması",
+        "D": "Erken yorulma",
+        "E": "Nabzın yükselmesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Dehidratasyonda **kan hacmi azalır**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Dehidratasyonun olumsuz etkileri şu şekilde sıralanabilir"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q076",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Amerikan Diyetetik Birliğinin (1980) tavsiyesine göre müsabakadan 4 saat önce ne kadar su içilmelidir?",
+      "options": {
+        "A": "1000 cc",
+        "B": "600 cc",
+        "C": "250 cc",
+        "D": "90-180 cc",
+        "E": "400-500 cc"
+      },
+      "correct_answer": "B",
+      "explanation": "4 saat önce **600 cc**, 30 dk önce **400-500 cc**, müsabaka sırasında 10-15 dk aralıklarla **90-180 cc**.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Amerikan Diyetetik Birliğinin tavsiyesi (1980) müsabakadan 4 saat önce 600 cc, müsabakadan 30 dk önce 400-500 cc, müsabaka sırasında 10-15 dakika aralıklarla 90-180 cc su içilmesidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q077",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yarışma sıcak ortamda yapılıyorsa ne önerilir?",
+      "options": {
+        "A": "Yarışma öncesi hiç su içilmemesi",
+        "B": "Yalnızca enerji içeceği tüketilmesi",
+        "C": "Yalnızca tuz hapı alınması",
+        "D": "Yarışmadan hemen sonra 3 litre su içilmesi",
+        "E": "Yarışmadan 1-2 saat önce bol su içilmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Sıcak ortamda yarışmadan **1-2 saat önce** bol su içilmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sıvı Elektrolit Dengesi",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Eğer yarışma sıcak ortamda yapılıyorsa, yarışmadan 1-2 saat önce bol su içilmesi önerilir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q078",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yarışma sırasında verilecek sıvıya katılacak glikoz oranı en fazla ne olmalıdır?",
+      "options": {
+        "A": "%30",
+        "B": "%1",
+        "C": "%5-8",
+        "D": "%12",
+        "E": "%20"
+      },
+      "correct_answer": "C",
+      "explanation": "Glikoz oranı **%5-8'i** geçmemelidir; fruktoz %12 ve üzeri mide-bağırsak sorunlarına yol açar.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Yarışma sırasında verilecek sıvıya katılacak glikoz oranı %5-8’i geçmemelidir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q079",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Egzersizin başında glikoz solüsyonu verilmesinin olası sonucu nedir?",
+      "options": {
+        "A": "İnsülin salınımını uyarır, hipoglisemiyi çabuklaştırır ve dehidratasyonu artırır",
+        "B": "Dehidratasyonu azaltır",
+        "C": "Sodyum kaybını önler",
+        "D": "Performansı her zaman artırır",
+        "E": "Kan şekerini sabit tutar"
+      },
+      "correct_answer": "A",
+      "explanation": "Başta verilen glikoz **insülin** salınımını uyarır ve **hipoglisemi**yi çabuklaştırır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Egzersizin başında glikoz solüsyonu verilirse bu glikoz, insülin salınımını uyarır ve hipoglisemi oluşmasını çabuklaştırır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q080",
+      "card_ids": [
+        "C030"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcuya verilecek meyve suyunun pH değeri yaklaşık ne olmalıdır?",
+      "options": {
+        "A": "4",
+        "B": "10",
+        "C": "6",
+        "D": "8",
+        "E": "2"
+      },
+      "correct_answer": "C",
+      "explanation": "Meyve suyunun pH'ı **6** civarında olmalıdır.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Sporcuya meyve suları verilecekse pH’ı 6 civarında olmalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q081",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Sporcu içeceklerinin içeriği hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Karbonhidrat %20, sodyum 1 mmol/L, potasyum 50 mmol/L",
+        "B": "Yalnızca su ve protein",
+        "C": "Karbonhidrat %9-10, 80 mg kafein",
+        "D": "Karbonhidrat %4-8, sodyum 10-20 mmol/L, potasyum 3-5 mmol/L",
+        "E": "Yalnızca kafein ve şeker"
+      },
+      "correct_answer": "D",
+      "explanation": "Sporcu içecekleri **%4-8** karbonhidrat, **10-20 mmol/L** sodyum ve **3-5 mmol/L** potasyum içerir.",
+      "difficulty": "hard",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Sporcu içecekleri karbonhidrat (%4-8), sodyum (10-20 mmol/L) ve potasyum (3-5 mmol/L) içeren içeceklerdir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q082",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Egzersiz sonrası tartıyla belirlenen sıvı kaybının ne kadarı, ne zaman yerine konmalıdır?",
+      "options": {
+        "A": "Kaybın %10'u hemen",
+        "B": "Sıvı kaybı yerine konmamalıdır",
+        "C": "Kaybın tamamı 1 hafta içinde",
+        "D": "Kaybın %150'si kadar sıvı ilk 1-2 saatte",
+        "E": "Kaybın %50'si 24 saatte"
+      },
+      "correct_answer": "D",
+      "explanation": "Kaybın **%150'si** kadar sıvı ilk **1-2 saatte** alınmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Egzersiz sonrasında sıvı kaybının tartı ile belirlenmesi, kaybedilmiş miktar vücut ağırlığının % 150’si kadar sıvının tekrar yerine konulması için ilk 1-2 saatte vücuda alınması gerekmektedir."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q083",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Enerji içecekleriyle ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Güç, sürat ve maksimal kuvvet antrenmanlarından önce kafein nedeniyle kesinlikle kullanılmamalıdır",
+        "B": "Sporcu içecekleriyle aynıdır",
+        "C": "Karbonhidrat içermez",
+        "D": "Kafein içermez",
+        "E": "Her antrenmandan önce önerilir"
+      },
+      "correct_answer": "A",
+      "explanation": "250 ml enerji içeceği **80 mg kafein** içerir; bu antrenmanlardan önce **kesinlikle kullanılmamalıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Bu nedenle, bu tip antrenmandan önce kesinlikle kullanılmamalıdır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q084",
+      "card_ids": [
+        "C031"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcu içeceklerinde yerine konması özellikle önemli olan ve susama hissini kontrol eden elektrolit hangisidir?",
+      "options": {
+        "A": "Kalsiyum",
+        "B": "Demir",
+        "C": "Sodyum",
+        "D": "Çinko",
+        "E": "Magnezyum"
+      },
+      "correct_answer": "C",
+      "explanation": "**Sodyum** susama hissini kontrol eder ve suyun vücutta kalmasını sağlar.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Sporcu İçecekleri",
+        "page": 72,
+        "pdf_page": 80,
+        "quote": "Özellikle elektrolitlerden sodyumun yerine konması önemlidir. Susama hissini kontrol eder, idrara çıkma ile sıvı kaybını önler ve toparlanmada suyun vücutta kalmasını sağlar."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q085",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Optimal vücut yağ oranı sporcu erkeklerde hangi aralıktadır?",
+      "options": {
+        "A": "%20-25",
+        "B": "%7-15",
+        "C": "%3-5",
+        "D": "%25-30",
+        "E": "%10-18"
+      },
+      "correct_answer": "B",
+      "explanation": "Sporcu kadınlarda **%10-18**, erkeklerde **%7-15** aralığındadır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Optimal vücut ağırlığı, sporcu kadınlarda %10-18, erkeklerde ise %7-15 aralığındadır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q086",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bir erkeğin yağ oranı yüzde kaçın altına düşerse kas kaybetmeye başlar?",
+      "options": {
+        "A": "%1",
+        "B": "%15",
+        "C": "%7",
+        "D": "%3",
+        "E": "%10"
+      },
+      "correct_answer": "D",
+      "explanation": "Erkeğin yağ oranı **%3 ve altına** düşerse kas kaybı başlar.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Ancak bir erkeğin yağ oranı %3 ve altına düşerse, kas kaybetmeye de başlayacaktır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q087",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kadınlarda yağ oranının aşırı düşmesinin olası etkilerinden biri değildir?",
+      "options": {
+        "A": "Üreyememe",
+        "B": "Periyotların kısalması",
+        "C": "Hormon seviyelerinin düşmesi",
+        "D": "Kemik dansitesinin artması",
+        "E": "Kalp hastalıkları yatkınlığı"
+      },
+      "correct_answer": "D",
+      "explanation": "Kadınlarda düşük yağ oranı **osteopeni**, periyotların kısalması ve **üreyememe** gibi etkiler oluşturabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Kadınlardaki yağ oranının düşüşü hormon seviyelerinin düşüşüne"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q088",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aynı egzersiz ve diyet programında erkeklerin kadınlara göre daha fazla yağ kaybetmesinin nedeni nedir?",
+      "options": {
+        "A": "Daha fazla karbonhidrat depolamaları",
+        "B": "Daha az kasa sahip olmaları",
+        "C": "Östrojen düzeylerinin yüksek olması",
+        "D": "Metabolizmalarının protein sentezleme miktarının daha fazla olması",
+        "E": "Daha az su içmeleri"
+      },
+      "correct_answer": "D",
+      "explanation": "Erkeklerin **protein sentezleme** miktarı daha fazladır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Erkekler ve kadınlar tamamen aynı egzersiz ve diyet programını takip etseler bile, erkekler daha fazla yağ kaybederler."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q089",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Vücut yağ kütlesi formülünde cinsiyet değeri erkek için kaç alınır?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "0,95",
+        "D": "0",
+        "E": "10,8"
+      },
+      "correct_answer": "A",
+      "explanation": "Formülde cinsiyet **kadın 0, erkek 1** olarak alınır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Vücut yağ kütlesi kg = 1,2 x (BMI) +(0,23x(yaş) –10,8x (cinsiyet)-5,4"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q090",
+      "card_ids": [
+        "C033"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Yağsız vücut ağırlığı nasıl hesaplanır?",
+      "options": {
+        "A": "Ağırlık / boy²",
+        "B": "Mevcut vücut ağırlığı - mevcut yağ ağırlığı",
+        "C": "Yağ ağırlığı x 24",
+        "D": "Boy / ağırlık",
+        "E": "Mevcut vücut ağırlığı + yağ ağırlığı"
+      },
+      "correct_answer": "B",
+      "explanation": "Yağsız vücut ağırlığı = mevcut vücut ağırlığı - **mevcut yağ ağırlığı**.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 73,
+        "pdf_page": 81,
+        "quote": "Mevcut vücut ağırlığı (kg) – mevcut yağ ağırlığı (kg) = Yağsız vücut ağırlığı (kg) (Kas+Kemik+Su+Mineraller vb.)"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q091",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenmanlarda günlük yaklaşık 500 kkal harcayan ve 7 gün antrenman yapan sporcunun haftalık kaybı ne kadar olabilir?",
+      "options": {
+        "A": "0,1 kg",
+        "B": "3,5 kg",
+        "C": "0,5 kg",
+        "D": "2 kg",
+        "E": "1 kg"
+      },
+      "correct_answer": "C",
+      "explanation": "7 günde 3.500 kkal; **7.000 kkal = 1 kg** olduğundan haftada **0,5 kg** kaybedilebilir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Vücut ağırlığını azaltmak için kkal harcamam gerekir. 7.000 kkal= 1 kg’dır."
+      }
+    },
+    {
+      "id": "SSB2-B3-Q092",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "calculation",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "BKİ'si 21,15 kg/m² olan 20 yaşındaki erkek sporcunun formüle göre vücut yağ kütlesi kaç kg'dır?",
+      "options": {
+        "A": "16,62",
+        "B": "56,22",
+        "C": "25,38",
+        "D": "10,80",
+        "E": "13,78"
+      },
+      "correct_answer": "E",
+      "explanation": "(1,2 x 21,15) + (0,23 x 20) - 10,8 - 5,4 = **13,78 kg**.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Kilo Kontrol ve Stratejileri",
+        "page": 74,
+        "pdf_page": 82,
+        "quote": "Vücut Yağ Kütlesi (kg) = (1,2 X(21.15 kg/m2 BKİ)) + (0,23 x 20 yaş) – (10,8 x 1 (Cinsiyet =Erkek) -5,4 = (25,38)+ (4,6) –(10,8) -5.4 =13,78 kg"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q093",
+      "card_ids": [
+        "C035"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Glisemik indeksi yüksek karbonhidratlar hangi dönemlerde kullanılmalıdır?",
+      "options": {
+        "A": "Yalnızca uyumadan önce",
+        "B": "Hiçbir zaman",
+        "C": "Yalnızca dinlenme günlerinde",
+        "D": "Yalnızca antrenmandan 4 saat önce",
+        "E": "Antrenman ve müsabaka sırasında ve sonrasında"
+      },
+      "correct_answer": "E",
+      "explanation": "Yüksek glisemik indeksliler antrenman **sırasında** ve **sonrasında**; orta ve düşükler **öncesinde** kullanılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Antrenman ve Müsabaka Beslenmesi",
+        "page": 76,
+        "pdf_page": 84,
+        "quote": "glisemik indeksi yüksek karbonhidratlar antrenman ve müsabaka sırası"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q094",
+      "card_ids": [
+        "C002",
+        "C004"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenman yapılan gün enerji hesaplamasında kullanılmaz?",
+      "options": {
+        "A": "Bazal metabolizma enerjisi hesaplama",
+        "B": "Bazal metabolizma enerjisi ve aktivite düzeyi sayısını hesaplama",
+        "C": "Günlük enerji ihtiyacını hesaplama",
+        "D": "Antrenman yaparak harcanan enerjiyi hesaplama",
+        "E": "Karbonhidrat maksimum alımının hesaplanması"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenman günü enerjisi **bazal metabolizma, günlük enerji** ve antrenmanla harcanan enerjiden hesaplanır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Aşağıdakilerden hangisi antrenman yapılan gün enerji hesaplamasında kullanılmaz?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q095",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Karbonhidrat, protein ve yağ makro besinlerinden sporcunun gelişimi için alınması gereken yüzde olarak alt ve üst sınır aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Karbonhidratlar %30-70, proteinler %15-30, yağlar %10-40",
+        "B": "Karbonhidratlar %50-70, proteinler %15-22, yağlar %10-30",
+        "C": "Karbonhidratlar %50-80, proteinler %10-20, yağlar %10-15",
+        "D": "Karbonhidratlar %40-50, proteinler %20-30, yağlar %10-40",
+        "E": "Karbonhidratlar %40-55, proteinler %5-30, yağlar %10-15"
+      },
+      "correct_answer": "B",
+      "explanation": "Karbonhidrat **%50-70**, protein **%15-22**, yağ **%10-30**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Karbonhidrat, protein ve yağ makro besinlerinden sporcunun gelişimi için alınması gereken yüzde olarak alt ve üst sınır aşağıdakilerden hangisidir?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q096",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Günlük alınması gereken %50-70 karbonhidratın ....... basit karbonhidratlardan (çay şekeri, meyve şekeri vb.), ...... bileşik karbonhidratlardan (pirinç, makarna, ekmek) alınmalıdır. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "%50-%50",
+        "B": "%40-%60",
+        "C": "%5-%95",
+        "D": "%15-%85",
+        "E": "%60-%40"
+      },
+      "correct_answer": "D",
+      "explanation": "Basit karbonhidratlar **%15**, bileşik karbonhidratlar **%85** oranında alınmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q097",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "En yüksek emilimi olan ........ vücudumuz tarafından %93-95 oranında emilir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "süt proteini",
+        "B": "kırmızı et proteini",
+        "C": "bitkisel kaynaklı protein",
+        "D": "yumurta proteini",
+        "E": "balık eti proteini"
+      },
+      "correct_answer": "D",
+      "explanation": "**Yumurta proteini** %93-95 oranında kullanılır.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q098",
+      "card_ids": [
+        "C029"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Diyetetik Birliğinin tavsiyesine (1980) göre müsabaka sırasında kaç dakika aralıklarla ve kaç cc su içilmelidir?",
+      "options": {
+        "A": "Antrenman ve müsabaka arasında 20-25 dakika aralıkla 250 cc su içilmelidir.",
+        "B": "Antrenman ve müsabaka arasında 30-40 dakika aralıkla 100-150 cc su içilmelidir.",
+        "C": "Antrenman ve müsabaka arasında 10-15 dakika aralıkla 90-180 cc su içilmelidir.",
+        "D": "Antrenman ve müsabaka arasında 5-10 dakika aralıkla 90-250 cc su içilmelidir.",
+        "E": "Antrenman ve müsabaka arasında 10-15 dakika aralıkla 250-300 cc su içilmelidir."
+      },
+      "correct_answer": "C",
+      "explanation": "Müsabaka sırasında **10-15 dakika** aralıklarla **90-180 cc** su içilmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Diyetetik Birliğinin tavsiyesine (1980) göre müsabaka sırasında kaç dakika aralıklarla ve kaç cc su içilmelidir?"
+      },
+      "flags": [
+        "Yanıt anahtarı B veriyor (30-40 dk, 100-150 cc); metin (s.72) '10-15 dakika aralıklarla 90-180 cc' diyor. Orijinal C şıkkı '90-100 cc' basılmış ve tam doğru değil; tek doğru olması için C şıkkı metindeki değerle (90-180 cc) düzeltildi ve cevap C işaretlendi."
+      ]
+    },
+    {
+      "id": "SSB2-B3-Q099",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "BCAA (kısa zincirli aminoasitler) antrenman yükü nedeniyle yıkılan kasın yeniden yapılanmasını sağlayan ........, ........ ve ........ aminoasitleridir. Kas proteininin 1/3'ünü oluşturur ve kasın büyümesini uyarmaya yardım eder. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "lösin, triptofan, arjinin",
+        "B": "valin, lösin ve izolösin",
+        "C": "triptofan, fenilalanin, metionin",
+        "D": "lizin, metionin, valin",
+        "E": "izolösin, triptofan, arjinin"
+      },
+      "correct_answer": "B",
+      "explanation": "BCAA **valin, lösin ve izolösin**dir.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      },
+      "flags": [
+        "Yanıt anahtarı C (triptofan, fenilalanin, metionin) veriyor; metin (s.70) BCAA'yı 'valin, lösin ve izolösin' olarak tanımlıyor. Cevap metne göre B işaretlendi."
+      ]
+    },
+    {
+      "id": "SSB2-B3-Q100",
+      "card_ids": [
+        "C019",
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Antrenman ve müsabakada tüketilecek sıvı karbonhidratın yoğunluğu ve ısısı nasıl olmalıdır?",
+      "options": {
+        "A": "Sıvı formundaki karbonhidrat %4-8 oranında ve 5-10 °C serinlikte",
+        "B": "Sıvı formundaki karbonhidrat %24-28 oranında ve 5-10 °C serinlikte",
+        "C": "Sıvı formundaki karbonhidrat %8-20 oranında ve 5-10 °C serinlikte",
+        "D": "Sıvı formundaki karbonhidrat %1-2 oranında ve 5-10 °C serinlikte",
+        "E": "Sıvı formundaki karbonhidrat %34-38 oranında ve 5-10 °C serinlikte"
+      },
+      "correct_answer": "A",
+      "explanation": "Sıvıdaki karbonhidrat **%4-8** oranında ve **5-10 °C** serinlikte olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 78,
+        "pdf_page": 86,
+        "quote": "Antrenman ve müsabakada tüketilecek sıvı karbonhidratın yoğunluğu ve ısısı nasıl olmalıdır?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q101",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Yaşa ve cinsiyete göre vücutta bulunan su miktarı %46-75 arasında değişir. Kadınlarda %53, erkeklerde ise %50-55 arasındadır. Çocuklarda ise %........ dir. Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "20",
+        "D": "75",
+        "E": "90"
+      },
+      "correct_answer": "D",
+      "explanation": "Çocuklarda vücut su oranı **%75**'tir.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      },
+      "flags": [
+        "Yanıt anahtarı C (20) veriyor; metin (s.71) çocuklarda %75 diyor. Cevap metne göre D işaretlendi."
+      ]
+    },
+    {
+      "id": "SSB2-B3-Q102",
+      "card_ids": [
+        "C032"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Optimal yağ yüzdeleri sporcu kadınlarda %........, erkeklerde ise %........ aralığında olmalıdır. Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?",
+      "options": {
+        "A": "20-28; 7-15",
+        "B": "10-18; 20-25",
+        "C": "2-4; 1-3",
+        "D": "10-18; 7-15",
+        "E": "7-10; 10-18"
+      },
+      "correct_answer": "D",
+      "explanation": "Kadınlarda **%10-18**, erkeklerde **%7-15**.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Yukarıdaki cümlede boş bırakılan yerleri aşağıdakilerden hangisi doğru şekilde tamamlar?"
+      }
+    },
+    {
+      "id": "SSB2-B3-Q103",
+      "card_ids": [
+        "C034"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Vücut ağırlığını 1 kg azaltmak için kaç kkal harcamak gerekir?",
+      "options": {
+        "A": "10.000 kkal",
+        "B": "5.000 kkal",
+        "C": "2.000 kkal",
+        "D": "1.000 kkal",
+        "E": "7.000 kkal"
+      },
+      "correct_answer": "E",
+      "explanation": "**7.000 kkal = 1 kg**'dır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 3",
+        "section": "Neler Öğrendik?",
+        "page": 79,
+        "pdf_page": 87,
+        "quote": "Vücut ağırlığını 1 kg azaltmak için kaç kkal harcamak gerekir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        61
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q001",
+        "SSB2-B3-Q002",
+        "SSB2-B3-Q003"
+      ]
+    },
+    {
+      "section": "Enerji Tüketiminin Bileşenleri ve Enerji İhtiyaçlarını Belirleme Yöntemleri",
+      "pages": [
+        61,
+        62
+      ],
+      "card_ids": [
+        "C002",
+        "C003",
+        "C004",
+        "C005"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q004",
+        "SSB2-B3-Q005",
+        "SSB2-B3-Q006",
+        "SSB2-B3-Q007",
+        "SSB2-B3-Q008",
+        "SSB2-B3-Q009",
+        "SSB2-B3-Q010",
+        "SSB2-B3-Q011",
+        "SSB2-B3-Q012"
+      ]
+    },
+    {
+      "section": "Besinlerin Enerji İçerikleri",
+      "pages": [
+        62,
+        63
+      ],
+      "card_ids": [
+        "C006",
+        "C007"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q013",
+        "SSB2-B3-Q014",
+        "SSB2-B3-Q015",
+        "SSB2-B3-Q016",
+        "SSB2-B3-Q017"
+      ]
+    },
+    {
+      "section": "Enerji İhtiyacına Uygun Besin Ögelerinin Belirlenmesi",
+      "pages": [
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "card_ids": [
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q018",
+        "SSB2-B3-Q019",
+        "SSB2-B3-Q020",
+        "SSB2-B3-Q021",
+        "SSB2-B3-Q022",
+        "SSB2-B3-Q023",
+        "SSB2-B3-Q024",
+        "SSB2-B3-Q025",
+        "SSB2-B3-Q026",
+        "SSB2-B3-Q027",
+        "SSB2-B3-Q028",
+        "SSB2-B3-Q029",
+        "SSB2-B3-Q030",
+        "SSB2-B3-Q031",
+        "SSB2-B3-Q032",
+        "SSB2-B3-Q033",
+        "SSB2-B3-Q034",
+        "SSB2-B3-Q035",
+        "SSB2-B3-Q036",
+        "SSB2-B3-Q037",
+        "SSB2-B3-Q038",
+        "SSB2-B3-Q039",
+        "SSB2-B3-Q040",
+        "SSB2-B3-Q041",
+        "SSB2-B3-Q042",
+        "SSB2-B3-Q043",
+        "SSB2-B3-Q044",
+        "SSB2-B3-Q045"
+      ]
+    },
+    {
+      "section": "Antrenman ve Müsabaka Beslenmesi",
+      "pages": [
+        67,
+        76
+      ],
+      "card_ids": [
+        "C018",
+        "C035"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q046",
+        "SSB2-B3-Q093"
+      ]
+    },
+    {
+      "section": "Antrenman ve Müsabaka Öncesi Beslenme",
+      "pages": [
+        68
+      ],
+      "card_ids": [
+        "C019",
+        "C020",
+        "C021"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q047",
+        "SSB2-B3-Q048",
+        "SSB2-B3-Q049",
+        "SSB2-B3-Q050",
+        "SSB2-B3-Q051",
+        "SSB2-B3-Q052"
+      ]
+    },
+    {
+      "section": "Antrenman ve Müsabaka Sırasında Beslenme",
+      "pages": [
+        69
+      ],
+      "card_ids": [
+        "C022"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q053",
+        "SSB2-B3-Q054",
+        "SSB2-B3-Q055"
+      ]
+    },
+    {
+      "section": "Antrenman ve Müsabaka Sonrasında Beslenme",
+      "pages": [
+        69
+      ],
+      "card_ids": [
+        "C023"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q056",
+        "SSB2-B3-Q057",
+        "SSB2-B3-Q058"
+      ]
+    },
+    {
+      "section": "Toparlanma Stratejileri ve Beslenmesi",
+      "pages": [
+        70
+      ],
+      "card_ids": [
+        "C024",
+        "C025"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q059",
+        "SSB2-B3-Q060",
+        "SSB2-B3-Q061",
+        "SSB2-B3-Q062",
+        "SSB2-B3-Q063",
+        "SSB2-B3-Q064",
+        "SSB2-B3-Q065"
+      ]
+    },
+    {
+      "section": "Sıvı Elektrolit Dengesi",
+      "pages": [
+        71,
+        72
+      ],
+      "card_ids": [
+        "C026",
+        "C027",
+        "C028",
+        "C029"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q066",
+        "SSB2-B3-Q067",
+        "SSB2-B3-Q068",
+        "SSB2-B3-Q069",
+        "SSB2-B3-Q070",
+        "SSB2-B3-Q071",
+        "SSB2-B3-Q072",
+        "SSB2-B3-Q073",
+        "SSB2-B3-Q074",
+        "SSB2-B3-Q075",
+        "SSB2-B3-Q076",
+        "SSB2-B3-Q077"
+      ]
+    },
+    {
+      "section": "Sporcu İçecekleri",
+      "pages": [
+        72,
+        73
+      ],
+      "card_ids": [
+        "C030",
+        "C031"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q078",
+        "SSB2-B3-Q079",
+        "SSB2-B3-Q080",
+        "SSB2-B3-Q081",
+        "SSB2-B3-Q082",
+        "SSB2-B3-Q083",
+        "SSB2-B3-Q084"
+      ]
+    },
+    {
+      "section": "Kilo Kontrol ve Stratejileri",
+      "pages": [
+        73,
+        74
+      ],
+      "card_ids": [
+        "C032",
+        "C033",
+        "C034"
+      ],
+      "question_ids": [
+        "SSB2-B3-Q085",
+        "SSB2-B3-Q086",
+        "SSB2-B3-Q087",
+        "SSB2-B3-Q088",
+        "SSB2-B3-Q089",
+        "SSB2-B3-Q090",
+        "SSB2-B3-Q091",
+        "SSB2-B3-Q092"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        78,
+        79
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SSB2-B3-Q094",
+        "SSB2-B3-Q095",
+        "SSB2-B3-Q096",
+        "SSB2-B3-Q097",
+        "SSB2-B3-Q098",
+        "SSB2-B3-Q099",
+        "SSB2-B3-Q100",
+        "SSB2-B3-Q101",
+        "SSB2-B3-Q102",
+        "SSB2-B3-Q103"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 78,
+      "pdf_page": 86,
+      "note": "Neler Öğrendik 5: anahtar B (30-40 dk, 100-150 cc) metinle çelişiyor; metin (s.72) 10-15 dk aralıklarla 90-180 cc. Orijinal C şıkkı '10-15 dk, 90-100 cc' basılmış; C şıkkı metindeki değere (90-180 cc) düzeltildi, cevap C + flag."
+    },
+    {
+      "page": 78,
+      "pdf_page": 86,
+      "note": "Neler Öğrendik 6: anahtar C; metne göre BCAA = valin, lösin, izolösin (B). Cevap B + flag."
+    },
+    {
+      "page": 79,
+      "pdf_page": 87,
+      "note": "Neler Öğrendik 8: anahtar C (20); metne göre çocuklarda vücut su oranı %75 (D). Cevap D + flag."
+    },
+    {
+      "page": 74,
+      "pdf_page": 82,
+      "note": "Kilo kaybı örneğinde ara satır hatalı: '70 kg - 13,78 = 56,22 kg yağsız beden kütlesi' ardından 'Yağsız beden kitlesi = 70 kg - 16,62 kg = 53,38 kg' yazıyor ve 53,38/0,90 = 62,47 deniyor. Oysa 53,38/0,9 = 59,31; 62,47 değeri 56,22/0,9'a karşılık geliyor. Kartta tutarlı zincir (13,78 → 56,22 → 62,47 → 7,53 kg) kullanıldı; 53,38 değerinden soru üretilmedi."
+    },
+    {
+      "page": 66,
+      "pdf_page": 74,
+      "note": "Aminoasitler: metin 'Gereksiz 8 amino asit vücut tarafından yapılamaz' diyor fakat aynı 8 aminoasidi 'Gerekli Amino Asitler' başlığıyla listeliyor. Adlandırma baskı hatası kabul edildi; listeler başlıklarına göre aktarıldı, ilgili soruya flag eklendi."
+    },
+    {
+      "page": 70,
+      "pdf_page": 78,
+      "note": "Toparlanma bölümünde 'Pirinç, patates gibi besinlerin glisemik indeksi yüksektir, 90-60 arasındadır' yazıyor; Tablo 3.2'de yüksek grup 100-60. Tablo değerleri kullanıldı."
+    },
+    {
+      "page": 74,
+      "pdf_page": 82,
+      "note": "BKİ örneği: 70/(1,82x1,82) = 21,13; metin 21,15 kullanıyor. Metindeki değer aynen aktarıldı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}

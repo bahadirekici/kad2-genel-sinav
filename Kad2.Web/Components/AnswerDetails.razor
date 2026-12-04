@@ -1,0 +1,64 @@
+@* Cevaplar gösterildikten sonra: açıklama, kitaptaki tutarsızlık notları ve kaynak. *@
+
+@if (!string.IsNullOrWhiteSpace(Question.Explanation))
+{
+    <div class="explanation">
+        @foreach (var segment in InlineMarkup.Parse(Question.Explanation))
+        {
+            if (segment.Bold)
+            {
+                <span class="em-strong">@segment.Text</span>
+            }
+            else
+            {
+                @segment.Text
+            }
+        }
+    </div>
+}
+
+@if (Question.Flags.Count > 0)
+{
+    <div class="flags">
+        <strong>Kitapta tutarsızlık:</strong>
+        @if (Question.Flags.Count == 1)
+        {
+            <span> @Question.Flags[0]</span>
+        }
+        else
+        {
+            <ul>
+                @foreach (var flag in Question.Flags)
+                {
+                    <li>@flag</li>
+                }
+            </ul>
+        }
+    </div>
+}
+
+@if (Question.Source is { } source && (source.PageLabel is not null || !string.IsNullOrWhiteSpace(source.Quote)))
+{
+    <details class="source">
+        <summary>
+            <span>📖 @(source.PageLabel ?? "Kaynak")</span>
+            @if (!string.IsNullOrWhiteSpace(source.Section))
+            {
+                <span class="faint">· @source.Section</span>
+            }
+        </summary>
+        @if (!string.IsNullOrWhiteSpace(source.Quote))
+        {
+            <div class="quote">“@source.Quote”</div>
+        }
+        @if (!string.IsNullOrWhiteSpace(source.FigureOrTable))
+        {
+            <div class="faint">@source.FigureOrTable</div>
+        }
+    </details>
+}
+
+@code {
+    [Parameter, EditorRequired]
+    public Question Question { get; set; } = default!;
+}

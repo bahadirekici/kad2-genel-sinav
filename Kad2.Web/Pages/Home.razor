@@ -1,0 +1,170 @@
+@page "/"
+@inject QuestionRepository Repository
+@inject StatsStore Stats
+@inject ExamRunner Runner
+@inject NavigationManager Nav
+
+<PageTitle>Genel Sınav</PageTitle>
+
+<div class="page">
+    <h1>Genel Sınav</h1>
+    <p class="muted">Kitapların bölüm sonu soruları · @ExamSettings.CountdownLabel(Today)</p>
+
+    @if (_library is null)
+    {
+        <div class="card center muted">Veri yükleniyor…</div>
+    }
+    else
+    {
+        @if (Repository.LoadError is { } error)
+        {
+            <div class="card lock">@error</div>
+        }
+
+        @if (_saved is not null)
+        {
+            <div class="card">
+                <div class="card-head">
+                    <h2>Yarım sınav var</h2>
+                    <span class="badge @(_saved.Mode == ExamMode.Answered ? "flat" : "")">
+                        @(_saved.Mode == ExamMode.Answered ? "Cevaplı" : "Normal")
+                    </span>
+                </div>
+                <p class="small muted">
+                    @_saved.Items.Count soru · @_saved.AnsweredCount cevaplı ·
+                    @TrFormat.ShortDateTime(_saved.StartedAt)
+                </p>
+                <div class="row">
+                    <button class="btn-primary grow" @onclick="ResumeAsync">Devam et</button>
+                    <button class="btn-ghost" @onclick="DiscardAsync">Sil</button>
+                </div>
+            </div>
+        }
+
+        <div class="card">
+            <div class="card-head">
+                <h2>Sınav</h2>
+                <span class="spacer badge">@_total soru</span>
+            </div>
+
+            @if (_total == 0)
+            {
+                <p class="muted small">Soru bulunamadı.</p>
+            }
+            else
+            {
+                <button class="btn-primary btn-big btn-block" @onclick="() => StartAsync(ExamMode.Normal)">
+                    Sınavı başlat
+                </button>
+                <div style="height:.5rem"></div>
+                <button class="btn-block" @onclick="() => StartAsync(ExamMode.Answered)">
+                    Sınav (Cevaplı) başlat
+                </button>
+                <p class="faint" style="margin-top:.5rem">
+                    Her dersten @ExamBuilder.QuestionsPerBook soru. Cevaplı modda şık işaretlenince cevap hemen görünür.
+                </p>
+            }
+        </div>
+
+        @if (_lastExam is { } last)
+        {
+            <div class="card">
+                <div class="card-head">
+                    <h2>Son deneme</h2>
+                    <span class="spacer badge @(last.Passed ? "pass" : "fail")">@(last.Passed ? "GEÇTİ" : "KALDI")</span>
+                </div>
+                <p>
+                    <strong>@last.Correct/@last.Total</strong>
+                    · %@last.Percent.ToString("0")
+                    · @Scoring.FormatDuration(last.Duration)
+                </p>
+                <p class="faint">
+                    @TrFormat.DateTime(last.Date)
+                    @(last.Mode == ExamMode.Answered ? " · Cevaplı" : string.Empty)
+                </p>
+                <div class="row">
+                    <a class="btn btn-sm btn-ghost" href="gecmis">Geçmiş</a>
+                </div>
+            </div>
+        }
+
+        <div class="card">
+            <div class="card-head">
+                <h2>İlerleme</h2>
+            </div>
+            <p class="small">
+                @_total bölüm sonu sorusundan <strong>@_seen</strong> tanesini en az bir kez çözdün.
+            </p>
+            <div class="bar indigo"><span style="width:@Percent(_seen, _total)"></span></div>
+
+            <div style="height:.8rem"></div>
+
+            @foreach (var progress in _progress)
+            {
+                <div class="progress-row @BookStyles.CssClass(progress.Book)">
+                    <span class="label">@progress.Book.ShortName</span>
+                    <span class="value">@progress.Seen/@progress.Total</span>
+                    <div class="bar"><span style="width:@Percent(progress.Seen, progress.Total)"></span></div>
+                </div>
+            }
+        </div>
+
+        <div class="card">
+            <div class="card-head"><h2>Dersler</h2></div>
+            @foreach (var book in _library.Books)
+            {
+                <div class="chapter-row @BookStyles.CssClass(book.Book)">
+                    <span class="badge">@book.Book.Id</span>
+                    <span class="name">@book.Book.Title</span>
+                    <span class="num">@book.QuestionCount soru · @book.Chapters.Count bölüm</span>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    private QuestionLibrary? _library;
+    private ExamSessionState? _saved;
+    private ExamRecord? _lastExam;
+    private IReadOnlyList<BookProgress> _progress = Array.Empty<BookProgress>();
+    private int _total;
+    private int _seen;
+
+    private static DateOnly Today => DateOnly.FromDateTime(DateTime.Now);
+
+    protected override async Task OnInitializedAsync()
+    {
+        _library = await Repository.GetLibraryAsync();
+        await Stats.EnsureLoadedAsync();
+
+        _total = _library.TotalQuestionCount;
+        _seen = ProgressStats.SeenCount(_library.AllQuestions, Stats.Questions);
+        _progress = ProgressStats.ByBook(_library, Stats.Questions);
+        _lastExam = Stats.LastExam;
+        _saved = await Runner.PeekSavedAsync();
+    }
+
+    private async Task StartAsync(ExamMode mode)
+    {
+        await Runner.StartAsync(mode);
+        Nav.NavigateTo(mode == ExamMode.Answered ? "sinav/cevapli" : "sinav");
+    }
+
+    private async Task ResumeAsync()
+    {
+        if (await Runner.ResumeAsync() && Runner.Paper is { } paper)
+        {
+            Nav.NavigateTo(paper.Mode == ExamMode.Answered ? "sinav/cevapli" : "sinav");
+        }
+    }
+
+    private async Task DiscardAsync()
+    {
+        await Runner.AbandonAsync();
+        _saved = null;
+    }
+
+    private static string Percent(int value, int total)
+        => total == 0 ? "0%" : $"{Math.Round(100.0 * value / total)}%";
+}

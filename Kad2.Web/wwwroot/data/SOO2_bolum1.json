@@ -1,0 +1,4394 @@
+{
+  "schema_version": "2.3",
+  "book": {
+    "id": "SOO2",
+    "title": "Sporda Öğrenme ve Öğretme II",
+    "publisher": "T.C. Gençlik ve Spor Bakanlığı / Anadolu Üniversitesi",
+    "language": "tr",
+    "page_offset_note": "source.page = kitapta basılı sayfa no; source.pdf_page = PDF dosyasındaki sayfa no (page + 8)."
+  },
+  "chapter": {
+    "id": "SOO2-B1",
+    "number": 1,
+    "title": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+    "pages": [
+      2,
+      23
+    ],
+    "pdf_pages": [
+      10,
+      31
+    ],
+    "keywords": [
+      "Antrenörlük",
+      "Bilgi Kaynakları",
+      "Sporcu Gelişimi",
+      "Etkili Antrenörlük"
+    ],
+    "learning_outcomes": [
+      {
+        "id": 1,
+        "title": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "text": "Antrenörlük bilgi kaynaklarının neler olduğunu açıklayabilme"
+      },
+      {
+        "id": 2,
+        "title": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "text": "Etkili antrenörlük için bilgi kaynaklarını ifade edebilme"
+      },
+      {
+        "id": 3,
+        "title": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "text": "Antrenörlük bilgilerini spor ortamının amaçlarına göre kullanabilme"
+      },
+      {
+        "id": 4,
+        "title": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "text": "Spora katılımın gelişimsel modelini açıklayabilme"
+      },
+      {
+        "id": 5,
+        "title": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "text": "Uzun süreli spora katılım modelini açıklayabilme"
+      },
+      {
+        "id": 6,
+        "title": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "text": "Farklı spora katılım modellerinin amaçlarını ve ilkelerini tanımlayabilme"
+      },
+      {
+        "id": 7,
+        "title": "Etkili Antrenörlük",
+        "text": "Antrenörlerin dikkat etmesi gerekenleri açıklayabilme"
+      },
+      {
+        "id": 8,
+        "title": "Etkili Antrenörlük",
+        "text": "Etkili antrenörlük için gerekli yaklaşımların ilkelerini açıklayabilme"
+      },
+      {
+        "id": 9,
+        "title": "Etkili Antrenörlük",
+        "text": "Antrenman ortamlarındaki bireysel ve sosyal farklılıkları ifade edebilme"
+      },
+      {
+        "id": 10,
+        "title": "Antrenörlük Stilleri",
+        "text": "Otokratik antrenörlük stilini açıklayabilme"
+      },
+      {
+        "id": 11,
+        "title": "Antrenörlük Stilleri",
+        "text": "Demokratik antrenörlük stilini açıklayabilme"
+      },
+      {
+        "id": 12,
+        "title": "Antrenörlük Stilleri",
+        "text": "Antrenörlük stilinin belirlenmesi için spor ortamlarını değerlendirebilme"
+      },
+      {
+        "id": 13,
+        "title": "Antrenörlük Felsefesi",
+        "text": "Antrenörlük felsefesini tanımlayabilme"
+      },
+      {
+        "id": 14,
+        "title": "Antrenörlük Felsefesi",
+        "text": "Kişisel bir antrenörlük felsefesi tanımlayabilme"
+      }
+    ]
+  },
+  "learning_cards": [
+    {
+      "id": "C001",
+      "title": "Giriş: Antrenörlüğün Kapsamı",
+      "content": "Toplumların gelişmesiyle spora olan ilginin her geçen gün artması spor ortamlarının **çeşitlenmesine** neden olmuştur. Bu çeşitlenme antrenörlerin ortamın amaçlarına ve ihtiyaçlarına yönelik bilgi ve beceri sahibi olmasını gerekli kılmıştır. Antrenörlük artık sadece bir spor dalının becerilerini sporculara kazandıran ve yarışma performanslarını artırmaya yönelik yapılan bir işten **daha fazlasıdır**. Antrenörler spor ortamının sunduğu fırsatları sporcularının kazanması için gereken **çevresel düzenlemeleri** yaparak sporcularının **bütünsel gelişimine** katkıda bulunmayı amaç edinmelidir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Giriş",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlük artık sadece bir spor dalının becerilerini sporculara kazandıran ve yarışma performanslarını artırmaya yönelik olarak yapılan bir işten daha fazlasıdır."
+      }
+    },
+    {
+      "id": "C002",
+      "title": "Antrenörlerin Bilgi Kaynakları",
+      "content": "Antrenörler **sporculuk deneyimlerinden**, antrenör olarak edindikleri deneyimlerden, **formal** eğitimlere katılarak veya **informal** yollardan edindikleri bilgilerle ve diğer antrenörler ile yaptıkları bilgi alışverişleriyle bilgilerini ve becerilerini geliştirirler. Kariyerin başlangıcında öğrenilen bilgiler deneyim kazandıkça, yeni bilgiler öğrendikçe ve yansımalar yaptıkça gelişir; bilgiler zamanla örüntüler oluşturur. Yeni bilgilerin kazanılması ve eski bilgilerle yeniden organize edilmesi antrenörlerin **niteliğini belirler**. Antrenörlerin başarısı ve yetenekleri sahip oldukları bilgilerden kaynaklanır; **etkililiği** ise temel bilgilere ne kadar sahip oldukları ve bu bilgileri sporcuların ihtiyaçlarına göre ne kadar **organize ettikleri** ile belirlenir (Gilbert & Côté, 2013).",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Bu süreçte yeni bilgilerin kazanılması ve eski bilgilerle birlikte yeniden organize edilmesi antrenörlerin niteliğini belirler."
+      }
+    },
+    {
+      "id": "C003",
+      "title": "Profesyonel Alan Bilgisi",
+      "content": "Antrenörlerin sahip olması beklenen alan bilgileri profesyonel alan bilgisi, kişilerarası alan bilgisi ve içsel alan bilgisi olmak üzere **üç grupta** incelenir. Profesyonel alan bilgisi, antrenörün spor dalının yönetim, kural ve düzenlemeleri bilgisine; temel teknik ve taktik bilgisine, spor dalının öğretim bilgisine (**pedagojisine**) ve bunları antrenörlük ortamında nasıl uygulayabileceği bilgisine sahip olmasıdır. antrenörlerin \"**nasıl yapılır**\" sorusunun cevabını bulduğu bilgi türüdür. Profesyonel bilgi antrenörlüğün **iki temel işlevi** ile ilgilidir: nitelikli antrenmanlar tasarlamak ve sporcuları yarışmalarda **optimum performansa** ulaştırmak. Sadece profesyonel bilgi etkili antrenörlük için **yeterli değildir**; eksikliği sporcuların gelişim gösterememesine neden olur.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Bu bilgi grubu antrenörlerin “nasıl yapılır” sorusunun cevabını bulduğu bilgi türüdür."
+      }
+    },
+    {
+      "id": "C004",
+      "title": "Kişilerarası Alan Bilgisi",
+      "content": "Kişilerarası bilgi bir antrenörün başkalarıyla **olumlu ve verimli ilişkiler** kurma yeteneğidir. Antrenörlere her sporcuya nasıl antrenörlük yapılacağı ve başkalarıyla nasıl çalışacakları konusunda **farkındalık** kazandırır. Başarılı olmak için antrenörler sporcular, yardımcı antrenörler, veliler ve diğer paydaşlarla düzenli etkileşim hâlinde olmalıdır. Antrenörlük sosyal etkileşim sistemlerine dayanan **karmaşık ve karşılıklı** bir süreçtir. Kişilerarası alan bilgisi ile en çok ilişkili iki temel yeterlilik **duygusal zekâ ve dönüşümcü liderlik**tir. Bu yetkinlikler olumlu antrenör-sporcu ilişkilerine destek olur; paydaşlar arasında **güven duygusu** gelişir. Antrenörler bu güven duygusunu oluşturmaya ve korumaya çok önem vermelidir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Kişilerarası bilgi, bir antrenörün başkalarıyla olumlu ve verimli ilişkiler kurma yeteneğidir."
+      }
+    },
+    {
+      "id": "C005",
+      "title": "İçsel Alan Bilgisi",
+      "content": "İçsel alan bilgisi antrenörlerin **kendini anlama, iç gözlem ve düşünme** yeteneğini ifade eder. Profesyonel ve kişilerarası alan bilgileri neyin ve nasıl yapılacağı ile ilgiliyken bu bilgi tamamen **kendini anlamakla** ilgilidir. Antrenörün **temel değerlerini** tanımlamasına, antrenörlük yeteneklerini geliştirmesine ve kariyerine devam etmesine yardımcı olur. Antrenörler bu bilgiyle kişisel ve mesleki durumlarını sorgular, yansıma yapar; hataları analiz edip çözümler üretir. İlişkili temel yeterlilikler **öz farkındalık, düşünme ve sürekli iyileştirme**dir. Etkili antrenörlük için sporu oynamak, izlemek veya okumak **yeterli değildir**; profesyonel, kişilerarası ve içsel alan bilgilerinin organize edilerek sporcuların ihtiyaçları doğrultusunda kullanılmasını gerektirir (Côté & Gilbert, 2009).",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Bu, bir antrenörün temel değerlerini tanımlamasına, antrenörlük yeteneklerini geliştirmesine ve bir antrenörlük kariyerine devam etmesine yardımcı olmak için gereklidir."
+      }
+    },
+    {
+      "id": "C006",
+      "title": "Antrenörlerin Fonksiyonel Yetkinlikleri (1-3)",
+      "content": "Antrenörlerin sahip oldukları bilgileri sporcuların ve spor ortamlarının amaçlarına göre düzenleyerek uygulaması **fonksiyonel yetkinliklerini** tanımlar. Bu yapılarda antrenörlerin sahip olması gereken **temel altı** yetkinlikten söz edilir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Bu yapılar incelendiğinde antrenörlerin sahip olması gereken temel altı tane yetkinlikten söz edilmektedir."
+      },
+      "table": {
+        "columns": [
+          "Yetkinlik",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "1. Vizyon ve strateji oluşturmak",
+            "Sporcuların ihtiyaçlarına, gelişim dönemlerine uygun vizyon ve stratejiler oluşturmak"
+          ],
+          [
+            "2. Çevresel düzenlemeler yapmak",
+            "Grubu geliştirmek için belirli bir döneme yönelik planlama; imkân ve paydaşları verimliliği artırmak için düzenlemek"
+          ],
+          [
+            "3. İyi ilişkiler kurmak",
+            "Tüm bireyler ve kuruluşlarla olumlu ilişki ortamı; saygılı çalışma ilişkileri"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C007",
+      "title": "Antrenörlerin Fonksiyonel Yetkinlikleri (4-6)",
+      "content": "Antrenör yetkinliklerinin odağı sporcuların performanslarını ve **kişisel gelişimlerini** artırmaktır. Fonksiyonel yetkinlikler spor ortamının çeşitliliği ve özelliklerine bağlı olarak farklılaşabilir; **deneyim arttıkça** yetkinliklerin sayısı artar, ancak bunları kazanmak için çaba sarf etmek önemlidir. Antrenörler **sporcu merkezli** bir yaklaşımla birlikte çalıştığı kişilerin dürüstlüğüne ve bireyselliğine saygı göstermelidir. Gözlemler sonucunda tepkide bulunmak etkililik için çok önemlidir ve her aşamada geliştirilmelidir. Değerlendirme sonucu elde edilen bilgi ve buna bağlı yansıma **profesyonel gelişimin temel unsuru**dur.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Değerlendirme sonucu elde edilen bilgi ve buna bağlı olarak yapılan yansıma profesyonel gelişimin temel unsurudur."
+      },
+      "table": {
+        "columns": [
+          "Yetkinlik",
+          "Açıklama"
+        ],
+        "rows": [
+          [
+            "4. Antrenman yaptırmak ve yarışmalara hazırlanmak",
+            "Etkili teknikler (antrenman etkinlikleri, gösterim, gözlem, geri bildirim) ile uygun ve zorlayıcı uygulamalar; yarışmalarda gözlem ve yönetim"
+          ],
+          [
+            "5. Gözlem yapmak ve tepki vermek",
+            "Spor ortamındaki ve dışındaki tüm unsurları dikkatle gözleyip uygun tepki vermek"
+          ],
+          [
+            "6. Öğrenme ve yansıma yapma",
+            "Her antrenman ve yarışmayı değerlendirip aksayan ve iyi yürüyen unsurlara göre yansıma; diğer antrenörlerin gelişimine de destek"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C008",
+      "title": "Antrenörlük Odakları",
+      "content": "Antrenörler enerjilerini ve dikkatlerini spor ortamının gerektirdiklerine göre sporcularının **optimal gelişimlerine** etkili bir şekilde odaklar. Odak noktalarını kaybetmemek için sporcuların gelişim özelliklerini, ihtiyaçlarını ve spor ortamının gerekliliklerini bilmelidir. Antrenörlüğün bir **önkoşulu** her sporcunun gelişimine ve iyi spor deneyimlerini kazanmasına olan ilgisi ve bağlılığıdır. Antrenör bunun için spor ortamı ve sporcuların ihtiyaçlarına göre belirlediği amaçlarına yönelik **etik temellere** dayanan bir antrenörlük felsefesi geliştirmelidir. Spora katılım **katılım sporu ortamı ve performans sporu ortamı** olarak sınıflandırılır. Spora katılım süreçlerini ve sporcu gelişimini anlatan modeller antrenörlere sporcuların gelişimlerine uygun ortamların neler olduğu konusunda bilgi sağlar.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Antrenörlüğün bir önkoşulu her sporcunun gelişimine ve iyi spor deneyimlerini kazanmasına olan ilgisi ve bağlılığıdır."
+      }
+    },
+    {
+      "id": "C009",
+      "title": "Spora Katılım Modelleri",
+      "content": "Bireylerin spora katılımının sağlanması, gelişim sürecinde yeteneklerin seçimi, yeteneklerin gelişimi ve elit sporcular yetiştirilmesi spor politikalarının **temel amacıdır**. Modelleri birbirinden **ayıran temel unsur** spora katılım süreçlerini açıklamaya çalıştıkları yaklaşımlardır; bir model biyolojik unsurları (fiziksel gelişim ve olgunlaşma), başka bir model psikososyal gelişim özelliklerini baskın tutar. Uygulamada en çok öne çıkan iki model **Côté ve arkadaşları (1999)** tarafından geliştirilen Spora Katılımın Gelişimsel Modeli (Developmental Model of Sport Participation, **DMSP**) ile **Balyi ve arkadaşları (1995)** tarafından geliştirilen Uzun Süreli Sporcu Gelişimi modelidir (Long Term Athlete Development, **LTAD**).",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Bunlar Côté ve arkadaşları (1999) tarafından geliştirilen Spora Katılımın Gelişimsel Modeli (Developmental Model of Sport Participation, DMSP) ve Balyi ve arkadaşları (1995) tarafından geliştirilen Uzun Süreli Sporcu Gelişimi modelidir (Long Term Athlete Development, LTAD)."
+      }
+    },
+    {
+      "id": "C010",
+      "title": "Spora Katılımın Gelişimsel Modeli (SKGM)",
+      "content": "SKGM deneyimli üst düzey sporcuların spor kariyer gelişimlerinin incelenerek belirlenmesi ile oluşturulmuştur. Spora başlama **iki farklı kanaldan** olur: erken özelleşme gerektiren sporlarla başlama ve örneklem yılları. Örneklem dönemi erken özelleşme gerektirmeyen katılım sporları ortamıdır ve **6-12** yaş aralığını kapsar; eğlenerek temel hareket becerilerinin çeşitlendirildiği bir ortamdır. Özelleşme yılları **13-15** yaştır; temel amaç bir veya iki spor dalında performans geliştirmektir; amaçlı oyun ve amaçlı alıştırma **eşit oranda** ağırlıklıdır. Yatırım yılları **16 yaşında** başlar; bir spor dalında yüksek performans ve başarı için antrenman yapılır. Elit olmayanlar **yetişkin rekreatif** ortamlarına geçebilir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Örneklem dönemi 6-12 yaş aralığını kapsar.",
+        "figure_or_table": "Şekil 1.1"
+      },
+      "table": {
+        "columns": [
+          "Evre",
+          "Özellikler"
+        ],
+        "rows": [
+          [
+            "Örneklem (katılım) yılları (6-12)",
+            "Yüksek oranda eğlence ve oyun odaklı; düşük oranda kasıtlı, planlı antrenman; birçok sporla temel düzeyde etkileşim"
+          ],
+          [
+            "Özelleşme yılları (13-15)",
+            "Amaçlı oyun ve amaçlı alıştırma eşit oranda önemli; 1-2 spor beraber yürütülmeli"
+          ],
+          [
+            "Yatırım yılları (16+)",
+            "Yüksek oranda antrenman odaklı (amaçlı oyun); tek spor odaklı"
+          ],
+          [
+            "Rekreasyonel yıllar",
+            "Yüksek oranda eğlence ve oyun odaklı (amaçlı oyun); düşük oranda kasıtlı, planlı antrenman (amaçlı alıştırma)"
+          ],
+          [
+            "Erken uzmanlaşma",
+            "Yüksek oranda antrenman odaklı; eğlence ve oyuna öncelik vermeyen; tek spor üzerine gelişim; sporu bırakma riski"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C011",
+      "title": "Uzun Süreli Sporcu Gelişimi Modeli (USSG)",
+      "content": "USSG modeli SKGM'den farklı olarak temele **biyolojik gelişim süreçlerinin** farklı fizyolojik, fiziksel ve psikolojik belirleyicileri alınarak oluşturulmuştur. Performans potansiyeli ve yaşam boyu spora katılım için gelişim aşamalarının **sürekli ve birbirini izleyen** antrenman etkinlikleri ile gerçekleşeceğini öne sürer. Antrenörler küçük yaştaki çocuklara **beden okur-yazarlığı** kazandırmak için çeşitli hareket becerileri etkinlikleri sunmalıdır. Model öncelikle **motor beceri ve kas gücü** gelişimine odaklanarak erken çocukluktan itibaren fiziksel zindeliği artırmayı teşvik eder. Çocuğun **sağlığı ve refahı** her zaman merkezi ilke olmalıdır; antrenörlerin eğitimi ve doğru **pedagojik** yaklaşımları başarı için esastır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Antrenörler unutmamalıdır ki çocuğun sağlığı ve refahı her zaman uzun süreli sporcu gelişim programlarının merkezi ilkesi olmalıdır.",
+        "figure_or_table": "Şekil 1.2"
+      },
+      "table": {
+        "columns": [
+          "Basamak (alttan üste)",
+          "Karşılık gelen gelişim"
+        ],
+        "rows": [
+          [
+            "Aktif Katılım",
+            "Temel Hareket Becerileri (Beden Okuryazarlığı)"
+          ],
+          [
+            "Temel Eğitim",
+            "Temel Hareket Becerileri / Temel Spor Becerileri (Beden Okuryazarlığı)"
+          ],
+          [
+            "Antrenman Yapmayı Öğrenme",
+            "Temel Spor Becerileri (Beden Okuryazarlığı)"
+          ],
+          [
+            "Antrenman İçin Antrenman",
+            "Fiziksel ve Zihinsel Yetenek Geliştirme (Yaşam Boyu Spora Aktif Katılım)"
+          ],
+          [
+            "Yarışma İçin Antrenman",
+            "Fiziksel ve Zihinsel Yetenek Geliştirme / Yüksek Performans Sporu"
+          ],
+          [
+            "Kazanmak İçin Antrenman",
+            "Yüksek Performans Sporu"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C012",
+      "title": "Sporcu Gelişim Modellerine Dayalı Uluslararası Programlar",
+      "content": "Birçok ülkenin federasyonları ve millî olimpiyat komiteleri sporcu gelişim modellerine dayanan programlar oluşturmuştur. Örnek olarak **Kanada** gösterilebilir: Beyzbol, Korumalı Futbol, Voleybol ve Atletizm federasyonları uzun süreli sporcu gelişim modelini temel alan programlar yürütür. Sporcu gelişim modellerini merkeze alan diğer bir ülke **İngiltere**'dir (Binicilik, Atletizm ve Futbol Federasyonları). Uluslararası Olimpiyat Komitesi **2015** yılında yayımladığı görüş bildirisinde spora katılımın gelişimsel modelinden bahsederek antrenörlerin bu konuda eğitilmesi gerektiğini vurgulamıştır. Uluslararası Antrenörlük Mükemmelleştirme Konseyi (**International Council for Coaching Excellence**) **2013**'te yayımladığı Uluslararası Antrenörlük Çerçevesinde sporcu gelişim modellerinin önemini belirtmiştir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "detail",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 8,
+        "pdf_page": 16,
+        "quote": "Bu ülkelere örnek olarak Kanada gösterilebilir."
+      }
+    },
+    {
+      "id": "C013",
+      "title": "Etkili Antrenörlük ve Sporcu Merkezli Yaklaşım",
+      "content": "Antrenörlüğün **temel amacı** sahip olunan bilgi ve becerilerle sporcuların gelişimine yardımcı olmaktır. Etkili antrenör profesyonel, kişilerarası ve içsel alan bilgisini sporcuların spora özgü performansını geliştirmesinin yanında **yetkinlik, öz güven, bağ kurma, karakter ve umursama** becerilerini de geliştirebilen antrenördür. Sporcuların gelişim özelliklerini ve ihtiyaçlarını iyi bilmek etkili antrenörlüğün **ön koşulu** sayılır. Sporcular aynı ortamı paylaşsalar bile **fiziksel, sosyal, duygusal ve bilişsel** gelişimleri bakımından farklıdır. **Sporcu merkezli** antrenörlük yaklaşımı antrenörlerin planlama ve uygulamadan önce sporcuların **ihtiyaçlarını, isteklerini ve fikirlerini** almasını ve bunları dikkate almasını vurgular; böylece bireysel farklılıklar öngörülebilmiş olur.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Sporcu merkezli antrenörlük yaklaşımı antrenörlerin planlama yapmadan ve uygulamadan önce sporcuların ihtiyaçlarını, isteklerini ve fikirlerinin alınmasını ve bunları dikkate alarak hareket etmelerini vurgular."
+      }
+    },
+    {
+      "id": "C014",
+      "title": "Güvenli Sosyal ve Fiziksel Çevre Oluşturma",
+      "content": "Sporcular potansiyellerini açığa çıkarmak için **güvenli ve destekleyici** bir ortama ihtiyaç duyar. Antrenörler sporcularına güvenli bir sosyal ve fiziki çevre oluşturmada **birincil önceliğe** sahiptir. Fiziksel çevre olarak malzemeler, alanlar, öğretim yöntemleri ve teknikleri güvenlik sorunu oluşturmamalıdır. Sosyal olarak sporcuların antrenör ve arkadaşlarıyla güvenle ilişki kurabileceği ortamlar oluşturulmalı; **akran zorbalığı** gibi durumların önüne geçmek için olumlu bir iklim oluşturularak duygusal istismarların önüne geçilmelidir. Risk oluşturabilecek unsurlar en aza indirilmeli veya ortadan kaldırılmalıdır. Spor ortamının fiziksel kontrolleri **antrenmanlar öncesinde mutlaka** yapılmalıdır. Güvenlik ekipmanı gerekiyorsa **ulaşılabilir** bir yerde olmalıdır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Antrenörler, sporcularına güvenli bir sosyal ve fiziki çevre oluşturmada birincil önceliğe sahiptir."
+      }
+    },
+    {
+      "id": "C015",
+      "title": "Saygı ve Sevgi; İyi Davranışlar ve Değerler",
+      "content": "Sporcular kendilerine **saygı ve sevgi** ile yaklaşılmasını bekler. **Sürekli eleştirme, aşağılama**, başarısızlığa uğratma gibi davranışlar sporcunun keyfini kaçırır ve hatta **sporu bırakmasına** neden olur. Antrenörler sporcuların düşüncelerine saygı duymalı, düşüncelerini ifade edebileceği fırsatlar oluşturmalı, saygılı davranışları fark edip desteklemeli ve sporcular ile asla **dalga geçmemelidir**. Sporcular spor ortamlarından elde ettikleri deneyimler ile olumlu değerler geliştirir. Antrenörler adil oyun ve kazanma-kaybetme durumlarında iyi davranışlar sergileyerek sporcularının **modellemesine** destek olmalıdır. **Empati** yaparak kazanmayı ve kaybetmeyi sporcuların bakış açısından değerlendirebilmelidir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Antrenörler sporcular ile asla dalga geçmemelidir."
+      }
+    },
+    {
+      "id": "C016",
+      "title": "Sporcuların Yaş ve Gelişimi Arasındaki Farkı Gözlemleme",
+      "content": "Özellikle gelişim dönemindeki sporcularda yaş ve gelişim durumları arasında **uyuşmazlık** olabilir. **Kronolojik yaş** gelişim göstergesi olarak **zayıf bir belirleyici**dir. Aynı yaştaki sporcular farklı gelişim dönemlerinde olabilir; gelişimi önde olanları seçmek yeteneklerin belirlenmesinde **yanıltıcı** olabilir. Sporcular aynı takvim yılı doğumlarına göre yaş gruplarına ayrılır; **doğum ayları** arasındaki fark bir grup sporcuyu ön plana çıkarabilir ve ay olarak büyük olanların **daha yetenekli** algılanmasına neden olabilir. Antrenörler sporcuların seçiminde bilgileri algılama ve uygulama becerisine, diğer sporcularla çalışabilmeye, yarışma algısına, fiziksel uygunluğa, beceri düzeyine ve koordinasyona göre antrenmanlarını planlamalıdır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Kronolojik yaş, gelişim göstergesi olarak zayıf bir belirleyicidir."
+      }
+    },
+    {
+      "id": "C017",
+      "title": "Etkili İletişim Kurma",
+      "content": "İletişim **sözel ve sözel olmayan** eylemler kullanarak bilgiyi insanlarla başarılı bir şekilde paylaşmak olarak bilinir. Antrenörler sporcularında geliştirmek istediği becerileri **iletişim yolu** ile sağlamaya çalışır. Etkili antrenörlük sadece becerileri ve performansı geliştirmekle sınırlı değildir; spor ortamındaki **diğer paydaşlarla** da iyi ilişkiler kurabilmektir. İletişim **karşılıklı bir süreç**tir: iyi iletişim mesajları doğru aktarmak kadar gelen mesajları doğru anlayabilmekle mümkündür. Dinlemek konuşmakla **eşit oranda** önem taşır. Genellikle antrenörler spor ortamlarında daha çok konuşan bireylerdir; ancak etkili iletişim kuran antrenörler aynı zamanda **iyi bir dinleyici** olmalıdır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Dinlemekte konuşmak eşit oranda önem taşır."
+      },
+      "list": [
+        "Sporcularınıza iletmek istediğiniz mesajları anlaşılır olarak ifade ediniz",
+        "Aktarmak istediğiniz mesajın odak noktasından uzaklaşmayınız",
+        "Etkileşim karşılıklı bir süreçtir, mesajlarınızı iletirken çatışmadan kaçınınız",
+        "İletişim sırasında olumlu ve yapıcı bir yol izleyiniz"
+      ]
+    },
+    {
+      "id": "C018",
+      "title": "Sözel Olmayan İletişim",
+      "content": "Sözel ifadeler iletişimin **tek yolu değildir**; sözel olmayan bildirimler ile de iletişim sağlanabilir. **Mimikler ve beden dili** unsurları belli mesajları karşı tarafa aktarmak için spor ortamlarında sıklıkla kullanılır; bazen antrenörler bazen de sporcular sözel olmayan ifadelerle birbirlerine mesajlar iletir. Sporcunun yüzünde gülümseme varsa, bedeni size dönük ve **göz teması** varsa antrenör sporcunun neşeli ve kendisine söyleneceklerini dinlediğini anlar. Tam tersi olarak sporcu göz teması kurmuyor, **başı önde** ve yüzünde mutsuz bir ifade varsa antrenör bu sporcunun antrenmanda yapılan işten hoşnut olmadığı ve söylenenlerle çok ilgilenmeyeceği anlamını çıkarabilir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Sözel ifadeler iletişimin tek yolu değildir."
+      }
+    },
+    {
+      "id": "C019",
+      "title": "Antrenörlük Stilleri ve Durumsal Liderlik",
+      "content": "Sporda genel kabul gören **üç antrenörlük stili** vardır: **Otokratik, Demokratik ve Bütüncül**. Her stilin avantajları ve dezavantajları vardır. Tek başına **en iyi** olarak gösterilebilecek bir antrenörlük stili yoktur. Her antrenör kendi stilini bireysel özelliklerinin ve spor ortamının gerekliliklerini gözeterek temel stillerin çalışan yönlerini dâhil ederek oluşturur. Her stilin kendi başına etkili olduğu kanıtlanmıştır; ancak özelliklerini ve farklı takımlar, sporcular ve ortamlar için nasıl uygun olduklarını anlamak önemlidir. Her stili anlamak ve kendi antrenörlük ortamlarına göre ayarlamak **durumsal liderlik** olarak adlandırılır ve başarılı bir antrenörlük için önemli bir beceridir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Her stili anlamak ve kendi antrenörlük ortamlarınıza göre ayarlamak durumsal liderlik olarak adlandırılır ve başarılı bir antrenörlük için önemli bir beceridir."
+      }
+    },
+    {
+      "id": "C020",
+      "title": "Otokratik Antrenörlük Stili",
+      "content": "Otokratik stilde antrenörler kararlarını genellikle **kendi başlarına** alır veya çok az sporcudan fikir alır. Antrenör bir vizyon oluşturur, oyunculardan bunu gerçekleştirmesi beklenir. Otokratik stil **kazanmaya odaklı**dır ve tipik olarak **esnek olmayan** eğitim yapılarına sahiptir. **Takım sporlarında** bireysel sporlardan daha iyi çalışır. Kadın spor takımlarının erkek antrenörün otokratik liderlik özelliklerine kadın antrenöre göre iyi cevap verdiği görülmüştür. Takımda **yaşça büyük** sporcular otokratik davranışlara daha olumlu tepki vermiştir. Genç sporcular becerilerini geliştirirken bu stil etkili olabilir; ancak uzun vadede **özerklik duygusu** geliştirememelerine neden olabilir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Otokratik antrenörlük stili kazanmaya odaklıdır ve tipik olarak esnek olmayan eğitim yapılarına sahiptir."
+      }
+    },
+    {
+      "id": "C021",
+      "title": "Demokratik Antrenörlük Stili",
+      "content": "Demokratik stil antrenörlerin tüm kararları kendinin alması yerine sporcularının da demokratik şekilde katılarak **beraberce kararlar** almayı ve hedefler belirlemeyi gerektirir. Demokratik antrenörlük stili **sporcu merkezli**dir; sporcular antrenörün ana hatlarıyla çizdiği bir çerçevede kendi hedeflerini şekillendirir. Antrenörler oyunculara çok fazla **özerklik** verir. Tenis, atletizm gibi sporcunun antrenman stili üzerine kontrolünün çok olduğu **bireysel spor ortamları** için uygundur. **On dört yaşına** kadar olan sporcular demokratik antrenör stilini tercih etme eğilimindedir; araştırmalar bu stilin küçük yaş grubunda **öz denetim, öz kontrol** algısını geliştirdiğini ve onları ileriki yıllarda otokratik antrenörlük stiline hazırladığını göstermiştir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Demokratik antrenörlük stili sporcu merkezlidir"
+      }
+    },
+    {
+      "id": "C022",
+      "title": "Bütünsel (Holistik) Antrenörlük Stili",
+      "content": "Bütünsel (holistik) stil, \"Serbest antrenörlük stili - **Laissez-faire**\" olarak da bilinir; **mutlu bir takımın** doğal olarak başarılı bir takım hâline gelmesi teorisi üzerine kuruludur. Bu stilde yapılandırılmış bir eğitim veya olumlu geri bildirim açısından **çok az şey** sunulur. Antrenör sporcularının yeteneklerini zamanla kendi yollarıyla keşfetme ve takip etme konusunda kendilerini rahat hissettikleri bir ortam yaratmaya çalışır. Antrenör **merkezi bir otorite** olarak hareket etmez; sporcunun veya takımın kendi gündemini belirlemesine olanak tanır. En iyi yaratıcılığı ve öz-farkındalığı gelişmiş olan **olgun sporcular** için uygundur. Her sporcu ile hem sporcu hem insan olarak **sıkı bir bağ** kurmayı gerektirir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Bütünsel antrenörlük stili en iyi yaratıcılığı ve öz-farkındalığı gelişmiş olan olgun sporcular için uygundur."
+      }
+    },
+    {
+      "id": "C023",
+      "title": "Antrenörlük Stilinin Belirlenmesi",
+      "content": "Çoğu antrenör için sadece bir stil seçmek **bir seçenek değildir**; çok az sayıda antrenör tamamen bir stili benimser. Antrenörler hangi durumlarda hangi stili tercih edeceklerini **deneyimlerine ve felsefelerine** bağlı olarak belirler. Antrenörlük stilinin belirlenmesinde spora olan ilgi, spor ortamının gerektirdikleri ve antrenörün kişisel deneyimleri ve **dünya görüşü** belirleyicidir. Antrenörlük becerileri **profesyonel, akademik veya askerî** ortamlardaki liderlerle aynı becerilerden oluşur ve birkaç temel ilke etrafında düzenlenebilir. İyi antrenörlerin sporcuları/takımları sezonu sezon başında olduğundan **daha iyi** sporcular/takımlar olarak bitirmelidir. Antrenörler bir lider olarak **adalet ve sportmenliği** tutarlı bir şekilde yönetmeli ve sporcuları ile net iletişim hattını korumalıdır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Çoğu antrenör için, sadece bir stil seçmek bir seçenek değildir."
+      }
+    },
+    {
+      "id": "C024",
+      "title": "Antrenörlük Felsefesi",
+      "content": "Antrenörlerin spora katılımı artırmada ve katılımcıların performanslarını geliştirmede önemi büyüktür. Antrenörler bilgi, deneyim, ilgi ve kişilik özelliklerini kullanarak **değer verdikleri olgu ve eylemlere** yönelir. Spor ortamında değerli görülen her unsur antrenörlerin **felsefesi sonucunda** belirlenir. Antrenörler çalıştıkları her ortam ve sporcuları geliştirmeye yönelik **etik temellere** dayanan antrenörlük felsefesine gereksinim duyar. Felsefe geçmiş yaşam, spor deneyimleri, aldığı eğitimler ve antrenörlük deneyimlerinden etkilenir. Antrenörlük felsefesi **sabit bir olgu değildir**; farklı spor ortamlarında ve farklı seviyedeki sporcularla çalışma durumlarına göre değişim gösterir. Felsefe geliştirmek için antrenörlerin kendilerine birtakım **sorular sorması** gereklidir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Ancak antrenörlük felsefesi sabit bir olgu değildir."
+      }
+    },
+    {
+      "id": "C025",
+      "title": "Değerler, İnanç Sistemi, Misyon ve Antrenörlük Amacı",
+      "content": "Üzerine zaman harcamayı, enerji tüketmeyi ve efor sarf etmeyi göze alınan her şey **bir değeri ifade eder**; her gün verilen kararlar ve eylemler neyin değerli olduğunu anlamaya yol gösterir. Örneğin ailesine değer veren antrenör pazar günleri telefona cevap vermeyebilir. Bir antrenörü belirgin kılan en önemli özellik değerlerine ve inandıkları doğrultusundaki bağlılığıdır; buna **inanç sistemi** denir. İnanç sistemi güven kazandırır; sporcular hata yapsa da antrenörün kötü davranmayacağını bilir, **hata yapmaktan korkmaz** ve öğrenmeye yatkın olur. **Misyonlar** inanç sisteminin rehberliğini gösterir; **bir kelime veya bir cümle** olabilir. Antrenörlük yapma amacını belirtmek spor ortamında bulunma amacını belirtmektir; değerler, inanç sistemi ve misyonun **birleşimi** sonucunda oluşur.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Bir antrenörü belirgin kılan en önemli özellik onun değerlerine ve inandıkları doğrultulara olan bağlılığıdır. Bu durma inanç sistemi denir."
+      }
+    },
+    {
+      "id": "C026",
+      "title": "Takım Misyonu ve Performans Standartları",
+      "content": "Antrenörün kişisel misyonu takımı için oluşturacağı misyona **temel oluşturur**. Antrenörler misyonlarını oluştururken gerçek değer ve inançları temel almamışsa takım misyonu da gerçekçi olmayacak ve sporcular bu misyondan **sapma** gösterebilecektir. Antrenörün değer ve inanışları antrenörün ve takımın misyonunu belirleyecek **en temel örüntü**dür. Takım misyonu için standartlar belirlenebilir; bu standartlarla takım kendinden beklenen sorumlulukları bilir. Standartların tüm sporcular ve paydaşlar tarafından **çok net** anlaşılıyor olması gereklidir. Antrenörler her yeni görev alanında ve **her sezonun başında** antrenörlük felsefelerini oluşturmalıdır; felsefe antrenörün değerlerini ve inanç sistemini yansıtacağı için süreç içinde **büyük değişiklikler yapılmaması** önerilir.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 14,
+        "pdf_page": 22,
+        "quote": "Antrenörlük felsefesi, antrenörün değerlerini ve inanç sistemini yansıtacağı için süreç içerisinde büyük değişiklikler yapılmaması önerilir."
+      }
+    },
+    {
+      "id": "C027",
+      "title": "Özet: Antrenörlerin Bilgi ve Yetkinlikleri",
+      "content": "Değişen ihtiyaçlarla antrenörlerin yetki ve sorumlulukları **genişlemiş**, bilgilerinde çeşitlilik artmıştır. Antrenörler sadece spora özgü beceri aktaran bireyler değildir; sporcuların **bütünsel gelişimini** sağlamak için farklı bilgi kaynaklarına ihtiyaçları vardır. Etkili antrenörlük profesyonel, kişilerarası ve içsel bilgilerin sporcuların yetkinlik, öz güven, bağ kurma, karakter ve umursama becerilerini geliştirmek için **etkin ve verimli** kullanılmasıdır. Akran zorbalığı, **gruplaşma ve dışlama** gibi durumların önüne geçilmelidir. Antrenörler sporcuları değerlendirirken kronolojik yaşın yanında bilgileri algılama ve uygulama gibi **bilişsel ve algısal** becerileri de göz önünde bulundurmalıdır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "medium",
+      "priority": "core",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 15,
+        "pdf_page": 23,
+        "quote": "Antrenörler sadece bir spor dalına özgü becerileri sporcularına aktaran, teknik ve taktik becerilerle performans geliştirmeye çalışan bireyler değildir."
+      }
+    },
+    {
+      "id": "C028",
+      "title": "Formal ve İnformal Bilgi Edinme Yolları",
+      "content": "Antrenörlerin sahip olması gereken bilgi kaynakları **formal ve informal** yollarla geliştirilebilir. İnformal yollar antrenörlerin **birbirlerini gözleyerek**, ulaşabildikleri basılı ve görsel eğitim materyallerinden okuyarak ya da izleyerek bilgi edinebilecekleri yollardır. Formal öğrenme yolları ise antrenörlerin gelişimi ve eğitimi için **düzenlenen etkinlikler**dir. **Seminerler, kurslar ve sertifika programları** gibi belirli bir konu özelinde antrenörlere bilgi sağlamak için düzenlenen etkinlikler antrenörlerin formal yollarla bilgi edinebilecekleri kaynaklardır.",
+      "category": "Antrenörlük Mesleğine Giriş II – 2. Kademe",
+      "difficulty": "easy",
+      "priority": "core",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 22,
+        "pdf_page": 30,
+        "quote": "Seminerler, kurslar ve sertifika programları gibi belirli bir konu özelinde antrenörlere bilgi sağlamak için düzenlenen etkinlikler; antrenörlerin formal yollarla bilgi edinebilecekleri kaynaklardır."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "SOO2-B1-Q001",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Günümüzde antrenörlük ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sadece beceri kazandırma ve yarışma performansını artırmaya yönelik bir işten daha fazlasıdır",
+        "B": "Sadece yarışma sonuçlarıyla ilgilidir",
+        "C": "Bütünsel gelişimle ilgisi yoktur",
+        "D": "Spor ortamının çeşitlenmesinden etkilenmez",
+        "E": "Yalnızca teknik beceri öğretmektir"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenörlük artık **daha fazlasıdır**; amaç sporcuların **bütünsel gelişimine** katkıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Giriş",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlük artık sadece bir spor dalının becerilerini sporculara kazandıran ve yarışma performanslarını artırmaya yönelik olarak yapılan bir işten daha fazlasıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q002",
+      "card_ids": [
+        "C001"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spora olan ilginin artması spor ortamları üzerinde nasıl bir etki yapmıştır?",
+      "options": {
+        "A": "Spor ortamlarını azaltmıştır",
+        "B": "Antrenör ihtiyacını ortadan kaldırmıştır",
+        "C": "Yalnızca profesyonel sporu artırmıştır",
+        "D": "Hiçbir değişiklik yaratmamıştır",
+        "E": "Spor ortamlarının çeşitlenmesine neden olmuştur"
+      },
+      "correct_answer": "E",
+      "explanation": "Artan ilgi spor ortamlarının **çeşitlenmesine** neden olmuştur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Giriş",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Toplumların gelişmesi ile spora olan ilginin her geçen gün artıyor olması spor ortamlarının da çeşitlenmesine neden olmuştur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q003",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin niteliğini ne belirler?",
+      "options": {
+        "A": "Çalıştıkları kulübün büyüklüğü",
+        "B": "Yalnızca kazandıkları madalyalar",
+        "C": "Yalnızca sporculuk geçmişi",
+        "D": "Yeni bilgilerin kazanılması ve eski bilgilerle birlikte yeniden organize edilmesi",
+        "E": "Sadece yaşları"
+      },
+      "correct_answer": "D",
+      "explanation": "Nitelik **yeni bilgilerin kazanılması ve eski bilgilerle yeniden organize edilmesiyle** belirlenir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Bu süreçte yeni bilgilerin kazanılması ve eski bilgilerle birlikte yeniden organize edilmesi antrenörlerin niteliğini belirler."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q004",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gilbert & Côté (2013)'ye göre antrenörlerin etkililiği neyle belirlenir?",
+      "options": {
+        "A": "Temel bilgilere ne kadar sahip oldukları ve bunları sporcuların ihtiyaçlarına göre ne kadar organize ettikleri",
+        "B": "Sadece sporcu sayısı",
+        "C": "Yalnızca deneyim yılı",
+        "D": "Yalnızca diploma",
+        "E": "Kulübün bütçesi"
+      },
+      "correct_answer": "A",
+      "explanation": "Etkililik **bilgiye sahip olma ve ihtiyaca göre organize etme** ile belirlenir.",
+      "difficulty": "medium",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlerin etkililiği ise antrenörlük alanlarının temel bilgilerine ne kadar sahip oldukları ve bu bilgileri bulundukları spor ortamındaki sporcuların ihtiyaçlara göre ne kadar organize ettikleri ile belirlenir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q005",
+      "card_ids": [
+        "C002"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlerin bilgi ve becerilerini geliştirdiği kaynaklar arasında sayılmaz?",
+      "options": {
+        "A": "Sporculuk deneyimleri",
+        "B": "Sporcuların ailelerinin gelir düzeyi",
+        "C": "İnformal yollar",
+        "D": "Formal eğitimler",
+        "E": "Diğer antrenörlerle bilgi alışverişi"
+      },
+      "correct_answer": "B",
+      "explanation": "Sayılan kaynaklar sporculuk ve antrenörlük deneyimi, formal-informal eğitim ve diğer antrenörlerle bilgi alışverişidir.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörler sporculuk deneyimlerinden, antrenör olarak edindikleri deneyimlerden, formal eğitimlere katılarak veya informal yollardan edindikleri bilgilerle ve diğer antrenörler ile yaptıkları bilgi alışverişleriyle bilgilerini ve becerilerini geliştirirler."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q006",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin sahip olması beklenen alan bilgileri hangi üç grupta incelenir?",
+      "options": {
+        "A": "Profesyonel, kişilerarası ve içsel alan bilgisi",
+        "B": "Biyolojik, psikolojik ve sosyal bilgi",
+        "C": "Formal, informal ve deneysel bilgi",
+        "D": "Yönetsel, hukuki ve ekonomik bilgi",
+        "E": "Teknik, taktik ve fiziksel bilgi"
+      },
+      "correct_answer": "A",
+      "explanation": "Üç grup **profesyonel, kişilerarası ve içsel** alan bilgisidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlerin sahip olması beklenen alan bilgileri 1) profesyonel alan bilgisi, 2) kişilerarası alan bilgisi ve 3) içsel alan bilgisi olmak üzere üç grupta incelenir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q007",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin \"nasıl yapılır\" sorusunun cevabını bulduğu bilgi türü hangisidir?",
+      "options": {
+        "A": "İçsel alan bilgisi",
+        "B": "Profesyonel alan bilgisi",
+        "C": "Dönüşümcü liderlik",
+        "D": "Duygusal zekâ",
+        "E": "Kişilerarası alan bilgisi"
+      },
+      "correct_answer": "B",
+      "explanation": "\"Nasıl yapılır\" sorusunun cevabı **profesyonel alan bilgisidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Bu bilgi grubu antrenörlerin “nasıl yapılır” sorusunun cevabını bulduğu bilgi türüdür."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q008",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Profesyonel bilgi antrenörlüğün hangi iki temel işlevi ile ilgilidir?",
+      "options": {
+        "A": "Kendini tanımak ve yansıma yapmak",
+        "B": "Nitelikli antrenmanlar tasarlamak ve sporcuları yarışmalarda optimum performansa ulaştırmak",
+        "C": "Velilerle görüşmek ve basınla konuşmak",
+        "D": "Sponsor bulmak ve bütçe yönetmek",
+        "E": "Tesis yönetmek ve hakemlik yapmak"
+      },
+      "correct_answer": "B",
+      "explanation": "İki işlev **nitelikli antrenman tasarlamak** ve **optimum performansa ulaştırmaktır**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Bunların ilki nitelikli antrenmanlar tasarlamak ve ikincisi ise sporcuları yarışmalarda optimum performansa ulaştırmaktır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q009",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sadece profesyonel bilgi sahibi olmak etkili antrenörlük için yeterli midir?",
+      "options": {
+        "A": "Yalnızca çocuklarda yeterlidir",
+        "B": "Yeterli değildir; eksikliği sporcuların gelişim gösterememesine neden olur",
+        "C": "Yalnızca elit düzeyde yeterlidir",
+        "D": "Tamamen yeterlidir",
+        "E": "Yalnızca bireysel sporlarda yeterlidir"
+      },
+      "correct_answer": "B",
+      "explanation": "Profesyonel bilgi tek başına **yeterli değildir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlerin sadece profesyonel bilgi sahibi olması etkili bir antrenörlük yapması için yeterli değildir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q010",
+      "card_ids": [
+        "C003"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor dalının öğretim bilgisi (pedagojisi) hangi alan bilgisi kapsamındadır?",
+      "options": {
+        "A": "Duygusal zekâ",
+        "B": "İçsel alan bilgisi",
+        "C": "Öz farkındalık",
+        "D": "Kişilerarası alan bilgisi",
+        "E": "Profesyonel alan bilgisi"
+      },
+      "correct_answer": "E",
+      "explanation": "Pedagoji bilgisi **profesyonel alan bilgisi** kapsamındadır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "o sporun yönetim, kural ve düzenlemeleri bilgisine; temel teknik ve taktik bilgisine ve spor dalının öğretim bilgisine (pedagojisine)"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q011",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir antrenörün başkalarıyla olumlu ve verimli ilişkiler kurma yeteneği hangi bilgi türüdür?",
+      "options": {
+        "A": "İçsel alan bilgisi",
+        "B": "Profesyonel alan bilgisi",
+        "C": "Teknik bilgi",
+        "D": "Kişilerarası alan bilgisi",
+        "E": "Taktik bilgi"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **kişilerarası alan bilgisidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Kişilerarası bilgi, bir antrenörün başkalarıyla olumlu ve verimli ilişkiler kurma yeteneğidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q012",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kişilerarası alan bilgisi ile en çok ilişkili iki temel yeterlilik hangileridir?",
+      "options": {
+        "A": "Vizyon ve strateji",
+        "B": "Öz farkındalık ve düşünme",
+        "C": "Teknik ve taktik bilgi",
+        "D": "Duygusal zekâ ve dönüşümcü liderlik",
+        "E": "Gözlem ve tepki"
+      },
+      "correct_answer": "D",
+      "explanation": "İki yeterlilik **duygusal zekâ ve dönüşümcü liderliktir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörlerin kişilerarası alan bilgisi ile en çok ilişkili iki temel yeterlilik; duygusal zekâ ve dönüşümcü liderliktir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q013",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlük nasıl bir süreç olarak gösterilir?",
+      "options": {
+        "A": "Tek yönlü bir süreç",
+        "B": "Yalnızca teknik bir süreç",
+        "C": "Sadece fiziksel bir süreç",
+        "D": "Basit ve bireysel bir süreç",
+        "E": "Sosyal etkileşim sistemlerine dayanan karmaşık ve karşılıklı bir süreç"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörlük **karmaşık ve karşılıklı** bir sosyal etkileşim sürecidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 3,
+        "pdf_page": 11,
+        "quote": "Antrenörlük, sosyal etkileşim sistemlerine dayanan karmaşık ve karşılıklı bir süreç olarak gösterilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q014",
+      "card_ids": [
+        "C004"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Duygusal zekâ ve dönüşümcü liderlik yetkinliklerinin geliştirilmesi spor ortamında neye destek olur?",
+      "options": {
+        "A": "Sadece fiziksel uygunluğa",
+        "B": "Olumlu antrenör-sporcu ilişkilerine ve paydaşlar arasında güven duygusuna",
+        "C": "Yalnızca teknik gelişime",
+        "D": "Tesis kalitesine",
+        "E": "Bütçe artışına"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu yetkinlikler **olumlu ilişkilere ve güven duygusuna** destek olur.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Spor ortamı paydaşları arasında güven duygusu gelişir ve paydaşlar antrenörlere güven duyarlar."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q015",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin kendini anlama, iç gözlem ve düşünme yeteneğini ifade eden bilgi türü hangisidir?",
+      "options": {
+        "A": "Taktik bilgi",
+        "B": "Pedagojik bilgi",
+        "C": "Profesyonel alan bilgisi",
+        "D": "Kişilerarası alan bilgisi",
+        "E": "İçsel alan bilgisi"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **içsel alan bilgisidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Kişilerarası bilgi, antrenörlerin kendini anlama, iç gözlem ve düşünme yeteneğini ifade eder."
+      },
+      "flags": [
+        "Metinde İçsel Alan Bilgisi başlığı altındaki ilk cümle 'Kişilerarası bilgi, antrenörlerin kendini anlama...' şeklinde basılmış; başlık, bölüm özeti ve yanıt anahtarı (NÖ1) bunun içsel alan bilgisi olduğunu gösteriyor."
+      ]
+    },
+    {
+      "id": "SOO2-B1-Q016",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İçsel alan bilgisi ile ilişkili temel yeterlilikler hangileridir?",
+      "options": {
+        "A": "Öz farkındalık, düşünme ve sürekli iyileştirme",
+        "B": "Vizyon ve strateji oluşturma",
+        "C": "Teknik ve taktik bilgi",
+        "D": "Duygusal zekâ ve dönüşümcü liderlik",
+        "E": "Kural ve düzenleme bilgisi"
+      },
+      "correct_answer": "A",
+      "explanation": "İçsel bilgi yeterlilikleri **öz farkındalık, düşünme ve sürekli iyileştirmedir**.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Kişilerarası bilgi ile ilişkili temel yeterlilikler; öz farkındalık, düşünme ve sürekli iyileştirmedir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q017",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Côté & Gilbert (2009)'e göre etkili antrenörlük neyi gerektirir?",
+      "options": {
+        "A": "Yalnızca sporu oynamış olmayı",
+        "B": "Sadece yüksek bütçeyi",
+        "C": "Yalnızca kitap okumayı",
+        "D": "Sadece sporu izlemeyi",
+        "E": "Profesyonel, kişilerarası ve içsel bilgilerin organize edilerek sporcuların ihtiyaçları doğrultusunda kullanılmasını"
+      },
+      "correct_answer": "E",
+      "explanation": "Etkili antrenörlük **üç bilginin organize edilerek ihtiyaca göre kullanılmasını** gerektirir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Etkili antrenörlük temelde profesyonel, kişilerarası ve içsel alan bilgilerinin organize edilerek sporcuların spor ortamındaki ihtiyaçlarının karşılanması doğrultusunda etkili bir şekilde kullanılmasını gerektirir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q018",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin kişisel ve mesleki durumlarını sorgulayıp kendilerine yansıma yapabilmesini sağlayan bilgi hangisidir?",
+      "options": {
+        "A": "İçsel alan bilgisi",
+        "B": "Profesyonel alan bilgisi",
+        "C": "Kural bilgisi",
+        "D": "Taktik bilgi",
+        "E": "Kişilerarası alan bilgisi"
+      },
+      "correct_answer": "A",
+      "explanation": "Yansıma yapabilmek **içsel bilgiyle** ilgilidir.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörler içsel bilgileri ile kişisel ve mesleki durumlarını sorgular ve kendilerine yansıma yapabilirler."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q019",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin sahip oldukları bilgileri sporcuların ve spor ortamlarının amaçlarına göre düzenleyerek uygulaması neyi tanımlar?",
+      "options": {
+        "A": "İnanç sistemini",
+        "B": "İçsel bilgilerini",
+        "C": "Antrenörlük felsefesini",
+        "D": "Fonksiyonel yetkinliklerini",
+        "E": "Antrenörlük stilini"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **fonksiyonel yetkinlikleri** tanımlar.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörlerin sahip oldukları bilgileri sporcuların ve spor ortamlarının amaçlarına göre düzenleyerek uygulaması, antrenörlerin fonksiyonel yetkinliklerini tanımlar."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q020",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin sahip olması gereken temel fonksiyonel yetkinlik sayısı kaçtır?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "3",
+        "D": "8",
+        "E": "5"
+      },
+      "correct_answer": "A",
+      "explanation": "Temel **altı** yetkinlik vardır.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Bu yapılar incelendiğinde antrenörlerin sahip olması gereken temel altı tane yetkinlikten söz edilmektedir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q021",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin çalıştırdıkları grubu geliştirmek için belirli bir döneme yönelik planlama yapması hangi yetkinliktir?",
+      "options": {
+        "A": "Çevresel düzenlemeler yapmak",
+        "B": "Vizyon ve strateji oluşturmak",
+        "C": "Öğrenme ve yansıma yapma",
+        "D": "Gözlem yapmak ve tepki vermek",
+        "E": "İyi ilişkiler kurmak"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **çevresel düzenlemeler yapmak** yetkinliğidir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörler çalıştırdıkları bir grubu antrenmanlar aracılığı ile geliştirmek için belirli bir döneme yönelik planlama yaparlar."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q022",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların ihtiyaçlarına ve gelişim dönemlerine uygun vizyon ve stratejiler oluşturmak hangi yetkinliktir?",
+      "options": {
+        "A": "Vizyon ve strateji oluşturmak",
+        "B": "Antrenman yaptırmak",
+        "C": "İyi ilişkiler kurmak",
+        "D": "Çevresel düzenlemeler yapmak",
+        "E": "Gözlem yapmak"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **vizyon ve strateji oluşturmak** yetkinliğidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörler sporcularının ihtiyaçlarına, gelişim dönemlerine uygun vizyon ve stratejiler oluşturur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q023",
+      "card_ids": [
+        "C006"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin saygılı çalışma ilişkileri kurarak ortama katkıda bulunması hangi yetkinliktir?",
+      "options": {
+        "A": "Gözlem yapmak",
+        "B": "Yansıma yapmak",
+        "C": "İyi ilişkiler kurmak",
+        "D": "Vizyon oluşturmak",
+        "E": "Antrenman yaptırmak"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **iyi ilişkiler kurmak** yetkinliğidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörler, saygılı çalışma ilişkileri kurarak antrenörlük yaptığı ortama katkıda bulunma ve etki etme sorumluluğuna sahip olmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q024",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Profesyonel gelişimin temel unsuru nedir?",
+      "options": {
+        "A": "Kullanılan ekipman",
+        "B": "Değerlendirme sonucu elde edilen bilgi ve buna bağlı yapılan yansıma",
+        "C": "Yalnızca kazanılan maçlar",
+        "D": "Alınan maaş",
+        "E": "Sporcu sayısı"
+      },
+      "correct_answer": "B",
+      "explanation": "Profesyonel gelişimin temel unsuru **değerlendirme ve yansımadır**.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Değerlendirme sonucu elde edilen bilgi ve buna bağlı olarak yapılan yansıma profesyonel gelişimin temel unsurudur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q025",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör yetkinliklerinin odağı nedir?",
+      "options": {
+        "A": "Kulübün gelirini artırmak",
+        "B": "Tesis sayısını artırmak",
+        "C": "Sporcuların performanslarını ve kişisel gelişimlerini artırmak",
+        "D": "Hakemlerle iyi ilişki",
+        "E": "Antrenörün kendi şöhreti"
+      },
+      "correct_answer": "C",
+      "explanation": "Odak **sporcuların performansı ve kişisel gelişimidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenör yetkinliklerinin odağı sporcuların performanslarını ve kişisel gelişimlerini artırmaktır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q026",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor ortamındaki tüm unsurları dikkatle gözleyip durumlara uygun tepkiler vermek hangi yetkinliktir?",
+      "options": {
+        "A": "Çevresel düzenleme",
+        "B": "İyi ilişkiler kurmak",
+        "C": "Vizyon oluşturmak",
+        "D": "Gözlem yapmak ve tepki vermek",
+        "E": "Öğrenme ve yansıma yapma"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **gözlem yapmak ve tepki vermek** yetkinliğidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörlerin gözlemleri sonucunda bir tepkide bulunması antrenörlerin etkililiğini için çok önemlidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q027",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Öğrenme ve yansıma yapma yetkinliği ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Sadece başarısız maçlardan sonra yapılır",
+        "B": "Yalnızca yarışma sonrasında yapılır",
+        "C": "Yalnızca sporcular tarafından yapılır",
+        "D": "Yansımalar diğer antrenörlerin gelişimine destek olmak için de yapılabilir",
+        "E": "Antrenörün gelişimiyle ilgisi yoktur"
+      },
+      "correct_answer": "D",
+      "explanation": "Yansıma **diğer antrenörlerin gelişimine** de destek olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörler yansımaları sadece kendileri için değil diğer antrenörlerin gelişimine destek olmak için de yapabilirler."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q028",
+      "card_ids": [
+        "C007"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin fonksiyonel yetkinlikleri ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Yetkinlik kazanmak için çaba gerekmez",
+        "B": "Deneyim arttıkça yetkinlik sayısı artar",
+        "C": "Yetkinlikler hiç değişmez",
+        "D": "Yetkinlikler yalnızca doğuştandır",
+        "E": "Yetkinlikler spor ortamına göre farklılaşmaz"
+      },
+      "correct_answer": "B",
+      "explanation": "Deneyim arttıkça **yetkinlik sayısı artar**, ancak çaba gerekir.",
+      "difficulty": "medium",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+        "page": 4,
+        "pdf_page": 12,
+        "quote": "Antrenörlerin deneyimleri arttıkça sahip oldukları yetkinliklerin de sayısı artmaktadır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q029",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Seminerler, kurslar ve sertifika programları antrenörler için hangi tür bilgi edinme yoludur?",
+      "options": {
+        "A": "Deneysel",
+        "B": "İçsel",
+        "C": "Formal",
+        "D": "Kişilerarası",
+        "E": "İnformal"
+      },
+      "correct_answer": "C",
+      "explanation": "Bunlar **formal** bilgi edinme yollarıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 22,
+        "pdf_page": 30,
+        "quote": "Seminerler, kurslar ve sertifika programları gibi belirli bir konu özelinde antrenörlere bilgi sağlamak için düzenlenen etkinlikler; antrenörlerin formal yollarla bilgi edinebilecekleri kaynaklardır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q030",
+      "card_ids": [
+        "C028"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlerin birbirlerini gözleyerek bilgi edinmesi hangi bilgi edinme yoludur?",
+      "options": {
+        "A": "İnformal",
+        "B": "Resmî",
+        "C": "Formal",
+        "D": "Sertifikalı",
+        "E": "Akademik"
+      },
+      "correct_answer": "A",
+      "explanation": "Birbirini gözleyerek öğrenmek **informal** yoldur.",
+      "difficulty": "easy",
+      "learning_outcome": 1,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Bilgi Kaynakları",
+        "page": 22,
+        "pdf_page": 30,
+        "quote": "İnformal yollar antrenörlerin birbirlerini gözleyerek, ulaşabildikleri basılı ve görsel eğitim materyallerinden okuyarak ya da izleyerek bilgi edinebilecekleri yollardır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q031",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlüğün bir önkoşulu nedir?",
+      "options": {
+        "A": "Yüksek maaş",
+        "B": "Tesis sahibi olmak",
+        "C": "Her sporcunun gelişimine ve iyi spor deneyimleri kazanmasına olan ilgi ve bağlılık",
+        "D": "Yalnızca kazanma isteği",
+        "E": "Sporculuk geçmişi"
+      },
+      "correct_answer": "C",
+      "explanation": "Önkoşul **her sporcunun gelişimine ilgi ve bağlılıktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Antrenörlüğün bir önkoşulu her sporcunun gelişimine ve iyi spor deneyimlerini kazanmasına olan ilgisi ve bağlılığıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q032",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora katılım hangi iki ortam olarak sınıflandırılır?",
+      "options": {
+        "A": "Amatör ve profesyonel lig",
+        "B": "Okul ve kulüp ortamı",
+        "C": "Katılım sporu ortamı ve performans sporu ortamı",
+        "D": "Bireysel ve takım ortamı",
+        "E": "Kapalı ve açık spor ortamı"
+      },
+      "correct_answer": "C",
+      "explanation": "Spora katılım **katılım sporu ve performans sporu** ortamı olarak sınıflandırılır.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "katılım sporu ortamı ve performans sporu ortamı olarak sınıflandırıldığını"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q033",
+      "card_ids": [
+        "C008"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenör, spor ortamı ve sporcuların ihtiyaçlarına göre belirlediği amaçlara yönelik neye dayanan bir felsefe geliştirmelidir?",
+      "options": {
+        "A": "Ekonomik çıkarlara",
+        "B": "Yalnızca kazanma hedefine",
+        "C": "Kişisel şöhrete",
+        "D": "Etik temellere",
+        "E": "Medya ilgisine"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenörlük felsefesi **etik temellere** dayanmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Antrenör bunun için spor ortamı ve sporcuların ihtiyaçlarına göre belirlediği amaçlarına yönelik etik temellere dayanan bir antrenörlük felsefesi geliştirmelidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q034",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor politikalarının temel amacı nedir?",
+      "options": {
+        "A": "Spora katılımın sağlanması, yetenek seçimi ve gelişimi ile elit sporcu yetiştirilmesi",
+        "B": "Sadece bahis gelirleri",
+        "C": "Yalnızca stadyum inşası",
+        "D": "Yalnızca turizm",
+        "E": "Antrenör sayısını azaltmak"
+      },
+      "correct_answer": "A",
+      "explanation": "Temel amaç **katılım, yetenek seçimi-gelişimi ve elit sporcu** yetiştirmektir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Bireylerin spora katılımının sağlanması, katılımcıların gelişim sürecinde yeteneklerin seçimi, seçimler sonucunda yeteneklerin gelişimi ve elit sporcular yetiştirilmesi spor politikalarının temel amacıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q035",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora katılım modellerini birbirinden ayıran temel unsur nedir?",
+      "options": {
+        "A": "Geliştirildikleri ülke",
+        "B": "Yazar sayısı",
+        "C": "Spora katılım süreçlerini açıklamaya çalıştıkları yaklaşımlar",
+        "D": "Yayın yılı",
+        "E": "Kullanılan renkler"
+      },
+      "correct_answer": "C",
+      "explanation": "Modelleri ayıran unsur **yaklaşımlarıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Bu modelleri birbirinden ayıran temel unsur, spora katılım süreçlerini açıklamaya çalıştıkları yaklaşımlardır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q036",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora Katılımın Gelişimsel Modeli (DMSP) kim tarafından geliştirilmiştir?",
+      "options": {
+        "A": "Uluslararası Olimpiyat Komitesi (2015)",
+        "B": "Balyi ve arkadaşları (1995)",
+        "C": "Côté ve arkadaşları (1999)",
+        "D": "Gilbert & Côté (2013)",
+        "E": "ICCE (2013)"
+      },
+      "correct_answer": "C",
+      "explanation": "DMSP **Côté ve arkadaşları (1999)** tarafından geliştirilmiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Côté ve arkadaşları (1999) tarafından geliştirilen Spora Katılımın Gelişimsel Modeli"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q037",
+      "card_ids": [
+        "C009"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun Süreli Sporcu Gelişimi modelinin (LTAD) İngilizce açılımı ve geliştiricisi hangisidir?",
+      "options": {
+        "A": "Lifelong Training Athletic Design – Gilbert (2013)",
+        "B": "Developmental Model of Sport Participation – Balyi (1995)",
+        "C": "Long Term Athlete Development – Balyi ve arkadaşları (1995)",
+        "D": "Developmental Model of Sport Participation – Côté (1999)",
+        "E": "Long Term Athlete Development – Côté (1999)"
+      },
+      "correct_answer": "C",
+      "explanation": "LTAD **Long Term Athlete Development**'tır ve **Balyi ve arkadaşları (1995)** geliştirmiştir.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 5,
+        "pdf_page": 13,
+        "quote": "Balyi ve arkadaşları (1995) tarafından geliştirilen Uzun Süreli Sporcu Gelişimi modelidir (Long Term Athlete Development, LTAD)"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q038",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora katılımın gelişimsel modelinde örneklem dönemi hangi yaş aralığını kapsar?",
+      "options": {
+        "A": "13-15",
+        "B": "6-12",
+        "C": "8-14",
+        "D": "16+",
+        "E": "10-16"
+      },
+      "correct_answer": "B",
+      "explanation": "Örneklem dönemi **6-12** yaştır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Örneklem dönemi 6-12 yaş aralığını kapsar.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q039",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Özelleşme yılları hangi yaş aralığını kapsar?",
+      "options": {
+        "A": "13-15",
+        "B": "16-20",
+        "C": "15-18",
+        "D": "6-12",
+        "E": "11-13"
+      },
+      "correct_answer": "A",
+      "explanation": "Özelleşme yılları **13-15** yaştır.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Özelleşme evresi yılları 13-15 yaş aralığındaki bireylerden oluşur.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q040",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yatırım yılları kaç yaşında başlar?",
+      "options": {
+        "A": "12",
+        "B": "20",
+        "C": "16",
+        "D": "13",
+        "E": "18"
+      },
+      "correct_answer": "C",
+      "explanation": "Yatırım yılları **16** yaşında başlar.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Yatırım yılları 16 yaşında başlar.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q041",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Amaçlı oyun ve amaçlı alıştırmanın eşit oranda ağırlıklı olduğu dönem hangisidir?",
+      "options": {
+        "A": "Özelleşme yılları",
+        "B": "Yatırım yılları",
+        "C": "Rekreasyonel yıllar",
+        "D": "Erken uzmanlaşma",
+        "E": "Örneklem yılları"
+      },
+      "correct_answer": "A",
+      "explanation": "Eşit oran **özelleşme yıllarına** aittir.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Özelleşme yılları, amaçlı oyun ve amaçlı alıştırmanın eşit oranda ağırlıklı olduğu bir dönemdir.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q042",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora katılımın gelişimsel modelinde spora başlama hangi iki kanaldan olur?",
+      "options": {
+        "A": "Yatırım ve rekreasyon yılları",
+        "B": "Amatör ve profesyonel lig",
+        "C": "Erken özelleşme gerektiren sporlar ve örneklem yılları",
+        "D": "Bireysel ve takım sporları",
+        "E": "Okul ve kulüp"
+      },
+      "correct_answer": "C",
+      "explanation": "Spora başlama **erken özelleşme** ve **örneklem yılları** olmak üzere iki kanaldandır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Modelde spora başlama iki farklı kanaldan olur.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q043",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Erken özelleşme gerektirmeyen katılım sporları ortamı hangi dönemdir?",
+      "options": {
+        "A": "Örneklem dönemi",
+        "B": "Yatırım yılları",
+        "C": "Rekreasyonel yıllar",
+        "D": "Özelleşme yılları",
+        "E": "Erken uzmanlaşma"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu **örneklem dönemidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Örneklem dönemi erken özelleşme gerektirmeyen katılım sporları ortamıdır.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q044",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spora katılımın gelişimsel modelinde \"sporu bırakma\" riski hangi yolla ilişkilendirilmiştir?",
+      "options": {
+        "A": "Rekreasyonel yıllar",
+        "B": "Spora başlama",
+        "C": "Erken uzmanlaşma",
+        "D": "Örneklem yılları",
+        "E": "Özelleşme yılları"
+      },
+      "correct_answer": "C",
+      "explanation": "Modelde **erken uzmanlaşma** yolu sporu bırakma ile ilişkilendirilmiştir.",
+      "difficulty": "hard",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Tek bir spor üzerine gelişim",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q045",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Yatırım yılları için hangisi doğrudur?",
+      "options": {
+        "A": "1-2 spor beraber yürütülür",
+        "B": "Birçok sporla temel düzeyde etkileşim vardır",
+        "C": "Yüksek oranda eğlence ve oyun odaklıdır",
+        "D": "6-12 yaşları kapsar",
+        "E": "Yüksek oranda antrenman odaklı ve tek spor odaklıdır"
+      },
+      "correct_answer": "E",
+      "explanation": "Yatırım yılları **antrenman ve tek spor odaklıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Yatırım yılları döneminde antrenörler teknik, taktik ve fiziksel uygunluk olarak sporun tüm performans unsurlarının gelişimine yönelik antrenmanlar planlar.",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q046",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Örneklem (katılım) yıllarının özellikleri arasında hangisi yer alır?",
+      "options": {
+        "A": "Birçok sporla temel düzeyde etkileşim",
+        "B": "Tek spor odaklı olma",
+        "C": "Yüksek oranda antrenman odaklı olma",
+        "D": "Eğlence ve oyuna öncelik vermeme",
+        "E": "Tek bir spor üzerine gelişim"
+      },
+      "correct_answer": "A",
+      "explanation": "Örneklem yıllarında **birçok sporla temel düzeyde etkileşim** vardır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 6,
+        "pdf_page": 14,
+        "quote": "Yüksek oranda eğlence ve oyun odaklı",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q047",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli sporcu gelişimi modeli neyi temel alır?",
+      "options": {
+        "A": "Sadece eğlenceyi",
+        "B": "Deneyimli sporcuların kariyer incelemelerini",
+        "C": "Yalnızca psikososyal gelişimi",
+        "D": "Biyolojik gelişim süreçlerinin fizyolojik, fiziksel ve psikolojik belirleyicilerini",
+        "E": "Ekonomik koşulları"
+      },
+      "correct_answer": "D",
+      "explanation": "USSG **biyolojik gelişim süreçlerini** temel alır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Uzun süreli sporcu gelişimi modeli, spora katılımın gelişimsel modelinden farklı olarak temele biyolojik gelişim süreçlerinin farklı fizyolojik, fiziksel ve psikolojik belirleyicileri alarak oluşturulmuş bir modeldir.",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q048",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli sporcu gelişim programlarının merkezi ilkesi nedir?",
+      "options": {
+        "A": "Erken kazanma",
+        "B": "Çocuğun sağlığı ve refahı",
+        "C": "Antrenörün başarısı",
+        "D": "Madalya sayısı",
+        "E": "Tek spora erken yönelme"
+      },
+      "correct_answer": "B",
+      "explanation": "Merkezi ilke **çocuğun sağlığı ve refahıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Antrenörler unutmamalıdır ki çocuğun sağlığı ve refahı her zaman uzun süreli sporcu gelişim programlarının merkezi ilkesi olmalıdır.",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q049",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "USSG modelinde antrenörler küçük yaştaki çocuklara ne kazandırmak için çeşitli hareket becerileri etkinlikleri sunmalıdır?",
+      "options": {
+        "A": "Yarışma deneyimi",
+        "B": "Beden okur-yazarlığı",
+        "C": "Taktik bilgisi",
+        "D": "Tek spor uzmanlığı",
+        "E": "Yüksek performans"
+      },
+      "correct_answer": "B",
+      "explanation": "Amaç **beden okur-yazarlığı** kazandırmaktır.",
+      "difficulty": "easy",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Biyolojik gelişime ve fiziksel uygunluğa yönelik olarak antrenörler küçük yaştaki çocuklara beden okur-yazarlığı kazandırmak için çeşitli hareket becerilerini geliştirebileceği etkinler sunmalıdır.",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q050",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "USSG modeli antrenörleri öncelikle neye odaklanmaya teşvik eder?",
+      "options": {
+        "A": "Psikolojik dayanıklılığa",
+        "B": "Yarışma kazanmaya",
+        "C": "Motor beceri ve kas gücü gelişimine",
+        "D": "Esneklik antrenmanına",
+        "E": "Taktik bilgiye"
+      },
+      "correct_answer": "C",
+      "explanation": "Model öncelikle **motor beceri ve kas gücüne** odaklanır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Model antrenörleri öncelikle motor beceri ve kas gücü gelişimine odaklanarak, erken çocukluktan itibaren fiziksel zindeliği arttırmaya teşvik etmektedir.",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q051",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli sporcu gelişimi modelinin en üst basamağı hangisidir?",
+      "options": {
+        "A": "Kazanmak İçin Antrenman",
+        "B": "Antrenman Yapmayı Öğrenme",
+        "C": "Antrenman İçin Antrenman",
+        "D": "Aktif Katılım",
+        "E": "Temel Eğitim"
+      },
+      "correct_answer": "A",
+      "explanation": "En üst basamak **Kazanmak İçin Antrenman**'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Kazanmak İçin Antrenman",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q052",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli sporcu gelişimi modelinin en alt basamağı hangisidir?",
+      "options": {
+        "A": "Yarışma İçin Antrenman",
+        "B": "Aktif Katılım",
+        "C": "Antrenman Yapmayı Öğrenme",
+        "D": "Temel Eğitim",
+        "E": "Kazanmak İçin Antrenman"
+      },
+      "correct_answer": "B",
+      "explanation": "En alt basamak **Aktif Katılım**'dır.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Aktif Katılım",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q053",
+      "card_ids": [
+        "C011"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "USSG modelinin uygulanabilmesi için başarıda esas olan nedir?",
+      "options": {
+        "A": "Yüksek bütçe",
+        "B": "Sadece sporcu sayısı",
+        "C": "Antrenörlerin eğitimi ve doğru pedagojik yaklaşımları edinmiş olmaları",
+        "D": "Erken uzmanlaşma",
+        "E": "Yalnızca tesis kalitesi"
+      },
+      "correct_answer": "C",
+      "explanation": "Esas olan **antrenör eğitimi ve doğru pedagojik yaklaşımlardır**.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 7,
+        "pdf_page": 15,
+        "quote": "Uzun süreli sporcu gelişim modelinin uygulanabilmesi için antrenörlerin eğitimi ve doğru pedagojik yaklaşımları edinmiş olmaları başarı için esastır.",
+        "figure_or_table": "Şekil 1.2"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q054",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uzun süreli sporcu gelişim modelini temel alan programlar yürüten federasyonlara örnek olarak hangi ülkeler gösterilir?",
+      "options": {
+        "A": "İtalya ve İspanya",
+        "B": "ABD ve Japonya",
+        "C": "Almanya ve Fransa",
+        "D": "Kanada ve İngiltere",
+        "E": "Rusya ve Çin"
+      },
+      "correct_answer": "D",
+      "explanation": "Örnek ülkeler **Kanada** ve **İngiltere**'dir.",
+      "difficulty": "medium",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 8,
+        "pdf_page": 16,
+        "quote": "Bu ülkelere örnek olarak Kanada gösterilebilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q055",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uluslararası Olimpiyat Komitesi spora katılımın gelişimsel modelinden bahseden görüş bildirisini hangi yıl yayımlamıştır?",
+      "options": {
+        "A": "2009",
+        "B": "1999",
+        "C": "2020",
+        "D": "2015",
+        "E": "2013"
+      },
+      "correct_answer": "D",
+      "explanation": "IOC görüş bildirisini **2015**'te yayımlamıştır.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 8,
+        "pdf_page": 16,
+        "quote": "Uluslararası Olimpiyat Komitesi 2015 yılında yayınladığı görüş bildirisinin"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q056",
+      "card_ids": [
+        "C012"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Uluslararası Antrenörlük Çerçevesini 2013'te yayımlayan kuruluş hangisidir?",
+      "options": {
+        "A": "Uluslararası Olimpiyat Komitesi",
+        "B": "FIFA",
+        "C": "Kanada Beyzbol Federasyonu",
+        "D": "İngiltere Futbol Federasyonu",
+        "E": "International Council for Coaching Excellence"
+      },
+      "correct_answer": "E",
+      "explanation": "Çerçeveyi **International Council for Coaching Excellence** yayımlamıştır.",
+      "difficulty": "hard",
+      "learning_outcome": 6,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Spora Katılım Modelleri",
+        "page": 8,
+        "pdf_page": 16,
+        "quote": "Uluslararası Antrenörlük mükemmelleştirme konseyi (International Council for Coaching Excellence) 2013 yılında yayınladığı Uluslararası Antrenörlük Çerçevesinin"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q057",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlüğün temel amacı nedir?",
+      "options": {
+        "A": "Sporcuları elemek",
+        "B": "Sahip olunan bilgi ve becerilerle sporcuların gelişimine yardımcı olmak",
+        "C": "Yalnızca maç kazanmak",
+        "D": "Ünlü olmak",
+        "E": "Kulübe gelir sağlamak"
+      },
+      "correct_answer": "B",
+      "explanation": "Temel amaç **sporcuların gelişimine yardımcı olmaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Antrenörlüğün temel amacı sahip olunan bilgi ve becerilerle sporcuların gelişimine yardımcı olmaktır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q058",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Etkili antrenör spora özgü performansın yanında sporcuların hangi becerilerini de geliştirebilir?",
+      "options": {
+        "A": "Sadece esneklik",
+        "B": "Yetkinlik, öz güven, bağ kurma, karakter ve umursama",
+        "C": "Sadece taktik bilgisi",
+        "D": "Yalnızca dayanıklılık",
+        "E": "Yalnızca kuvvet ve sürat"
+      },
+      "correct_answer": "B",
+      "explanation": "Etkili antrenör **yetkinlik, öz güven, bağ kurma, karakter ve umursama** becerilerini geliştirir.",
+      "difficulty": "medium",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "onların yetkinlik, öz güven, bağ kurma, karakter ve umursama becerilerini de geliştirebilen antrenördür"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q059",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Planlama ve uygulamadan önce sporcuların ihtiyaçlarının, isteklerinin ve fikirlerinin alınmasını vurgulayan yaklaşım hangisidir?",
+      "options": {
+        "A": "Otokratik antrenörlük",
+        "B": "Antrenör merkezli yaklaşım",
+        "C": "Sporcu merkezli antrenörlük yaklaşımı",
+        "D": "Erken uzmanlaşma",
+        "E": "Bütünsel stil"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **sporcu merkezli** yaklaşımdır.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Sporcu merkezli antrenörlük yaklaşımı antrenörlerin planlama yapmadan ve uygulamadan önce sporcuların ihtiyaçlarını, isteklerini ve fikirlerinin alınmasını ve bunları dikkate alarak hareket etmelerini vurgular."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q060",
+      "card_ids": [
+        "C013"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aynı spor ortamını paylaşan sporcular için hangisi doğrudur?",
+      "options": {
+        "A": "Fiziksel, sosyal, duygusal ve bilişsel gelişimleri bakımından farklıdırlar",
+        "B": "Yalnızca boyları farklıdır",
+        "C": "Tamamen aynı özelliklere sahiptirler",
+        "D": "Motivasyonları her zaman aynıdır",
+        "E": "Hepsi aynı hızda gelişir"
+      },
+      "correct_answer": "A",
+      "explanation": "Sporcular **fiziksel, sosyal, duygusal ve bilişsel** açıdan farklıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Sporcular, aynı spor ortamını paylaşsalar bile fiziksel, sosyal, duygusal ve bilişsel gelişimleri bakımından birbirinden farklı özellikler taşımaktadır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q061",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporculara güvenli bir sosyal ve fiziki çevre oluşturmada birincil önceliğe kim sahiptir?",
+      "options": {
+        "A": "Sporcular",
+        "B": "Antrenörler",
+        "C": "Taraftarlar",
+        "D": "Hakemler",
+        "E": "Veliler"
+      },
+      "correct_answer": "B",
+      "explanation": "Birincil öncelik **antrenörlerindir**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Antrenörler, sporcularına güvenli bir sosyal ve fiziki çevre oluşturmada birincil önceliğe sahiptir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q062",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor ortamının fiziksel kontrolleri ne zaman yapılmalıdır?",
+      "options": {
+        "A": "Ayda bir",
+        "B": "Antrenmanlar öncesinde mutlaka",
+        "C": "Haftada bir",
+        "D": "Sezon sonunda",
+        "E": "Yalnızca yarışmalardan önce"
+      },
+      "correct_answer": "B",
+      "explanation": "Fiziksel kontroller **antrenmanlar öncesinde mutlaka** yapılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Antrenörler tarafından spor ortamının fiziksel olarak kontrolleri antrenmanlar öncesinde mutlaka yapılmalı"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q063",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Akran zorbalığı gibi istenmeyen durumların önüne geçmek için ne yapılmalıdır?",
+      "options": {
+        "A": "Hiçbir şey yapılmamalıdır",
+        "B": "Sporculara ceza verilmelidir",
+        "C": "Antrenman iptal edilmelidir",
+        "D": "Sporcular birbirinden ayrılmalıdır",
+        "E": "Olumlu bir iklim oluşturulmalıdır"
+      },
+      "correct_answer": "E",
+      "explanation": "**Olumlu bir iklim** oluşturularak duygusal istismarların önüne geçilmelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "akran zorbalığı gibi istenmeyen durumların önüne geçmek için olumlu bir iklim oluşturularak istenmeyen duygusal istismarların önüne geçilmelidir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q064",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporun uygulanması sırasında güvenlik ekipmanı gerekiyorsa ne sağlanmalıdır?",
+      "options": {
+        "A": "Kullanılmaması",
+        "B": "Sporcuların kendilerinin alması",
+        "C": "Depoda kilitli tutulması",
+        "D": "Yalnızca yarışmalarda getirilmesi",
+        "E": "Ulaşılabilir bir yerde olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Güvenlik ekipmanı **ulaşılabilir** bir yerde olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 9,
+        "pdf_page": 17,
+        "quote": "Sporun uygulanması sırasında herhangi bir güvenlik ekipmanına gerek varsa bunun ulaşılabilir bir yerde olmasını sağlanmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q065",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporculara saygı ve sevgi ile yaklaşma konusunda hangisi doğrudur?",
+      "options": {
+        "A": "Aşağılama disiplin sağlar",
+        "B": "Sporcuların düşünceleri önemsizdir",
+        "C": "Sürekli eleştiri motivasyonu artırır",
+        "D": "Başarısızlığa uğratmak öğreticidir",
+        "E": "Antrenörler sporcular ile asla dalga geçmemelidir"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörler sporcular ile **asla dalga geçmemelidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Antrenörler sporcular ile asla dalga geçmemelidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q066",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sürekli eleştirme, aşağılama, başarısızlığa uğratma gibi davranışların sonucu ne olabilir?",
+      "options": {
+        "A": "Sporcuyu daha disiplinli yapar",
+        "B": "Takım uyumunu güçlendirir",
+        "C": "Sporcunun keyfini kaçırır, hatta sporu bırakmasına neden olur",
+        "D": "Hiçbir etkisi olmaz",
+        "E": "Performansı kesin artırır"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu davranışlar sporcunun **sporu bırakmasına** bile neden olabilir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Bunlar ve benzeri davranışlar sporcunun keyfini kaçırır ve hatta sporu bırakmasına bile neden olur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q067",
+      "card_ids": [
+        "C015"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlerin sporcularının değer geliştirmesi ve iyi davranışlar sergilemesi için yapması gereken nedir?",
+      "options": {
+        "A": "Kendi bakış açısını dayatmak",
+        "B": "Kaybetmeyi cezalandırmak",
+        "C": "Yalnızca kazanmaya odaklanmak",
+        "D": "Empati yaparak durumlara sporcuların açısından bakabilmek",
+        "E": "Sporcuların davranışlarını görmezden gelmek"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenörler **empati** yaparak durumlara sporcuların açısından bakmalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Örneğin kazanmayı ve kaybetmeyi sporcuların bakış açısından değerlendirebilmelidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q068",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kronolojik yaş gelişim göstergesi olarak nasıl bir belirleyicidir?",
+      "options": {
+        "A": "Zayıf bir belirleyici",
+        "B": "Hiçbir zaman farklılık göstermeyen bir belirleyici",
+        "C": "En güçlü belirleyici",
+        "D": "Kesin bir belirleyici",
+        "E": "Tek belirleyici"
+      },
+      "correct_answer": "A",
+      "explanation": "Kronolojik yaş **zayıf bir belirleyicidir**.",
+      "difficulty": "easy",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Kronolojik yaş, gelişim göstergesi olarak zayıf bir belirleyicidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q069",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Aynı takvim yılında doğan sporcuların doğum ayları arasındaki fark neye yol açabilir?",
+      "options": {
+        "A": "Küçük olanların daha yetenekli algılanmasına",
+        "B": "Tüm sporcuların eşit görülmesine",
+        "C": "Hiçbir farka",
+        "D": "Yaş gruplarının kaldırılmasına",
+        "E": "Ay olarak büyük olanların daha yetenekli algılanmasına"
+      },
+      "correct_answer": "E",
+      "explanation": "Doğum ayı farkı büyük olanların **daha yetenekli algılanmasına** neden olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Bu durum ay olarak diğerlerinden büyük olan sporcuları daha yetenekli olarak algılanmalarına neden olabilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q070",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Gelişimi önde olan bireyleri seçmek yetenek belirlemede neden sorun olabilir?",
+      "options": {
+        "A": "Her zaman doğrudur",
+        "B": "Bilimsel olarak kanıtlanmıştır",
+        "C": "Tek doğru yöntemdir",
+        "D": "Yanıltıcı olabilir",
+        "E": "Yaşla ilgisi yoktur"
+      },
+      "correct_answer": "D",
+      "explanation": "Gelişimi önde olanları seçmek **yanıltıcı** olabilir.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Antrenörler olarak gelişimi önde olan bireyleri seçmek yeteneklerin belirlenmesi durumunda yanıltıcı olabilmektedir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q071",
+      "card_ids": [
+        "C016"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörler sporcuların seçiminde gelişim durumlarını gözlerken hangisine göre planlama yapmaz?",
+      "options": {
+        "A": "Diğer sporcularla çalışabilmeye",
+        "B": "Bilgileri algılama ve uygulama becerisine",
+        "C": "Fiziksel uygunluk ve beceri düzeyine",
+        "D": "Doğum yerine",
+        "E": "Koordinasyona"
+      },
+      "correct_answer": "D",
+      "explanation": "Planlama algılama-uygulama, birlikte çalışma, yarışma algısı, fiziksel uygunluk, beceri ve koordinasyona göre yapılır.",
+      "difficulty": "medium",
+      "learning_outcome": 9,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "verilen bilgileri algılama ve uygulama becerisine, diğer sporcularla birlikte çalışabilme, yarışma algısına ve istenilen performansa uygun fiziksel uygunluğa, beceri düzeyine ve koordinasyona sahip olup olmaması durumuna göre antrenmanlarını planlamalıdır"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q072",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etkili iletişimde dinlemenin konuşmaya göre önemi nedir?",
+      "options": {
+        "A": "Daha önemsizdir",
+        "B": "Yalnızca sporcular için önemlidir",
+        "C": "Sadece yarışmalarda önemlidir",
+        "D": "Hiç önemli değildir",
+        "E": "Eşit oranda önem taşır"
+      },
+      "correct_answer": "E",
+      "explanation": "Dinlemek konuşmakla **eşit oranda** önemlidir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Dinlemekte konuşmak eşit oranda önem taşır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q073",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Etkili antrenörlük neyi de kapsar?",
+      "options": {
+        "A": "Sadece fiziksel antrenmanı",
+        "B": "Spor ortamındaki diğer paydaşlarla iyi ilişkiler kurabilmeyi",
+        "C": "Yalnızca maç kazanmayı",
+        "D": "Yalnızca performans geliştirmeyi",
+        "E": "Sadece beceri öğretmeyi"
+      },
+      "correct_answer": "B",
+      "explanation": "Etkili antrenörlük **diğer paydaşlarla iyi ilişkiler kurmayı** da kapsar.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Etkili antrenörlük sadece becerileri ve performansı geliştirmekle sınırlı değildir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q074",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi etkili iletişim kurmak için antrenörlere yapılan önerilerden biri değildir?",
+      "options": {
+        "A": "Mesajın odak noktasından uzaklaşmayınız",
+        "B": "Etkileşimin karşılıklı bir süreç olduğunu unutmayınız",
+        "C": "Olumlu ve yapıcı bir yol izleyiniz",
+        "D": "Mesajları anlaşılır olarak ifade ediniz",
+        "E": "Mesajları iletirken çatışmayı tercih ediniz"
+      },
+      "correct_answer": "E",
+      "explanation": "Öneri **çatışmadan kaçınmaktır**.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Etkileşim karşılıklı bir süreçtir, mesajlarınızı karşı tarafa iletirken çatışmadan kaçınınız."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q075",
+      "card_ids": [
+        "C017"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Genellikle spor ortamlarında daha çok konuşan antrenörlerin etkili iletişim için aynı zamanda ne olması gerekir?",
+      "options": {
+        "A": "Sessiz bir gözlemci",
+        "B": "Otoriter bir lider",
+        "C": "Sert bir eleştirmen",
+        "D": "Pasif bir izleyici",
+        "E": "İyi bir dinleyici"
+      },
+      "correct_answer": "E",
+      "explanation": "Etkili iletişim kuran antrenör **iyi bir dinleyici** olmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 10,
+        "pdf_page": 18,
+        "quote": "Ancak etkili iletişim kuran antrenörler aynı zamanda iyi bir dinleyici de olmalıdırlar."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q076",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcunun göz teması kurmaması, başının önde olması ve yüzünde mutsuz bir ifade olması antrenör tarafından nasıl yorumlanabilir?",
+      "options": {
+        "A": "Çok neşeli olduğu",
+        "B": "Antrenmandan çok keyif aldığı",
+        "C": "Söylenenleri dikkatle dinlediği",
+        "D": "Liderlik yapmak istediği",
+        "E": "Antrenmanda yapılan işten hoşnut olmadığı"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu sözel olmayan işaretler sporcunun **hoşnut olmadığını** gösterebilir.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Sözel ifadeler iletişimin tek yolu değildir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q077",
+      "card_ids": [
+        "C018"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Spor ortamlarında mesajları karşı tarafa aktarmak için sıklıkla kullanılan sözel olmayan unsurlar hangileridir?",
+      "options": {
+        "A": "Yazılı raporlar",
+        "B": "Ses kayıtları",
+        "C": "Telefon mesajları",
+        "D": "Mimikler ve beden dili",
+        "E": "E-postalar"
+      },
+      "correct_answer": "D",
+      "explanation": "Sözel olmayan iletişimde **mimikler ve beden dili** kullanılır.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Kullanılan mimikler ve beden dili unsurları da belli mesajları karşı tarafa aktarmak için spor ortamlarında sıklıkla kullanılır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q078",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporda genel kabul gören üç antrenörlük stili hangileridir?",
+      "options": {
+        "A": "Otokratik, Demokratik ve Bütüncül",
+        "B": "Teknik, Taktik ve Fiziksel",
+        "C": "Bireysel, Takım ve Karma",
+        "D": "Klasik, Modern ve Postmodern",
+        "E": "Otoriter, Liberal ve Pasif"
+      },
+      "correct_answer": "A",
+      "explanation": "Üç stil **Otokratik, Demokratik ve Bütüncül**'dür.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Sporda genel kabul gören üç antrenörlük stili vardır: Otokratik, Demokratik ve Bütüncül."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q079",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük stilleri ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Otokratik stil her zaman en iyisidir",
+        "B": "Bütünsel stil tek doğru stildir",
+        "C": "Stillerin dezavantajı yoktur",
+        "D": "Tek başına en iyi olarak gösterilebilecek bir stil yoktur",
+        "E": "Demokratik stil her ortamda en iyisidir"
+      },
+      "correct_answer": "D",
+      "explanation": "Tek başına **en iyi** bir stil yoktur.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Tek başına en iyi olarak gösterilebilecek bir antrenörlük stili yoktur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q080",
+      "card_ids": [
+        "C019"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Her stili anlamak ve kendi antrenörlük ortamına göre ayarlamak ne olarak adlandırılır?",
+      "options": {
+        "A": "Bütünsel liderlik",
+        "B": "Durumsal liderlik",
+        "C": "Serbest liderlik",
+        "D": "Demokratik liderlik",
+        "E": "Otokratik liderlik"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu **durumsal liderliktir**.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Her stili anlamak ve kendi antrenörlük ortamlarınıza göre ayarlamak durumsal liderlik olarak adlandırılır"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q081",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Kazanmaya odaklı ve tipik olarak esnek olmayan eğitim yapılarına sahip antrenörlük stili hangisidir?",
+      "options": {
+        "A": "Sporcu merkezli",
+        "B": "Bütünsel (Holistik)",
+        "C": "Laissez-faire",
+        "D": "Demokratik",
+        "E": "Otokratik"
+      },
+      "correct_answer": "E",
+      "explanation": "Bu **otokratik** stildir.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Otokratik antrenörlük stili kazanmaya odaklıdır ve tipik olarak esnek olmayan eğitim yapılarına sahiptir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q082",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Otokratik antrenörlük stili hangi ortamda daha iyi çalışır?",
+      "options": {
+        "A": "Takım sporlarında",
+        "B": "Olgun sporcularla serbest ortamda",
+        "C": "Hiçbir ortamda",
+        "D": "Rekreasyonel ortamlarda",
+        "E": "Bireysel sporlarda"
+      },
+      "correct_answer": "A",
+      "explanation": "Otokratik stil **takım sporlarında** daha iyi çalışır.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Otokratik antrenörlük stili, takım sporlarında bireysel sporlardan daha iyi çalışır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q083",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Takım içinde otokratik davranışlara hangi sporcular daha olumlu tepki vermiştir?",
+      "options": {
+        "A": "Sakat sporcular",
+        "B": "Yaşça küçük olanlar",
+        "C": "Yeni başlayanlar",
+        "D": "Bireysel sporcular",
+        "E": "Yaşça büyük olanlar"
+      },
+      "correct_answer": "E",
+      "explanation": "**Yaşça büyük** sporcular otokratik davranışlara daha olumlu tepki vermiştir.",
+      "difficulty": "medium",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Aynı zamanda takım içerisinde yaşça büyük olan sporcular otokratik davranışlara yaşça küçük olan sporculara göre daha olumlu tepki vermiştir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q084",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Otokratik stilin genç sporcular üzerindeki uzun vadeli olası olumsuz etkisi nedir?",
+      "options": {
+        "A": "Teknik becerilerinin gerilemesi",
+        "B": "Özerklik duygusu geliştirememeleri",
+        "C": "Yaratıcılıklarının çok artması",
+        "D": "Fiziksel gelişimlerinin durması",
+        "E": "Takım ruhunun artması"
+      },
+      "correct_answer": "B",
+      "explanation": "Uzun vadede **özerklik duygusu** gelişemeyebilir.",
+      "difficulty": "medium",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Ancak uzun vadede genç sporcuların gelişimleri üzerine hiç veya çok az fikri olması onların özerklik duygusu geliştirememesine neden olabilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q085",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Araştırmaya göre kadın spor takımları otokratik liderlik özelliklerine hangi durumda daha iyi cevap vermiştir?",
+      "options": {
+        "A": "Yalnızca bireysel sporlarda",
+        "B": "Hiçbir durumda",
+        "C": "Kadın antrenörün otokratik liderliğinde",
+        "D": "Yalnızca demokratik stilde",
+        "E": "Erkek antrenörün otokratik liderliğinde"
+      },
+      "correct_answer": "E",
+      "explanation": "Kadın takımları **erkek antrenörün** otokratik özelliklerine daha iyi cevap vermiştir.",
+      "difficulty": "hard",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 11,
+        "pdf_page": 19,
+        "quote": "Yapılan araştırmada kadın spor takımlarının erkek antrenörün otokratik liderlik özelliklerine kadın antrenöre göre iyi cevap verdiğini göstermiştir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q086",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcu merkezli olan ve sporcuların antrenörün ana hatlarıyla çizdiği çerçevede kendi hedeflerini şekillendirdiği stil hangisidir?",
+      "options": {
+        "A": "Bütünsel",
+        "B": "Serbest",
+        "C": "Durumsal",
+        "D": "Demokratik",
+        "E": "Otokratik"
+      },
+      "correct_answer": "D",
+      "explanation": "Bu **demokratik** stildir.",
+      "difficulty": "easy",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Demokratik antrenörlük stili sporcu merkezlidir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q087",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Demokratik antrenörlük stili hangi spor ortamları için uygundur?",
+      "options": {
+        "A": "Hiçbir ortam",
+        "B": "Sporcunun antrenman stili üzerine kontrolünün çok olduğu bireysel spor ortamları (tenis, atletizm gibi)",
+        "C": "Sadece askerî ortamlar",
+        "D": "Yalnızca takım sporları",
+        "E": "Yalnızca profesyonel futbol"
+      },
+      "correct_answer": "B",
+      "explanation": "Demokratik stil **tenis, atletizm** gibi bireysel sporlara uygundur.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Demokratik antrenörlük stili tenis, atletizm gibi sporcunun antrenman stili üzerine kontrolünün çok olduğu bireysel spor ortamları için uygundur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q088",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Kaç yaşına kadar olan sporcular demokratik antrenör stilini tercih etme eğilimindedir?",
+      "options": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "10",
+        "E": "18"
+      },
+      "correct_answer": "B",
+      "explanation": "**On dört yaşına** kadar olan sporcular demokratik stili tercih eder.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "On dört yaşına kadar olan sporcular demokratik antrenör stilini tercih etme eğilimindedir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q089",
+      "card_ids": [
+        "C021"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Araştırmalara göre demokratik antrenör stilinin küçük yaş grubu sporculara etkisi nedir?",
+      "options": {
+        "A": "Yaratıcılığı azaltır",
+        "B": "Sporu bırakmaya neden olur",
+        "C": "Öz denetim ve öz kontrol algısını geliştirir, ileride otokratik stile hazırlar",
+        "D": "Özerkliği engeller",
+        "E": "Takım sporlarında başarıyı düşürür"
+      },
+      "correct_answer": "C",
+      "explanation": "Demokratik stil **öz denetim ve öz kontrol** geliştirir ve otokratik stile hazırlar.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "araştırmalar demokratik antrenör stilinin küçük yaş grubu sporcuların antrenmanlarda öz denetim öz kontrol algısını geliştirdiğini ve yaşamlarının ilerleyen yıllarında onları otokratik antrenörlük stiline hazırladığını göstermiştir"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q090",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "\"Laissez-faire\" olarak da bilinen antrenörlük stili hangisidir?",
+      "options": {
+        "A": "Otokratik",
+        "B": "Sporcu merkezli",
+        "C": "Bütünsel (Holistik)",
+        "D": "Demokratik",
+        "E": "Durumsal"
+      },
+      "correct_answer": "C",
+      "explanation": "Laissez-faire **bütünsel (holistik)** stildir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "“Serbest antrenörlük stili - Laissez-faire” olarak da bilinen bu antrenörlük stili, mutlu bir takımın doğal olarak başarılı bir takım haline gelmesi teorisi üzerine kuruludur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q091",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Bütünsel antrenörlük stili hangi teori üzerine kuruludur?",
+      "options": {
+        "A": "Yalnızca kazanmanın önemli olması",
+        "B": "Antrenörün tek karar verici olması",
+        "C": "Disiplinin her şeyden önce gelmesi",
+        "D": "Sporcuların yarıştırılması",
+        "E": "Mutlu bir takımın doğal olarak başarılı bir takım hâline gelmesi"
+      },
+      "correct_answer": "E",
+      "explanation": "Bütünsel stil **mutlu takımın doğal olarak başarılı olması** teorisine dayanır.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "mutlu bir takımın doğal olarak başarılı bir takım haline gelmesi teorisi üzerine kuruludur"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q092",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bütünsel antrenörlük stili en iyi hangi sporcular için uygundur?",
+      "options": {
+        "A": "Disiplin sorunu olan sporcular",
+        "B": "Yeni başlayan küçük çocuklar",
+        "C": "Yalnızca takım sporcuları",
+        "D": "Deneyimsiz gençler",
+        "E": "Yaratıcılığı ve öz-farkındalığı gelişmiş olgun sporcular"
+      },
+      "correct_answer": "E",
+      "explanation": "Bütünsel stil **olgun sporcular** için uygundur.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Bütünsel antrenörlük stili en iyi yaratıcılığı ve öz-farkındalığı gelişmiş olan olgun sporcular için uygundur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q093",
+      "card_ids": [
+        "C022"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün merkezi bir otorite olarak hareket etmediği, sporcunun veya takımın kendi gündemini belirlemesine olanak tanıdığı stil hangisidir?",
+      "options": {
+        "A": "Antrenör merkezli",
+        "B": "Komut stili",
+        "C": "Bütünsel",
+        "D": "Otokratik",
+        "E": "Demokratik"
+      },
+      "correct_answer": "C",
+      "explanation": "Bu **bütünsel** stildir.",
+      "difficulty": "medium",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Antrenör merkezi bir otorite olarak hareket etmez ve bunun yerine sporcunun veya takımın kendi gündemini belirlemesine olanak tanır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q094",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük stilinin belirlenmesi ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Stil yalnızca sporcular tarafından belirlenir",
+        "B": "Stil sezon içinde asla değişmez",
+        "C": "Çoğu antrenör için sadece bir stil seçmek bir seçenek değildir",
+        "D": "Stil tercihi deneyimden bağımsızdır",
+        "E": "Her antrenör tek bir stili tamamen benimser"
+      },
+      "correct_answer": "C",
+      "explanation": "Çoğu antrenör için **tek stil seçmek bir seçenek değildir**.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Çoğu antrenör için, sadece bir stil seçmek bir seçenek değildir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q095",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İyi antrenörlerin sporcuları/takımları sezonu nasıl bitirmelidir?",
+      "options": {
+        "A": "Mutlaka şampiyon olarak",
+        "B": "Daha yorgun",
+        "C": "Sezon başında olduğundan daha iyi",
+        "D": "Sezon başındaki gibi",
+        "E": "Daha az sporcuyla"
+      },
+      "correct_answer": "C",
+      "explanation": "Sporcular/takımlar sezonu **başladığından daha iyi** bitirmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "İyi antrenörlerin sporcuları/takımları sezonu sezon başında olduğundan daha iyi sporcular/takımlar olarak bitirmelidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q096",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlük stilinin belirlenmesinde etkili olan unsurlar arasında sayılmaz?",
+      "options": {
+        "A": "Antrenörün dünya görüşü",
+        "B": "Antrenörün boyu",
+        "C": "Spora olan ilgi",
+        "D": "Antrenörün kişisel deneyimleri",
+        "E": "Spor ortamının gerektirdikleri"
+      },
+      "correct_answer": "B",
+      "explanation": "Belirleyiciler ilgi, ortamın gerektirdikleri, kişisel deneyim ve dünya görüşüdür.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Antrenörlük stilinin belirlenmesinde spora olan ilgi, spor ortamının gerektirdikleri ve antrenörün kişisel deneyimleri ve dünya görüşüne bağlı olarak belirlenebilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q097",
+      "card_ids": [
+        "C023"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörler bir lider olarak neyi tutarlı bir şekilde yönetmelidir?",
+      "options": {
+        "A": "Basın ilişkilerini",
+        "B": "Sponsor ilişkilerini",
+        "C": "Sadece transferleri",
+        "D": "Adalet ve sportmenliği",
+        "E": "Yalnızca bütçeyi"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenör **adalet ve sportmenliği** tutarlı yönetmelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 12,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Stilleri",
+        "page": 12,
+        "pdf_page": 20,
+        "quote": "Antrenörler bir lider olarak adalet ve sportmenliği tutarlı bir şekilde yönetmeli ve sporcuları ile olan net iletişim hattını korumalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q098",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük felsefesi ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Hiçbir zaman değişmez",
+        "B": "Etik temelleri yoktur",
+        "C": "Sadece kazanmayı hedefler",
+        "D": "Yalnızca sporculuk deneyimine dayanır",
+        "E": "Sabit bir olgu değildir; farklı ortam ve sporcularla çalışma durumuna göre değişir"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörlük felsefesi **sabit bir olgu değildir**.",
+      "difficulty": "easy",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Ancak antrenörlük felsefesi sabit bir olgu değildir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q099",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "negative",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörler felsefelerini geliştirirken hangisinden etkilenmez?",
+      "options": {
+        "A": "Spor deneyimlerinden",
+        "B": "Antrenörlük deneyimlerinden",
+        "C": "Geçmiş yaşam deneyimlerinden",
+        "D": "Aylık gelir düzeyinden",
+        "E": "Aldığı eğitimlerden"
+      },
+      "correct_answer": "D",
+      "explanation": "Felsefeyi etkileyenler yaşam ve spor deneyimi, eğitimler ve antrenörlük deneyimidir.",
+      "difficulty": "easy",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Antrenörler felsefelerini geliştirirken geçmiş yaşam deneyimlerinden, spor deneyimlerinden, aldığı eğitimlerden ve antrenörlük deneyimlerinden etkilenir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q100",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Spor ortamında değerli görülen unsurlar neyin sonucunda belirlenir?",
+      "options": {
+        "A": "Sporcuların yaşı",
+        "B": "Tesis kalitesi",
+        "C": "Medya ilgisi",
+        "D": "Antrenörlerin felsefesi",
+        "E": "Federasyon kuralları"
+      },
+      "correct_answer": "D",
+      "explanation": "Değerli unsurlar **antrenörlerin felsefesi** sonucunda belirlenir.",
+      "difficulty": "medium",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Spor ortamında değerli görülen her unsur, antrenörlerin felsefesi sonucunda belirlenir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q101",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörlük felsefesi geliştirmek için antrenörlerin ne yapması gerekir?",
+      "options": {
+        "A": "Kendilerine birtakım sorular sorması",
+        "B": "Felsefeyi her hafta değiştirmesi",
+        "C": "Sporculara oylatması",
+        "D": "Felsefe oluşturmaması",
+        "E": "Başka antrenörlerin felsefesini aynen kopyalaması"
+      },
+      "correct_answer": "A",
+      "explanation": "Antrenörler **kendilerine sorular sormalıdır**.",
+      "difficulty": "easy",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Antrenörlük felsefesi geliştirmek için antrenörlerin kendilerine birtakım sorular sorması gereklidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q102",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Bir antrenörü belirgin kılan, değerlerine ve inandıkları doğrultusundaki bağlılığına ne denir?",
+      "options": {
+        "A": "İnanç sistemi",
+        "B": "Antrenörlük stili",
+        "C": "Vizyon",
+        "D": "Misyon",
+        "E": "Performans standardı"
+      },
+      "correct_answer": "A",
+      "explanation": "Bu bağlılığa **inanç sistemi** denir.",
+      "difficulty": "easy",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Bir antrenörü belirgin kılan en önemli özellik onun değerlerine ve inandıkları doğrultulara olan bağlılığıdır. Bu durma inanç sistemi denir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q103",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "İnanç sistemi oluşturan antrenörün sporcuları üzerindeki etkisi nedir?",
+      "options": {
+        "A": "Hiçbir etkisi yoktur",
+        "B": "Sporcular sporu bırakır",
+        "C": "Sporcular hata yapmaktan korkmaz ve öğrenmeye daha yatkın olur",
+        "D": "Sporcular daha çok korkar",
+        "E": "Sporcular antrenörü dinlemez"
+      },
+      "correct_answer": "C",
+      "explanation": "Güvenle sporcular **hata yapmaktan korkmaz** ve öğrenmeye yatkın olur.",
+      "difficulty": "medium",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Sporcular bu güvenle hata yapmaktan korkmazlar ve böylelikle öğrenmeye daha yatkın olurlar."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q104",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "İnanç sisteminin rehberliğini gösteren ve bir kelime veya bir cümle olabilen kavram hangisidir?",
+      "options": {
+        "A": "Vizyon",
+        "B": "Misyon",
+        "C": "Değer",
+        "D": "Standart",
+        "E": "Felsefe"
+      },
+      "correct_answer": "B",
+      "explanation": "Bu kavram **misyondur**.",
+      "difficulty": "easy",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Misyon bir kelime veya bir cümle olabilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q105",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Üzerine zaman harcamayı, enerji tüketmeyi ve efor sarf etmeyi göze alınan her şey neyi ifade eder?",
+      "options": {
+        "A": "Bir misyonu",
+        "B": "Bir hatayı",
+        "C": "Bir stili",
+        "D": "Bir değeri",
+        "E": "Bir standardı"
+      },
+      "correct_answer": "D",
+      "explanation": "Bunlar **bir değeri** ifade eder.",
+      "difficulty": "easy",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Üzerine zaman harcamayı, enerji tüketmeyi ve efor sarf etmeyi göze alacağınız her şey bir değeri ifade eder."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q106",
+      "card_ids": [
+        "C025"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlük yapma amacı neyin birleşimi sonucunda oluşur?",
+      "options": {
+        "A": "Kazanılan madalyaların",
+        "B": "Yalnızca maaşın",
+        "C": "Kulübün isteklerinin",
+        "D": "Değerler, inanç sistemi ve misyonun",
+        "E": "Sporcu sayısının"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenörlük amacı **değerler, inanç sistemi ve misyonun** birleşimidir.",
+      "difficulty": "medium",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 13,
+        "pdf_page": 21,
+        "quote": "Bu ifadeler sizin değerleriniz, inanç siteminiz, misyonunuzun birleşimi sonucunda oluşur."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q107",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörlük felsefesinde süreç içinde neden büyük değişiklikler yapılmaması önerilir?",
+      "options": {
+        "A": "Sporcular istemediği için",
+        "B": "Hiçbir önemi olmadığı için",
+        "C": "Yasal zorunluluk olduğu için",
+        "D": "Antrenörün değerlerini ve inanç sistemini yansıttığı için",
+        "E": "Federasyon yasakladığı için"
+      },
+      "correct_answer": "D",
+      "explanation": "Felsefe **değerleri ve inanç sistemini yansıttığı** için büyük değişiklik önerilmez.",
+      "difficulty": "medium",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 14,
+        "pdf_page": 22,
+        "quote": "Antrenörlük felsefesi, antrenörün değerlerini ve inanç sistemini yansıtacağı için süreç içerisinde büyük değişiklikler yapılmaması önerilir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q108",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Takım için belirlenen performans standartları ile ilgili hangisi doğrudur?",
+      "options": {
+        "A": "Tüm sporcular ve paydaşlar tarafından çok net anlaşılmalıdır",
+        "B": "Gizli tutulmalıdır",
+        "C": "Her hafta değiştirilmelidir",
+        "D": "Yalnızca antrenör bilmelidir",
+        "E": "Sadece yönetim bilmelidir"
+      },
+      "correct_answer": "A",
+      "explanation": "Standartlar herkes tarafından **çok net** anlaşılmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 14,
+        "pdf_page": 22,
+        "quote": "Belirlediğiniz standartların takımın tüm sporcuları ve diğer paydaşlar tarafından çok net anlaşılıyor olması gereklidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q109",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörün ve takımın misyonunu belirleyecek en temel örüntü nedir?",
+      "options": {
+        "A": "Antrenörün değer ve inanışları",
+        "B": "Kulüp bütçesi",
+        "C": "Rakiplerin gücü",
+        "D": "Sporcuların yaşı",
+        "E": "Maç takvimi"
+      },
+      "correct_answer": "A",
+      "explanation": "En temel örüntü **antrenörün değer ve inanışlarıdır**.",
+      "difficulty": "medium",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 14,
+        "pdf_page": 22,
+        "quote": "O yüzden antrenörün değer ve inanışları antrenörün ve takımın misyonunu belirleyecek en temel örüntüdür."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q110",
+      "card_ids": [
+        "C026"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Antrenörler antrenörlük felsefelerini ne zaman oluşturmalıdır?",
+      "options": {
+        "A": "Her maçtan sonra",
+        "B": "Yalnızca kariyer sonunda",
+        "C": "Her yeni görev alanında ve her sezonun başında",
+        "D": "Sezon ortasında",
+        "E": "Hiçbir zaman"
+      },
+      "correct_answer": "C",
+      "explanation": "Felsefe **her yeni görevde ve her sezon başında** oluşturulmalıdır.",
+      "difficulty": "easy",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Antrenörlük Felsefesi",
+        "page": 14,
+        "pdf_page": 22,
+        "quote": "Antrenörler her yeni görev alanlarında ve her sezonun başında antrenörlük felsefelerini oluşturmalıdır."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q111",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "core",
+      "question": "Sporcuların sosyal ortamını güvenli hâle getirmek için önüne geçilmesi gereken durumlar hangileridir?",
+      "options": {
+        "A": "Takım çalışması",
+        "B": "Yarışma ve rekabet",
+        "C": "Oyun ve eğlence",
+        "D": "Antrenman ve dinlenme",
+        "E": "Akran zorbalığı, gruplaşma ve dışlama"
+      },
+      "correct_answer": "E",
+      "explanation": "Önüne geçilmesi gerekenler **akran zorbalığı, gruplaşma ve dışlamadır**.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 16,
+        "pdf_page": 24,
+        "quote": "Akran zorbalığı, gruplaşma ve dışlama gibi sosyal olarak istenmeyen durumlarında önüne geçilmelidir."
+      }
+    },
+    {
+      "id": "SOO2-B1-Q112",
+      "card_ids": [
+        "C027"
+      ],
+      "type": "single_choice",
+      "origin": "generated",
+      "priority": "detail",
+      "question": "Antrenörler sporcuları değerlendirirken kronolojik yaşın yanında neleri de göz önünde bulundurmalıdır?",
+      "options": {
+        "A": "Yalnızca boylarını",
+        "B": "Doğdukları şehri",
+        "C": "Ailelerinin mesleklerini",
+        "D": "Okul notlarını",
+        "E": "Bilgileri algılama ve uygulama gibi bilişsel ve algısal becerileri"
+      },
+      "correct_answer": "E",
+      "explanation": "Antrenörler **bilişsel ve algısal becerileri** de dikkate almalıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Etkili Antrenörlük",
+        "page": 16,
+        "pdf_page": 24,
+        "quote": "verilen bilgileri algılama ve uygulama gibi bilişsel ve algısal becerileri de göz önünde bulundurmalıdır"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q113",
+      "card_ids": [
+        "C005"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlerin sahip olması gereken içsel alan bilgisi ile ilgili doğru bir ifadedir?",
+      "options": {
+        "A": "Antrenörün başkalarıyla olumlu ve verimli ilişkiler kurma yeteneğidir.",
+        "B": "Antrenörün, hangi spor dalının antrenörlüğünü yapıyorsa o sporun yönetim ve kural bilgisine sahip olmasıdır.",
+        "C": "Antrenörlerin kendini anlama, iç gözlem ve düşünme yeteneğidir.",
+        "D": "Antrenörün temel teknik ve taktik bilgisine ve spor dalının öğretim bilgisine sahip olmasıdır.",
+        "E": "Antrenörün sporcularının kapasitelerini ve gelişim dönemlerini, sporcuların motivasyonlarını bilmesine yönelik bilgileri içerir."
+      },
+      "correct_answer": "C",
+      "explanation": "İçsel alan bilgisi **kendini anlama, iç gözlem ve düşünme** yeteneğidir.",
+      "difficulty": "easy",
+      "learning_outcome": 2,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Aşağıdakilerden hangisi antrenörlerin sahip olması gereken içsel alan bilgisi ile ilgili doğru bir ifadedir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q114",
+      "card_ids": [
+        "C006",
+        "C007"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlük bilgilerinin spor ortamının amaçlarına göre kullanılmasında gerekli olan yetkinliklerden biri değildir?",
+      "options": {
+        "A": "Vizyon ve strateji oluşturmak",
+        "B": "Çevresel düzenlemeler yapmak",
+        "C": "Spor ortamının paydaşları ile iyi ilişkiler kurmak",
+        "D": "Antrenör ve yönetim merkezli bir yaklaşım izlemek",
+        "E": "Öğrenmeye açık olmak ve yansıma yapabilmek"
+      },
+      "correct_answer": "D",
+      "explanation": "Antrenörler **sporcu merkezli** bir yaklaşım izlemelidir.",
+      "difficulty": "easy",
+      "learning_outcome": 3,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Aşağıdakilerden hangisi antrenörlük bilgilerinin spor ortamının amaçlarına göre kullanılmasında gerekli olan yetkinliklerden biri değildir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q115",
+      "card_ids": [
+        "C010"
+      ],
+      "type": "single_choice",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Spora katılımın gelişimsel modeline göre amaçlı oyun etkinliklerinin en fazla olması gereken dönem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Örneklem yılları",
+        "B": "Özelleşme yılları",
+        "C": "Yatırım yılları",
+        "D": "Erken uzmanlaşma",
+        "E": "Rekreasyon yılları"
+      },
+      "correct_answer": "A",
+      "explanation": "**Örneklem yılları** yüksek oranda eğlence ve oyun odaklıdır.",
+      "difficulty": "medium",
+      "learning_outcome": 4,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Spora katılımın gelişimsel modeline göre amaçlı oyun etkinliklerinin en fazla olması gereken dönem aşağıdakilerden hangisidir?",
+        "figure_or_table": "Şekil 1.1"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q116",
+      "card_ids": [
+        "C011",
+        "C009"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Uzun süreli sporcu gelişimi modeli ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Model bireyin spora katılımını ve gelişimini fiziksel gelişim ve olgunlaşma gibi unsurlarla açıklar.",
+        "B": "Bir model bireyin psikososyal gelişim özelliklerini daha çok baskın tutarak tasarlanmıştır.",
+        "C": "Modele göre biyolojik gelişim süreçlerine bağlı olarak sporcuların ihtiyacı olan antrenman içerikleri belirlenir.",
+        "D": "Antrenörler modeli uygularken sporcularının biyolojik olarak gelişmesine uygun bireyselleştirilmiş antrenman etkinlikleri seçmelidir.",
+        "E": "Antrenörler küçük yaştaki çocuklara beden okur-yazarlığı kazandırmak için çeşitli hareket becerilerini geliştirebileceği etkinlikler sunmalıdır."
+      },
+      "correct_answer": "B",
+      "explanation": "USSG **biyolojik gelişimi** temel alır; psikososyal özellikleri baskın tutan spora katılımın gelişimsel modelidir.",
+      "difficulty": "medium",
+      "learning_outcome": 5,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Uzun süreli sporcu gelişimi modeli ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q117",
+      "card_ids": [
+        "C014"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi etkili bir antrenörlük için gerekli olan güvenli sosyal ve fiziksel çevre oluşturmada antrenörlerin dikkat etmesi gereken unsurlardan biri değildir?",
+      "options": {
+        "A": "Akran zorbalığı gibi istenmeyen durumların önüne geçilirken olumlu bir iklim oluşturmak",
+        "B": "Çevredeki fiziksel olarak risk oluşturabilecek potansiyel unsurları en aza indirmek",
+        "C": "Spor ortamının fiziksel olarak kontrollerini her hafta mutlaka yapmak",
+        "D": "Sporculara birbirleri ile olumlu bir ilişki ortamı kurmasını sağlamak",
+        "E": "Sporun uygulanması sırasında herhangi bir güvenlik ekipmanına gerek varsa bunun ulaşılabilir olmasını sağlamak"
+      },
+      "correct_answer": "C",
+      "explanation": "Fiziksel kontroller **her antrenman öncesinde** mutlaka yapılmalıdır, haftada bir değil.",
+      "difficulty": "easy",
+      "learning_outcome": 7,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Aşağıdakilerden hangisi etkili bir antrenörlük için gerekli olan güvenli sosyal ve fiziksel çevre oluşturmada antrenörlerin dikkat etmesi gereken unsurlardan biri değildir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q118",
+      "card_ids": [
+        "C013",
+        "C014"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi etkili antrenörlük yapabilmek için dikkat edilmesi gerekenlerden biri değildir?",
+      "options": {
+        "A": "Antrenör merkezli bir yaklaşım oluşturmak",
+        "B": "Güvenli sosyal ve fiziksel çevre oluşturmak",
+        "C": "Sporculara saygı ve sevgi ile yaklaşmak",
+        "D": "İyi davranışlar ve değerler sergilemek",
+        "E": "Sporcuların yaş ve gelişimi arasındaki farkı gözlemlemek"
+      },
+      "correct_answer": "A",
+      "explanation": "Etkili antrenörlük **sporcu merkezli** yaklaşım gerektirir.",
+      "difficulty": "easy",
+      "learning_outcome": 8,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 20,
+        "pdf_page": 28,
+        "quote": "Aşağıdakilerden hangisi etkili antrenörlük yapabilmek için dikkat edilmesi gerekenlerden biri değildir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q119",
+      "card_ids": [
+        "C020"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi otokratik antrenörlük stilinin özelliklerinden biri değildir?",
+      "options": {
+        "A": "Antrenörlerin kararlarını genellikle kendi başlarına almaları",
+        "B": "Sporcuların fikrinin nadiren alınması veya hiç alınmaması",
+        "C": "Kazanmaya odaklı olması ve tipik olarak esnek olmayan eğitim yapılarına sahip olması",
+        "D": "Takım sporlarında bireysel sporlardan daha iyi çalışması",
+        "E": "Sporcu merkezli olması"
+      },
+      "correct_answer": "E",
+      "explanation": "Sporcu merkezli olan **demokratik** stildir.",
+      "difficulty": "easy",
+      "learning_outcome": 10,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 21,
+        "pdf_page": 29,
+        "quote": "Aşağıdakilerden hangisi otokratik antrenörlük stilinin özelliklerinden biri değildir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q120",
+      "card_ids": [
+        "C021",
+        "C020"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Demokratik antrenörlük stili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Sporcuların neleri yapması gerektiğine dair bir vizyon oluşturur ve sporcuların bu vizyondaki unsurları gerçekleştirmesini bekler.",
+        "B": "Sporcunun antrenman kontrolünün çok olduğu bireysel spor ortamları için uygundur.",
+        "C": "Küçük yaştaki sporcularda özdenetim ve öz kontrol duygularını geliştirir.",
+        "D": "Antrenörlerin tüm kararları kendinin alması yerine bu sürece sporcularında demokratik bir şekilde katılmasıyla beraberce kararlar almayı hedefler.",
+        "E": "Sporcular antrenörün ana hatlarıyla çizdiği bir çerçevede kendi hedeflerini şekillendirir."
+      },
+      "correct_answer": "A",
+      "explanation": "Vizyon oluşturup sporculardan bunu bekleyen **otokratik** stildir.",
+      "difficulty": "medium",
+      "learning_outcome": 11,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 21,
+        "pdf_page": 29,
+        "quote": "Demokratik antrenörlük stili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q121",
+      "card_ids": [
+        "C024"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlük felsefesi oluşurken antrenörü etkileyen unsurlardan biri değildir?",
+      "options": {
+        "A": "Antrenörlerin geçmiş yaşam deneyimleri",
+        "B": "Antrenörlerin spor deneyimleri",
+        "C": "Antrenörün aylık gelir düzeyi",
+        "D": "Antrenörün eğitim durumu",
+        "E": "Antrenörlük deneyimi"
+      },
+      "correct_answer": "C",
+      "explanation": "**Aylık gelir düzeyi** felsefeyi etkileyen unsurlar arasında sayılmaz.",
+      "difficulty": "easy",
+      "learning_outcome": 13,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 21,
+        "pdf_page": 29,
+        "quote": "Aşağıdakilerden hangisi antrenörlük felsefesi oluşurken antrenörü etkileyen unsurlardan biri değildir?"
+      }
+    },
+    {
+      "id": "SOO2-B1-Q122",
+      "card_ids": [
+        "C025",
+        "C026"
+      ],
+      "type": "negative",
+      "origin": "book_review",
+      "priority": "core",
+      "question": "Aşağıdakilerden hangisi antrenörlük felsefesi oluşturmak için antrenörlerin kişisel olarak cevaplaması gereken sorulardan biri değildir?",
+      "options": {
+        "A": "Spor ortamında üzerine zaman harcamayı, enerji tüketmeyi ve efor sarf etmeyi göze alacağınız unsurlar nelerdir?",
+        "B": "Antrenör olarak değerlerim nelerdir?",
+        "C": "Kişisel misyonum tüm sporcularım tarafından biliniyor mu?",
+        "D": "Benim için önemli olan sporcularım kimlerdir?",
+        "E": "Sporcularımı değerlerime bağlı kılmak için standartlarım neler olmalıdır?"
+      },
+      "correct_answer": "D",
+      "explanation": "Felsefe değerler, misyon ve standartlarla ilgili sorularla oluşturulur; **sporcuları ayırt eden bir soru** bunlar arasında değildir.",
+      "difficulty": "medium",
+      "learning_outcome": 14,
+      "source": {
+        "chapter": "Bölüm 1",
+        "section": "Neler Öğrendik?",
+        "page": 21,
+        "pdf_page": 29,
+        "quote": "Aşağıdakilerden hangisi antrenörlük felsefesi oluşturmak için antrenörlerin kişisel olarak cevaplaması gereken sorulardan biri değildir?"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "section": "Giriş",
+      "pages": [
+        3
+      ],
+      "card_ids": [
+        "C001"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q001",
+        "SOO2-B1-Q002"
+      ]
+    },
+    {
+      "section": "Antrenörlerin Bilgi Kaynakları ve Yeterlikleri",
+      "pages": [
+        3
+      ],
+      "card_ids": [
+        "C002"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q003",
+        "SOO2-B1-Q004",
+        "SOO2-B1-Q005"
+      ]
+    },
+    {
+      "section": "Antrenörlük Bilgi Kaynakları",
+      "pages": [
+        3,
+        4,
+        22
+      ],
+      "card_ids": [
+        "C003",
+        "C004",
+        "C005",
+        "C028"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q006",
+        "SOO2-B1-Q007",
+        "SOO2-B1-Q008",
+        "SOO2-B1-Q009",
+        "SOO2-B1-Q010",
+        "SOO2-B1-Q011",
+        "SOO2-B1-Q012",
+        "SOO2-B1-Q013",
+        "SOO2-B1-Q014",
+        "SOO2-B1-Q015",
+        "SOO2-B1-Q016",
+        "SOO2-B1-Q017",
+        "SOO2-B1-Q018",
+        "SOO2-B1-Q029",
+        "SOO2-B1-Q030"
+      ]
+    },
+    {
+      "section": "Antrenörlük Bilgilerinin Spor Ortamının Amaçlarına Göre Kullanılması",
+      "pages": [
+        4
+      ],
+      "card_ids": [
+        "C006",
+        "C007"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q019",
+        "SOO2-B1-Q020",
+        "SOO2-B1-Q021",
+        "SOO2-B1-Q022",
+        "SOO2-B1-Q023",
+        "SOO2-B1-Q024",
+        "SOO2-B1-Q025",
+        "SOO2-B1-Q026",
+        "SOO2-B1-Q027",
+        "SOO2-B1-Q028"
+      ]
+    },
+    {
+      "section": "Antrenörlük Odakları ve Sporcu Gelişim Ortamları",
+      "pages": [
+        5
+      ],
+      "card_ids": [
+        "C008"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q031",
+        "SOO2-B1-Q032",
+        "SOO2-B1-Q033"
+      ]
+    },
+    {
+      "section": "Spora Katılım Modelleri",
+      "pages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "card_ids": [
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q034",
+        "SOO2-B1-Q035",
+        "SOO2-B1-Q036",
+        "SOO2-B1-Q037",
+        "SOO2-B1-Q038",
+        "SOO2-B1-Q039",
+        "SOO2-B1-Q040",
+        "SOO2-B1-Q041",
+        "SOO2-B1-Q042",
+        "SOO2-B1-Q043",
+        "SOO2-B1-Q044",
+        "SOO2-B1-Q045",
+        "SOO2-B1-Q046",
+        "SOO2-B1-Q047",
+        "SOO2-B1-Q048",
+        "SOO2-B1-Q049",
+        "SOO2-B1-Q050",
+        "SOO2-B1-Q051",
+        "SOO2-B1-Q052",
+        "SOO2-B1-Q053",
+        "SOO2-B1-Q054",
+        "SOO2-B1-Q055",
+        "SOO2-B1-Q056"
+      ]
+    },
+    {
+      "section": "Etkili Antrenörlük",
+      "pages": [
+        9,
+        10,
+        11,
+        15,
+        16
+      ],
+      "card_ids": [
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C027"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q057",
+        "SOO2-B1-Q058",
+        "SOO2-B1-Q059",
+        "SOO2-B1-Q060",
+        "SOO2-B1-Q061",
+        "SOO2-B1-Q062",
+        "SOO2-B1-Q063",
+        "SOO2-B1-Q064",
+        "SOO2-B1-Q065",
+        "SOO2-B1-Q066",
+        "SOO2-B1-Q067",
+        "SOO2-B1-Q068",
+        "SOO2-B1-Q069",
+        "SOO2-B1-Q070",
+        "SOO2-B1-Q071",
+        "SOO2-B1-Q072",
+        "SOO2-B1-Q073",
+        "SOO2-B1-Q074",
+        "SOO2-B1-Q075",
+        "SOO2-B1-Q076",
+        "SOO2-B1-Q077",
+        "SOO2-B1-Q111",
+        "SOO2-B1-Q112"
+      ]
+    },
+    {
+      "section": "Antrenörlük Stilleri",
+      "pages": [
+        11,
+        12
+      ],
+      "card_ids": [
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q078",
+        "SOO2-B1-Q079",
+        "SOO2-B1-Q080",
+        "SOO2-B1-Q081",
+        "SOO2-B1-Q082",
+        "SOO2-B1-Q083",
+        "SOO2-B1-Q084",
+        "SOO2-B1-Q085",
+        "SOO2-B1-Q086",
+        "SOO2-B1-Q087",
+        "SOO2-B1-Q088",
+        "SOO2-B1-Q089",
+        "SOO2-B1-Q090",
+        "SOO2-B1-Q091",
+        "SOO2-B1-Q092",
+        "SOO2-B1-Q093",
+        "SOO2-B1-Q094",
+        "SOO2-B1-Q095",
+        "SOO2-B1-Q096",
+        "SOO2-B1-Q097"
+      ]
+    },
+    {
+      "section": "Antrenörlük Felsefesi",
+      "pages": [
+        13,
+        14
+      ],
+      "card_ids": [
+        "C024",
+        "C025",
+        "C026"
+      ],
+      "question_ids": [
+        "SOO2-B1-Q098",
+        "SOO2-B1-Q099",
+        "SOO2-B1-Q100",
+        "SOO2-B1-Q101",
+        "SOO2-B1-Q102",
+        "SOO2-B1-Q103",
+        "SOO2-B1-Q104",
+        "SOO2-B1-Q105",
+        "SOO2-B1-Q106",
+        "SOO2-B1-Q107",
+        "SOO2-B1-Q108",
+        "SOO2-B1-Q109",
+        "SOO2-B1-Q110"
+      ]
+    },
+    {
+      "section": "Neler Öğrendik?",
+      "pages": [
+        20,
+        21
+      ],
+      "card_ids": [],
+      "question_ids": [
+        "SOO2-B1-Q113",
+        "SOO2-B1-Q114",
+        "SOO2-B1-Q115",
+        "SOO2-B1-Q116",
+        "SOO2-B1-Q117",
+        "SOO2-B1-Q118",
+        "SOO2-B1-Q119",
+        "SOO2-B1-Q120",
+        "SOO2-B1-Q121",
+        "SOO2-B1-Q122"
+      ]
+    }
+  ],
+  "source_notes": [
+    {
+      "page": 22,
+      "pdf_page": 30,
+      "note": "Yanıt anahtarı 1C 2D 3A 4B 5C 6A 7E 8A 9C 10D metinle uyumlu kabul edildi."
+    },
+    {
+      "page": 4,
+      "pdf_page": 12,
+      "note": "İçsel Alan Bilgisi başlığı altındaki cümleler 'Kişilerarası bilgi, antrenörlerin kendini anlama...' ve 'Kişilerarası bilgi ile ilişkili temel yeterlilikler; öz farkındalık...' şeklinde basılmış; başlık, bölüm özeti ve NÖ1 anahtarına göre içsel alan bilgisi olarak aktarıldı."
+    },
+    {
+      "page": 21,
+      "pdf_page": 29,
+      "note": "NÖ10: metinde felsefe soruları liste hâlinde verilmiyor; değerler, misyon ve standart başlıklarından türetilmiş seçenekler. Anahtar D korundu."
+    },
+    {
+      "page": 22,
+      "pdf_page": 30,
+      "note": "Araştır 1 yanıtındaki formal/informal bilgi yolları C028 kartına alındı."
+    }
+  ],
+  "schema_notes": {
+    "table": "Opsiyonel. {columns: [..], rows: [[..], ..]} – kartın altında tablo olarak gösterilir.",
+    "list": "Opsiyonel. Sıralı adımlar/maddeler – numaralı liste olarak gösterilir.",
+    "parent_card_id": "Opsiyonel. Büyük bir tablodan bölünmüş tekil kartlarda, ait olduğu özet kartın id'si.",
+    "source": "Kitaba ait tüm referanslar (sayfa, tablo/şekil no, alıntı) sadece burada tutulur.",
+    "highlight": "content ve explanation alanlarında **kalın** işaretleri var. Sadece ** çiftleri; iç içe yok. Vurgu = o kartın sorularında sorulan bilgi. Soru metni, şıklar, tablo ve listede vurgu YOKTUR."
+  }
+}
